@@ -37,20 +37,48 @@ button:disabled{opacity:.45}
 .hide-guides .guide{visibility:hidden}
 details{max-width:910px;margin:0 auto 2rem;padding:0 .75rem}
 pre{white-space:pre-wrap;font:inherit}
+
+header{padding:0;background:#fff;border-color:#d0dae5}
+.title-bar{background:#203b57;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.6rem 1rem}
+.title-bar h1{margin:.15rem 0;font-size:clamp(1rem,2vw,1.35rem)}
+.mal-title{margin:0;font:1.02rem ScoreMalayalam,sans-serif}
+.back{color:#d9e8fa;font-size:.8rem}
+.language{display:flex;align-items:center;gap:.4rem}
+.language select{color:#172439}
+.score-controls{display:grid;grid-template-columns:1fr auto 1fr;gap:.5rem;padding:.5rem .75rem;align-items:center}
+.stanza-controls,#tune-buttons,.zoom-controls{display:flex;gap:.25rem;align-items:center}
+.zoom-controls{justify-self:end}
+.zoom-controls button{border-radius:999px}
+#reset{min-width:3.6rem;font-variant-numeric:tabular-nums}
+#tune-buttons button[aria-pressed="true"]{color:white;background:#203b57;border-color:#203b57}
+.guide-controls{display:flex;justify-content:flex-end;padding:0 .75rem .35rem}
+#viewer{margin:.35rem auto}
+@media(max-width:570px){
+ .score-controls{grid-template-columns:1fr auto}
+ #tune-buttons{grid-column:1/-1;grid-row:1;justify-content:center}
+ .title-bar{padding:.4rem .65rem}
+ .language{display:grid;gap:.15rem}
+}
 </style>
 <header>
-<h1 id="title"></h1>
-<nav aria-label="Score controls">
-<label>Tune <select id="tune"></select></label>
-<button id="prev" aria-label="Previous stanza">‹</button>
-<label>Lyrics <select id="language"><option value="manglish">Manglish</option><option value="malayalam">Malayalam</option></select></label>
-<label>Stanza <select id="stanza"></select></label>
-<button id="next" aria-label="Next stanza">›</button>
-<label>Zoom <select id="zoom"></select></label>
-<button id="reset">Reset zoom</button>
-<label><input type="checkbox" id="guides" checked> Show phrase guides</label>
+<div class="title-bar">
+  <div><a class="back" href="./">‹ Beta catalogue</a><h1 id="title"></h1><p class="mal-title" lang="ml">പാടിൻ ഇൻപഗീതം</p></div>
+  <label class="language">Lyrics <select id="language"><option value="manglish">Manglish</option><option value="malayalam">Malayalam</option></select></label>
+</div>
+<nav class="score-controls" aria-label="Score controls">
+  <div class="stanza-controls" role="group" aria-label="Stanza">
+    <button id="prev" aria-label="Previous stanza">‹</button>
+    <select id="stanza" aria-label="Select stanza"></select>
+    <button id="next" aria-label="Next stanza">›</button>
+  </div>
+  <div id="tune-buttons" role="group" aria-label="Tune"></div>
+  <div class="zoom-controls" role="group" aria-label="Zoom">
+    <button id="zoom-out" aria-label="Zoom out">−</button>
+    <button id="reset" aria-label="Reset zoom to fit width">100%</button>
+    <button id="zoom-in" aria-label="Zoom in">+</button>
+  </div>
 </nav>
-<p id="status" role="status"></p>
+<div class="guide-controls"><label><input type="checkbox" id="guides" checked> Show phrase guides</label></div>
 </header>
 <main id="viewer" class="fit"><article id="score" aria-label="Interactive sheet music"></article></main>
 <details><summary>Production Manglish reference</summary><pre id="source"></pre></details>
@@ -61,13 +89,13 @@ const byId = id => document.getElementById(id);
 const score = byId('score');
 const viewer = byId('viewer');
 const stanza = byId('stanza');
-const tune = byId('tune');
+let tune = data.tunes[0];
 const language = byId('language');
 const preferenceKey = 'kk-notation-lyrics-language';
 try {
   if (localStorage.getItem(preferenceKey) === 'malayalam') language.value = 'malayalam';
 } catch {}
-const zoom = byId('zoom');
+let zoom = 100;
 const number = data.song.split('-').pop().replace(/^0+/, '');
 byId('title').textContent = `KK ${number} · ${data.title}`;
 document.title = byId('title').textContent;
@@ -76,10 +104,17 @@ byId('source').textContent = data.source;
 function options(select, values, label = value => value) {
   for (const value of values) select.add(new Option(label(value),value));
 }
-options(stanza, data.stanzas);
-options(tune, [...new Set(data.tunes)]);
-options(zoom, Array.from({length:12},(_,i) => (i+1)*25), value => value+'%');
-zoom.value = 100;
+options(stanza, data.stanzas, value => `Stanza ${value} of ${data.stanzas.length}`);
+const tuneButtons = [...new Set(data.tunes)].map(value => {
+  const button = document.createElement('button');
+  button.textContent = `Tune ${value}`;
+  button.onclick = () => {
+    tune = value;
+    showStanza();
+  };
+  byId('tune-buttons').append(button);
+  return [value,button];
+});
 const measure = document.createElement('canvas').getContext('2d');
 measure.font = '500 18px Arial';
 
@@ -150,7 +185,7 @@ function appendLane(parent, width, lane) {
 function render() {
   const result = document.createDocumentFragment();
   for (const strip of data.pages) {
-    if (String(data.tunes[strip.page-1]) !== tune.value) continue;
+    if (data.tunes[strip.page-1] !== tune) continue;
     const section = document.createElement('section');
     if (strip.system) section.dataset.system = strip.system;
     const img = new Image();
@@ -166,14 +201,17 @@ function render() {
   score.replaceChildren(result);
   byId('prev').disabled = stanza.selectedIndex <= 0;
   byId('next').disabled = stanza.selectedIndex >= stanza.options.length-1;
-  byId('status').textContent = 'Scroll down for the full score. Swipe right for the next stanza at fit zoom.';
+  for (const [value,button] of tuneButtons) button.setAttribute('aria-pressed', String(value === tune));
   resize();
 }
 
 function resize() {
-  const fit = Math.min(910, viewer.clientWidth-16);
-  score.style.width = fit*Number(zoom.value)/100+'px';
-  viewer.classList.toggle('fit',zoom.value==='100');
+  const fit = Math.max(1, viewer.clientWidth-16);
+  score.style.width = fit*zoom/100+'px';
+  viewer.classList.toggle('fit',zoom === 100);
+  byId('reset').textContent = zoom + '%';
+  byId('zoom-out').disabled = zoom <= 25;
+  byId('zoom-in').disabled = zoom >= 300;
 }
 function step(delta) {
   const index = stanza.selectedIndex+delta;
@@ -191,16 +229,16 @@ language.onchange = () => {
   try { localStorage.setItem(preferenceKey, language.value); } catch {}
   render();
 };
-tune.onchange = render;
-zoom.onchange = resize;
+byId('zoom-out').onclick = () => {zoom = Math.max(25, zoom - 25); resize();};
+byId('zoom-in').onclick = () => {zoom = Math.min(300, zoom + 25); resize();};
 byId('prev').onclick = () => step(-1);
 byId('next').onclick = () => step(1);
-byId('reset').onclick = () => {zoom.value = 100;resize();viewer.scrollLeft = 0;};
+byId('reset').onclick = () => {zoom = 100;resize();viewer.scrollLeft = 0;};
 byId('guides').onchange = event => score.classList.toggle('hide-guides',!event.target.checked);
 window.addEventListener('resize',resize);
 let gesture;
 viewer.addEventListener('touchstart',event => {
-  gesture = zoom.value === '100' && event.touches.length === 1 ? event.touches[0] : null;
+  gesture = zoom === 100 && event.touches.length === 1 ? event.touches[0] : null;
 },{passive:true});
 viewer.addEventListener('touchcancel',() => {gesture=null;});
 viewer.addEventListener('touchend',event => {
