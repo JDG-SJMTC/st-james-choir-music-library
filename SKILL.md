@@ -1,0 +1,36 @@
+---
+name: kk-interactive-notation
+description: Source-faithful, phrase-based interactive Malayalam and Manglish notation for KK choir scores.
+---
+# KK Interactive Notation Skill — v3 (bilingual phrase-based)
+
+## Goal
+Help the choir follow the original score using readable Malayalam and Manglish phrases placed approximately beneath the corresponding printed Malayalam. Exact syllable-to-note alignment is not required.
+
+## Mandatory workflow
+1. **Source:** Load the original KK PDF and production `choir-data.js`. Record source versions, song, stanzas, chorus and tunes. Copy Manglish verbatim, including spelling and punctuation. Never generate or correct lyrics. Missing or ambiguous source blocks the affected overlay.
+2. **Line delimiters:** Identify musical systems and printed lyric rows from the original score. Use stanza 1 Malayalam and production Manglish to establish which text belongs to each system. Add delimiter metadata, not new lyric characters. Preserve cross-system partial words. Do not infer boundaries from word counts or equal page fractions.
+3. **Phrase regions:** Identify approximate phrase transitions from printed Malayalam and musical continuity. Store source-relative start/end positions. Group words into readable phrases; no individual glyph or syllable measurement is required. Flag uncertain mappings instead of guessing.
+4. **Space:** Add only enough vertical space immediately below the corresponding Malayalam row. Preserve original score pixels in order and keep all notes, clefs, beams, stems, barlines and Malayalam intact and visible. Never cut through score ink. If no safe insertion is possible, report layout failure rather than damage notation.
+5. **Place phrases:** Position each source-exact lyric phrase approximately within its own region, in consistent readable blue type on a common row baseline. Reduce unnecessary horizontal gaps without changing region boundaries. No overlap, clipping or spill into another system. Do not alter lyrics to make them fit.
+6. **Reuse:** Apply the same musical regions to later stanzas using their corresponding production text. Handle chorus, repeats, different vocal underlays and multiple tunes separately where present. Do not invent repetitions or splits; mark unresolved overlays unavailable rather than showing the wrong stanza.
+
+## Phrase guides and interaction
+- Optional vertical phrase guides, enabled by default, with a Show phrase guides toggle. Guides are separate overlays; keep musical symbols and lyrics legible. They must not change source geometry or text placement.
+- Retain stanza/tune selection, previous/next, zoom 25–300%, reset and swipe at 100%.
+- Original notation and printed Malayalam remain visible at all times. Use the printed Malayalam for stanza 1 and shared chorus passages in Malayalam mode. Transcribe later Malayalam stanzas from the PDF; verify spelling and punctuation against the print. Save the language preference when browser storage is available.
+
+## Approved viewer baseline
+Use KK-Interactive-Notation-Baseline.html, derived from the approved KK150 viewer. Keep the renderer shared and song mappings in data. In both languages, distribute spare width between words within each phrase region. Preserve normal letter spacing, centre single words and pickups, and retain the guide positions. Keep phrase guides enabled by default.
+ 
+Use the verified page-to-tune map from the score and catalog. Render all pages for the selected tune in order. Verify lyrics through system and page breaks, including pickups and partial words. Distinguish shared chorus rows from stanza-dependent rows using the source. Preserve both language and stanza when switching tunes where available. At fit zoom, swipe right for the next stanza and left for the previous one.
+
+## QA and release
+Use QA-CHECKLIST.md. Source fidelity, system and phrase boundaries, safe layout, actual Chromium rendering at desktop/mobile widths and regression testing are mandatory. Approximate placement is acceptable; wrong musical boundaries are not.
+
+Use one reusable algorithm for all songs. No hardcoded song IDs, coordinates, lyric substitutions, phrase exceptions or per-song rendering code. Source-derived mapping data is allowed; record any manual intervention and unresolved mapping. A manually assisted beta is not proof of successful automation.
+
+Report PASS / FAIL / PENDING for every gate with evidence. A beta may be shared with outstanding gates clearly identified. Never claim QA passed or production ready until all applicable technical gates pass. Production and previously approved songs remain unchanged without explicit user approval.
+
+## Success metric
+An unseen KK score and its production Manglish yield a readable, source-faithful interactive beta without manual per-song code changes. Track manual interventions and QA failures. Prioritize choir usability and correct boundaries over pixel-perfect alignment.
