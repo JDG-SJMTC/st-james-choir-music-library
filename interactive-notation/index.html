@@ -10,6 +10,13 @@
 .pilot-link:hover{background:#245b80}.pilot-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .song-card{align-items:center}.pilot-empty{padding:30px;text-align:center;background:white;border-radius:12px}
 .backlink{color:#d9eaff}.beta-tag{display:inline-block;border-radius:30px;padding:5px 11px;background:#e2effa;color:#174365;font-weight:700;font-size:.8rem}
+.quick-match{margin-top:.45rem}
+.quick-match[hidden]{display:none}
+.quick-match a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem 1rem;border:1px solid #b6d1eb;border-radius:10px;background:#e9f3ff;color:#173b57;text-decoration:none}
+.quick-match a:hover,.quick-match a:focus-visible{background:#d9ebff;text-decoration:underline}
+.quick-match strong,.quick-match small{display:block}
+.quick-match small{margin-top:.1rem}
+.quick-match-arrow{font-size:1.25rem}
 </style></head><body>
 <header class="site-header"><div class="wrap header-inner"><div class="brand">
 <p class="eyebrow">St James Mar Thoma Church, London</p><h1>Choir Music Library</h1>
@@ -20,6 +27,7 @@
 <p class="section-kicker">St James Choir Music Library</p><h2>Explore interactive notation</h2>
 <p>Try the same library-style experience with nine test songs. Change stanzas, switch Malayalam and Manglish, and zoom the full score. The existing choir library is unchanged.</p>
 </div><label class="pilot-search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by song number or title" aria-label="Search beta songs"></label>
+<div id="quick-match" class="quick-match" hidden aria-live="polite"><a id="quick-link"><span><strong id="quick-title" lang="ml"></strong><small id="quick-subtitle"></small></span><span class="quick-match-arrow" aria-hidden="true">→</span></a></div>
 <div class="finder-help"><span>Number</span><span>Interactive notation</span><span>Malayalam &amp; Manglish</span></div>
 </div></div></section>
 <div class="library-content wrap"><div class="beta-strip"><strong>Team testing only</strong>
@@ -41,10 +49,35 @@
 </div><p id="empty" class="pilot-empty" hidden>No beta songs match your search.</p></section></div></main>
 <footer class="wrap footer"><p>St James Choir Music Library · Interactive Notation Team Preview · Not the production catalogue</p></footer>
 <script>
-const search=document.getElementById('search'), cards=[...document.querySelectorAll('.song-card')];
-search.addEventListener('input',()=>{const q=search.value.toLocaleLowerCase().trim();let n=0;
-cards.forEach(c=>{const ok=!q||c.dataset.search.includes(q)||c.textContent.toLocaleLowerCase().includes(q);c.hidden=!ok;if(ok)n++;});
-document.getElementById('count').textContent=n+' of '+cards.length+' songs';
-document.getElementById('empty').hidden=n!==0;});
-search.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=cards.find(x=>!x.hidden);if(c)location.href=c.querySelector('a').href;}});
+const search = document.getElementById('search');
+const cards = [...document.querySelectorAll('.song-card')];
+const quickMatch = document.getElementById('quick-match');
+const quickLink = document.getElementById('quick-link');
+let firstMatch;
+function updateSearch() {
+  const query = search.value.toLocaleLowerCase().trim();
+  const matches = [];
+  for (const card of cards) {
+    const visible = !query || card.dataset.search.includes(query) || card.textContent.toLocaleLowerCase().includes(query);
+    card.hidden = !visible;
+    if (visible) matches.push(card);
+  }
+  firstMatch = matches[0]?.querySelector('a');
+  quickMatch.hidden = !query || !firstMatch;
+  if (!quickMatch.hidden) {
+    const card = matches[0];
+    quickLink.href = firstMatch.href;
+    document.getElementById('quick-title').textContent = card.querySelector('.malayalam').textContent;
+    document.getElementById('quick-subtitle').textContent =
+      card.querySelector('.song-no').textContent + ' · ' + card.querySelector('.english').textContent;
+  }
+  document.getElementById('count').textContent = matches.length + ' of ' + cards.length + ' songs';
+  document.getElementById('empty').hidden = matches.length !== 0;
+}
+search.addEventListener('input', updateSearch);
+search.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && firstMatch) location.href = firstMatch.href;
+});
+window.addEventListener('pageshow', updateSearch);
+updateSearch();
 </script></body></html>
