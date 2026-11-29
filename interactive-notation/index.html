@@ -10,13 +10,15 @@
 .pilot-link:hover{background:#245b80}.pilot-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .song-card{align-items:center}.pilot-empty{padding:30px;text-align:center;background:white;border-radius:12px}
 .backlink{color:#d9eaff}.beta-tag{display:inline-block;border-radius:30px;padding:5px 11px;background:#e2effa;color:#174365;font-weight:700;font-size:.8rem}
-.quick-match{margin-top:.45rem}
-.quick-match[hidden]{display:none}
-.quick-match a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem 1rem;border:1px solid #b6d1eb;border-radius:10px;background:#e9f3ff;color:#173b57;text-decoration:none}
-.quick-match a:hover,.quick-match a:focus-visible{background:#d9ebff;text-decoration:underline}
-.quick-match strong,.quick-match small{display:block}
-.quick-match small{margin-top:.1rem}
-.quick-match-arrow{font-size:1.25rem}
+.search-entry{position:relative;flex:1;min-width:0;display:grid}
+.search-entry input,.search-ghost{grid-area:1/1;min-width:0;font:inherit;line-height:1.45;letter-spacing:inherit}
+.search-entry input{position:relative;z-index:1;padding:0;appearance:none}
+.search-entry input::-webkit-search-cancel-button{appearance:none}
+.search-ghost{position:relative;z-index:2;pointer-events:none;white-space:pre;overflow:hidden}
+.search-ghost[hidden]{display:none}
+.search-ghost span{visibility:hidden}
+.search-ghost a{pointer-events:auto;color:#64748b;text-decoration:none}
+.search-ghost a:hover,.search-ghost a:focus-visible{text-decoration:underline}
 </style></head><body>
 <header class="site-header"><div class="wrap header-inner"><div class="brand">
 <p class="eyebrow">St James Mar Thoma Church, London</p><h1>Choir Music Library</h1>
@@ -26,8 +28,7 @@
 <main><section class="finder-section"><div class="wrap"><div class="finder-card"><div class="finder-copy">
 <p class="section-kicker">St James Choir Music Library</p><h2>Explore interactive notation</h2>
 <p>Try the same library-style experience with nine test songs. Change stanzas, switch Malayalam and Manglish, and zoom the full score. The existing choir library is unchanged.</p>
-</div><label class="pilot-search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by song number or title" aria-label="Search beta songs"></label>
-<div id="quick-match" class="quick-match" hidden aria-live="polite"><a id="quick-link"><span><strong id="quick-title" lang="ml"></strong><small id="quick-subtitle"></small></span><span class="quick-match-arrow" aria-hidden="true">→</span></a></div>
+</div><div class="pilot-search"><span aria-hidden="true">⌕</span><div class="search-entry"><input id="search" type="search" placeholder="Search by song number or title" aria-label="Search beta songs" autocomplete="off"><div id="quick-match" class="search-ghost" hidden><span id="typed-prefix" aria-hidden="true"></span><a id="quick-link"></a></div></div></div>
 <div class="finder-help"><span>Number</span><span>Interactive notation</span><span>Malayalam &amp; Manglish</span></div>
 </div></div></section>
 <div class="library-content wrap"><div class="beta-strip"><strong>Team testing only</strong>
@@ -62,14 +63,21 @@ function updateSearch() {
     card.hidden = !visible;
     if (visible) matches.push(card);
   }
-  firstMatch = matches[0]?.querySelector('a');
+  const titles = card => [card.querySelector('.english').textContent, card.querySelector('.malayalam').textContent];
+  const exact = matches.find(card => card.querySelector('.song-no').textContent === query);
+  const prefixMatch = matches.find(card => titles(card).some(title => title.toLocaleLowerCase().startsWith(query)));
+  const card = exact || prefixMatch || matches[0];
+  firstMatch = card?.querySelector('a');
   quickMatch.hidden = !query || !firstMatch;
   if (!quickMatch.hidden) {
-    const card = matches[0];
+    const typed = search.value;
+    const candidates = titles(card);
+    const completion = candidates.find(title => title.toLocaleLowerCase().startsWith(typed.toLocaleLowerCase()) && title.length > typed.length);
+    const title = completion || candidates[0];
     quickLink.href = firstMatch.href;
-    document.getElementById('quick-title').textContent = card.querySelector('.malayalam').textContent;
-    document.getElementById('quick-subtitle').textContent =
-      card.querySelector('.song-no').textContent + ' · ' + card.querySelector('.english').textContent;
+    quickLink.setAttribute('aria-label', 'Open ' + title);
+    document.getElementById('typed-prefix').textContent = typed;
+    quickLink.textContent = completion ? completion.slice(typed.length) : '  → ' + title;
   }
   document.getElementById('count').textContent = matches.length + ' of ' + cards.length + ' songs';
   document.getElementById('empty').hidden = matches.length !== 0;
