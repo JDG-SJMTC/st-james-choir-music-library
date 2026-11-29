@@ -279,7 +279,13 @@ viewer.addEventListener('touchend',event => {
   const touch = event.changedTouches[0];
   const dx = touch.clientX-gesture.clientX;
   const dy = touch.clientY-gesture.clientY;
-  if (Math.abs(dx)>55 && Math.abs(dx)>1.5*Math.abs(dy)) step(dx>0 ? 1 : -1);
+  if (Math.abs(dx)>55 && Math.abs(dx)>1.5*Math.abs(dy)) {
+    if (dx > 0 && stanza.selectedIndex === stanza.options.length - 1) {
+      location.assign("KK251-Malayalam-and-Manglish.html");
+    } else {
+      step(dx > 0 ? 1 : -1);
+    }
+  }
   gesture = null;
 },{passive:true});
 render();
