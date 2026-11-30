@@ -43,11 +43,11 @@ function scoreItem(item, query) {
 }
 function escapeHtml(s){return String(s||'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));}
 
-function getRecentIds(){try{return JSON.parse(localStorage.getItem(RECENT_KEY)||'[]');}catch{return [];}}
+function getRecentIds(){return ChoirNavigation.recentIds();}
 function saveRecent(item){
   if(!item || !item.notationFile) return;
-  const next=[item.id,...getRecentIds().filter(id=>id!==item.id)].slice(0,10);
-  localStorage.setItem(RECENT_KEY,JSON.stringify(next)); renderRecent();
+  ChoirNavigation.recordRecent(item.id);
+  renderRecent();
 }
 function renderRecent(){
   const items=getRecentIds().map(id=>catalogue.find(x=>x.id===id)).filter(Boolean);
@@ -90,6 +90,19 @@ function render(query=''){
   const q=query.trim(), base=visibleBase(q);
   currentResults=base.map(item=>({item,score:scoreItem(item,q)})).filter(x=>x.score>0)
    .sort((a,b)=>q?(b.score-a.score||((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))):((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))).map(x=>x.item);
+  const first = currentResults.find(item => item.notationFile);
+  const ghost = document.getElementById('search-ghost');
+  ghost.hidden = !q || !first;
+  if (!ghost.hidden) {
+    const typed = searchInput.value;
+    const suggestion = document.getElementById('search-suggestion');
+    const title = [first.english, first.malayalam].find(value => value?.toLowerCase().startsWith(typed.toLowerCase()) && value.length > typed.length);
+    document.getElementById('typed-prefix').textContent = typed;
+    suggestion.textContent = title ? title.slice(typed.length) : '  → ' + first.english;
+    suggestion.href = ChoirNavigation.songUrl(first);
+    suggestion.dataset.choirId = first.id;
+    suggestion.setAttribute('aria-label', 'Open ' + first.english);
+  }
   resultsEl.innerHTML=currentResults.map(itemCard).join(''); emptyEl.hidden=currentResults.length!==0; clearBtn.hidden=!q;
   if(q){resultsTitleEl.textContent='Search results';resultCountEl.textContent=`${currentResults.length} ${currentResults.length===1?'match':'matches'}`;}
   else if(activeCollection==='doxologies'){resultsTitleEl.textContent='Doxologies';resultCountEl.textContent=`${doxologies.length} doxologies`;}
@@ -107,9 +120,26 @@ document.addEventListener('click',e=>{
   }
 });
 searchInput.addEventListener('input',e=>render(e.target.value));
-searchInput.addEventListener('keydown',e=>{if(e.key!=='Enter'||currentResults.length===0||!currentResults[0].notationFile)return;e.preventDefault();const item=currentResults[0];saveRecent(item);if(item.collection==='Maramon Convention 2026')window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;else window.open(item.notationFile,'_blank','noopener');});
+searchInput.addEventListener('keydown',e=>{
+  if(e.key!=='Enter'||!searchInput.value.trim())return;
+  const item=currentResults.find(result=>result.notationFile);
+  if(!item)return;
+  e.preventDefault();saveRecent(item);window.location.href=ChoirNavigation.songUrl(item);
+});
 clearBtn.addEventListener('click',()=>{searchInput.value='';searchInput.focus();render('');});
 collectionTabs.forEach(btn=>btn.addEventListener('click',()=>{activeCollection=btn.dataset.collection;collectionTabs.forEach(b=>b.classList.toggle('active',b===btn));searchInput.value='';render('');}));
 recentClear.addEventListener('click',()=>{localStorage.removeItem(RECENT_KEY);renderRecent();});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==searchInput){e.preventDefault();searchInput.focus();}});
-render(''); renderRecent();
+function renderSavedServices() {
+  const box = document.getElementById('saved-services');
+  box.replaceChildren();
+  for (const list of ChoirNavigation.savedLists()) {
+    const link = document.createElement('a');
+    link.className = 'action-btn choir-btn';
+    link.href = ChoirNavigation.listUrl(list);
+    link.textContent = list.name;
+    box.append(link);
+  }
+}
+window.addEventListener('pageshow',()=>{renderRecent();renderSavedServices();});
+render('');renderRecent();renderSavedServices();
