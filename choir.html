@@ -1,4 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><link rel="stylesheet" href="choir.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><link rel="stylesheet" href="choir.css"><script src="service-navigation.js"></script>
+</head><body><script>
+{
+  const id = new URLSearchParams(location.search).get('id');
+  const viewer = ChoirNavigation.interactive.get(id);
+  if (viewer) location.replace('interactive-score.html'+location.search+location.hash);
+}
+</script>
 <header class="cv-header"><div><small>ST JAMES CHOIR VIEW</small><h1 id="title">Choir View</h1><p id="subtitle"></p></div><div class="cv-tools"><a href="index.html">Library</a><button id="fullscreenBtn" class="fullscreen-btn" type="button">⛶ Fullscreen</button></div>
 </header>
 <main class="cv-main"><section class="cv-notation"><div id="notationNav" class="notation-nav"></div><img id="notationImg" alt="Staff notation"></section>
@@ -195,7 +202,39 @@ applySplit(split,false);}
 
 
 <script>
-(function(){\n  const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);\n  function bindPinch(el,kind){\n    if(!el||el.dataset.pinchBound)return; el.dataset.pinchBound='1';\n    let startD=0,startZ=100;\n    el.addEventListener('touchstart',e=>{\n      if(e.touches.length===2){\n        startD=dist(e.touches);\n        const v=document.querySelector('.p1zoom-'+kind+' .p1val');\n        startZ=parseFloat(v?.textContent)||100;\n      }\n    },{passive:true});\n    el.addEventListener('touchmove',e=>{\n      if(e.touches.length!==2||!startD)return;\n      e.preventDefault();\n      const min=kind==='man'?80:75, step=kind==='man'?20:25;\n      let z=Math.max(min,Math.min(200,startZ*dist(e.touches)/startD));\n      z=Math.round(z/step)*step;\n      const cur=parseFloat(document.querySelector('.p1zoom-'+kind+' .p1val')?.textContent)||100;\n      if(z===cur)return;\n      const btn=document.querySelector('.p1zoom-'+kind+' [data-d="'+(z>cur?'+':'-')+'"]');\n      if(btn) btn.click();\n    },{passive:false});\n    el.addEventListener('touchend',e=>{if(e.touches.length<2)startD=0},{passive:true});\n  }\n  function init(){\n    bindPinch(document.querySelector('.cv-notation'),'staff');\n    bindPinch(document.getElementById('malImages'),'mal');\n    bindPinch(document.getElementById('manglishText'),'man');\n  }\n  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();\n  setTimeout(init,400);\n})();
+(function(){
+  const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  function bindPinch(el,kind){
+    if(!el||el.dataset.pinchBound)return; el.dataset.pinchBound='1';
+    let startD=0,startZ=100;
+    el.addEventListener('touchstart',e=>{
+      if(e.touches.length===2){
+        startD=dist(e.touches);
+        const v=document.querySelector('.p1zoom-'+kind+' .p1val');
+        startZ=parseFloat(v?.textContent)||100;
+      }
+    },{passive:true});
+    el.addEventListener('touchmove',e=>{
+      if(e.touches.length!==2||!startD)return;
+      e.preventDefault();
+      const min=kind==='man'?80:75, step=kind==='man'?20:25;
+      let z=Math.max(min,Math.min(200,startZ*dist(e.touches)/startD));
+      z=Math.round(z/step)*step;
+      const cur=parseFloat(document.querySelector('.p1zoom-'+kind+' .p1val')?.textContent)||100;
+      if(z===cur)return;
+      const btn=document.querySelector('.p1zoom-'+kind+' [data-d="'+(z>cur?'+':'-')+'"]');
+      if(btn) btn.click();
+    },{passive:false});
+    el.addEventListener('touchend',e=>{if(e.touches.length<2)startD=0},{passive:true});
+  }
+  function init(){
+    bindPinch(document.querySelector('.cv-notation'),'staff');
+    bindPinch(document.getElementById('malImages'),'mal');
+    bindPinch(document.getElementById('manglishText'),'man');
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+  setTimeout(init,400);
+})();
 </script>
 
 <script>
@@ -245,4 +284,23 @@ applySplit(split,false);}
   else initProductionFullscreen();
 })();
 </script>
-</body></html>
+<script>
+{
+ const params=new URLSearchParams(location.search);
+ const itemId=params.get('id');
+ if(itemId) ChoirNavigation.recordRecent(itemId);
+ const service=ChoirNavigation.context(params,itemId);
+ if(service){
+   const link=document.querySelector('.cv-tools a');
+   link.href=ChoirNavigation.listUrl(service.list);
+   link.textContent='Back to service list';
+   const next=service.list.items[service.index+1];
+   if(next){
+     const advance=document.createElement('a');
+     advance.textContent='Next song';
+     advance.href=ChoirNavigation.songUrl(next,service.list,service.index+1);
+     link.after(advance);
+   }
+ }
+}
+</script></body></html>

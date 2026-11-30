@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choir View</title>
+<style>body{margin:0}iframe{border:0;width:100%;height:100dvh;display:block}</style>
+<script src="service-navigation.js"></script></head>
+<body><iframe id="score-frame" title="Interactive choir score" allowfullscreen></iframe>
+<script>
+const params = new URLSearchParams(location.search);
+const id = params.get('id');
+const viewer = ChoirNavigation.interactive.get(id);
+const frame = document.getElementById('score-frame');
+const service = ChoirNavigation.context(params,id);
+if (!viewer) {
+  frame.remove();
+  const link=document.createElement('a');
+  link.href='index.html';
+  link.textContent='Back to catalogue';
+  document.body.append(link);
+} else {
+  ChoirNavigation.recordRecent(id);
+  let entering=false;
+  frame.addEventListener('load',()=>{
+    const doc=frame.contentDocument;
+    const back=doc?.querySelector('.back');
+    if(!back)return;
+    document.title=doc.title;
+    back.href=service ? ChoirNavigation.listUrl(service.list) : new URL('index.html',ChoirNavigation.base).href;
+    back.textContent=service ? '‹ Back to service list' : '‹ Catalogue';
+    const listNext=service?.list.items[service.index+1];
+    function go(url){
+      if(entering)return;
+      entering=true;
+      window.location.assign(url);
+    }
+    if(listNext){
+      const nextLink=doc.createElement('a');
+      nextLink.className='back';
+      nextLink.style.marginInlineStart='1rem';
+      nextLink.href=ChoirNavigation.songUrl(listNext,service.list,service.index+1);
+      nextLink.textContent='Next song ›';
+      nextLink.addEventListener('click',event=>{event.preventDefault();go(nextLink.href);});
+      back.after(nextLink);
+    }
+    const panel=doc.getElementById('viewer');
+    const stanza=doc.getElementById('stanza');
+    let start;
+    panel.addEventListener('touchstart',event=>{
+      start=event.touches.length===1&&panel.classList.contains('fit')?event.touches[0]:null;
+    },{capture:true,passive:true});
+    panel.addEventListener('touchcancel',()=>{start=null;},{capture:true,passive:true});
+    panel.addEventListener('touchend',event=>{
+      if(!start)return;
+      const dx=event.changedTouches[0].clientX-start.clientX;
+      const dy=event.changedTouches[0].clientY-start.clientY;
+      start=null;
+      if(dx<=55||dx<=1.5*Math.abs(dy)||stanza.selectedIndex!==stanza.options.length-1)return;
+      const ids=[...ChoirNavigation.interactive.keys()];
+      const destination=service ? listNext?.id : ids[ids.indexOf(id)+1];
+      event.stopImmediatePropagation();
+      if(destination)go(ChoirNavigation.songUrl({id:destination},service?.list,service?.index+1));
+    },{capture:true,passive:true});
+  });
+  frame.src='interactive-notation/'+viewer;
+}
+</script></body></html>
