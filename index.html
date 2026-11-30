@@ -7,25 +7,6 @@
   <meta name="description" content="Searchable Kristheeya Keerthanangal Malayalam staff notation library for St James Mar Thoma Church, London." />
   <title>St James Choir Music Library</title>
   <link rel="stylesheet" href="styles.css" />
-<style>
-.search-entry{display:grid;position:relative;flex:1;min-width:0}
-.search-entry input,.search-ghost{grid-area:1/1;min-width:0;font:inherit;line-height:1.45}
-.search-entry input{position:relative;padding:0;background:transparent;appearance:none}
-.search-entry input::-webkit-search-cancel-button{appearance:none}
-.search-ghost{z-index:1;white-space:pre;overflow:hidden;pointer-events:none}
-.search-ghost span{visibility:hidden}
-.search-ghost a{pointer-events:auto;color:#64748b;text-decoration:none}
-.search-ghost a:hover,.search-ghost a:focus-visible{text-decoration:underline}
-.library-content > .catalogue-section{grid-column:1;grid-row:1}
-.library-sidebar{grid-column:2;grid-row:1;min-width:0;display:grid;gap:1.25rem}
-.library-content .library-sidebar .recent-section{position:static}
-.library-sidebar .recent-header{flex-wrap:wrap;gap:.5rem}
-@media(max-width:900px){
- .library-content > .catalogue-section{grid-row:2}
- .library-sidebar{grid-column:1;grid-row:1}
- .library-content .library-sidebar .recent-section{padding-bottom:0}
-}
-</style>
 </head>
 <body>
   <header class="site-header">
@@ -51,9 +32,9 @@
 
           <div class="search-box">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
-            <div class="search-entry"><input id="search" type="search" inputmode="search" autocomplete="off"
+            <input id="search" type="search" inputmode="search" autocomplete="off"
               placeholder="Song, Doxology, Maramon, or title — e.g. 253, Doxology IV, Maramon 80"
-              aria-label="Search songs, Doxologies, and Maramon Convention 2026" /><div class="search-ghost" id="search-ghost" hidden><span id="typed-prefix" aria-hidden="true"></span><a id="search-suggestion"></a></div></div>
+              aria-label="Search songs, Doxologies, and Maramon Convention 2026" />
             <button id="clearBtn" class="clear-btn" type="button" hidden>Clear</button>
           </div>
 
@@ -88,21 +69,14 @@
           <p>Try a song number, Doxology number, Maramon song number, shorter phrase, or another English spelling.</p>
         </div>
       </section>
-      <aside class="library-sidebar" aria-label="Service lists and recently viewed">
-        <section class="recent-section" aria-labelledby="service-title">
-          <div class="results-header recent-header"><h2 id="service-title">Service Lists</h2><a class="action-btn choir-btn" href="service.html">Create service list</a></div>
-          <p>Open a shared service link to see the songs in order.</p>
-          <div id="saved-services"></div>
-        </section>
-        <section id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
-          <div class="results-header recent-header">
-            <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
-            <button id="recent-clear" class="recent-clear" type="button">Clear</button>
-          </div>
-          <div id="recent-results" class="recent-results"></div>
-        </section>
-      </aside>
 
+      <aside id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
+        <div class="results-header recent-header">
+          <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
+          <button id="recent-clear" class="recent-clear" type="button">Clear</button>
+        </div>
+        <div id="recent-results" class="recent-results"></div>
+      </aside>
     </div>
   </main>
 
@@ -111,7 +85,6 @@
   </footer>
 
   <script src="data-embedded.js"></script>
-  <script src="service-navigation.js"></script>
   <script src="app.js" defer></script>
 </body>
 </html>
