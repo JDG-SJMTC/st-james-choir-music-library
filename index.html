@@ -16,6 +16,15 @@
 .search-ghost span{visibility:hidden}
 .search-ghost a{pointer-events:auto;color:#64748b;text-decoration:none}
 .search-ghost a:hover,.search-ghost a:focus-visible{text-decoration:underline}
+.library-content > .catalogue-section{grid-column:1;grid-row:1}
+.library-sidebar{grid-column:2;grid-row:1;min-width:0;display:grid;gap:1.25rem}
+.library-content .library-sidebar .recent-section{position:static}
+.library-sidebar .recent-header{flex-wrap:wrap;gap:.5rem}
+@media(max-width:900px){
+ .library-content > .catalogue-section{grid-row:2}
+ .library-sidebar{grid-column:1;grid-row:1}
+ .library-content .library-sidebar .recent-section{padding-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -62,18 +71,6 @@
     </section>
 
     <div class="library-content wrap">
-      <section class="recent-section" aria-labelledby="service-title">
-        <div class="results-header recent-header"><h2 id="service-title">Service Lists</h2><a class="action-btn choir-btn" href="service.html">Create service list</a></div>
-        <p>Open a shared service link to see the songs in order.</p>
-        <div id="saved-services"></div>
-      </section>
-      <aside id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
-        <div class="results-header recent-header">
-          <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
-          <button id="recent-clear" class="recent-clear" type="button">Clear</button>
-        </div>
-        <div id="recent-results" class="recent-results"></div>
-      </aside>
       <section class="catalogue-section" aria-labelledby="results-title">
         <div class="results-header">
           <div>
@@ -91,6 +88,20 @@
           <p>Try a song number, Doxology number, Maramon song number, shorter phrase, or another English spelling.</p>
         </div>
       </section>
+      <aside class="library-sidebar" aria-label="Service lists and recently viewed">
+        <section class="recent-section" aria-labelledby="service-title">
+          <div class="results-header recent-header"><h2 id="service-title">Service Lists</h2><a class="action-btn choir-btn" href="service.html">Create service list</a></div>
+          <p>Open a shared service link to see the songs in order.</p>
+          <div id="saved-services"></div>
+        </section>
+        <section id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
+          <div class="results-header recent-header">
+            <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
+            <button id="recent-clear" class="recent-clear" type="button">Clear</button>
+          </div>
+          <div id="recent-results" class="recent-results"></div>
+        </section>
+      </aside>
 
     </div>
   </main>
