@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choir View</title>
 <style>body{margin:0}iframe{border:0;width:100%;height:100dvh;display:block}</style>
-<script src="service-navigation.js"></script></head>
+<script src="service-navigation.js"></script><script src="data-embedded.js"></script></head>
 <body><iframe id="score-frame" title="Interactive choir score" allowfullscreen></iframe>
 <script>
 const params = new URLSearchParams(location.search);
@@ -54,7 +54,7 @@ if (!viewer) {
       const dy=event.changedTouches[0].clientY-start.clientY;
       start=null;
       if(dx<=55||dx<=1.5*Math.abs(dy)||stanza.selectedIndex!==stanza.options.length-1)return;
-      const ids=[...ChoirNavigation.interactive.keys()];
+      const ids=EMBEDDED_SONGS.map(song=>song.id);
       const destination=service ? listNext?.id : ids[ids.indexOf(id)+1];
       event.stopImmediatePropagation();
       if(destination)go(ChoirNavigation.songUrl({id:destination},service?.list,service?.index+1));

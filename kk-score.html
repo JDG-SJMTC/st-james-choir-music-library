@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choir View</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#162b40;background:#eef2f6}
+*{box-sizing:border-box}
+body{margin:0}
+[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:2;background:white;border-bottom:1px solid #d0dae5}
+.title-bar{background:#203b57;color:white;padding:.55rem 1rem}
+.title-bar a{color:#d9e8fa;font-size:.85rem;margin-right:1rem}
+h1{margin:.15rem 0;font-size:clamp(1rem,2vw,1.35rem)}
+#subtitle{margin:0;font-family:"Noto Sans Malayalam","Nirmala UI",sans-serif}
+.toolbar{display:grid;grid-template-columns:1fr auto 1fr;gap:.5rem;padding:.45rem .75rem;align-items:center}
+#tunes{grid-column:2;display:flex;gap:.25rem;flex-wrap:wrap;justify-content:center}
+.zoom{grid-column:3;justify-self:end;display:flex;gap:.25rem;flex-wrap:wrap;justify-content:flex-end}
+button{background:white;color:inherit;border:1px solid #a4b4c8;border-radius:.45rem;padding:.4rem .55rem;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#203b57;color:white;border-color:#203b57}
+button:disabled{opacity:.45}
+.zoom button{border-radius:999px;white-space:nowrap}
+main{overflow-x:auto;padding:.4rem .5rem 1rem}
+#score{margin:auto;background:white}
+#score img,details img{display:block;width:100%;height:auto}
+#score img+img{margin-top:.5rem}
+details{max-width:64rem;margin:.7rem auto;background:white;padding:.85rem;border-radius:.45rem}
+summary{cursor:pointer;font-weight:650}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.55}
+#choir-frame:fullscreen,#choir-frame.expanded{background:#eef2f6;overflow:auto}
+#choir-frame.expanded{position:fixed;inset:0;z-index:10}
+@media(max-width:650px){.toolbar{grid-template-columns:minmax(0,1fr) auto}.zoom{grid-column:2}#tunes{grid-column:1;justify-content:flex-start}}
+</style>
+<script src="service-navigation.js" defer></script>
+<script src="data-embedded.js" defer></script>
+<script src="choir-data.js" defer></script>
+<script src="kk-score.js" defer></script>
+</head>
+<body>
+<div id="choir-frame">
+<header>
+<div class="title-bar">
+<a id="back" href="index.html">‹ Catalogue</a><a id="next" hidden>Next song ›</a>
+<h1 id="title">Choir View</h1><p id="subtitle" lang="ml"></p>
+</div>
+<div id="toolbar" class="toolbar" aria-label="Score controls">
+<div id="tunes" role="group" aria-label="Tune"></div>
+<div class="zoom" role="group" aria-label="Zoom and full screen">
+<button id="zoom-out" aria-label="Zoom out">−</button>
+<button id="reset" aria-label="Reset zoom to fit width">100%</button>
+<button id="zoom-in" aria-label="Zoom in">+</button>
+<button id="fullscreen">Full screen</button>
+</div>
+</div>
+</header>
+<main id="viewer">
+<div id="score" aria-label="Staff notation"></div>
+<p id="unavailable" hidden>Staff notation is unavailable for this song.</p>
+<details id="malayalam" hidden><summary>Malayalam lyric reference</summary><div id="malayalam-pages"></div></details>
+<details id="manglish" hidden><summary>Manglish lyric reference</summary><pre id="manglish-text"></pre></details>
+</main>
+</div>
+</body></html>

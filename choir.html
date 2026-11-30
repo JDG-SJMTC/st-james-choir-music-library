@@ -1,9 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><link rel="stylesheet" href="choir.css"><script src="service-navigation.js"></script>
 </head><body><script>
 {
-  const id = new URLSearchParams(location.search).get('id');
-  const viewer = ChoirNavigation.interactive.get(id);
-  if (viewer) location.replace('interactive-score.html'+location.search+location.hash);
+  const url = new URL(location.href);
+  const id = url.searchParams.get('id') || 'KK-0016';
+  if (/^KK-[0-9]{4}$/.test(id)) {
+    url.searchParams.set('id', id);
+    url.pathname = url.pathname.replace(/choir\.html$/, ChoirNavigation.interactive.has(id) ? 'interactive-score.html' : 'kk-score.html');
+    location.replace(url.href);
+  }
 }
 </script>
 <header class="cv-header"><div><small>ST JAMES CHOIR VIEW</small><h1 id="title">Choir View</h1><p id="subtitle"></p></div><div class="cv-tools"><a href="index.html">Library</a><button id="fullscreenBtn" class="fullscreen-btn" type="button">⛶ Fullscreen</button></div>
