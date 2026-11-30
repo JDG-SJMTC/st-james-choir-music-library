@@ -193,7 +193,7 @@ function render() {
   byId('source-title').textContent = 'Verse ' + stanza.value + ' · Manglish lyrics';
   byId('source-text').textContent = sourceText ?? '';
   byId('status').textContent = hasUnderlay
-    ? 'D.C. al Fine: return to the opening refrain and stop at Fine. Stanza placement is a beta draft.'
+    ? 'D.C. al Fine: return to the opening refrain and stop at Fine.'
     : 'This verse is printed below the score. Its Manglish is shown as a lyric block, and the chorus stays aligned to the staff.';
   byId('prev').disabled = stanza.selectedIndex <= 0;
   byId('next').disabled = stanza.selectedIndex >= stanza.options.length-1;
