@@ -24,6 +24,7 @@ if (!viewer) {
     if(!back)return;
     document.title=doc.title;
     back.href=service ? ChoirNavigation.listUrl(service.list) : new URL('index.html',ChoirNavigation.base).href;
+    back.target='_parent';
     back.textContent=service ? '‹ Back to service list' : '‹ Catalogue';
     const listNext=service?.list.items[service.index+1];
     function go(url){
