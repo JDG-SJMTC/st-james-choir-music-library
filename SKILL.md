@@ -15,6 +15,14 @@ Help the choir follow the original score using readable Malayalam and Manglish p
 5. **Place phrases:** Position each source-exact lyric phrase approximately within its own region, in consistent readable blue type on a common row baseline. Reduce unnecessary horizontal gaps without changing region boundaries. No overlap, clipping or spill into another system. Do not alter lyrics to make them fit.
 6. **Reuse:** Apply the same musical regions to later stanzas using their corresponding production text. Handle chorus, repeats, different vocal underlays and multiple tunes separately where present. Do not invent repetitions or splits; mark unresolved overlays unavailable rather than showing the wrong stanza.
 
+## Repeated verse music with additional stanza lines
+
+When the score and lyrics establish that a stanza takes two passes through the same verse music, display each written system once. Stack two lyric rows beneath each verse system, with the first pass on top and the second pass below. For four stanza lines across two written systems, place lines 1 and 3 under the first system and lines 2 and 4 under the second. Determine the first-pass musical boundaries before numbering the rows, since a printed lyric line can carry into the next system.
+
+Apply the same pass order in Malayalam and Manglish. Keep phrase guides available on both rows, preserve the printed notation and lyrics, and add only the space needed for both rows. Tell singers to read the upper rows across the verse systems first and the lower rows on the repeat. Keep any chorus on its own systems with identical lyrics across stanza selections. A refrain cue marks the return to the fixed chorus.
+
+Verify the repeat against the score and source lyrics. Check row order, lyric fidelity, guide toggling, and chorus consistency across all affected stanzas and languages at desktop and mobile widths. Flag an unresolved repeat or phrase boundary for review.
+
 ## Phrase guides and interaction
 - Optional vertical phrase guides, enabled by default, with a Show phrase guides toggle. Guides are separate overlays; keep musical symbols and lyrics legible. They must not change source geometry or text placement.
 - Retain stanza/tune selection, previous/next, zoom 25–300%, reset and swipe at 100%.
