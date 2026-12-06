@@ -13,7 +13,6 @@ header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #
 h1{margin:.15rem 0;font-size:clamp(1rem,2vw,1.35rem)}
 .mal-title{margin:0;font-size:1.02rem}
 .back{color:#d9e8fa;font-size:.8rem}
-.language{display:flex;align-items:center;gap:.4rem;font-size:.86rem}
 button,select{font:inherit;color:#172439;background:#fff;border:1px solid #a4b4c8;border-radius:.4rem;padding:.38rem .5rem}
 button:disabled,select:disabled{opacity:.55}
 .score-controls{display:flex;justify-content:space-between;gap:.5rem;padding:.5rem .75rem;align-items:center}
@@ -40,7 +39,7 @@ details{padding:.5rem;background:#fff;margin:.4rem 0}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
 details img{display:block;max-width:100%;margin:auto}
 .song-links{display:flex;gap:1rem;margin:.5rem 0}
-@media(max-width:570px){.title-bar{padding:.4rem .65rem}.language{display:grid;gap:.15rem}.score-controls{padding:.4rem .5rem}}
+@media(max-width:570px){.title-bar{padding:.4rem .65rem}.score-controls{padding:.4rem .5rem}}
 </style>
 </head>
 <body>
@@ -48,7 +47,6 @@ details img{display:block;max-width:100%;margin:auto}
 <header>
 <div class="title-bar">
 <div><a class="back" href="../">‹ Beta catalogue</a><h1>KK451 · Daivame nin dayayaal</h1><p id="mal-title" class="mal-title" lang="ml"></p></div>
-<label class="language">Lyrics <select id="language"><option value="manglish">Manglish</option><option value="malayalam">Malayalam</option></select></label>
 </div>
 <nav class="score-controls" aria-label="Score controls">
 <div class="controls" role="group" aria-label="Stanza">
@@ -72,7 +70,7 @@ details img{display:block;max-width:100%;margin:auto}
 <script>
 const get = id => document.getElementById(id);
 const data = JSON.parse(get('data').textContent);
-const stanza = get('stanza'), language = get('language');
+const stanza = get('stanza');
 const viewer = get('viewer'), score = get('score'), frame = get('choir-frame');
 const svgNS = 'http://www.w3.org/2000/svg';
 let zoom = 100;
@@ -135,10 +133,8 @@ function updateWidth() {
   viewer.classList.toggle('fit', zoom <= 100);
 }
 function render() {
-  const manglish = language.value === 'manglish';
-  stanza.disabled = get('guides').disabled = !manglish;
-  get('prev').disabled = !manglish || stanza.selectedIndex <= 0;
-  get('next').disabled = !manglish || stanza.selectedIndex >= stanza.length - 1;
+  get('prev').disabled = stanza.selectedIndex <= 0;
+  get('next').disabled = stanza.selectedIndex >= stanza.length - 1;
   const pages = document.createDocumentFragment();
   for (const {width,sections} of data.pages) {
     if (!sections.length) continue;
@@ -148,9 +144,8 @@ function render() {
     for (const part of sections) {
       const strip = svg('svg', {viewBox:'0 0 '+width+' '+part.h,class:'strip'});
       strip.append(svg('image', {href:part.img,width,height:part.h}));
-      if (manglish) part.overlays.forEach(row => addRow(strip,row,row.y));
+      part.overlays.forEach(row => addRow(strip,row,row.y));
       sheet.append(strip);
-      if (!manglish) continue;
       for (const row of part.inserted) {
         if (!row.texts[stanza.value] && !row.texts[0]) continue;
         const band = svg('svg', {viewBox:'0 0 '+width+' 22',class:'insert'});
@@ -163,13 +158,11 @@ function render() {
   score.replaceChildren(pages);
   updateWidth();
   let message = 'Beta review';
-  if (!manglish) message = 'Printed Malayalam score.';
-  else if (!score.querySelector('.phrase[data-verse]')) message = 'Staff placement for this stanza is pending. See Production Manglish lyrics below.';
+  if (!score.querySelector('.phrase[data-verse]')) message = 'Only the refrain is aligned for this stanza. Verse placement is pending. See Production Manglish lyrics below.';
   else if ((data.incomplete || []).includes(Number(stanza.value))) message = 'Some staff placements are pending. See Production Manglish lyrics below.';
   get('status').textContent = message;
 }
 function move(offset) {
-  if (stanza.disabled) return;
   const selected = Math.max(0, Math.min(stanza.length-1, stanza.selectedIndex+offset));
   if (selected !== stanza.selectedIndex) {
     stanza.selectedIndex = selected;
@@ -216,7 +209,7 @@ viewer.addEventListener('touchend', event => {
   touch = null;
 }, {passive:true});
 get('guides').onchange = () => score.classList.toggle('guides-off', !get('guides').checked);
-stanza.onchange = language.onchange = render;
+stanza.onchange = render;
 window.addEventListener('resize', updateWidth);
 render();
 </script>
