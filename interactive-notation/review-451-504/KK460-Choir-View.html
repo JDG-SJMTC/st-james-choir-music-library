@@ -135,18 +135,49 @@ function svgElement(tag, attrs, text) {
   return node;
 }
 
-function fitPhrase(label, lyric, left, right, scale = 1) {
-  const phraseWidth = measure.measureText(lyric).width;
-  const regionWidth = right - left;
-  const spaces = (lyric.trim().match(/ +/g) || []).length;
-  const inset = Math.max(12 * scale, regionWidth * 0.07);
-  const extraSpace = regionWidth - 2 * inset - phraseWidth;
-  if (phraseWidth > regionWidth - 6 * scale) {
-    label.setAttribute('textLength', regionWidth - 6 * scale);
-    label.setAttribute('lengthAdjust', 'spacingAndGlyphs');
-  } else if (spaces > 0 && extraSpace > 0) {
-    label.setAttribute('word-spacing', extraSpace / spaces);
+function placePhrases(phrases, width, scale) {
+  const padding = 12 * scale;
+  const gap = 14 * scale;
+  const usableWidth = width - 2 * padding;
+  const rows = [[]];
+  let occupied = 0;
+
+  for (const [left,right,lyric,a,b] of phrases) {
+    const words = lyric.split(/\s+/);
+    const lines = [];
+    let line = '';
+    for (const word of words) {
+      const candidate = line ? line + ' ' + word : word;
+      if (line && measure.measureText(candidate).width > usableWidth) {
+        lines.push(line);
+        line = word;
+      } else {
+        line = candidate;
+      }
+    }
+    lines.push(line);
+    for (const part of lines) {
+      const textWidth = measure.measureText(part).width;
+      if (occupied && occupied + gap + textWidth > usableWidth) {
+        rows.push([]);
+        occupied = 0;
+      }
+      rows.at(-1).push({left,right,lyric:part,a,b,textWidth});
+      occupied += (occupied ? gap : 0) + textWidth;
+    }
   }
+
+  return rows.flatMap((row, rowIndex) => {
+    let cursor = padding;
+    let latest = width - padding - row.reduce((sum, part) => sum + part.textWidth,0) - gap * (row.length - 1);
+    return row.map(part => {
+      const preferred = (part.left + part.right - part.textWidth) / 2;
+      const start = Math.max(cursor, Math.min(preferred, latest));
+      cursor = start + part.textWidth + gap;
+      latest += part.textWidth + gap;
+      return {...part,x:start+part.textWidth/2,row:rowIndex};
+    });
+  });
 }
 
 function appendLane(parent, width, lane) {
@@ -164,16 +195,19 @@ function appendLane(parent, width, lane) {
   const scale = malayalam ? width / 910 : 1;
   const font = malayalam ? `${20 * scale}px ScoreMalayalam, sans-serif` : '500 14px Arial';
   measure.font = font;
+  const positioned = placePhrases(phrases, width, scale);
+  const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
+  const lineHeight = malayalam ? 28 * scale : 20;
   const row = svgElement('svg',{
-    viewBox:`0 0 ${width} ${malayalam ? 36 * scale : 26}`,
+    viewBox:`0 0 ${width} ${(malayalam ? 36 * scale : 26) + (lineCount - 1) * lineHeight}`,
     class:malayalam ? 'lyrics malayalam' : 'lyrics',
     lang:malayalam ? 'ml' : 'en',
     'aria-label':choice === 'chorus' ? 'Chorus' : lane.name
   });
   const edges = new Set();
-  for (const [left,right,lyric,a,b] of phrases) {
+  for (const {left,right,lyric,a,b,x,row:line} of positioned) {
     const label = svgElement('text',{
-      x:(left+right)/2,y:malayalam ? 24 * scale : 19,'text-anchor':'middle',class:'phrase',
+      x,y:(malayalam ? 24 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
       'data-left':left,'data-right':right
     },lyric);
     if (malayalam) label.style.font = font;
@@ -181,7 +215,6 @@ function appendLane(parent, width, lane) {
       label.dataset.start = a;
       label.dataset.end = b;
     }
-    fitPhrase(label, lyric, left, right, scale);
     row.append(label);
     edges.add(left);
     edges.add(right);
