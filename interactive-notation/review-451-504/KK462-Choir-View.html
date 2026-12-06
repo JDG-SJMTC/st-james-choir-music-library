@@ -368,17 +368,19 @@ function appendLane(parent, width, lane) {
   const positioned = placePhrases(phrases, width, scale);
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
   const lineHeight = malayalam ? 28 * scale : 20;
-  const guideBand = malayalam ? 12 * scale : 8;
   const row = svgElement('svg',{
-    viewBox:`0 0 ${width} ${(malayalam ? 36 * scale : 26) + (lineCount - 1) * lineHeight + guideBand}`,
+    viewBox:`0 0 ${width} ${(malayalam ? 36 * scale : 26) + (lineCount - 1) * lineHeight}`,
     class:malayalam ? 'lyrics malayalam' : 'lyrics',
     lang:malayalam ? 'ml' : 'en',
     'aria-label':choice === 'chorus' ? 'Chorus' : lane.name
   });
-  const edges = new Set();
-  for (const {left,right,lyric,a,b,x,row:line} of positioned) {
+  const edges = new Map();
+  for (const {lyric,a,b,x,textWidth,row:line} of positioned) {
+    const margin = 4 * scale;
+    const left = x - textWidth / 2 - margin;
+    const right = x + textWidth / 2 + margin;
     const label = svgElement('text',{
-      x,y:(malayalam ? 24 * scale : 19) + line * lineHeight + guideBand,'text-anchor':'middle',class:'phrase',
+      x,y:(malayalam ? 24 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
       'data-left':left,'data-right':right
     },lyric);
     if (malayalam) label.style.font = font;
@@ -387,13 +389,17 @@ function appendLane(parent, width, lane) {
       label.dataset.end = b;
     }
     row.append(label);
-    edges.add(left);
-    edges.add(right);
+    if (!edges.has(line)) edges.set(line, new Set());
+    edges.get(line).add(left);
+    edges.get(line).add(right);
   }
   if (byId('guides').checked) {
-    for (const x of edges) row.append(svgElement('line',{
-      x1:x,x2:x,y1:1,y2:guideBand - 2,class:'guide'
-    }));
+    for (const [line, boundaries] of edges) {
+      const top = line * lineHeight;
+      for (const x of boundaries) row.append(svgElement('line',{
+        x1:x,x2:x,y1:top + 4*scale,y2:top + (malayalam ? 32*scale : 24),class:'guide'
+      }));
+    }
   }
   parent.append(row);
 }
