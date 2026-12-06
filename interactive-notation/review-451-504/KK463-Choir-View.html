@@ -368,8 +368,9 @@ function appendLane(parent, width, lane) {
   const positioned = placePhrases(phrases, width, scale);
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
   const lineHeight = malayalam ? 28 * scale : 20;
+  const guideBand = malayalam ? 12 * scale : 8;
   const row = svgElement('svg',{
-    viewBox:`0 0 ${width} ${(malayalam ? 36 * scale : 26) + (lineCount - 1) * lineHeight}`,
+    viewBox:`0 0 ${width} ${(malayalam ? 36 * scale : 26) + (lineCount - 1) * lineHeight + guideBand}`,
     class:malayalam ? 'lyrics malayalam' : 'lyrics',
     lang:malayalam ? 'ml' : 'en',
     'aria-label':choice === 'chorus' ? 'Chorus' : lane.name
@@ -377,7 +378,7 @@ function appendLane(parent, width, lane) {
   const edges = new Set();
   for (const {left,right,lyric,a,b,x,row:line} of positioned) {
     const label = svgElement('text',{
-      x,y:(malayalam ? 24 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
+      x,y:(malayalam ? 24 * scale : 19) + line * lineHeight + guideBand,'text-anchor':'middle',class:'phrase',
       'data-left':left,'data-right':right
     },lyric);
     if (malayalam) label.style.font = font;
@@ -391,7 +392,7 @@ function appendLane(parent, width, lane) {
   }
   if (byId('guides').checked) {
     for (const x of edges) row.append(svgElement('line',{
-      x1:x,x2:x,y1:4*scale,y2:malayalam ? 32*scale : 24,class:'guide'
+      x1:x,x2:x,y1:1,y2:guideBand - 2,class:'guide'
     }));
   }
   parent.append(row);
