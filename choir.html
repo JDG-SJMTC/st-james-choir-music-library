@@ -1,12 +1,36 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><script>
-(() => {
+(async () => {
   const id = new URLSearchParams(location.search).get('id') || '';
   const match = /^KK-0([0-9]{3})$/.exec(id);
   if (!match) return;
   const song = Number(match[1]);
   if (song < 400 || song > 504) return;
+
+  const catalogue = new URL('./', location.href);
   const folder = song >= 451 ? 'review-451-504/' : '';
-  location.replace(`interactive-notation/${folder}KK${song}-Choir-View.html`);
+  const viewer = new URL(`interactive-notation/${folder}KK${song}-Choir-View.html`, catalogue);
+  const page = document.documentElement;
+  page.style.visibility = 'hidden';
+  try {
+    const response = await fetch(viewer);
+    if (!response.ok) throw new Error(`Choir View returned ${response.status}`);
+    const approved = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const back = [...approved.querySelectorAll('a')].find(link =>
+      link.classList.contains('back') || /beta catalogue|review index/i.test(link.textContent));
+    if (!back) throw new Error('Choir View catalogue link missing');
+    back.href = catalogue.href;
+    back.textContent = '‹ Library';
+
+    const base = approved.createElement('base');
+    base.href = viewer.href;
+    approved.head.prepend(base);
+    document.open();
+    document.write('<!doctype html>' + approved.documentElement.outerHTML);
+    document.close();
+  } catch (error) {
+    page.style.visibility = '';
+    console.error(error);
+  }
 })();
 </script>
 <link rel="stylesheet" href="choir.css"></head><body>
