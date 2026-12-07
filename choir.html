@@ -1,4 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><link rel="stylesheet" href="choir.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><script>
+(() => {
+  const id = new URLSearchParams(location.search).get('id') || '';
+  const match = /^KK-0([0-9]{3})$/.exec(id);
+  if (!match) return;
+  const song = Number(match[1]);
+  if (song < 400 || song > 504) return;
+  const folder = song >= 451 ? 'review-451-504/' : '';
+  location.replace(`interactive-notation/${folder}KK${song}-Choir-View.html`);
+})();
+</script>
+<link rel="stylesheet" href="choir.css"></head><body>
 <header class="cv-header"><div><small>ST JAMES CHOIR VIEW</small><h1 id="title">Choir View</h1><p id="subtitle"></p></div><div class="cv-tools"><a href="index.html">Library</a><button id="fullscreenBtn" class="fullscreen-btn" type="button">⛶ Fullscreen</button></div>
 </header>
 <main class="cv-main"><section class="cv-notation"><div id="notationNav" class="notation-nav"></div><img id="notationImg" alt="Staff notation"></section>
