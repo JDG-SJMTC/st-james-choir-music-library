@@ -520,7 +520,7 @@ function placePhrases(phrases, width, scale) {
 function appendLane(parent, width, lane) {
   const malayalam = language.value === 'malayalam';
   if (stanza.value === '0' && !lane.refs.chorus) return;
-  if (malayalam && ['0','1'].includes(stanza.value)) return;
+  if (malayalam && (stanza.value === '0' || (stanza.value === '1' && !data.firstVerseOverlay))) return;
   const choice = lane.refs[stanza.value] ? stanza.value : lane.refs.chorus ? 'chorus' : stanza.value;
   const refs = lane.refs[choice];
   if (!refs) return;
