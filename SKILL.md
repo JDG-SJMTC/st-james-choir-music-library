@@ -30,6 +30,8 @@ Verify the repeat against the score and source lyrics. Check row order, lyric fi
 
 ## Approved viewer baseline
 Use KK-Interactive-Notation-Baseline.html, derived from the approved KK150 viewer. Keep the renderer shared and song mappings in data. In both languages, distribute spare width between words within each phrase region. Preserve normal letter spacing, centre single words and pickups, and retain the guide positions. Keep phrase guides enabled by default.
+
+Use the same phrase-placement rules in both languages. Anchor each corresponding phrase to the same score-derived region and apply the same guide and spacing rules when the language changes. Retain the same nominal font size, row spacing, and zoom scaling for both overlays. Use the approved font family for each script. Do not shrink or squeeze Manglish to fit a phrase. If a row cannot fit at the shared size, check the source phrase divisions and flag an unresolved fit issue before marking layout QA as passed. Verify font-size parity, guide placement, and row fit in both modes at desktop and mobile widths.
  
 Use the verified page-to-tune map from the score and catalog. Render all pages for the selected tune in order. Verify lyrics through system and page breaks, including pickups and partial words. Distinguish shared chorus rows from stanza-dependent rows using the source. Preserve both language and stanza when switching tunes where available. At fit zoom, swipe right for the next stanza and left for the previous one.
 
