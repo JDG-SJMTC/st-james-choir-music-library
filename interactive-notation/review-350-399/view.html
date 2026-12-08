@@ -412,10 +412,17 @@ License-Reference: /usr/share/common-licenses/GPL-3
 
 <script>
 (async () => {
-const songNumber = new URLSearchParams(location.search).get('song');
+const params = new URLSearchParams(location.search);
+const songNumber = params.get('song');
+const fromLibrary = params.get('from') === 'library';
+if (fromLibrary) {
+  const libraryLink = document.querySelector('.back');
+  libraryLink.href = '../../index.html';
+  libraryLink.textContent = '‹ Library';
+}
 if (!/^(35[0-9]|3[6-9][0-9])$/.test(songNumber || '')) throw new Error('Choose a song from the beta catalogue.');
 const response = await fetch(`KK${songNumber}.json`);
-if (!response.ok) throw new Error('This beta score could not be loaded.');
+if (!response.ok) throw new Error(fromLibrary ? 'This score could not be loaded.' : 'This beta score could not be loaded.');
 const data = await response.json();
 const byId = id => document.getElementById(id);
 const score = byId('score');
@@ -616,7 +623,7 @@ function render() {
     pendingText || (!hasUnderlay && stanzaRange ? data.source.slice(...stanzaRange).trim() : ''),
     chorusRange ? data.source.slice(...chorusRange) : ''
   ].filter(Boolean).join('\n\n');
-  byId('status').textContent = (pendingRows ? 'Some lyrics for this stanza are below the score while their staff placement is checked.' : data.stanzaStatus) || (data.refrainAfterVerse && !['0','1'].includes(stanza.value)
+  byId('status').textContent = (pendingRows ? 'Some lyrics for this stanza are below the score while their staff placement is checked.' : fromLibrary ? data.stanzaStatus?.replace(/^Beta preview\.\s*/, '') : data.stanzaStatus) || (data.refrainAfterVerse && !['0','1'].includes(stanza.value)
     ? 'Sing the upper lyric row on each verse staff, then repeat the two staves with the lower rows. Then sing the chorus.'
     : showText && !hasUnderlay ? 'Staff placement for this selection is still under review. The source lyrics are below the score.' : '');
   if (data.awaitingAlignment) {
