@@ -530,14 +530,15 @@ function appendLane(parent, width, lane) {
   ]);
   if (!phrases?.length) return;
 
-  const scale = malayalam ? width / 910 : 1;
-  const font = malayalam ? `${25 * scale}px ScoreMalayalam, sans-serif` : '500 14px Arial';
+  const fullSize = malayalam || Boolean(data.fullSizeManglish);
+  const scale = fullSize ? width / 910 : 1;
+  const font = malayalam ? `${25 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${25 * scale}px Arial, sans-serif` : '500 14px Arial';
   measure.font = font;
   const positioned = placePhrases(phrases, width, scale);
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
-  const lineHeight = malayalam ? 32 * scale : 20;
+  const lineHeight = fullSize ? 32 * scale : 20;
   const row = svgElement('svg',{
-    viewBox:`0 0 ${width} ${(malayalam ? 42 * scale : 26) + (lineCount - 1) * lineHeight}`,
+    viewBox:`0 0 ${width} ${(fullSize ? 42 * scale : 26) + (lineCount - 1) * lineHeight}`,
     class:malayalam ? 'lyrics malayalam' : 'lyrics',
     lang:malayalam ? 'ml' : 'en',
     'aria-label':choice === 'chorus' ? 'Chorus' : lane.name
@@ -548,11 +549,11 @@ function appendLane(parent, width, lane) {
     const left = x - textWidth / 2 - margin;
     const right = x + textWidth / 2 + margin;
     const label = svgElement('text',{
-      x,y:(malayalam ? 29 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
+      x,y:(fullSize ? 29 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
       'data-left':left,'data-right':right
     },lyric);
-    if (malayalam) label.style.font = font;
-    else {
+    if (fullSize) label.style.font = font;
+    if (!malayalam) {
       label.dataset.start = a;
       label.dataset.end = b;
     }
@@ -565,7 +566,7 @@ function appendLane(parent, width, lane) {
     for (const [line, boundaries] of edges) {
       const top = line * lineHeight;
       for (const x of boundaries) row.append(svgElement('line',{
-        x1:x,x2:x,y1:top + 4*scale,y2:top + (malayalam ? 37*scale : 24),class:'guide'
+        x1:x,x2:x,y1:top + 4*scale,y2:top + (fullSize ? 37*scale : 24),class:'guide'
       }));
     }
   }
