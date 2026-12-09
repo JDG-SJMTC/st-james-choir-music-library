@@ -4,6 +4,10 @@
   const match = /^KK-0([0-9]{3})$/.exec(id);
   if (!match) return;
   const song = Number(match[1]);
+  if (song >= 300 && song <= 349) {
+    location.replace(`interactive-notation/review-300-349/view.html?song=${song}&from=library`);
+    return;
+  }
   if (song >= 350 && song <= 399) {
     location.replace(`interactive-notation/review-350-399/view.html?song=${song}&from=library`);
     return;
