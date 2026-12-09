@@ -379,7 +379,7 @@ License-Reference: /usr/share/common-licenses/GPL-3
 <header>
 <div class="title-bar">
   <div><a class="back" href="../">‹ Beta catalogue</a><h1 id="title"></h1><p class="mal-title" lang="ml"></p></div>
-  <label class="language" hidden style="display:none">Lyrics <select id="language"><option value="manglish">Manglish</option><option value="malayalam">Malayalam</option></select></label>
+  <label class="language" style="display:none">Lyrics <select id="language"><option value="manglish">Manglish</option><option value="malayalam">Malayalam</option></select></label>
 </div>
 <nav class="score-controls" aria-label="Score controls">
   <div class="stanza-controls" role="group" aria-label="Stanza">
@@ -445,6 +445,10 @@ for (const src of data.printed) {
 const viewer = byId('viewer');
 const stanza = byId('stanza');
 const language = byId('language');
+const hasMalayalam = data.pages.some(strip =>
+  strip.lanes.some(lane => Object.values(lane.malayalam ?? {}).some(phrases => phrases.length))
+);
+if (hasMalayalam) language.closest('label').style.removeProperty('display');
 const sourceVerses = new Map(
   Array.from(data.source.matchAll(/^(\d+)\. ([\s\S]*?)(?=^\d+\. |(?:\n[ \t]*){4,}|(?![\s\S]))/gm),
     match => [match[1], match[2].trimEnd()])
