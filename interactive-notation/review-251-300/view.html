@@ -424,7 +424,8 @@ if (fromLibrary) {
   libraryLink.textContent = '‹ Library';
 }
 if (!/^(\d{3})$/.test(songNumber || '')) throw new Error('Choose a song from the beta catalogue.');
-const response = await fetch(`KK${songNumber}.json`);
+const edition = Number(songNumber) <= 260 ? "?edition=251-260" : "";
+const response = await fetch(`KK${songNumber}.json${edition}`);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();
 const byId = id => document.getElementById(id);
@@ -547,7 +548,7 @@ function appendLane(parent, width, lane) {
 
   const fullSize = malayalam || Boolean(data.fullSizeManglish);
   const scale = fullSize ? width / 910 : 1;
-  const font = malayalam ? `${25 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
+  const font = malayalam ? `${21 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
   measure.font = font;
   const positioned = placePhrases(phrases, width, scale);
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
@@ -722,7 +723,12 @@ viewer.addEventListener('touchend',event => {
   const dx = touch.clientX-gesture.clientX;
   const dy = touch.clientY-gesture.clientY;
   if (Math.abs(dx)>55 && Math.abs(dx)>1.5*Math.abs(dy)) {
-    step(dx > 0 ? 1 : -1);
+    const number = Number(songNumber);
+    if (dx > 0 && stanza.selectedIndex === stanza.options.length - 1 && number >= 252 && number <= 260) {
+      location.assign(`view.html?song=${number + 1}&edition=251-260`);
+    } else {
+      step(dx > 0 ? 1 : -1);
+    }
   }
   gesture = null;
 },{passive:true});
