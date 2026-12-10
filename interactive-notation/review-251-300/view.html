@@ -465,7 +465,7 @@ document.title = byId('title').textContent;
 function options(select, values, label = value => value) {
   for (const value of values) select.add(new Option(label(value),value));
 }
-options(stanza, data.stanzas, value => `${value === 0 ? 'Refrain' : 'Stanza ' + value + ' of ' + (data.stanzas.filter(Boolean).length)}`);
+options(stanza, data.stanzas, value => data.stanzaLabels?.[value] ?? (value === 0 ? 'Refrain' : 'Stanza ' + value + ' of ' + (data.stanzas.filter(Boolean).length)));
 const initialStanza = Number(params.get('stanza') ?? NaN);
 stanza.value = String(data.stanzas.includes(initialStanza) ? initialStanza : data.stanzas.includes(1) ? 1 : data.stanzas[0]);
 const tuneValues = [...new Set(data.tunes)];
