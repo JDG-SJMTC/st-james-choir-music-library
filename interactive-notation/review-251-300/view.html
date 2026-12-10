@@ -557,6 +557,7 @@ function appendLane(parent, width, lane) {
     : malayalam ? `${21 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
   measure.font = font;
   const positioned = fixedRegions ? phrases.flatMap(([, , lyric, a, b], index) => {
+    if (!lyric) return [];
     const [left, right] = fixedRegions[index];
     const lines = [lyric];
     if (lane.wrapPhrases && measure.measureText(lyric).width > right - left - 8 * scale) {
@@ -587,6 +588,7 @@ function appendLane(parent, width, lane) {
     parent.dataset.phraseOverflow = 'true';
     return;
   }
+  if (!positioned.length) return;
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
   const lineHeight = fullSize ? 32 * scale : 20;
   const row = svgElement('svg',{
