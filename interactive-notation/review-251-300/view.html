@@ -400,13 +400,13 @@ License-Reference: /usr/share/common-licenses/GPL-3
 
 </header>
 <main id="viewer" class="fit">
-  <article id="score" aria-label="Interactive sheet music"></article>
-<details id="full-source" hidden><summary>Full production Manglish</summary><pre id="full-source-text" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
-<details id="printed" hidden><summary>Printed Malayalam and score supplements</summary></details>
   <section id="source-verse" hidden aria-labelledby="source-title">
     <h2 id="source-title"></h2>
     <pre id="source-text"></pre>
   </section>
+  <article id="score" aria-label="Interactive sheet music"></article>
+<details id="full-source" hidden><summary>Full production Manglish</summary><pre id="full-source-text" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
+<details id="printed" hidden><summary>Printed Malayalam and score supplements</summary></details>
 </main>
 </div>
 
@@ -466,7 +466,8 @@ function options(select, values, label = value => value) {
   for (const value of values) select.add(new Option(label(value),value));
 }
 options(stanza, data.stanzas, value => `${value === 0 ? 'Refrain' : 'Stanza ' + value + ' of ' + (data.stanzas.filter(Boolean).length)}`);
-stanza.value = String(data.stanzas.includes(1) ? 1 : data.stanzas[0]);
+const initialStanza = Number(params.get('stanza') ?? NaN);
+stanza.value = String(data.stanzas.includes(initialStanza) ? initialStanza : data.stanzas.includes(1) ? 1 : data.stanzas[0]);
 const tuneValues = [...new Set(data.tunes)];
 const tuneButtons = (tuneValues.length > 1 ? tuneValues : []).map(value => {
   const button = document.createElement('button');
@@ -650,7 +651,7 @@ function render() {
     pendingText || (!hasUnderlay && stanzaRange ? data.source.slice(...stanzaRange).trim() : ''),
     chorusRange ? data.source.slice(...chorusRange) : ''
   ].filter(Boolean).join('\n\n');
-  byId('status').textContent = (pendingRows ? 'Some lyrics for this stanza are below the score while their staff placement is checked.' : fromLibrary ? data.stanzaStatus?.replace(/^Beta preview\.\s*/, '') : data.stanzaStatus) || (data.refrainAfterVerse && !['0','1'].includes(stanza.value)
+  byId('status').textContent = (pendingRows ? 'Lyrics for this stanza are shown above the score while their staff placement is checked.' : fromLibrary ? data.stanzaStatus?.replace(/^Beta preview\.\s*/, '') : data.stanzaStatus) || (data.refrainAfterVerse && !['0','1'].includes(stanza.value)
     ? 'Sing the upper lyric row on each verse staff, then repeat the two staves with the lower rows. Then sing the chorus.'
     : showText && !hasUnderlay ? 'Staff placement for this selection is still under review. The source lyrics are below the score.' : '');
   if (data.awaitingAlignment) {
@@ -694,6 +695,8 @@ byId('guides').onchange = render;
 language.value = 'manglish';
 if (hasFixedRegions) {
   try { language.value = localStorage.getItem('kk-choir-language') === 'malayalam' ? 'malayalam' : 'manglish'; } catch {}
+  const initialLanguage = params.get('lyrics');
+  if (initialLanguage === 'malayalam' || initialLanguage === 'manglish') language.value = initialLanguage;
 }
 language.onchange = () => {
   try { localStorage.setItem('kk-choir-language', language.value); } catch {}
