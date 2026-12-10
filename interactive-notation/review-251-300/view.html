@@ -643,7 +643,7 @@ function render() {
   const stanzaRange = data.entries[stanza.value];
   const chorusRange = data.entries.chorus;
   byId('source-verse').hidden = !showText;
-  byId('source-title').textContent = 'Production Manglish';
+  byId('source-title').textContent = inMalayalam && showText ? 'Printed Malayalam' : 'Production Manglish';
   byId('source-text').hidden = !showText;
   byId('source-text').lang = inMalayalam ? 'ml' : 'en';
   byId('source-text').textContent = [
