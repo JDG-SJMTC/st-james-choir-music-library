@@ -446,7 +446,8 @@ for (const src of data.printed) {
 const viewer = byId('viewer');
 const stanza = byId('stanza');
 const language = byId('language');
-const hasMalayalam = data.pages.some(strip =>
+const hasFixedRegions = data.pages.some(strip => strip.lanes.some(lane => lane.phraseRegions));
+const hasMalayalam = hasFixedRegions || data.pages.some(strip =>
   strip.lanes.some(lane => Object.values(lane.malayalam ?? {}).some(phrases => phrases.length))
 );
 if (hasMalayalam) language.closest('label').style.removeProperty('display');
@@ -540,17 +541,33 @@ function appendLane(parent, width, lane) {
   const choice = lane.refs[stanza.value] ? stanza.value : lane.refs.chorus ? 'chorus' : stanza.value;
   const refs = lane.refs[choice];
   if (!refs) return;
-  const regions = lane.variants[choice] || lane.regions;
+  const fixedRegions = lane.phraseRegions;
+  const regions = fixedRegions || lane.variants[choice] || lane.regions;
   const phrases = malayalam ? lane.malayalam[choice] : refs.map(([a,b],i) => [
     ...regions[i], data.source.slice(a,b).replace(/\s+/g, ' '), a, b
   ]);
   if (!phrases?.length) return;
 
-  const fullSize = malayalam || Boolean(data.fullSizeManglish);
+  const fullSize = fixedRegions || malayalam || Boolean(data.fullSizeManglish);
   const scale = fullSize ? width / 910 : 1;
-  const font = malayalam ? `${21 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
+  const font = fixedRegions
+    ? (malayalam ? `${25 * scale}px ScoreMalayalam, sans-serif` : `500 ${25 * scale}px Arial, sans-serif`)
+    : malayalam ? `${21 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
   measure.font = font;
-  const positioned = placePhrases(phrases, width, scale);
+  const positioned = fixedRegions ? phrases.map(([, , lyric, a, b], index) => {
+    const [left, right] = fixedRegions[index];
+    const textWidth = measure.measureText(lyric).width;
+    const spaces = lyric.match(/ +/g)?.length || 0;
+    const inset = Math.max(12 * scale, (right - left) * 0.07);
+    return {
+      left, right, lyric, a, b, textWidth, x:(left + right) / 2, row:0,
+      wordSpacing:spaces ? Math.max(0, right - left - 2 * inset - textWidth) / spaces : 0
+    };
+  }) : placePhrases(phrases, width, scale);
+  if (fixedRegions && positioned.some(({left, right, textWidth}) => textWidth > right - left - 8 * scale)) {
+    parent.dataset.phraseOverflow = 'true';
+    return;
+  }
   const lineCount = Math.max(...positioned.map(phrase => phrase.row)) + 1;
   const lineHeight = fullSize ? 32 * scale : 20;
   const row = svgElement('svg',{
@@ -560,15 +577,16 @@ function appendLane(parent, width, lane) {
     'aria-label':choice === 'chorus' ? 'Chorus' : lane.name
   });
   const edges = new Map();
-  for (const {lyric,a,b,x,textWidth,row:line} of positioned) {
+  for (const {lyric,a,b,x,textWidth,row:line,left:phraseLeft,right:phraseRight,wordSpacing} of positioned) {
     const margin = 4 * scale;
-    const left = x - textWidth / 2 - margin;
-    const right = x + textWidth / 2 + margin;
+    const left = fixedRegions ? phraseLeft : x - textWidth / 2 - margin;
+    const right = fixedRegions ? phraseRight : x + textWidth / 2 + margin;
     const label = svgElement('text',{
       x,y:(fullSize ? 29 * scale : 19) + line * lineHeight,'text-anchor':'middle',class:'phrase',
       'data-left':left,'data-right':right
     },lyric);
     if (fullSize) label.style.font = font;
+    if (wordSpacing > 0) label.setAttribute('word-spacing', wordSpacing);
     if (!malayalam) {
       label.dataset.start = a;
       label.dataset.end = b;
@@ -642,6 +660,9 @@ function render() {
       : 'Staff alignment is pending. The selected production stanza appears below the score.';
   }
   if (data.approximate.includes(Number(stanza.value))) byId('status').textContent = 'Approximate phrase alignment based on the printed score.';
+  if (score.querySelector('[data-phrase-overflow]')) {
+    byId('status').textContent += ' An underlay row is unavailable because its phrases exceed the score regions at the shared font size.';
+  }
   byId('prev').disabled = stanza.selectedIndex <= 0;
   byId('next').disabled = stanza.selectedIndex >= stanza.options.length-1;
   for (const [value,button] of tuneButtons) button.setAttribute('aria-pressed', String(value === tune));
@@ -671,6 +692,9 @@ function showStanza() {
 stanza.onchange = showStanza;
 byId('guides').onchange = render;
 language.value = 'manglish';
+if (hasFixedRegions) {
+  try { language.value = localStorage.getItem('kk-choir-language') === 'malayalam' ? 'malayalam' : 'manglish'; } catch {}
+}
 language.onchange = () => {
   try { localStorage.setItem('kk-choir-language', language.value); } catch {}
   render();
