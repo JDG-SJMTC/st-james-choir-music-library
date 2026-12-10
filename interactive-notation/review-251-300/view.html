@@ -555,15 +555,32 @@ function appendLane(parent, width, lane) {
     ? (malayalam ? `${25 * scale}px ScoreMalayalam, sans-serif` : `500 ${25 * scale}px Arial, sans-serif`)
     : malayalam ? `${21 * scale}px ScoreMalayalam, sans-serif` : fullSize ? `500 ${20 * scale}px Arial, sans-serif` : '500 14px Arial';
   measure.font = font;
-  const positioned = fixedRegions ? phrases.map(([, , lyric, a, b], index) => {
+  const positioned = fixedRegions ? phrases.flatMap(([, , lyric, a, b], index) => {
     const [left, right] = fixedRegions[index];
-    const textWidth = measure.measureText(lyric).width;
-    const spaces = lyric.match(/ +/g)?.length || 0;
+    const lines = [lyric];
+    if (lane.wrapPhrases && measure.measureText(lyric).width > right - left - 8 * scale) {
+      lines.length = 0;
+      let line = '';
+      for (const word of lyric.split(/ +/)) {
+        const candidate = line ? line + ' ' + word : word;
+        if (line && measure.measureText(candidate).width > right - left - 8 * scale) {
+          lines.push(line);
+          line = word;
+        } else {
+          line = candidate;
+        }
+      }
+      lines.push(line);
+    }
     const inset = Math.max(12 * scale, (right - left) * 0.07);
-    return {
-      left, right, lyric, a, b, textWidth, x:(left + right) / 2, row:0,
-      wordSpacing:spaces ? Math.max(0, right - left - 2 * inset - textWidth) / spaces : 0
-    };
+    return lines.map((text, row) => {
+      const textWidth = measure.measureText(text).width;
+      const spaces = text.match(/ +/g)?.length || 0;
+      return {
+        left, right, lyric:text, a, b, textWidth, x:(left + right) / 2, row,
+        wordSpacing:spaces ? Math.max(0, right - left - 2 * inset - textWidth) / spaces : 0
+      };
+    });
   }) : placePhrases(phrases, width, scale);
   if (fixedRegions && positioned.some(({left, right, textWidth}) => textWidth > right - left - 8 * scale)) {
     parent.dataset.phraseOverflow = 'true';
