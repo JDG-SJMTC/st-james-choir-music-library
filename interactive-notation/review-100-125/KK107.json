@@ -4,16 +4,13 @@
   "malTitle": "ഞാനെന്നും സ്തുതിക്കും",
   "source": "Njaanennum sthuthikkum en paraney thiru manusuthaney\nAananda gaanangalh paadippukazhththee njaanennum sthuthikkum\n\n1. Paapaththin shaapaththil ninnum entey\nPraanhaney kaaththavanennum\nPaaril thannanpinu thulyamillonnum\n\n\n-Njaanennum...\n\n2. Nalkiyavan rakshaadaanam thannil\nKandu njaan daivika gnaanam\nThan paada sèvayathenn abhimaanam\n\n\n-Njaanennum...\n\n3. Nirththuka enney vishuddhi\nThannil nithyavum èrivaruvaan\nKarththaney kaakkuka anthyamatholham\n\n\n-Njaanennum...\n\n4. Aayiram naavukalhaalum\nPathinaayiram vaakkukalhaalum\nHaa divya snehamavarnhyam aaraalum\n\n\n-Njaanennum...\n\n5. Nithyatha thannil njaaneththum – thantey\nSthuthyapaathangalh njaan muththum\nBhakthiyilaanandakkannheer njaan veezhththum\n\n-Njaanennum...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,388 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 777.5633958103639,
-      "image": "../../choir/KK-0107-notation-1.jpg",
-      "lanes": []
+      "height": 334.1014332965821,
+      "image": "../review-100-125/KK107-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              441
+            ],
+            [
+              454,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                22
+              ],
+              [
+                23,
+                52
+              ]
+            ],
+            "2": [
+              [
+                0,
+                22
+              ],
+              [
+                23,
+                52
+              ]
+            ],
+            "3": [
+              [
+                0,
+                22
+              ],
+              [
+                23,
+                52
+              ]
+            ],
+            "4": [
+              [
+                0,
+                22
+              ],
+              [
+                23,
+                52
+              ]
+            ],
+            "5": [
+              [
+                0,
+                22
+              ],
+              [
+                23,
+                52
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                441,
+                ""
+              ],
+              [
+                454,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                143,
+                441,
+                ""
+              ],
+              [
+                454,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                143,
+                441,
+                ""
+              ],
+              [
+                454,
+                875,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                143,
+                441,
+                ""
+              ],
+              [
+                454,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 141.46637265711135,
+      "image": "../review-100-125/KK107-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              858
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                113
+              ]
+            ],
+            "2": [
+              [
+                53,
+                113
+              ]
+            ],
+            "3": [
+              [
+                53,
+                113
+              ]
+            ],
+            "4": [
+              [
+                53,
+                113
+              ]
+            ],
+            "5": [
+              [
+                53,
+                113
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                858,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                858,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                858,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                858,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 146.48291069459756,
+      "image": "../review-100-125/KK107-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                118,
+                177
+              ]
+            ],
+            "2": [
+              [
+                240,
+                292
+              ]
+            ],
+            "3": [
+              [
+                356,
+                400
+              ]
+            ],
+            "4": [
+              [
+                471,
+                516
+              ]
+            ],
+            "5": [
+              [
+                580,
+                646
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                877,
+                "നൽകിയവൻ രക്ഷാദാനം തന്നിൽ കൂ ഞാൻ ദൈവിക"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                877,
+                "നിർത്തുക എന്നെ വിശുദ്ധി തന്നിൽ നിത്യവും"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                877,
+                "ആയിരം നാവുകളാലും പതിനായിരം വാക്കുക"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                877,
+                "നിത്യത തന്നിൽ ഞാനെത്തും തന്റെ സ്തുത്യപാദങ്ങൾ ഞാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 155.51267916207277,
+      "image": "../review-100-125/KK107-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              859
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                177,
+                218
+              ]
+            ],
+            "2": [
+              [
+                293,
+                334
+              ]
+            ],
+            "3": [
+              [
+                401,
+                449
+              ]
+            ],
+            "4": [
+              [
+                516,
+                558
+              ]
+            ],
+            "5": [
+              [
+                647,
+                700
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                859,
+                "ജ്ഞാനം തൻ പാദസേവയതെന്നഭിമാനം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                859,
+                "ഏറിവരുവാൻ കർത്തനെ കാക്കുക അന്ത്യമതോളം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                859,
+                "ളാലും ഹാ ദിവ്യസ്നേഹമവർണ്ണ്യമാരാലും"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                859,
+                "മുത്തും ഭക്തിയിലാനന്ദക്കണ്ണീർ ഞാൻ വീഴ്ത്തും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0107-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Njaanennum sthuthikkum en paraney thiru manusuthaney\nAananda gaanangalh paadippukazhththee njaanennum sthuthikkum"
-    },
-    "1": {
-      "manglish": "1. Paapaththin shaapaththil ninnum entey\nPraanhaney kaaththavanennum\nPaaril thannanpinu thulyamillonnum\n\n\n-Njaanennum..."
-    },
-    "2": {
-      "manglish": "2. Nalkiyavan rakshaadaanam thannil\nKandu njaan daivika gnaanam\nThan paada sèvayathenn abhimaanam\n\n\n-Njaanennum..."
-    },
-    "3": {
-      "manglish": "3. Nirththuka enney vishuddhi\nThannil nithyavum èrivaruvaan\nKarththaney kaakkuka anthyamatholham\n\n\n-Njaanennum..."
-    },
-    "4": {
-      "manglish": "4. Aayiram naavukalhaalum\nPathinaayiram vaakkukalhaalum\nHaa divya snehamavarnhyam aaraalum\n\n\n-Njaanennum..."
-    },
-    "5": {
-      "manglish": "5. Nithyatha thannil njaaneththum – thantey\nSthuthyapaathangalh njaan muththum\nBhakthiyilaanandakkannheer njaan veezhththum\n\n-Njaanennum..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "At D.C. al Fine return to the first system and stop at Fine. The last staff break in later stanzas is provisional."
 }
