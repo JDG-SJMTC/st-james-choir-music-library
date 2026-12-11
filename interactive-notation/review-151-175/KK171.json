@@ -4,15 +4,12 @@
   "malTitle": "മേൽവീട്ടിൽ എൻ യേശു",
   "source": "Jesus is tenderly calling\n- Fanny J Crosby\n\n1. Melveettil enneshu ha! Snehamai vilhikkunnu vilhikkunnu\nSneha prakaasham vittakonnanai doore pokunnathenthu!\n\n\nNee-innuvaa nee innu vaa\n\nKri-sthuhaa snehamaai vilhikunnu innuvaa\n\n2. Ksheenichone yeshu swasthamaakkum vilhikunnu - vilhikkunnu\nPaapabhaaram kondu chelluka nee aattukayilla ninne\n\n-nee…\n\n3. Kaathu nilkkunneshu nee innuvaa! Ninne kaathu nilkunnu he!\nPaapavum kondu thirumumbil vaa! Thaamasikkaathe nee vaa\n-nee…\n\n4. Shredhikkeshuvin madhyastha shabdam nee shradhikka nee shradhikka\nVishwastharkkeshuvin aanandavum kittume innu kelhkka\n-nee…\n\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,431 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK171-page-1-system-1.png",
       "width": 910,
-      "height": 1380.8260869565217,
-      "image": "../../choir/KK-0171-notation-1.jpg",
-      "lanes": []
+      "height": 458.95652173913044,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                47,
+                90
+              ]
+            ],
+            "2": [
+              [
+                229,
+                273
+              ]
+            ],
+            "3": [
+              [
+                350,
+                395
+              ]
+            ],
+            "4": [
+              [
+                475,
+                525
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                884,
+                "ക്ഷീണിച്ചോനേ യേശു സ്വസ്ഥമാക്കും വിളിക്കുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                884,
+                "കാത്തു നിൽക്കുന്നേശു നീ ഇന്നു വാ! നിന്നെ കാത്തു"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                884,
+                "ശ്രദ്ധിക്കേശുവിൻ മദ്ധ്യസ്ഥശബ്ദം നീ ശ്രദ്ധിക്ക"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK171-page-1-system-2.png",
+      "width": 910,
+      "height": 275.9673913043478,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              90,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                133
+              ]
+            ],
+            "2": [
+              [
+                276,
+                319
+              ]
+            ],
+            "3": [
+              [
+                396,
+                440
+              ]
+            ],
+            "4": [
+              [
+                526,
+                572
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                90,
+                884,
+                "വിളിക്കുന്നു പാപഭാരം കൊണ്ടുചെല്ലുക നീ"
+              ]
+            ],
+            "3": [
+              [
+                90,
+                884,
+                "നിൽക്കുന്നു ഹേ! പാപവും കൊണ്ടു തിരുമുമ്പിൽ വാ!"
+              ]
+            ],
+            "4": [
+              [
+                90,
+                884,
+                "നീ ശ്രദ്ധിക്ക വിശ്വസ്തർക്കേശുവിൻ ആനന്ദവും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK171-page-1-system-3.png",
+      "width": 910,
+      "height": 315.5326086956522,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              89,
+              472
+            ],
+            [
+              494,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                155
+              ],
+              [
+                158,
+                169
+              ]
+            ],
+            "2": [
+              [
+                320,
+                338
+              ],
+              [
+                158,
+                169
+              ]
+            ],
+            "3": [
+              [
+                441,
+                464
+              ],
+              [
+                158,
+                169
+              ]
+            ],
+            "4": [
+              [
+                573,
+                593
+              ],
+              [
+                158,
+                169
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                89,
+                472,
+                "ആട്ടുകയില്ല നിന്നെ"
+              ],
+              [
+                494,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                89,
+                472,
+                "താമസിക്കാതെ നീ വാ"
+              ],
+              [
+                494,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                89,
+                472,
+                "കിട്ടുമേ ഇന്നു കേൾക്ക"
+              ],
+              [
+                494,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK171-page-1-system-4.png",
+      "width": 910,
+      "height": 330.3695652173913,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              91,
+              548
+            ],
+            [
+              553,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                170,
+                182
+              ],
+              [
+                184,
+                195
+              ]
+            ],
+            "2": [
+              [
+                170,
+                182
+              ],
+              [
+                184,
+                195
+              ]
+            ],
+            "3": [
+              [
+                170,
+                182
+              ],
+              [
+                184,
+                195
+              ]
+            ],
+            "4": [
+              [
+                170,
+                182
+              ],
+              [
+                184,
+                195
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                91,
+                548,
+                ""
+              ],
+              [
+                553,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                91,
+                548,
+                ""
+              ],
+              [
+                553,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                91,
+                548,
+                ""
+              ],
+              [
+                553,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK171-page-2-system-1.png",
       "width": 910,
       "height": 324.5733041575492,
-      "image": "../../choir/KK-0171-notation-2.jpg",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              92,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                196,
+                224
+              ]
+            ],
+            "2": [
+              [
+                196,
+                224
+              ]
+            ],
+            "3": [
+              [
+                196,
+                224
+              ]
+            ],
+            "4": [
+              [
+                196,
+                224
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                92,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                92,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                92,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0171-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Jesus is tenderly calling\n- Fanny J Crosby"
-    },
-    "1": {
-      "manglish": "1. Melveettil enneshu ha! Snehamai vilhikkunnu vilhikkunnu\nSneha prakaasham vittakonnanai doore pokunnathenthu!\n\n\nNee-innuvaa nee innu vaa\n\nKri-sthuhaa snehamaai vilhikunnu innuvaa"
-    },
-    "2": {
-      "manglish": "2. Ksheenichone yeshu swasthamaakkum vilhikunnu - vilhikkunnu\nPaapabhaaram kondu chelluka nee aattukayilla ninne\n\n-nee…"
-    },
-    "3": {
-      "manglish": "3. Kaathu nilkkunneshu nee innuvaa! Ninne kaathu nilkunnu he!\nPaapavum kondu thirumumbil vaa! Thaamasikkaathe nee vaa\n-nee…"
-    },
-    "4": {
-      "manglish": "4. Shredhikkeshuvin madhyastha shabdam nee shradhikka nee shradhikka\nVishwastharkkeshuvin aanandavum kittume innu kelhkka\n-nee…\n\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each verse ends on system 3, where the shared chorus starts. Check the later-stanza breaks as the melody moves to systems 2 and 3."
 }
