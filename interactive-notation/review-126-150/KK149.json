@@ -4,15 +4,12 @@
   "malTitle": "പിളർന്നൊരു പാറയെ",
   "source": "Rock of Ages, cleft for me\n- A.M. Toplady\n1. Pilharnnoru paarayé\nNinnil njaan marayattey\nThuranna Nin chankiley\nRaktham jalam paapathey\nNeekki sukham nalkattey\nMuttum rakshikka enney\n\n2. Kalpana kaaththiduvaan\nOttum praapthanalley njaan\nVairaagyam eriyaalum\nKannhuneer chorinjaalum\nVannidaa paapanaasham\nNee thaan rakshikka venham\n\n3. Verum kayyaai njaanangu\nKrooshil maathram nambunnu\nNagnan njaan Nin vasthram thaa\nHeenan njaan nin kripa thaa\nMlechchanaai varunnithaa\nSwachchanaakku rakshakaa\n\n4. Ennilodunnee shwaasam\nVitten kanh mangum neram\nSwarloka bhaagyam chernnu\nNinney njaan kanhunnannu\nPilharnnoru paarayé\nNinnil njaan marayattey\n          (Rev. T. Koshy)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2,
@@ -22,52 +19,1056 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK149-page-1-system-1.png",
       "width": 910,
-      "height": 1144.7103825136612,
-      "image": "../../choir/KK-0149-notation-1.jpg",
-      "lanes": []
+      "height": 456.4918032786885,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              146,
+              494
+            ],
+            [
+              500,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                64
+              ],
+              [
+                65,
+                88
+              ]
+            ],
+            "2": [
+              [
+                187,
+                209
+              ],
+              [
+                210,
+                236
+              ]
+            ],
+            "3": [
+              [
+                335,
+                358
+              ],
+              [
+                359,
+                385
+              ]
+            ],
+            "4": [
+              [
+                499,
+                520
+              ],
+              [
+                521,
+                545
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                146,
+                494,
+                "കല്പന കാത്തിടുവാൻ"
+              ],
+              [
+                500,
+                869,
+                "ഒട്ടും പ്രാപ്തനല്ലു ഞാൻ,"
+              ]
+            ],
+            "3": [
+              [
+                146,
+                494,
+                "വെറും കൈയായ് ഞാനങ്ങു"
+              ],
+              [
+                500,
+                869,
+                "ക്രൂശിൽ മാത്രം നമ്പുന്നു,"
+              ]
+            ],
+            "4": [
+              [
+                146,
+                494,
+                "എന്നിലോടുന്നീശ്വാസം"
+              ],
+              [
+                500,
+                869,
+                "വിട്ടെൻ കൺമങ്ങും നേരം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK149-page-1-system-2.png",
+      "width": 910,
+      "height": 241.672131147541,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              482
+            ],
+            [
+              488,
+              872
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                89,
+                111
+              ],
+              [
+                112,
+                135
+              ]
+            ],
+            "2": [
+              [
+                237,
+                257
+              ],
+              [
+                258,
+                281
+              ]
+            ],
+            "3": [
+              [
+                386,
+                416
+              ],
+              [
+                417,
+                444
+              ]
+            ],
+            "4": [
+              [
+                546,
+                571
+              ],
+              [
+                572,
+                596
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                482,
+                "വൈരാഗ്യം ഏറിയാലും"
+              ],
+              [
+                488,
+                872,
+                "കണ്ണുനീർ ചൊരിഞ്ഞാലും"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                482,
+                "നഗ്നൻ ഞാൻ നിൻ വസ്ത്രം താ!"
+              ],
+              [
+                488,
+                872,
+                "ഹീനൻ ഞാൻ നിൻ കൃപ താ!"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                482,
+                "സ്വർല്ലോക ഭാഗ്യം ചേർന്നു"
+              ],
+              [
+                488,
+                872,
+                "നിന്നെ ഞാൻ കാണുന്നന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK149-page-1-system-3.png",
+      "width": 910,
+      "height": 290.40437158469945,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              504
+            ],
+            [
+              511,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                136,
+                159
+              ],
+              [
+                160,
+                182
+              ]
+            ],
+            "2": [
+              [
+                282,
+                303
+              ],
+              [
+                304,
+                330
+              ]
+            ],
+            "3": [
+              [
+                445,
+                469
+              ],
+              [
+                470,
+                494
+              ]
+            ],
+            "4": [
+              [
+                597,
+                616
+              ],
+              [
+                617,
+                640
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                504,
+                "വന്നിടാ പാപനാശം"
+              ],
+              [
+                511,
+                869,
+                "നീ താൻ രക്ഷിക്ക വേണം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                504,
+                "മ്ലേച്ഛനായ് വരുന്നിതാ"
+              ],
+              [
+                511,
+                869,
+                "സ്വച്ഛനാക്കു രക്ഷകാ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                504,
+                "പിളർന്നൊരു പാറയേ!"
+              ],
+              [
+                511,
+                869,
+                "നിന്നിൽ ഞാൻ മറയട്ടെ."
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 4,
+      "image": "../review-126-150/KK149-page-2-system-1.png",
       "width": 910,
-      "height": 1150.6775956284152,
-      "image": "../../choir/KK-0149-notation-2.jpg",
-      "lanes": []
+      "height": 453.5081967213115,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              485
+            ],
+            [
+              491,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                64
+              ],
+              [
+                65,
+                88
+              ]
+            ],
+            "2": [
+              [
+                187,
+                209
+              ],
+              [
+                210,
+                236
+              ]
+            ],
+            "3": [
+              [
+                335,
+                358
+              ],
+              [
+                359,
+                385
+              ]
+            ],
+            "4": [
+              [
+                499,
+                520
+              ],
+              [
+                521,
+                545
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                485,
+                "കല്പന കാത്തിടുവാൻ"
+              ],
+              [
+                491,
+                880,
+                "ഒട്ടും പ്രാപ്തനല്ലു ഞാൻ,"
+              ]
+            ],
+            "3": [
+              [
+                144,
+                485,
+                "വെറും കൈയായ് ഞാനങ്ങു"
+              ],
+              [
+                491,
+                880,
+                "ക്രൂശിൽ മാത്രം നമ്പുന്നു,"
+              ]
+            ],
+            "4": [
+              [
+                144,
+                485,
+                "എന്നിലോടുന്നീശ്വാസം"
+              ],
+              [
+                491,
+                880,
+                "വിട്ടെൻ കൺമങ്ങും നേരം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 5,
+      "image": "../review-126-150/KK149-page-2-system-2.png",
+      "width": 910,
+      "height": 256.59016393442624,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              103,
+              479
+            ],
+            [
+              485,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                89,
+                111
+              ],
+              [
+                112,
+                135
+              ]
+            ],
+            "2": [
+              [
+                237,
+                257
+              ],
+              [
+                258,
+                281
+              ]
+            ],
+            "3": [
+              [
+                386,
+                416
+              ],
+              [
+                417,
+                444
+              ]
+            ],
+            "4": [
+              [
+                546,
+                571
+              ],
+              [
+                572,
+                596
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                103,
+                479,
+                "വൈരാഗ്യം ഏറിയാലും"
+              ],
+              [
+                485,
+                883,
+                "കണ്ണുനീർ ചൊരിഞ്ഞാലും"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                479,
+                "നഗ്നൻ ഞാൻ നിൻ വസ്ത്രം താ!"
+              ],
+              [
+                485,
+                883,
+                "ഹീനൻ ഞാൻ നിൻ കൃപ താ!"
+              ]
+            ],
+            "4": [
+              [
+                103,
+                479,
+                "സ്വർല്ലോക ഭാഗ്യം ചേർന്നു"
+              ],
+              [
+                485,
+                883,
+                "നിന്നെ ഞാൻ കാണുന്നന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-126-150/KK149-page-2-system-3.png",
+      "width": 910,
+      "height": 284.43715846994536,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              478
+            ],
+            [
+              483,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                136,
+                159
+              ],
+              [
+                160,
+                182
+              ]
+            ],
+            "2": [
+              [
+                282,
+                303
+              ],
+              [
+                304,
+                330
+              ]
+            ],
+            "3": [
+              [
+                445,
+                469
+              ],
+              [
+                470,
+                494
+              ]
+            ],
+            "4": [
+              [
+                597,
+                616
+              ],
+              [
+                617,
+                640
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                104,
+                478,
+                "വന്നിടാ പാപനാശം"
+              ],
+              [
+                483,
+                881,
+                "നീ താൻ രക്ഷിക്ക വേണം"
+              ]
+            ],
+            "3": [
+              [
+                104,
+                478,
+                "മ്ലേച്ഛനായ് വരുന്നിതാ"
+              ],
+              [
+                483,
+                881,
+                "സ്വച്ഛനാക്കു രക്ഷകാ"
+              ]
+            ],
+            "4": [
+              [
+                104,
+                478,
+                "പിളർന്നൊരു പാറയേ!"
+              ],
+              [
+                483,
+                881,
+                "നിന്നിൽ ഞാൻ മറയട്ടെ."
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 3,
       "tune": 3,
+      "system": 7,
+      "image": "../review-126-150/KK149-page-3-system-1.png",
       "width": 910,
-      "height": 1378.4262295081967,
-      "image": "../../choir/KK-0149-notation-3.jpg",
-      "lanes": []
+      "height": 469.42076502732243,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              600
+            ],
+            [
+              606,
+              897
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                64
+              ],
+              [
+                65,
+                80
+              ]
+            ],
+            "2": [
+              [
+                187,
+                209
+              ],
+              [
+                210,
+                230
+              ]
+            ],
+            "3": [
+              [
+                335,
+                358
+              ],
+              [
+                359,
+                380
+              ]
+            ],
+            "4": [
+              [
+                499,
+                520
+              ],
+              [
+                521,
+                539
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                600,
+                "കല്പന കാത്തിടുവാൻ"
+              ],
+              [
+                606,
+                897,
+                "ഒട്ടും പ്രാപ്തനല്ലു"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                600,
+                "വെറും കൈയായ് ഞാനങ്ങു"
+              ],
+              [
+                606,
+                897,
+                "ക്രൂശിൽ മാത്രം നം"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                600,
+                "എന്നിലോടുന്നീശ്വാസം"
+              ],
+              [
+                606,
+                897,
+                "വിട്ടെൻ കൺമങ്ങും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 3,
+      "system": 8,
+      "image": "../review-126-150/KK149-page-3-system-2.png",
+      "width": 910,
+      "height": 296.37158469945354,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              65,
+              251
+            ],
+            [
+              257,
+              897
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                80,
+                88
+              ],
+              [
+                89,
+                111
+              ]
+            ],
+            "2": [
+              [
+                231,
+                236
+              ],
+              [
+                237,
+                257
+              ]
+            ],
+            "3": [
+              [
+                380,
+                385
+              ],
+              [
+                386,
+                416
+              ]
+            ],
+            "4": [
+              [
+                540,
+                545
+              ],
+              [
+                546,
+                571
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                65,
+                251,
+                "ഞാൻ,"
+              ],
+              [
+                257,
+                897,
+                "വൈരാഗ്യം ഏറിയാലും"
+              ]
+            ],
+            "3": [
+              [
+                65,
+                251,
+                "ബുന്നു,"
+              ],
+              [
+                257,
+                897,
+                "നഗ്നൻ ഞാൻ നിൻ വസ്ത്രം താ!"
+              ]
+            ],
+            "4": [
+              [
+                65,
+                251,
+                "നേരം"
+              ],
+              [
+                257,
+                897,
+                "സ്വർല്ലോക ഭാഗ്യം ചേർന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 3,
+      "system": 9,
+      "image": "../review-126-150/KK149-page-3-system-3.png",
+      "width": 910,
+      "height": 299.3551912568306,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              64,
+              540
+            ],
+            [
+              547,
+              891
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                112,
+                135
+              ],
+              [
+                136,
+                149
+              ]
+            ],
+            "2": [
+              [
+                258,
+                281
+              ],
+              [
+                282,
+                296
+              ]
+            ],
+            "3": [
+              [
+                417,
+                444
+              ],
+              [
+                445,
+                463
+              ]
+            ],
+            "4": [
+              [
+                572,
+                596
+              ],
+              [
+                597,
+                612
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                64,
+                540,
+                "കണ്ണുനീർ ചൊരിഞ്ഞാലും"
+              ],
+              [
+                547,
+                891,
+                "വന്നിടാ പാപ"
+              ]
+            ],
+            "3": [
+              [
+                64,
+                540,
+                "ഹീനൻ ഞാൻ നിൻ കൃപ താ!"
+              ],
+              [
+                547,
+                891,
+                "മ്ലേച്ഛനായ് വരുന്"
+              ]
+            ],
+            "4": [
+              [
+                64,
+                540,
+                "നിന്നെ ഞാൻ കാണുന്നന്നു"
+              ],
+              [
+                547,
+                891,
+                "പിളർന്നൊരു പാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 3,
+      "system": 10,
+      "image": "../review-126-150/KK149-page-3-system-4.png",
+      "width": 910,
+      "height": 313.27868852459017,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              66,
+              350
+            ],
+            [
+              356,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                150,
+                159
+              ],
+              [
+                160,
+                182
+              ]
+            ],
+            "2": [
+              [
+                296,
+                303
+              ],
+              [
+                304,
+                330
+              ]
+            ],
+            "3": [
+              [
+                463,
+                469
+              ],
+              [
+                470,
+                494
+              ]
+            ],
+            "4": [
+              [
+                612,
+                616
+              ],
+              [
+                617,
+                640
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                66,
+                350,
+                "നാശം"
+              ],
+              [
+                356,
+                892,
+                "നീ താൻ രക്ഷിക്ക വേണം"
+              ]
+            ],
+            "3": [
+              [
+                66,
+                350,
+                "നിതാ"
+              ],
+              [
+                356,
+                892,
+                "സ്വച്ഛനാക്കു രക്ഷകാ"
+              ]
+            ],
+            "4": [
+              [
+                66,
+                350,
+                "റയേ!"
+              ],
+              [
+                356,
+                892,
+                "നിന്നിൽ ഞാൻ മറയട്ടെ."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0149-malayalam-1.jpg",
-    "../../choir/KK-0149-malayalam-2.jpg",
-    "../../choir/KK-0149-malayalam-3.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Rock of Ages, cleft for me\n- A.M. Toplady"
-    },
-    "1": {
-      "manglish": "1. Pilharnnoru paarayé\nNinnil njaan marayattey\nThuranna Nin chankiley\nRaktham jalam paapathey\nNeekki sukham nalkattey\nMuttum rakshikka enney"
-    },
-    "2": {
-      "manglish": "2. Kalpana kaaththiduvaan\nOttum praapthanalley njaan\nVairaagyam eriyaalum\nKannhuneer chorinjaalum\nVannidaa paapanaasham\nNee thaan rakshikka venham"
-    },
-    "3": {
-      "manglish": "3. Verum kayyaai njaanangu\nKrooshil maathram nambunnu\nNagnan njaan Nin vasthram thaa\nHeenan njaan nin kripa thaa\nMlechchanaai varunnithaa\nSwachchanaakku rakshakaa"
-    },
-    "4": {
-      "manglish": "4. Ennilodunnee shwaasam\nVitten kanh mangum neram\nSwarloka bhaagyam chernnu\nNinney njaan kanhunnannu\nPilharnnoru paarayé\nNinnil njaan marayattey\n          (Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Tunes 1 and 2 carry two lyric lines per system. Tune 3 spans four systems. Check its carryover into the second and last systems."
 }

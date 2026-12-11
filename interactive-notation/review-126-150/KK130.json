@@ -17,39 +17,361 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK130-page-1-system-1.png",
       "width": 910,
-      "height": 1378.8779956427015,
-      "image": "../../choir/KK-0130-notation-1.jpg",
-      "lanes": []
+      "height": 469.8692810457516,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                49
+              ]
+            ],
+            "2": [
+              [
+                192,
+                239
+              ]
+            ],
+            "3": [
+              [
+                345,
+                392
+              ]
+            ],
+            "4": [
+              [
+                508,
+                557
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "വാനസേനകൾക്കീശൻ താൻ മർത്യരെ സ്നേഹിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "പൂർണ്ണ മനുഷ്യസൂനുവായ് പർണ്ണകശാലയിൽ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "മർത്യരെയെല്ലാം പാപത്തിൽ നിന്നും രക്ഷിക്കുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK130-page-1-system-2.png",
+      "width": 910,
+      "height": 290.4466230936819,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                94
+              ]
+            ],
+            "2": [
+              [
+                240,
+                282
+              ]
+            ],
+            "3": [
+              [
+                393,
+                440
+              ]
+            ],
+            "4": [
+              [
+                558,
+                605
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "വാനവർ ഗാനമോദങ്ങൾ ആകെയുപേക്ഷിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "ജീർണ്ണവസ്ത്രമണിഞ്ഞോനായ് മാതൃമടിയിൽ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "സത്യവചനം ലോകത്തിൽ മർത്യനായ് വന്നഹോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK130-page-1-system-3.png",
+      "width": 910,
+      "height": 293.42047930283223,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                97,
+                142
+              ]
+            ],
+            "2": [
+              [
+                283,
+                329
+              ]
+            ],
+            "3": [
+              [
+                441,
+                490
+              ]
+            ],
+            "4": [
+              [
+                606,
+                652
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ഹീനമാനുഷവേഷം പൂണ്ടു വന്നു സന്തോഷം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കാണും ശിശുവിനെ നാം താണുവണങ്ങീടേണം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ദൂതഗണങ്ങളാകെ ഭീതി പൂണ്ടവരോടും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK130-page-1-system-4.png",
+      "width": 910,
+      "height": 325.1416122004357,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                144,
+                187
+              ]
+            ],
+            "2": [
+              [
+                144,
+                187
+              ]
+            ],
+            "3": [
+              [
+                144,
+                187
+              ]
+            ],
+            "4": [
+              [
+                653,
+                702
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "കൂടുക നാം പാടുക നാം ശത്രുക്കൾ തോറ്റുപോയ്"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK130-page-2-system-1.png",
       "width": 910,
-      "height": 512.3110624315443,
-      "image": "../../choir/KK-0130-notation-2.jpg",
-      "lanes": []
+      "height": 308.9813800657174,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                144,
+                187
+              ]
+            ],
+            "2": [
+              [
+                144,
+                187
+              ]
+            ],
+            "3": [
+              [
+                144,
+                187
+              ]
+            ],
+            "4": [
+              [
+                653,
+                702
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "കൂടുക നാം പാടുക നാം ശത്രുക്കൾ തോറ്റുപോയ്"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0130-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Yeshuvin jananaththe naam - paadi santhoshikka\nAashayodu than daasar naam - aanandicheeduka\n\n\nYeshuvinnavathaaram… theerththu peyadhikaaram\n\nKooduka naam paaduka naam… bahu santhoshame"
-    },
-    "2": {
-      "manglish": "2. Vaana denakalhkkeeshan thaan marthyare snehichu\nVaanavar gaanamodangalh - aake-yupekshichu\nHeenamaanusha vesham - poondu vannu santhosham\n\n-kooduka…"
-    },
-    "3": {
-      "manglish": "3. Poornha manushya soonuvaai - parnhaka shaalayil\nJeernha vasthramanhinjonaai - mathru madiyathil\nKaanhum shishuvine naam - thaanhu vanhangeedenham\n-kooduka...."
-    },
-    "4": {
-      "manglish": "4. Marthyare ellaam paapaththil ninnum rakshikkuvaan\nSathyavachanam lokaththil - marthyanaai vannaho\nBhootha ganhangalhaake - bheethi poondavarodum\nKooduka naam paaduka naam shathrukkalh thottu poi\n\n-kooduka…\n\n(P. V Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The chorus is printed twice, with the second time on page 2. Check the stanza 4 ending in the repeated chorus."
 }

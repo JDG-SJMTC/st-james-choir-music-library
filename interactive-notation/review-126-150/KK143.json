@@ -4,7 +4,7 @@
   "malTitle": "എന്തൊരൻപിതപ്പനേ",
   "source": "Enthoranpithappane! Ee paapimel -\nEnthoranpithappane\n\n\nEndarkone! Nee ee chandaalha drohiyil\n\nKondoranpu parhayendunnathengane?\n-enthor…\n\n1. Anpolum thamburaane! Ninte mahaa anpullhoru makane!\nInpam nirhanjullha - ninmadiyilninnu\nThumbam nirhanja paarinkalayachathum\n\n\n-enthor…\n\n2. Kanhmanhiyaam ninmakan - poonkaavinkal veenhirnnathum\nPonnin thirumeni thannilninnu chora\nMannhil veenhathum ninkannhengane kandu?\n\n-enthor…\n\n3. Karunhayatta yoodanmaar - ninmakante thirumeniyaake naadha!\nKoradaavu kondadichuzhitha nilamaakki\nKurishippathinaai-kkurisheduppikkunnu\n\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n\n4. Daaham vishappu kondu thalharnnu kaikaalkalh kuzhanjidunnu\nDehamazhalunnu dehiyuzhalunnu\nSneham perukunnee paathakanodayyo\n\n\n-enthor…\n\n5. Shathrukkal madhyekoode-pokunnitha-kuttamatta kunjaadu\nkashtam ! yerushalem - puthrikalh kandu maa-\nRathadichayyo vaa vittalarhidunnu\n\n\n-enthor…\n\n6. Karunha niranjavan than - kaikaalkalhe kurishil virichidunnu\nKarunhayatta dushtarkroora kaikalhaale\nKurishodu cherthaanhi vecheedunnaiyyayyo\n\n-enthor…\n\n7. Aakashambhoomi madhye - ninte makan ha ha thoongidunnayyo!\nKaalkarangalhude chorayozhukunnu\nVekunnu nin kopaththeeyinkal veenhavan\n\n-enthor…\n\n8. Daivame! En daivame! Enthu kondu kaivedinjathennenee\nEvamithaa ninte eka makan thante\nVaa vittalarhunnu nee kelhkkunnillottum\n\n\n-enthor…\n\n9. Chanku thurhannozhuki-yathaam rakthathinkalenne kazhuki\nPonkaram kondu nadathi puthushaale-\nMinkal cherkka yeshu-sankethame enne\n\n\n-enthor…\n\n10. Ippuzhuvineyithra snehippathippane enthullhu njan?\nIppinhyathinnadiyaanenthu cheyendu?\nAbba! Pithaave! Mahathwam ninakkennum\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
+    99,
     1,
     2,
     3,
@@ -17,7 +17,17 @@
     10
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "99": "Opening",
+    "1": "Stanza 1 of 10",
+    "2": "Stanza 2 of 10",
+    "3": "Stanza 3 of 10",
+    "4": "Stanza 4 of 10",
+    "5": "Stanza 5 of 10",
+    "6": "Stanza 6 of 10",
+    "7": "Stanza 7 of 10",
+    "8": "Stanza 8 of 10",
+    "9": "Stanza 9 of 10",
+    "10": "Stanza 10 of 10"
   },
   "tunes": [
     1
@@ -26,52 +36,823 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK143-page-1-system-1.png",
       "width": 910,
-      "height": 962.114537444934,
-      "image": "../../choir/KK-0143-notation-1.jpg",
-      "lanes": []
+      "height": 337.74229074889865,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                33
+              ]
+            ],
+            "2": [
+              [
+                0,
+                33
+              ]
+            ],
+            "3": [
+              [
+                0,
+                33
+              ]
+            ],
+            "4": [
+              [
+                0,
+                33
+              ]
+            ],
+            "5": [
+              [
+                0,
+                33
+              ]
+            ],
+            "6": [
+              [
+                0,
+                33
+              ]
+            ],
+            "7": [
+              [
+                0,
+                33
+              ]
+            ],
+            "8": [
+              [
+                0,
+                33
+              ]
+            ],
+            "9": [
+              [
+                0,
+                33
+              ]
+            ],
+            "10": [
+              [
+                0,
+                33
+              ]
+            ],
+            "99": [
+              [
+                0,
+                33
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "10": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK143-page-1-system-2.png",
+      "width": 910,
+      "height": 149.3281938325991,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                18
+              ]
+            ],
+            "2": [
+              [
+                0,
+                18
+              ]
+            ],
+            "3": [
+              [
+                0,
+                18
+              ]
+            ],
+            "4": [
+              [
+                0,
+                18
+              ]
+            ],
+            "5": [
+              [
+                0,
+                18
+              ]
+            ],
+            "6": [
+              [
+                0,
+                18
+              ]
+            ],
+            "7": [
+              [
+                0,
+                18
+              ]
+            ],
+            "8": [
+              [
+                0,
+                18
+              ]
+            ],
+            "9": [
+              [
+                0,
+                18
+              ]
+            ],
+            "10": [
+              [
+                0,
+                18
+              ]
+            ],
+            "99": [
+              [
+                0,
+                18
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "10": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK143-page-1-system-3.png",
+      "width": 910,
+      "height": 160.352422907489,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                141,
+                192
+              ]
+            ],
+            "2": [
+              [
+                282,
+                335
+              ]
+            ],
+            "3": [
+              [
+                427,
+                486
+              ]
+            ],
+            "4": [
+              [
+                588,
+                646
+              ]
+            ],
+            "5": [
+              [
+                726,
+                780
+              ]
+            ],
+            "6": [
+              [
+                875,
+                935
+              ]
+            ],
+            "7": [
+              [
+                1030,
+                1088
+              ]
+            ],
+            "8": [
+              [
+                1175,
+                1227
+              ]
+            ],
+            "9": [
+              [
+                1316,
+                1371
+              ]
+            ],
+            "10": [
+              [
+                1461,
+                1511
+              ]
+            ],
+            "99": [
+              [
+                55,
+                92
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "അൻപോലും തമ്പുരാനേ! നിന്റെ മഹാ അൻപുള്ളോരു മകനെ!"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "കൺമണിയാം നിൻമകൻ പൂങ്കാവിങ്കൽ മണ്ണിൽ വീണിരുന്നതും"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കരുണയറ്റ യൂദന്മാർ നിൻമകന്റെ തിരുമേനിയാകെ നാഥാ!"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ദാഹം വിശപ്പു കൊണ്ട് തളർന്നു കൈകാൽകൾ കുഴഞ്ഞിടുന്നു"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "ശത്രുക്കൾ മദ്ധ്യേകൂടെ പോകുന്നിതാ കുറ്റമറ്റ കുഞ്ഞാട്"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "കരുണ നിറഞ്ഞവൻ തൻ കൈകാൽകളെ കുരിശിൽ വിരിച്ചിടുന്നു"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "ആകാശം ഭൂമി മദ്ധ്യേ നിന്റെ മകൻ ഹാ! ഹാ! തൂങ്ങിടുന്നയ്യോ"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "ദൈവമേ! എൻ ദൈവമേ! എന്തുകൊണ്ടു കൈവെടിഞ്ഞതെന്നെ നീ?"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "ചങ്കു തുറന്നൊഴുകിയതാം രക്തത്തിങ്കലെന്നെ കഴുകി"
+              ]
+            ],
+            "10": [
+              [
+                111,
+                881,
+                "ഇപ്പുഴുവിനെയിത്ര സ്നേഹിപ്പതിന്നപ്പനേ എന്തുള്ളു ഞാൻ?"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK143-page-1-system-4.png",
+      "width": 910,
+      "height": 143.3149779735683,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                193,
+                229
+              ]
+            ],
+            "2": [
+              [
+                336,
+                371
+              ]
+            ],
+            "3": [
+              [
+                487,
+                524
+              ]
+            ],
+            "4": [
+              [
+                647,
+                676
+              ]
+            ],
+            "5": [
+              [
+                781,
+                825
+              ]
+            ],
+            "6": [
+              [
+                936,
+                974
+              ]
+            ],
+            "7": [
+              [
+                1089,
+                1121
+              ]
+            ],
+            "8": [
+              [
+                1228,
+                1260
+              ]
+            ],
+            "9": [
+              [
+                1372,
+                1407
+              ]
+            ],
+            "10": [
+              [
+                1512,
+                1547
+              ]
+            ],
+            "99": [
+              [
+                55,
+                92
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "ഇമ്പം നിറഞ്ഞുള്ള നിൻമടിയിൽനിന്നു"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "പൊന്നിൻ തിരുമേനി തന്നിൽനിന്നു ചോര"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കൊറടാവു കൊണ്ടിച്ചുഴുത നിലമാക്കി"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ദേഹമഴലുന്നു ദേഹിയുഴലുന്നു"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "കഷ്ടം യെരുശലേം പുത്രികൾ കണ്ടു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "കരുണയറ്റ ദുഷ്ടർ ക്രൂരകൈകളാലെ"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "കാൽകൈകളുടെ ചോരയൊഴുകുന്നു"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "ഏവമിതാ നിന്റെ ഏകമകൻ തന്റെ"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "പൊൻകരംകൊണ്ടു നടത്തി പുതുശാലേ-"
+              ]
+            ],
+            "10": [
+              [
+                111,
+                881,
+                "ഇപ്പുണ്യത്തിന്നടിയാനെന്തു ചെയ്‌വൂ?"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK143-page-1-system-5.png",
+      "width": 910,
+      "height": 171.37665198237886,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                230,
+                266
+              ]
+            ],
+            "2": [
+              [
+                372,
+                412
+              ]
+            ],
+            "3": [
+              [
+                525,
+                562
+              ]
+            ],
+            "4": [
+              [
+                677,
+                710
+              ]
+            ],
+            "5": [
+              [
+                826,
+                859
+              ]
+            ],
+            "6": [
+              [
+                975,
+                1015
+              ]
+            ],
+            "7": [
+              [
+                1122,
+                1160
+              ]
+            ],
+            "8": [
+              [
+                1261,
+                1300
+              ]
+            ],
+            "9": [
+              [
+                1408,
+                1444
+              ]
+            ],
+            "10": [
+              [
+                1548,
+                1585
+              ]
+            ],
+            "99": [
+              [
+                94,
+                127
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "തുമ്പം നിറഞ്ഞപാരിങ്കലയച്ചതും"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "മണ്ണിൽ വീണതും നിൻകണ്ണെങ്ങനെ കണ്ടു?"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കുരിശിപ്പതിനായ് കുരിശെടുപ്പിക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "സ്നേഹം പെരുകുന്നീ പാതകനോടയ്യോ"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "മാറത്തടിച്ചയ്യോ വാവിട്ടലറിടുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "കുരിശോടു ചേർത്താണിവെച്ചീടുന്നയ്യയ്യോ"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "വേകുന്നു നിൻ കോപത്തീയിങ്കൽ വീണവൻ"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "വാവിട്ടലറുന്നു നീ കേൾക്കുന്നില്ലൊട്ടും"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "മിങ്കൽ ചേർക്ക യേശുസങ്കേതമേ! എന്നെ"
+              ]
+            ],
+            "10": [
+              [
+                111,
+                881,
+                "അബ്ബാ! പിതാവേ! മഹത്വം നിനക്കെന്നും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "99"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0143-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Enthoranpithappane! Ee paapimel -\nEnthoranpithappane\n\n\nEndarkone! Nee ee chandaalha drohiyil\n\nKondoranpu parhayendunnathengane?\n-enthor…"
-    },
-    "1": {
-      "manglish": "1. Anpolum thamburaane! Ninte mahaa anpullhoru makane!\nInpam nirhanjullha - ninmadiyilninnu\nThumbam nirhanja paarinkalayachathum\n\n\n-enthor…"
-    },
-    "2": {
-      "manglish": "2. Kanhmanhiyaam ninmakan - poonkaavinkal veenhirnnathum\nPonnin thirumeni thannilninnu chora\nMannhil veenhathum ninkannhengane kandu?\n\n-enthor…"
-    },
-    "3": {
-      "manglish": "3. Karunhayatta yoodanmaar - ninmakante thirumeniyaake naadha!\nKoradaavu kondadichuzhitha nilamaakki\nKurishippathinaai-kkurisheduppikkunnu\n\n\n-enthor…"
-    },
-    "4": {
-      "manglish": "4. Daaham vishappu kondu thalharnnu kaikaalkalh kuzhanjidunnu\nDehamazhalunnu dehiyuzhalunnu\nSneham perukunnee paathakanodayyo\n\n\n-enthor…"
-    },
-    "5": {
-      "manglish": "5. Shathrukkal madhyekoode-pokunnitha-kuttamatta kunjaadu\nkashtam ! yerushalem - puthrikalh kandu maa-\nRathadichayyo vaa vittalarhidunnu\n\n\n-enthor…"
-    },
-    "6": {
-      "manglish": "6. Karunha niranjavan than - kaikaalkalhe kurishil virichidunnu\nKarunhayatta dushtarkroora kaikalhaale\nKurishodu cherthaanhi vecheedunnaiyyayyo\n\n-enthor…"
-    },
-    "7": {
-      "manglish": "7. Aakashambhoomi madhye - ninte makan ha ha thoongidunnayyo!\nKaalkarangalhude chorayozhukunnu\nVekunnu nin kopaththeeyinkal veenhavan\n\n-enthor…"
-    },
-    "8": {
-      "manglish": "8. Daivame! En daivame! Enthu kondu kaivedinjathennenee\nEvamithaa ninte eka makan thante\nVaa vittalarhunnu nee kelhkkunnillottum\n\n\n-enthor…"
-    },
-    "9": {
-      "manglish": "9. Chanku thurhannozhuki-yathaam rakthathinkalenne kazhuki\nPonkaram kondu nadathi puthushaale-\nMinkal cherkka yeshu-sankethame enne\n\n\n-enthor…"
-    },
-    "10": {
-      "manglish": "10. Ippuzhuvineyithra snehippathippane enthullhu njan?\nIppinhyathinnadiyaanenthu cheyendu?\nAbba! Pithaave! Mahathwam ninakkennum\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The first two systems carry the refrain at Fine. Select Opening for the printed introductory text. Check how the longer first verse phrase is sung on system 3."
 }

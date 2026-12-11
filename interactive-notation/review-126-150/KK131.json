@@ -16,28 +16,265 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK131-page-1-system-1.png",
       "width": 910,
-      "height": 780.0,
-      "image": "../../choir/KK-0131-notation-1.jpg",
-      "lanes": []
+      "height": 332.5581395348837,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              152,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                53
+              ]
+            ],
+            "2": [
+              [
+                170,
+                216
+              ]
+            ],
+            "3": [
+              [
+                341,
+                382
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                152,
+                881,
+                "തവമൃതിയതുമൂലം കനിവിഷം ഹനിച്ചോനേ!"
+              ]
+            ],
+            "3": [
+              [
+                152,
+                881,
+                "സുരുചിരവിലോചന! സുധികുല സുഖകരാ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK131-page-1-system-2.png",
+      "width": 910,
+      "height": 135.03875968992247,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                54,
+                87
+              ]
+            ],
+            "2": [
+              [
+                217,
+                250
+              ]
+            ],
+            "3": [
+              [
+                383,
+                416
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                875,
+                "ചരണനീരജദ്വയം ശരണം മേ"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                875,
+                "സുമധുരതരരൂപാ! സുരപാലാ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK131-page-1-system-3.png",
+      "width": 910,
+      "height": 156.2015503875969,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                88,
+                134
+              ]
+            ],
+            "2": [
+              [
+                251,
+                297
+              ]
+            ],
+            "3": [
+              [
+                417,
+                458
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                875,
+                "വരണമെനിക്കു തുണ തരണം ദുരിതഹര!"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                875,
+                "സുരവര! സുലളിത! സുമമുഖ! മനസിമേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK131-page-1-system-4.png",
+      "width": 910,
+      "height": 156.2015503875969,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              492
+            ],
+            [
+              500,
+              859
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                135,
+                165
+              ],
+              [
+                157,
+                165
+              ]
+            ],
+            "2": [
+              [
+                298,
+                336
+              ],
+              [
+                324,
+                336
+              ]
+            ],
+            "3": [
+              [
+                459,
+                496
+              ],
+              [
+                481,
+                496
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                492,
+                "രുധിരം നരർക്കുവേണ്ടി ചൊരിഞ്ഞോനേ!"
+              ],
+              [
+                500,
+                859,
+                "ചൊരിഞ്ഞോനേ!"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                492,
+                "സുചിരം വിലസിടുക സുകൃതാത്മൻ!"
+              ],
+              [
+                500,
+                859,
+                "സുകൃതാത്മൻ!"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0131-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Mahiyil maanusha veshameduththu pulkkoottil maana-\nRahithanaai purhannoru manuvelaa!\nMathimukhi kulamanhi - manhiyaakum marhiyammi-\nNnaruma nannananaakum anukoola"
-    },
-    "2": {
-      "manglish": "2. Thava mrithiyathu moolam kanivisham hanichone!\nCharanha neerajadwayam sharanhame\nVaranhamenikku thunha - tharanham durithahara!\nRudhiram nararkku vendi - chorinjonne!"
-    },
-    "3": {
-      "manglish": "3. Suruchiravilochana! Sudhikula sukhakaraa!\nSumadhira thararoopa! Sura paala!\nSuravara! Sulalhitha! Sumamukha! Manasime\nSuchiram vilasiduka - sukrithaathman!\n\n\n\n\n\n\n\n\n\n\n\n\nHosanna Njayarazhcha"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The ending word repeats as written in stanza 1. Check how that ending is sung in stanzas 2 and 3."
 }

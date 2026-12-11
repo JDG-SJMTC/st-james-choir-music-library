@@ -4,7 +4,6 @@
   "malTitle": "ദേവദേവനന്ദനൻ കുരിശെടുത്തു",
   "source": "Deva devanannanan - kurisheduthu\n\nPovathu kaanhmeen priyare\n\nKaavilundaaya shaapam - povanihathil vannu\nNovettu thalharnayyo! Chaavaanay golgodhaavil\n\n-deva…\n\n1. Paramapithavinude thirumaarvilirunnavan\nParamageethangal sada - parichil kettirrunnavan\nParamadrohikalhaakum - naranil karalhalinju\nSarvamahimayum vi-tturvviyinkal vannayyo!\n\n-deva…\n\n2. Kuttamavan kani-vatta paathakanaale\nOttapettu dushtaraal - ketti variyapettu\nDushtakaikalhaaladi - pettuzhutha nilampol\nKashtam! Than thirumeni - muttum uzhunnuvaadi\n-deva…\n\n3. Thirumukhaambujithamithaa adikalhaal vaadidunnu\nThirumeniyaake chora-thuduthude olikkunnu\nArikalhinnarishamo… kurhayunnillalpavume\nKurishil tharakkayennu - theruthere vilhikkunnu\n\n-deva...\n\n4. Karunha thellumillathe-arikalh chuzhannukondu\nShirassil mulhmudi vechu - thirumukham thuppi bhaara-\nKkurishingeduppichayyo - karayettidunnithaa kaal-\nVary malayinkal thanne kurishicheeduvaanayi\n\n-deva…\n\n5. Kuttamattavar paapa-ppettavan pol pokunnu\nDushtar koottam churannu - ettam pankam cheyunnu\nPettamaathangayyo - pottikkaranjeedunnu\nUtta naarimaar koottam - ethrayumalarhunnu-\n\n-deva…\n\n6. Ethrayum kanivullha - karthave! Bharthave! Ee\nChatha chellham paapime-lethra sneham ninakku\nKarthave! Nee ninte raajyathinkal varumbolee-\nBhrithyaneyum koodeyangorthu kondeedenhame-\n-deva...\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,778 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK139-page-1-system-1.png",
       "width": 910,
-      "height": 1330.0,
-      "image": "../../choir/KK-0139-notation-1.jpg",
-      "lanes": []
+      "height": 327.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                32
+              ]
+            ],
+            "2": [
+              [
+                0,
+                32
+              ]
+            ],
+            "3": [
+              [
+                0,
+                32
+              ]
+            ],
+            "4": [
+              [
+                0,
+                32
+              ]
+            ],
+            "5": [
+              [
+                0,
+                32
+              ]
+            ],
+            "6": [
+              [
+                0,
+                32
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK139-page-1-system-2.png",
+      "width": 910,
+      "height": 143.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                59
+              ]
+            ],
+            "2": [
+              [
+                34,
+                59
+              ]
+            ],
+            "3": [
+              [
+                34,
+                59
+              ]
+            ],
+            "4": [
+              [
+                34,
+                59
+              ]
+            ],
+            "5": [
+              [
+                34,
+                59
+              ]
+            ],
+            "6": [
+              [
+                34,
+                59
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK139-page-1-system-3.png",
+      "width": 910,
+      "height": 143.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                103
+              ]
+            ],
+            "2": [
+              [
+                61,
+                103
+              ]
+            ],
+            "3": [
+              [
+                61,
+                103
+              ]
+            ],
+            "4": [
+              [
+                61,
+                103
+              ]
+            ],
+            "5": [
+              [
+                61,
+                103
+              ]
+            ],
+            "6": [
+              [
+                61,
+                103
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK139-page-1-system-4.png",
+      "width": 910,
+      "height": 141.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                104,
+                149
+              ]
+            ],
+            "2": [
+              [
+                104,
+                149
+              ]
+            ],
+            "3": [
+              [
+                104,
+                149
+              ]
+            ],
+            "4": [
+              [
+                104,
+                149
+              ]
+            ],
+            "5": [
+              [
+                104,
+                149
+              ]
+            ],
+            "6": [
+              [
+                104,
+                149
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK139-page-1-system-5.png",
+      "width": 910,
+      "height": 144.0,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                162,
+                201
+              ]
+            ],
+            "2": [
+              [
+                348,
+                383
+              ]
+            ],
+            "3": [
+              [
+                525,
+                572
+              ]
+            ],
+            "4": [
+              [
+                718,
+                763
+              ]
+            ],
+            "5": [
+              [
+                924,
+                965
+              ]
+            ],
+            "6": [
+              [
+                1111,
+                1156
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "കുറ്റമറ്റവൻ കനിവറ്റ പാതകനാലെ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "തിരുമുഖാംബുജമിതാ അടികളാൽ വാടിടുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "കരുണ തെല്ലുമില്ലാതെ അരികൾ ചുഴന്നുകൊണ്ട്"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "കുറ്റമറ്റവൻ പാപപ്പെട്ടവൻപോൽ പോകുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "എത്രയും കനിവുള്ള കർത്താവേ! ഭർത്താവേ! ഈ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-126-150/KK139-page-1-system-6.png",
+      "width": 910,
+      "height": 142.0,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                202,
+                249
+              ]
+            ],
+            "2": [
+              [
+                384,
+                424
+              ]
+            ],
+            "3": [
+              [
+                573,
+                614
+              ]
+            ],
+            "4": [
+              [
+                764,
+                817
+              ]
+            ],
+            "5": [
+              [
+                966,
+                1014
+              ]
+            ],
+            "6": [
+              [
+                1157,
+                1202
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ഒറ്റപ്പെട്ടു ദുഷ്ടരാൽ കെട്ടിവരിയപ്പെട്ടു"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "തിരുമേനിയാകെ ചോര തുടുതുടെ ഒലിക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ശിരസ്സിൽ മുൾമുടി വെച്ചു തിരുമുഖം തുപ്പി ഭാര-"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "ദുഷ്ടർ കൂട്ടം ചുഴന്നു ഏറ്റം പങ്കം ചെയ്യുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "ചത്തചെള്ളാം പാപിമേലെത്ര സ്നേഹം നിനക്കു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-126-150/KK139-page-1-system-7.png",
+      "width": 910,
+      "height": 142.0,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                250,
+                293
+              ]
+            ],
+            "2": [
+              [
+                425,
+                467
+              ]
+            ],
+            "3": [
+              [
+                615,
+                655
+              ]
+            ],
+            "4": [
+              [
+                818,
+                867
+              ]
+            ],
+            "5": [
+              [
+                1015,
+                1054
+              ]
+            ],
+            "6": [
+              [
+                1203,
+                1248
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ദുഷ്ടക്കൈകളാലടിപ്പെട്ടുഴുത നിലംപോൽ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "അരികളിന്നരിശമോ കുറയുന്നില്ലല്പവുമേ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ക്കുരിശങ്ങെടുപ്പിച്ചയ്യോ കരയേറ്റിടുന്നിതാ കാൽ-"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "പെറ്റ മാതാവങ്ങയ്യോ പൊട്ടിക്കരഞ്ഞീടുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "കർത്താവേ! നീ നിന്റെ രാജ്യത്തിങ്കൽ വരുമ്പോഴീ-"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 8,
+      "image": "../review-126-150/KK139-page-1-system-8.png",
+      "width": 910,
+      "height": 148.0,
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                294,
+                335
+              ]
+            ],
+            "2": [
+              [
+                468,
+                513
+              ]
+            ],
+            "3": [
+              [
+                656,
+                703
+              ]
+            ],
+            "4": [
+              [
+                868,
+                911
+              ]
+            ],
+            "5": [
+              [
+                1055,
+                1098
+              ]
+            ],
+            "6": [
+              [
+                1249,
+                1292
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "കഷ്ടം തൻ തിരുമേനി മുറ്റും ഉഴുന്നു വാടി"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കുരിശിൽ തറയ്ക്കയെന്നു തെരെതെരെ വിളിക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "വരിമലയിങ്കൽ തന്നെ കുരിശിച്ചീടുവാനായി"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "ഉറ്റനാരിമാർക്കൂട്ടം എത്രയുമലറുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "ഭൃത്യനേയും കൂടെയങ്ങോർത്തുകൊണ്ടീടേണമേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0139-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Deva devanannanan - kurisheduthu\n\nPovathu kaanhmeen priyare\n\nKaavilundaaya shaapam - povanihathil vannu\nNovettu thalharnayyo! Chaavaanay golgodhaavil\n\n-deva…"
-    },
-    "1": {
-      "manglish": "1. Paramapithavinude thirumaarvilirunnavan\nParamageethangal sada - parichil kettirrunnavan\nParamadrohikalhaakum - naranil karalhalinju\nSarvamahimayum vi-tturvviyinkal vannayyo!\n\n-deva…"
-    },
-    "2": {
-      "manglish": "2. Kuttamavan kani-vatta paathakanaale\nOttapettu dushtaraal - ketti variyapettu\nDushtakaikalhaaladi - pettuzhutha nilampol\nKashtam! Than thirumeni - muttum uzhunnuvaadi\n-deva…"
-    },
-    "3": {
-      "manglish": "3. Thirumukhaambujithamithaa adikalhaal vaadidunnu\nThirumeniyaake chora-thuduthude olikkunnu\nArikalhinnarishamo… kurhayunnillalpavume\nKurishil tharakkayennu - theruthere vilhikkunnu\n\n-deva..."
-    },
-    "4": {
-      "manglish": "4. Karunha thellumillathe-arikalh chuzhannukondu\nShirassil mulhmudi vechu - thirumukham thuppi bhaara-\nKkurishingeduppichayyo - karayettidunnithaa kaal-\nVary malayinkal thanne kurishicheeduvaanayi\n\n-deva…"
-    },
-    "5": {
-      "manglish": "5. Kuttamattavar paapa-ppettavan pol pokunnu\nDushtar koottam churannu - ettam pankam cheyunnu\nPettamaathangayyo - pottikkaranjeedunnu\nUtta naarimaar koottam - ethrayumalarhunnu-\n\n-deva…"
-    },
-    "6": {
-      "manglish": "6. Ethrayum kanivullha - karthave! Bharthave! Ee\nChatha chellham paapime-lethra sneham ninakku\nKarthave! Nee ninte raajyathinkal varumbolee-\nBhrithyaneyum koodeyangorthu kondeedenhame-\n-deva...\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first four systems print the opening. The numbered stanzas begin at system 5. Follow the printed D.C. al Fine returns."
 }

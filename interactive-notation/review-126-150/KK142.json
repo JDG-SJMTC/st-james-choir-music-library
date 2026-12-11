@@ -4,14 +4,18 @@
   "malTitle": "വന്നേൻ കാൽവരി കുരിശതിൻ അരികെ",
   "source": "Vannen Kaalvari kurishathin arikey - nôkki\nNinnen en paapa beliyaayavaney\n\n1. Enneyprathi murinja Kaalkarangalh - ksheenam\nèrey sahichchathiru aruma jadam\nThannil thanney vyasanam Adakkiyathum – praanhan\nThaanaayi vittadivyanilayeyum njaan - kandu\n\n\n-vannen...\n\n2. Kandonennodu Thirusnehabali – Thiru\nKarunha neethiyum onnaai chernnavidham\nPandeyaagaththey paapaththin nimiththam cheivaan\nParudeesaayil niyogichchathin nivruthi - kandu\n\n\n-vannen...\n\n3. En pèrkku konda adi murivukalhum – kaayam\nEngum nurungi raktham ôdiyathum\nEn pèrkku vitta deerghashwaasangalhum – ellaam\nIppaapi ennum dhyaanichchiha vasippen - thaanhu\n\n-vannen...\n\n4. Ayyo! Paapaththin shiksha bhayankaramey – ini\nadiyan en Eesho! ninakkaayirippen\nMeyyaayen deham dehi aathmaavum – melaal\nVinayaththodey ninakkaai chelaviduven - paapi\n\n\n-vannen...",
   "stanzas": [
-    0,
+    99,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "99": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,325 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK142-page-1-system-1.png",
       "width": 910,
-      "height": 485.6685082872928,
-      "image": "../../choir/KK-0142-notation-1.jpg",
-      "lanes": []
+      "height": 332.82872928176795,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              145,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                78,
+                142
+              ]
+            ],
+            "2": [
+              [
+                265,
+                325
+              ]
+            ],
+            "3": [
+              [
+                453,
+                516
+              ]
+            ],
+            "4": [
+              [
+                638,
+                700
+              ]
+            ],
+            "99": [
+              [
+                0,
+                63
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                883,
+                "എന്നെപ്രതി മുറിഞ്ഞ കാൽകൈകൾ ക്ഷീണം ഏറെ സഹിച്ച തിരുഅരുമ"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                883,
+                "കണ്ടെന്നോടു തിരുസ്നേഹബലി തിരു- കരുണ നീതിയും ഒന്നായ്"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                883,
+                "എൻപേർക്കു കൊണ്ട അടിമുറിവുകളും കായം എങ്ങും നുറുങ്ങി രക്തം"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                883,
+                "അയ്യോ! പാപത്തിൻ ശിക്ഷ ഭയങ്കരമേ ഇനി അടിയൻ എൻ ഈശോ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              145,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                155,
+                219
+              ]
+            ],
+            "2": [
+              [
+                340,
+                418
+              ]
+            ],
+            "3": [
+              [
+                527,
+                602
+              ]
+            ],
+            "4": [
+              [
+                718,
+                783
+              ]
+            ],
+            "99": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                883,
+                "തന്നിൽ തന്നെ വ്യസനം അടക്കിയതും പ്രാണൻ താനായി വിട്ട"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                883,
+                "പണ്ടേയാഗത്തെ പാപത്തിൽ നിമിത്തം ചെയ്‌വാൻ പറുദീസായിൽ നിയോഗിച്ചതിന്"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                883,
+                "എൻപേർക്കു വിട്ട ദീർഘശ്വാസങ്ങളും എല്ലാം ഇപ്പാപി എന്നും ധ്യാനിച്ചിഹ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                883,
+                "മെയ്യായെൻ ദേഹം ദേഹി ആത്മാവും മേലാൽ വിനയത്തോടെ നിനക്കായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK142-page-1-system-2.png",
+      "width": 910,
+      "height": 152.83977900552486,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              109,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                154
+              ]
+            ],
+            "2": [
+              [
+                326,
+                339
+              ]
+            ],
+            "3": [
+              [
+                517,
+                526
+              ]
+            ],
+            "4": [
+              [
+                701,
+                717
+              ]
+            ],
+            "99": [
+              [
+                63,
+                73
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                109,
+                887,
+                "ജഡം"
+              ]
+            ],
+            "2": [
+              [
+                109,
+                887,
+                "ചേർന്ന വിധം"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                887,
+                "ഓടിയതും"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                887,
+                "നിനക്കായിരിപ്പേൻ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              109,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                219,
+                247
+              ]
+            ],
+            "2": [
+              [
+                419,
+                435
+              ]
+            ],
+            "3": [
+              [
+                603,
+                621
+              ]
+            ],
+            "4": [
+              [
+                784,
+                804
+              ]
+            ],
+            "99": [
+              [
+                37,
+                73
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                109,
+                887,
+                "ദിവ്യനിലയെയും ഞാൻ കണ്ടു"
+              ]
+            ],
+            "2": [
+              [
+                109,
+                887,
+                "നിവൃത്തി കണ്ടു"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                887,
+                "വസിപ്പേൻ താണു"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                887,
+                "ചെലവിടുവേൻ പാപി"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "99"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0142-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vannen Kaalvari kurishathin arikey - nôkki\nNinnen en paapa beliyaayavaney"
-    },
-    "1": {
-      "manglish": "1. Enneyprathi murinja Kaalkarangalh - ksheenam\nèrey sahichchathiru aruma jadam\nThannil thanney vyasanam Adakkiyathum – praanhan\nThaanaayi vittadivyanilayeyum njaan - kandu\n\n\n-vannen..."
-    },
-    "2": {
-      "manglish": "2. Kandonennodu Thirusnehabali – Thiru\nKarunha neethiyum onnaai chernnavidham\nPandeyaagaththey paapaththin nimiththam cheivaan\nParudeesaayil niyogichchathin nivruthi - kandu\n\n\n-vannen..."
-    },
-    "3": {
-      "manglish": "3. En pèrkku konda adi murivukalhum – kaayam\nEngum nurungi raktham ôdiyathum\nEn pèrkku vitta deerghashwaasangalhum – ellaam\nIppaapi ennum dhyaanichchiha vasippen - thaanhu\n\n-vannen..."
-    },
-    "4": {
-      "manglish": "4. Ayyo! Paapaththin shiksha bhayankaramey – ini\nadiyan en Eesho! ninakkaayirippen\nMeyyaayen deham dehi aathmaavum – melaal\nVinayaththodey ninakkaai chelaviduven - paapi\n\n\n-vannen..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The four lines of each numbered stanza are arranged in two passes. Check the second-pass entry and the return to Vannen."
 }

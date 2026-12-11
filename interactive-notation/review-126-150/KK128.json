@@ -4,15 +4,12 @@
   "malTitle": "വിശ്വാസികളെ വാ",
   "source": "O Come all ye faithful\n\n1. Vishwaasikalhe! Vaa thushta maanasaraai\nVanniduka vaa, ningalh bethlehemil\nVaa, vannu kaanhmeen thrivishta paraajan!\n\n\n\nHaa! Vegam vannu paadeen\nHaa! Vegam vannu vazhtheen\nHaa! Vegam vannu vazhtheen - karthave\n\n2. Devaadhi maa devan shreeyeshu karthaavu\nEe loke vannudichu kanyakayil\nRaajaadhi raajan, srishtiyalla jaathan\n\n-Haa! …\n\n3. Maalaakhamaarodu melham koodu paadin\nSwarloka nivaasikalhe padin\nMahonnathththin daivaththinu sthothram\n\n-Haa!...\n\n4. Ee bhoomiyil jaathan prabhayerhum raajan\nEesho thamburaanu sthothram paadin\nPaarilullhore! Vandanam karettin\n\n\n-Haa!...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,317 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK128-page-1-system-1.png",
       "width": 910,
-      "height": 1373.921568627451,
-      "image": "../../choir/KK-0128-notation-1.jpg",
-      "lanes": []
+      "height": 467.8867102396514,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                27,
+                69
+              ]
+            ],
+            "2": [
+              [
+                241,
+                283
+              ]
+            ],
+            "3": [
+              [
+                363,
+                404
+              ]
+            ],
+            "4": [
+              [
+                481,
+                524
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ദേവാധിമാദേവൻ ശ്രീയേശു കർത്താവു ഈ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "മാലാഖമാരോടു മേളം കൂടി പാടിൻ സ്വർ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ഈ ഭൂമിയിൽ ജാതൻ പ്രഭയേറും രാജൻ ഈ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK128-page-1-system-2.png",
+      "width": 910,
+      "height": 293.42047930283223,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                69,
+                101
+              ]
+            ],
+            "2": [
+              [
+                284,
+                310
+              ]
+            ],
+            "3": [
+              [
+                404,
+                427
+              ]
+            ],
+            "4": [
+              [
+                524,
+                556
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ലോകേ വന്നുദിച്ചു കന്യകയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "ലോകനിവാസികളേ പാടിൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ശോതമ്പുരാനു സ്തോത്രം പാടിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK128-page-1-system-3.png",
+      "width": 910,
+      "height": 282.51633986928107,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                102,
+                143
+              ]
+            ],
+            "2": [
+              [
+                311,
+                349
+              ]
+            ],
+            "3": [
+              [
+                428,
+                466
+              ]
+            ],
+            "4": [
+              [
+                557,
+                589
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "രാജാധിരാജൻ, സൃഷ്ടിയല്ല ജാതൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "മഹോന്നതത്തിൽ ദൈവത്തിനു സ്തോത്രം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "പാരിലുള്ളോരേ വന്ദനം കരേറ്റിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK128-page-1-system-4.png",
+      "width": 910,
+      "height": 330.0980392156863,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                203
+              ]
+            ],
+            "2": [
+              [
+                147,
+                203
+              ]
+            ],
+            "3": [
+              [
+                147,
+                203
+              ]
+            ],
+            "4": [
+              [
+                147,
+                203
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK128-page-2-system-1.png",
       "width": 910,
       "height": 287.7352297592998,
-      "image": "../../choir/KK-0128-notation-2.jpg",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                204,
+                236
+              ]
+            ],
+            "2": [
+              [
+                204,
+                236
+              ]
+            ],
+            "3": [
+              [
+                204,
+                236
+              ]
+            ],
+            "4": [
+              [
+                204,
+                236
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0128-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "O Come all ye faithful"
-    },
-    "1": {
-      "manglish": "1. Vishwaasikalhe! Vaa thushta maanasaraai\nVanniduka vaa, ningalh bethlehemil\nVaa, vannu kaanhmeen thrivishta paraajan!\n\n\n\nHaa! Vegam vannu paadeen\nHaa! Vegam vannu vazhtheen\nHaa! Vegam vannu vazhtheen - karthave"
-    },
-    "2": {
-      "manglish": "2. Devaadhi maa devan shreeyeshu karthaavu\nEe loke vannudichu kanyakayil\nRaajaadhi raajan, srishtiyalla jaathan\n\n-Haa! …"
-    },
-    "3": {
-      "manglish": "3. Maalaakhamaarodu melham koodu paadin\nSwarloka nivaasikalhe padin\nMahonnathththin daivaththinu sthothram\n\n-Haa!..."
-    },
-    "4": {
-      "manglish": "4. Ee bhoomiyil jaathan prabhayerhum raajan\nEesho thamburaanu sthothram paadin\nPaarilullhore! Vandanam karettin\n\n\n-Haa!..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first system includes the opening of the next lyric line. Check that pickup as sung in later stanzas. The chorus finishes on page 2."
 }

@@ -4,16 +4,13 @@
   "malTitle": "മാനം, മഹത്വം, സ്തോത്രം",
   "source": "All Glory laud\nMaanam mahathwam sthothram Ninakku Rakshakaa!\nShishukalh Ninney vaazhthi Hoshaana aarththavar\n\n1. Israyel raajan Neeyè\nIshaayi vamshajan\nKarthaavin kristhu! Vaazhka\nVaazhthunnengalh Ninney\n-maanam...\n\n2. Maalaaha vrindam Ninney\nMèlokey vaazhthunnu\nMarthyarum srishti sarvvam\nkeerthikkunnengumey\n-maanam...\n\n3. Nin maarggey kuruththola\nAnkiyum ittavar\nYaachana, sthothram, nin mun\nEe janam arpichchu\n-maanam...\n\n4. Nin kashtanaalh mun yoodar\nPukazhththi paattinaal\nAthyunnathanaam Ninney\nvaazhthunninnengalhum\n-maanam...\n\n5. Kaikondu Nee aa sthuthi\nKelhkenghalh yaachana\nSarvva nanmayin naathaa\nKripaalo! Raajaavey!\n-maanam...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,433 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK134-page-1-system-1.png",
       "width": 910,
-      "height": 1389.890590809628,
-      "image": "../../choir/KK-0134-notation-1.jpg",
-      "lanes": []
+      "height": 465.9518599562363,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              858
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                15,
+                60
+              ]
+            ],
+            "2": [
+              [
+                15,
+                60
+              ]
+            ],
+            "3": [
+              [
+                15,
+                60
+              ]
+            ],
+            "4": [
+              [
+                15,
+                60
+              ]
+            ],
+            "5": [
+              [
+                15,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                120,
+                858,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                120,
+                858,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                120,
+                858,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                120,
+                858,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK134-page-1-system-2.png",
+      "width": 910,
+      "height": 293.7089715536105,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              85,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                108
+              ]
+            ],
+            "2": [
+              [
+                61,
+                108
+              ]
+            ],
+            "3": [
+              [
+                61,
+                108
+              ]
+            ],
+            "4": [
+              [
+                61,
+                108
+              ]
+            ],
+            "5": [
+              [
+                61,
+                108
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                85,
+                869,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                85,
+                869,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                85,
+                869,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                85,
+                869,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK134-page-1-system-3.png",
+      "width": 910,
+      "height": 292.71334792122536,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              90,
+              363
+            ],
+            [
+              376,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                113,
+                133
+              ],
+              [
+                134,
+                151
+              ]
+            ],
+            "2": [
+              [
+                219,
+                242
+              ],
+              [
+                243,
+                262
+              ]
+            ],
+            "3": [
+              [
+                325,
+                349
+              ],
+              [
+                350,
+                365
+              ]
+            ],
+            "4": [
+              [
+                429,
+                455
+              ],
+              [
+                456,
+                478
+              ]
+            ],
+            "5": [
+              [
+                539,
+                562
+              ],
+              [
+                563,
+                584
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                90,
+                363,
+                "മാലാഖാവൃന്ദം നിന്നെ"
+              ],
+              [
+                376,
+                879,
+                "മേൽലോകേ വാഴ്ത്തുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                90,
+                363,
+                "നിൻമാർഗ്ഗേ കുരുത്തോല"
+              ],
+              [
+                376,
+                879,
+                "അങ്കിയും ഇട്ടവർ"
+              ]
+            ],
+            "4": [
+              [
+                90,
+                363,
+                "നിൻ കഷ്ടനാൾ മുൻ യൂദർ"
+              ],
+              [
+                376,
+                879,
+                "പുകഴ്ത്തി പാട്ടിനാൽ"
+              ]
+            ],
+            "5": [
+              [
+                90,
+                363,
+                "കൈക്കൊണ്ടു നീ ആ സ്തുതി"
+              ],
+              [
+                376,
+                879,
+                "കേൾക്കെങ്ങൾ യാചന"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK134-page-1-system-4.png",
+      "width": 910,
+      "height": 337.5164113785558,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              90,
+              551
+            ],
+            [
+              565,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                152,
+                179
+              ],
+              [
+                180,
+                203
+              ]
+            ],
+            "2": [
+              [
+                263,
+                289
+              ],
+              [
+                290,
+                309
+              ]
+            ],
+            "3": [
+              [
+                366,
+                394
+              ],
+              [
+                395,
+                413
+              ]
+            ],
+            "4": [
+              [
+                479,
+                501
+              ],
+              [
+                502,
+                523
+              ]
+            ],
+            "5": [
+              [
+                585,
+                608
+              ],
+              [
+                609,
+                629
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                90,
+                551,
+                "മർത്യരും സൃഷ്ടി സർവ്വം"
+              ],
+              [
+                565,
+                879,
+                "കീർത്തിക്കുന്നെങ്ങുമേ"
+              ]
+            ],
+            "3": [
+              [
+                90,
+                551,
+                "യാചന, സ്തോത്രം, നിൻ മുൻ"
+              ],
+              [
+                565,
+                879,
+                "ഈ ജനം അർപ്പിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                90,
+                551,
+                "അത്യുന്നതനാം നിന്നെ"
+              ],
+              [
+                565,
+                879,
+                "വാഴ്ത്തുന്നിന്നെങ്ങളും"
+              ]
+            ],
+            "5": [
+              [
+                90,
+                551,
+                "സർവ്വനന്മയിൻ നാഥാ!"
+              ],
+              [
+                565,
+                879,
+                "കൃപാലോ! രാജാവേ!"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0134-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "All Glory laud\nMaanam mahathwam sthothram Ninakku Rakshakaa!\nShishukalh Ninney vaazhthi Hoshaana aarththavar"
-    },
-    "1": {
-      "manglish": "1. Israyel raajan Neeyè\nIshaayi vamshajan\nKarthaavin kristhu! Vaazhka\nVaazhthunnengalh Ninney\n-maanam..."
-    },
-    "2": {
-      "manglish": "2. Maalaaha vrindam Ninney\nMèlokey vaazhthunnu\nMarthyarum srishti sarvvam\nkeerthikkunnengumey\n-maanam..."
-    },
-    "3": {
-      "manglish": "3. Nin maarggey kuruththola\nAnkiyum ittavar\nYaachana, sthothram, nin mun\nEe janam arpichchu\n-maanam..."
-    },
-    "4": {
-      "manglish": "4. Nin kashtanaalh mun yoodar\nPukazhththi paattinaal\nAthyunnathanaam Ninney\nvaazhthunninnengalhum\n-maanam..."
-    },
-    "5": {
-      "manglish": "5. Kaikondu Nee aa sthuthi\nKelhkenghalh yaachana\nSarvva nanmayin naathaa\nKripaalo! Raajaavey!\n-maanam..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "At D.C. al Fine, return to the first two systems and stop at Fine."
 }

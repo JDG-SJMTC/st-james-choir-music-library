@@ -4,15 +4,12 @@
   "malTitle": "ബേത്ലഹേം നൽ നഗരിയിൽ",
   "source": "When Christ was born\n\n1. Bethlehem nal nagariyil yeshu - kristhu janichanaalh\nDoothaganhangal ghoshichu - ‘unnathathil ma-ha-thvam’\n\n\nUnnathathil mahathvam - unnathathil mahathvam\n\nUnnathathil mahathvam - unnathathil mahathvam\n\n2. Aattidayar kandavaraam prabha chernna vaanaganham\nYeshu pirhannennu cholli - Unnathathil mahathvam\n\n3. Vedavaakyam chonnapole eva-reyum rakshicheedaan\nYeshu maharaajan vannu - Unnathathil mahathvam\n\n4. Nin kripa venham karthave! Ninmu-kham kaandennum swarge\nThirumumbil anpai paaduvaan - Unnathathil mahathvam",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,270 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK127-page-1-system-1.png",
       "width": 910,
-      "height": 1384.3934426229507,
-      "image": "../../choir/KK-0127-notation-1.jpg",
-      "lanes": []
+      "height": 470.41530054644807,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK127-page-1-system-2.png",
+      "width": 910,
+      "height": 298.3606557377049,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                25,
+                77
+              ]
+            ],
+            "2": [
+              [
+                231,
+                280
+              ]
+            ],
+            "3": [
+              [
+                334,
+                381
+              ]
+            ],
+            "4": [
+              [
+                433,
+                488
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ആട്ടിടയർ കണ്ടവരാം പ്രഭ ചേർന്ന വാനഗണം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "വേദവാക്യം ചൊന്നപോലെ ഏവരേയും രക്ഷിച്ചീടാൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "നിൻ കൃപ വേണം കർത്താവേ! നിൻമുഖം കണ്ടെന്നും സ്വർഗ്ഗേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK127-page-1-system-3.png",
+      "width": 910,
+      "height": 286.42622950819674,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                78,
+                131
+              ]
+            ],
+            "2": [
+              [
+                281,
+                329
+              ]
+            ],
+            "3": [
+              [
+                382,
+                428
+              ]
+            ],
+            "4": [
+              [
+                489,
+                540
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "യേശു പിറന്നെന്നു ചൊല്ലി ഉന്നതത്തിൽ മഹത്വം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "യേശുമഹാരാജൻ വന്നു ഉന്നതത്തിൽ മഹത്വം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "തിരുമുമ്പിൽ അൻപായ് പാടുവാൻ ഉന്നതത്തിൽ മഹത്വം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK127-page-1-system-4.png",
+      "width": 910,
+      "height": 329.1912568306011,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                179
+              ]
+            ],
+            "2": [
+              [
+                134,
+                179
+              ]
+            ],
+            "3": [
+              [
+                134,
+                179
+              ]
+            ],
+            "4": [
+              [
+                134,
+                179
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK127-page-2-system-1.png",
       "width": 910,
       "height": 334.52954048140043,
-      "image": "../../choir/KK-0127-notation-2.jpg",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                179
+              ]
+            ],
+            "2": [
+              [
+                134,
+                179
+              ]
+            ],
+            "3": [
+              [
+                134,
+                179
+              ]
+            ],
+            "4": [
+              [
+                134,
+                179
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0127-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "When Christ was born"
-    },
-    "1": {
-      "manglish": "1. Bethlehem nal nagariyil yeshu - kristhu janichanaalh\nDoothaganhangal ghoshichu - ‘unnathathil ma-ha-thvam’\n\n\nUnnathathil mahathvam - unnathathil mahathvam\n\nUnnathathil mahathvam - unnathathil mahathvam"
-    },
-    "2": {
-      "manglish": "2. Aattidayar kandavaraam prabha chernna vaanaganham\nYeshu pirhannennu cholli - Unnathathil mahathvam"
-    },
-    "3": {
-      "manglish": "3. Vedavaakyam chonnapole eva-reyum rakshicheedaan\nYeshu maharaajan vannu - Unnathathil mahathvam"
-    },
-    "4": {
-      "manglish": "4. Nin kripa venham karthave! Ninmu-kham kaandennum swarge\nThirumumbil anpai paaduvaan - Unnathathil mahathvam"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first system is an optional instrumental introduction. The chorus continues on page 2."
 }

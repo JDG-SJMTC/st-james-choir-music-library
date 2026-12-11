@@ -4,15 +4,12 @@
   "malTitle": "കേൾക്ക ദൂതസൽസ്വരം",
   "source": "Hark the herald angels sing\n\n1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham\n\n2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…\n\n\n\n\n\n\n\n\n\n\n\n3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…\n\n4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,339 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK129-page-1-system-1.png",
       "width": 910,
-      "height": 1387.377049180328,
-      "image": "../../choir/KK-0129-notation-1.jpg",
-      "lanes": []
+      "height": 470.41530054644807,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                32,
+                84
+              ]
+            ],
+            "2": [
+              [
+                246,
+                296
+              ]
+            ],
+            "3": [
+              [
+                466,
+                516
+              ]
+            ],
+            "4": [
+              [
+                670,
+                709
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "വാനേ ദൂതരാൽ എന്നും മാന്യനാം ഈ ക്രിസ്തേശൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "ശാലേമിൻ പ്രഭോ! വാഴ്ക വാഴ്ക നീതിസൂര്യാ! നിൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "യേശു! ലോകമോഹിതാ! വാസമാക ചേതസി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK129-page-1-system-2.png",
+      "width": 910,
+      "height": 296.37158469945354,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                137
+              ]
+            ],
+            "2": [
+              [
+                297,
+                344
+              ]
+            ],
+            "3": [
+              [
+                517,
+                564
+              ]
+            ],
+            "4": [
+              [
+                710,
+                755
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "പാർത്തലേ കന്യകയിൽ മൂർത്തിയായി ജനിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "ശോഭ ജീവൻ നൽകുമേ രോഗശാന്തി സർവ്വർക്കും"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "വേഗം ഏക നൽവരം നാഗശക്തി പോക്കുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK129-page-1-system-3.png",
+      "width": 910,
+      "height": 286.42622950819674,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                138,
+                187
+              ]
+            ],
+            "2": [
+              [
+                345,
+                389
+              ]
+            ],
+            "3": [
+              [
+                565,
+                608
+              ]
+            ],
+            "4": [
+              [
+                756,
+                809
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "മാനമായിപ്പാടുവിൻ മാനവാവതാരത്തെ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "മാനമാകെ വിട്ടഹോ മർത്യഭാഗ്യം തേടുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ശാപദോഷം തീർത്തു നീ വാഴ്ക! വാഴ്ക! മാനസേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK129-page-1-system-4.png",
+      "width": 910,
+      "height": 334.1639344262295,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                0
+              ]
+            ],
+            "2": [
+              [
+                390,
+                440
+              ]
+            ],
+            "3": [
+              [
+                609,
+                653
+              ]
+            ],
+            "4": [
+              [
+                810,
+                858
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                881,
+                "ക്ലേശം തീർത്തു രക്ഷിക്കും ഈശനാം ഇമ്മാനുവേൽ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "മൃത്യുഹാരം ചെയ്‌വാൻ ജാതൻ ആയി പാരിടേ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "പൂർണ്ണമായ വിശ്വാസം ദാനം ചെയ്ക സർവ്വദാ"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK129-page-2-system-1.png",
       "width": 910,
-      "height": 491.3800657174151,
-      "image": "../../choir/KK-0129-notation-2.jpg",
-      "lanes": []
+      "height": 314.96166484118294,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                32,
+                84
+              ]
+            ],
+            "2": [
+              [
+                32,
+                84
+              ]
+            ],
+            "3": [
+              [
+                32,
+                84
+              ]
+            ],
+            "4": [
+              [
+                32,
+                84
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0129-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Hark the herald angels sing"
-    },
-    "1": {
-      "manglish": "1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham"
-    },
-    "2": {
-      "manglish": "2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…"
-    },
-    "3": {
-      "manglish": "3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…"
-    },
-    "4": {
-      "manglish": "4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The production Manglish omits the verse 1 line on system 4. That line is available in the printed Malayalam. The chorus is on page 2."
 }

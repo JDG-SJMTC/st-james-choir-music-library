@@ -4,13 +4,16 @@
   "malTitle": "വീണാൾ സീയോൻ കുമാരി",
   "source": "Veenhaal seeyon kumaari thaanhaal azhalaazhiyil\nPraanha naadhantey thirumeni krushinmel kandu veenhaal\n\nKaanhunnithaarayyo en praanha naathano krushil\nAanhimel thoongunnithennaananda mo?\nNjaanini pokunnithengo? Idam ethum\nKaanhunnillenikkayyo kaanhunilley\nMaanuvelaney enney thaaney vittunee poyo?\nMaanasaththinkalidi veenhey ennangalari.\n\n1. Mannaa! Kripaakkadaley ennullha murukunney\nEnney anpodu nokkidunna thaaley\nEnnil premaththeeyayyo nannaai jwalippikkum thri\nkkannhenthayyo thirumun vannu ninnum\nOnnu polum nokkaathey nannayadachchirikku\nnnennangaval cholliyum kannheer chorinjum kondu\n\n-veenhal...\n\n2. Aruma yodenney muththum thiruvaayil ninnozhuki\nVarunna thènum paalumaam parama bhojyam\nParipurnnhamai paidaaham Viravodozhichchennullhil\nparamaanandam tharumey parama kaantha\nAruma kaanthayulhventhu Thirumunnithaa ninnu nin\nThiruvaayadanjathenthenn alariyalari kondu\n\n\n-veenhal...\n\n\n\n\n\n\n\n\n\n\n\n3. Ennil vachchittullhoru ninnullhiley priyaththaal\nKannhey! Priyé en praavé ennu cholli\nEnnirukannanghalil vannu chumbanam cheithu\nennullhellaam kavarum vannhamayyo\nEnneyththangiththazhuku m ponnin karangalhayyo\nPonney! Krushil virippaan vanno sangathi ennu\n\n\n-veenhal…\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
+    99,
     1,
     2,
     3
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "99": "Opening",
+    "1": "Stanza 1 of 3",
+    "2": "Stanza 2 of 3",
+    "3": "Stanza 3 of 3"
   },
   "tunes": [
     1
@@ -19,31 +22,677 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK141-page-1-system-1.png",
       "width": 910,
-      "height": 1133.7541163556532,
-      "image": "../../choir/KK-0141-notation-1.jpg",
-      "lanes": []
+      "height": 332.6344676180022,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              127,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                38
+              ]
+            ],
+            "2": [
+              [
+                0,
+                38
+              ]
+            ],
+            "3": [
+              [
+                0,
+                38
+              ]
+            ],
+            "99": [
+              [
+                0,
+                38
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                127,
+                886,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                127,
+                886,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                127,
+                886,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK141-page-1-system-2.png",
+      "width": 910,
+      "height": 140.84522502744238,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                38,
+                93
+              ]
+            ],
+            "2": [
+              [
+                38,
+                93
+              ]
+            ],
+            "3": [
+              [
+                38,
+                93
+              ]
+            ],
+            "99": [
+              [
+                38,
+                93
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                887,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                111,
+                887,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                887,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK141-page-1-system-3.png",
+      "width": 910,
+      "height": 191.78924259055984,
+      "lanes": [
+        {
+          "name": "Opening return and first pass",
+          "phraseRegions": [
+            [
+              110,
+              449
+            ],
+            [
+              451,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                94,
+                102
+              ],
+              [
+                343,
+                365
+              ]
+            ],
+            "2": [
+              [
+                94,
+                102
+              ],
+              [
+                611,
+                634
+              ]
+            ],
+            "3": [
+              [
+                94,
+                102
+              ],
+              [
+                906,
+                928
+              ]
+            ],
+            "99": [
+              [
+                94,
+                102
+              ],
+              [
+                104,
+                125
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                110,
+                449,
+                ""
+              ],
+              [
+                451,
+                889,
+                "മന്നാ! കൃപാക്കടലേ!"
+              ]
+            ],
+            "2": [
+              [
+                110,
+                449,
+                ""
+              ],
+              [
+                451,
+                889,
+                "അരുമയോടെനെ മുത്തും"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                449,
+                ""
+              ],
+              [
+                451,
+                889,
+                "എന്നിൽ വെച്ചിട്ടുള്ളൊരു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              451,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                418,
+                440
+              ]
+            ],
+            "2": [
+              [
+                698,
+                722
+              ]
+            ],
+            "3": [
+              [
+                992,
+                1010
+              ]
+            ],
+            "99": [
+              [
+                187,
+                206
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                451,
+                889,
+                "എന്നിൽ പ്രേമത്തീയയ്യോ"
+              ]
+            ],
+            "2": [
+              [
+                451,
+                889,
+                "പരിപൂർണ്ണമായ് പൈദാഹം"
+              ]
+            ],
+            "3": [
+              [
+                451,
+                889,
+                "എന്നിരുകന്നങ്ങളിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK141-page-1-system-4.png",
+      "width": 910,
+      "height": 158.82546652030734,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              105,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                366,
+                409
+              ]
+            ],
+            "2": [
+              [
+                635,
+                682
+              ]
+            ],
+            "3": [
+              [
+                929,
+                984
+              ]
+            ],
+            "99": [
+              [
+                126,
+                173
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                105,
+                887,
+                "എന്നുള്ളമുരുകുന്നേ എന്നെ അൻപോടു നോക്കിടുന്ന"
+              ]
+            ],
+            "2": [
+              [
+                105,
+                887,
+                "തിരുവായിൽനിന്നൊഴുകി വരുന്ന തേനും പാലുമാം"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                887,
+                "നിന്നുള്ളിലെ പ്രിയത്താൽ കണ്ണേ! പ്രിയേ എൻ പ്രാവേ! എന്നു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              105,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                441,
+                496
+              ]
+            ],
+            "2": [
+              [
+                723,
+                770
+              ]
+            ],
+            "3": [
+              [
+                1011,
+                1056
+              ]
+            ],
+            "99": [
+              [
+                206,
+                242
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                105,
+                887,
+                "നന്നായ് ജ്വലിപ്പിക്കും തൃക്കണ്ണെന്തയ്യോ തിരുമുൻ വന്നുനിന്നും"
+              ]
+            ],
+            "2": [
+              [
+                105,
+                887,
+                "വിരവോടൊഴിച്ചെന്നുള്ളിൽ പരമാനന്ദം തരുമേ"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                887,
+                "വന്നു ചുംബനം ചെയ്തു എന്നുള്ളെല്ലാം കവരു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-126-150/KK141-page-1-system-5.png",
+      "width": 910,
+      "height": 160.8232711306257,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              103,
+              450
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                410,
+                417
+              ]
+            ],
+            "2": [
+              [
+                683,
+                697
+              ]
+            ],
+            "3": [
+              [
+                985,
+                991
+              ]
+            ],
+            "99": [
+              [
+                173,
+                186
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                103,
+                450,
+                "താലേ"
+              ]
+            ],
+            "2": [
+              [
+                103,
+                450,
+                "പരമഭോജ്യം"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                450,
+                "ചൊല്ലി"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass and continuation",
+          "phraseRegions": [
+            [
+              103,
+              450
+            ],
+            [
+              455,
+              893
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                497,
+                503
+              ],
+              [
+                504,
+                545
+              ]
+            ],
+            "2": [
+              [
+                771,
+                785
+              ],
+              [
+                786,
+                834
+              ]
+            ],
+            "3": [
+              [
+                1057,
+                1068
+              ],
+              [
+                1069,
+                1115
+              ]
+            ],
+            "99": [
+              [
+                243,
+                255
+              ],
+              [
+                256,
+                285
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                103,
+                450,
+                ""
+              ],
+              [
+                455,
+                893,
+                "ഒന്നുപോലും നോക്കാതെ നന്നായടച്ചിരിക്കു-"
+              ]
+            ],
+            "2": [
+              [
+                103,
+                450,
+                "പരമകാന്താ!"
+              ],
+              [
+                455,
+                893,
+                "അരുമകാന്തയുൾവെന്തു തിരുമുന്നിതാ നിന്നു നിൻ"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                450,
+                "വണ്ണമയ്യോ!"
+              ],
+              [
+                455,
+                893,
+                "എന്നെത്താങ്ങിത്തഴുകും പൊന്നിൻകരങ്ങളയ്യോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-126-150/KK141-page-1-system-6.png",
+      "width": 910,
+      "height": 148.8364434687157,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              102,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                546,
+                593
+              ]
+            ],
+            "2": [
+              [
+                835,
+                877
+              ]
+            ],
+            "3": [
+              [
+                1116,
+                1161
+              ]
+            ],
+            "99": [
+              [
+                285,
+                338
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                102,
+                892,
+                "ന്നെന്നങ്ങവൾ ചൊല്ലിയും കണ്ണീർ ചൊരിഞ്ഞുംകൊണ്ടു"
+              ]
+            ],
+            "2": [
+              [
+                102,
+                892,
+                "തിരുവായടഞ്ഞതെന്തെന്നലറിയലറിക്കൊണ്ടു"
+              ]
+            ],
+            "3": [
+              [
+                102,
+                892,
+                "പൊന്നേ! ക്രൂശിൽ വിരിപ്പാൻ വന്നോ സംഗതി എന്നു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "99"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0141-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Veenhaal seeyon kumaari thaanhaal azhalaazhiyil\nPraanha naadhantey thirumeni krushinmel kandu veenhaal\n\nKaanhunnithaarayyo en praanha naathano krushil\nAanhimel thoongunnithennaananda mo?\nNjaanini pokunnithengo? Idam ethum\nKaanhunnillenikkayyo kaanhunilley\nMaanuvelaney enney thaaney vittunee poyo?\nMaanasaththinkalidi veenhey ennangalari."
-    },
-    "1": {
-      "manglish": "1. Mannaa! Kripaakkadaley ennullha murukunney\nEnney anpodu nokkidunna thaaley\nEnnil premaththeeyayyo nannaai jwalippikkum thri\nkkannhenthayyo thirumun vannu ninnum\nOnnu polum nokkaathey nannayadachchirikku\nnnennangaval cholliyum kannheer chorinjum kondu\n\n-veenhal..."
-    },
-    "2": {
-      "manglish": "2. Aruma yodenney muththum thiruvaayil ninnozhuki\nVarunna thènum paalumaam parama bhojyam\nParipurnnhamai paidaaham Viravodozhichchennullhil\nparamaanandam tharumey parama kaantha\nAruma kaanthayulhventhu Thirumunnithaa ninnu nin\nThiruvaayadanjathenthenn alariyalari kondu\n\n\n-veenhal..."
-    },
-    "3": {
-      "manglish": "3. Ennil vachchittullhoru ninnullhiley priyaththaal\nKannhey! Priyé en praavé ennu cholli\nEnnirukannanghalil vannu chumbanam cheithu\nennullhellaam kavarum vannhamayyo\nEnneyththangiththazhuku m ponnin karangalhayyo\nPonney! Krushil virippaan vanno sangathi ennu\n\n\n-veenhal…\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Use the upper rows at the repeat, then the lower rows. After the repeat, continue into the final phrase. Check the lyric carryovers around the repeat bars."
 }

@@ -4,7 +4,7 @@
   "malTitle": "പരമതനയനാകും യേശു",
   "source": "Parama thanayanaakum\nYeshudèvanèttavum\nParibhramichchum valanjum-\nVyasanappettum thudangi\n\n1. Maranham vareyumentey\nDèhi mahaadukhaththil\nMaruvunnennodu koodey-\nNingalhunharnnirippin\n-parama...\n\n2. Ennavarôdu cholli-\nMunnôttalpam chennudan\nMannhil mukhamkavinnhu-\nVeenhu prarthihchaanèshu -parama...\n\n3. Kazhiyumen naalaanèram\nOzhinju neengippôkènham\nKazhiyumey Ninnaalellaam\nAbbaa! Pithaavey! Thaathaa! -parama...\n\n4. Ippaana paathramennil\nNinnu neekkikkollhuka\nAbbaa! Pithaavey! Pari-\nShudhdhanaakum Daivamey -parama...\n\n5. Ennaalum ennichchayin\nVannhamalla Pithaavey!\nNinnichchayin vannhamaa-\nkunnathu nallathennaal\n-parama...\n\n6. Vaanil ninnoru Daiva\nDoothanèshu Naathanu\nKaanhaai vannithanneram\nAvaney shakthippeduththaan -parama...\n\n7. Athyaasannasthithiyi\nlaayivaroralhavil\nAthyanthantha shraddhayodey\nPrarthichchaan Yeshudevan -parama...\n\n8. Thirumeniyil ninnaayo\nKarayillaaththa viyarppu\nTharayil veenhu valiya\nChôraththullhikalh pôley\n-parama...\n\n9. Ippaadukalhèlpathi\nnnippaapiyallo hèthu\nIppunhyaththinneedaamô\nIppuzhu ninnadima\n\n-parama...\n    (Yusthus Youseph)",
   "stanzas": [
-    0,
+    99,
     1,
     2,
     3,
@@ -16,7 +16,16 @@
     9
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "99": "Opening",
+    "1": "Stanza 1 of 9",
+    "2": "Stanza 2 of 9",
+    "3": "Stanza 3 of 9",
+    "4": "Stanza 4 of 9",
+    "5": "Stanza 5 of 9",
+    "6": "Stanza 6 of 9",
+    "7": "Stanza 7 of 9",
+    "8": "Stanza 8 of 9",
+    "9": "Stanza 9 of 9"
   },
   "tunes": [
     1
@@ -25,49 +34,463 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK136-page-1-system-1.png",
       "width": 910,
-      "height": 617.0341786108048,
-      "image": "../../choir/KK-0136-notation-1.jpg",
-      "lanes": []
+      "height": 330.0882028665932,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                94,
+                126
+              ]
+            ],
+            "2": [
+              [
+                198,
+                225
+              ]
+            ],
+            "3": [
+              [
+                304,
+                334
+              ]
+            ],
+            "4": [
+              [
+                419,
+                450
+              ]
+            ],
+            "5": [
+              [
+                526,
+                556
+              ]
+            ],
+            "6": [
+              [
+                634,
+                663
+              ]
+            ],
+            "7": [
+              [
+                742,
+                772
+              ]
+            ],
+            "8": [
+              [
+                850,
+                882
+              ]
+            ],
+            "9": [
+              [
+                960,
+                990
+              ]
+            ],
+            "99": [
+              [
+                0,
+                28
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "മരണംവരെയുമെന്റെ ദേഹി മഹാ"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "എന്നവരോടു ചൊല്ലി മുന്നോട്ട"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "കഴിയുമെന്നാലാനേരം ഒഴിഞ്ഞു"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ഇപ്പാനപാത്രമെന്നിൽനിന്നു നീ"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "എന്നാലുമെന്നിച്ഛയിൽവണ്ണമ"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "വാനിൽനിന്നൊരു ദൈവദൂതനേശു"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "അത്യാസന്ന സ്ഥിതിയിലായി വന്നോര"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "തിരുമേനിയിൽ നിന്നയോ കറയില്ലാ"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "ഇപ്പാടുകളേൽപതിനിപ്പാപിയ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK136-page-1-system-2.png",
+      "width": 910,
+      "height": 141.46637265711135,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                126,
+                156
+              ]
+            ],
+            "2": [
+              [
+                225,
+                256
+              ]
+            ],
+            "3": [
+              [
+                335,
+                365
+              ]
+            ],
+            "4": [
+              [
+                450,
+                483
+              ]
+            ],
+            "5": [
+              [
+                556,
+                591
+              ]
+            ],
+            "6": [
+              [
+                663,
+                693
+              ]
+            ],
+            "7": [
+              [
+                772,
+                803
+              ]
+            ],
+            "8": [
+              [
+                882,
+                915
+              ]
+            ],
+            "9": [
+              [
+                990,
+                1022
+              ]
+            ],
+            "99": [
+              [
+                28,
+                61
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "ദുഃഖത്തിൽ മരുവുന്നെന്നോടു കൂടെ"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "ല്പം ചെന്നുടൻ മണ്ണിൽ മുഖം കവി"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "നീങ്ങിപ്പോകേണം കഴിയുമേ നിൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ക്കിക്കൊള്ളുക അബ്ബാ! പിതാവേ! പരി"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "ല്ല പിതാവേ നിന്നിച്ഛയിൽവണ്ണമാ"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "നാഥന് കാണായ് വന്നിതന്നേ"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "ളവിൽ അത്യന്തശ്രദ്ധയോ"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "ത്ത വിയർപ്പു തറയിൽ വീണു വലി"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "ല്ലോ ഹേതു ഇപ്പുണ്യത്തിന്നീടാമോ?"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK136-page-1-system-3.png",
+      "width": 910,
+      "height": 145.47960308710034,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                156,
+                182
+              ]
+            ],
+            "2": [
+              [
+                256,
+                288
+              ]
+            ],
+            "3": [
+              [
+                365,
+                403
+              ]
+            ],
+            "4": [
+              [
+                483,
+                510
+              ]
+            ],
+            "5": [
+              [
+                591,
+                618
+              ]
+            ],
+            "6": [
+              [
+                693,
+                726
+              ]
+            ],
+            "7": [
+              [
+                803,
+                834
+              ]
+            ],
+            "8": [
+              [
+                915,
+                944
+              ]
+            ],
+            "9": [
+              [
+                1023,
+                1040
+              ]
+            ],
+            "99": [
+              [
+                61,
+                89
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                881,
+                "നിങ്ങളുണർന്നിരിപ്പിൻ"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                881,
+                "ണുവീണു പ്രാർത്ഥിച്ചാനേശു"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                881,
+                "നാലെല്ലാം അബ്ബാ! പിതാവേ! താതാ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                881,
+                "ശുദ്ധനാകും ദൈവമേ!"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                881,
+                "കുന്നതു നല്ലതെന്നാൽ"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                881,
+                "രം അവനെ ശക്തിപ്പെടുത്താൻ"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                881,
+                "ടെ പ്രാർത്ഥിച്ചാൻ യേശുദേവൻ"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                881,
+                "യ ചോരത്തുള്ളികൾപോലെ"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                881,
+                "ഇപ്പുഴു നിന്നടിമ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "99"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0136-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Parama thanayanaakum\nYeshudèvanèttavum\nParibhramichchum valanjum-\nVyasanappettum thudangi"
-    },
-    "1": {
-      "manglish": "1. Maranham vareyumentey\nDèhi mahaadukhaththil\nMaruvunnennodu koodey-\nNingalhunharnnirippin\n-parama..."
-    },
-    "2": {
-      "manglish": "2. Ennavarôdu cholli-\nMunnôttalpam chennudan\nMannhil mukhamkavinnhu-\nVeenhu prarthihchaanèshu -parama..."
-    },
-    "3": {
-      "manglish": "3. Kazhiyumen naalaanèram\nOzhinju neengippôkènham\nKazhiyumey Ninnaalellaam\nAbbaa! Pithaavey! Thaathaa! -parama..."
-    },
-    "4": {
-      "manglish": "4. Ippaana paathramennil\nNinnu neekkikkollhuka\nAbbaa! Pithaavey! Pari-\nShudhdhanaakum Daivamey -parama..."
-    },
-    "5": {
-      "manglish": "5. Ennaalum ennichchayin\nVannhamalla Pithaavey!\nNinnichchayin vannhamaa-\nkunnathu nallathennaal\n-parama..."
-    },
-    "6": {
-      "manglish": "6. Vaanil ninnoru Daiva\nDoothanèshu Naathanu\nKaanhaai vannithanneram\nAvaney shakthippeduththaan -parama..."
-    },
-    "7": {
-      "manglish": "7. Athyaasannasthithiyi\nlaayivaroralhavil\nAthyanthantha shraddhayodey\nPrarthichchaan Yeshudevan -parama..."
-    },
-    "8": {
-      "manglish": "8. Thirumeniyil ninnaayo\nKarayillaaththa viyarppu\nTharayil veenhu valiya\nChôraththullhikalh pôley\n-parama..."
-    },
-    "9": {
-      "manglish": "9. Ippaadukalhèlpathi\nnnippaapiyallo hèthu\nIppunhyaththinneedaamô\nIppuzhu ninnadima\n\n-parama...\n    (Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed Parama refrain. The later stanzas use the same three systems. Check the split words at each carryover."
 }

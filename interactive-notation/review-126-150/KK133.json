@@ -4,14 +4,18 @@
   "malTitle": "ശാലേമിൻ അധിപതി",
   "source": "Shaalemin adhipathi Varunnathiney – kandu\nSeeyon malayil baalar sthuthichcheedunnu\n\nKarthaavin naamaththil Varunnavanu sthuthi\nNithyam bhavikkattey Hoshaannaa amen!\n\n1. Kuttiyaam gardabhaththinmel Yeshu thamburaan - Upa\nDishtaraam shishyarod ezhunnarulhi vannu (2)\nvetti yangu pachchilakalh Yooda ganhangalh - palar\nrodukalh nedukey vaari vithari ninnu (2)\n\n\n-shaale...\n\n2. Lakshopalaksham doothar nirannu ninnu – thantey\nMokshaa sanaththin chuttum paadi vannu (2)\nRakshitharaam baalaganham koodidunnu – thanney\nRakshithaa vennaarththidunnu modithanney (2)\n\n-shaale...\n\n\n\n\n\n\n\n\n\n\n\n3. Kolaahalamaai Yeshu mahipathi thaan – bahu\nMaalokarodu Daivaalayaththil chennu (2)\nChèlodezhunnarulhi avan varavey – palar\nMélankikalhey vazhiyathil virichchu (2)\n\n\n-shaale...\n\n4. Koottamaai thiru Suthanu namellaarum – innu\nPaattukalh paadenham Thantey karunha kondu (2)\nKottenham thamburuvodum thaalhangalhodum - vazhi\nKaattenham palarum thanney sthuthichcheeduvaan (2)\n-shaale...\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
+    99,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "99": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,413 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK133-page-1-system-1.png",
       "width": 910,
-      "height": 514.696802646086,
-      "image": "../../choir/KK-0133-notation-1.jpg",
-      "lanes": []
+      "height": 348.14773980154354,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              143,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                169,
+                219
+              ]
+            ],
+            "2": [
+              [
+                374,
+                421
+              ]
+            ],
+            "3": [
+              [
+                583,
+                625
+              ]
+            ],
+            "4": [
+              [
+                763,
+                806
+              ]
+            ],
+            "99": [
+              [
+                0,
+                63
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                143,
+                879,
+                "കുട്ടിയാം ഗർദ്ദഭത്തിന്മേൽ യേശുതമ്പുരാൻ ഉപ-"
+              ]
+            ],
+            "2": [
+              [
+                143,
+                879,
+                "ലക്ഷോപലക്ഷം ദൂതർ നിരന്നുനിന്നു തന്റെ"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                879,
+                "കോലാഹലമായ് യേശുമഹിപതി താൻ ബഹു-"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                879,
+                "കൂട്ടമായ് തിരുസുതനു നാമെല്ലാരും ഇന്നു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              143,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                265,
+                315
+              ]
+            ],
+            "2": [
+              [
+                465,
+                511
+              ]
+            ],
+            "3": [
+              [
+                666,
+                705
+              ]
+            ],
+            "4": [
+              [
+                854,
+                902
+              ]
+            ],
+            "99": [
+              [
+                84,
+                150
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                143,
+                879,
+                "വെട്ടിയങ്ങു പച്ചിലകൾ യൂദഗണങ്ങൾ പലർ"
+              ]
+            ],
+            "2": [
+              [
+                143,
+                879,
+                "രക്ഷിതരാം ബാലഗണം കൂടിനിന്നു തന്നെ"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                879,
+                "ചേലോടെഴുന്നരുളി അവൻ വരവേ പലർ"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                879,
+                "കൊട്ടണം തംബുരുവോടു താളങ്ങളും വഴി-"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK133-page-1-system-2.png",
+      "width": 910,
+      "height": 166.54906284454245,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              106,
+              470
+            ],
+            [
+              475,
+              873
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                220,
+                260
+              ],
+              [
+                220,
+                260
+              ]
+            ],
+            "2": [
+              [
+                422,
+                460
+              ],
+              [
+                422,
+                460
+              ]
+            ],
+            "3": [
+              [
+                626,
+                661
+              ],
+              [
+                626,
+                661
+              ]
+            ],
+            "4": [
+              [
+                807,
+                849
+              ],
+              [
+                807,
+                849
+              ]
+            ],
+            "99": [
+              [
+                64,
+                82
+              ],
+              [
+                36,
+                82
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                106,
+                470,
+                "ദിഷ്ടരാം ശിഷ്യരോടെഴുന്നരുളി വന്നു"
+              ],
+              [
+                475,
+                873,
+                "ദിഷ്ടരാം ശിഷ്യരോടെഴുന്നരുളി വന്നു"
+              ]
+            ],
+            "2": [
+              [
+                106,
+                470,
+                "മോക്ഷാസനത്തിൻ ചുറ്റും പാടി വന്നു"
+              ],
+              [
+                475,
+                873,
+                "മോക്ഷാസനത്തിൻ ചുറ്റും പാടി വന്നു"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                470,
+                "മാലോകരോടു ദൈവാലയത്തിൽ ചെന്നു"
+              ],
+              [
+                475,
+                873,
+                "മാലോകരോടു ദൈവാലയത്തിൽ ചെന്നു"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                470,
+                "പാട്ടുകൾ പാടണം തന്റെ കരുണകൊണ്ടു"
+              ],
+              [
+                475,
+                873,
+                "പാട്ടുകൾ പാടണം തന്റെ കരുണകൊണ്ടു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              106,
+              470
+            ],
+            [
+              475,
+              873
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                316,
+                352
+              ],
+              [
+                316,
+                352
+              ]
+            ],
+            "2": [
+              [
+                512,
+                552
+              ],
+              [
+                512,
+                552
+              ]
+            ],
+            "3": [
+              [
+                706,
+                741
+              ],
+              [
+                706,
+                741
+              ]
+            ],
+            "4": [
+              [
+                903,
+                949
+              ],
+              [
+                903,
+                949
+              ]
+            ],
+            "99": [
+              [
+                150,
+                164
+              ],
+              [
+                119,
+                164
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                106,
+                470,
+                "റോഡുകൾ നെടുകെ വാരി വിതറി നിന്നു"
+              ],
+              [
+                475,
+                873,
+                "റോഡുകൾ നെടുകെ വാരി വിതറി നിന്നു"
+              ]
+            ],
+            "2": [
+              [
+                106,
+                470,
+                "രക്ഷിതാവെന്നാർത്തിടുന്നു മോദിതന്നെ"
+              ],
+              [
+                475,
+                873,
+                "രക്ഷിതാവെന്നാർത്തിടുന്നു മോദിതന്നെ"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                470,
+                "മേലങ്കികളെ വഴിയതിൽ വിരിച്ചു"
+              ],
+              [
+                475,
+                873,
+                "മേലങ്കികളെ വഴിയതിൽ വിരിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                470,
+                "കാട്ടണം പലരും തന്നെ സ്തുതിച്ചീടുവാൻ"
+              ],
+              [
+                475,
+                873,
+                "കാട്ടണം പലരും തന്നെ സ്തുതിച്ചീടുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "99"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0133-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Shaalemin adhipathi Varunnathiney – kandu\nSeeyon malayil baalar sthuthichcheedunnu\n\nKarthaavin naamaththil Varunnavanu sthuthi\nNithyam bhavikkattey Hoshaannaa amen!"
-    },
-    "1": {
-      "manglish": "1. Kuttiyaam gardabhaththinmel Yeshu thamburaan - Upa\nDishtaraam shishyarod ezhunnarulhi vannu (2)\nvetti yangu pachchilakalh Yooda ganhangalh - palar\nrodukalh nedukey vaari vithari ninnu (2)\n\n\n-shaale..."
-    },
-    "2": {
-      "manglish": "2. Lakshopalaksham doothar nirannu ninnu – thantey\nMokshaa sanaththin chuttum paadi vannu (2)\nRakshitharaam baalaganham koodidunnu – thanney\nRakshithaa vennaarththidunnu modithanney (2)\n\n-shaale..."
-    },
-    "3": {
-      "manglish": "3. Kolaahalamaai Yeshu mahipathi thaan – bahu\nMaalokarodu Daivaalayaththil chennu (2)\nChèlodezhunnarulhi avan varavey – palar\nMélankikalhey vazhiyathil virichchu (2)\n\n\n-shaale..."
-    },
-    "4": {
-      "manglish": "4. Koottamaai thiru Suthanu namellaarum – innu\nPaattukalh paadenham Thantey karunha kondu (2)\nKottenham thamburuvodum thaalhangalhodum - vazhi\nKaattenham palarum thanney sthuthichcheeduvaan (2)\n-shaale...\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Follow the upper verse rows first, then the lower rows. Each second line repeats as the source marks. The return cue points to the Opening."
 }
