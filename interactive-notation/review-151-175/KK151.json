@@ -4,15 +4,12 @@
   "malTitle": "സോദരരേ പാപമാർഗം",
   "source": "Sodarare paapamaargam thedippokaathe\n\n\n\nThedippokaathe - vegam neduvin mukthi…\n\n1. Kallum mullhum aarnnidunna kaalvaryil kaanhmathenthu?\nMohapaasham neekkidunna sneharoopamo?\nSneharoopamo - mahaa thyaagadeepamo?\n\n-sodarare…\n\n2. Kaanhiyum karunhayenye paanhikalhilaanhi cherthu\nVankurishilettidunnu paathakar yoodar\nPaathakar yoodar - suralokapaalane\n\n\n-sodarare…\n\n3. Pattilham kalhembarathil koorthakuntham tharakkunnu\nPon makudam choodidenda than shirassathil\nThan shirassathil hantha! -mulhmudi choodi\n\n-sodarare…\n\n4. Mannidathil marthyavesham kaivarichu jaathanaaya\nKristhudevan paapikalhkkai than thirujeevan\nThan thirujeevan - hantha! Kaivediyunnu\n\n\n-sodarare…\n\n\n\n\nUyirththezhunelppu",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,396 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK151-page-1-system-1.png",
       "width": 910,
-      "height": 895.9070796460177,
-      "image": "../../choir/KK-0151-notation-1.jpg",
-      "lanes": []
+      "height": 328.1637168141593,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              160,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                36
+              ]
+            ],
+            "2": [
+              [
+                0,
+                36
+              ]
+            ],
+            "3": [
+              [
+                0,
+                36
+              ]
+            ],
+            "4": [
+              [
+                0,
+                36
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                160,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                160,
+                882,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                160,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK151-page-1-system-2.png",
+      "width": 910,
+      "height": 136.90265486725664,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              711
+            ],
+            [
+              726,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                78
+              ],
+              [
+                83,
+                97
+              ]
+            ],
+            "2": [
+              [
+                40,
+                78
+              ],
+              [
+                228,
+                240
+              ]
+            ],
+            "3": [
+              [
+                40,
+                78
+              ],
+              [
+                367,
+                379
+              ]
+            ],
+            "4": [
+              [
+                40,
+                78
+              ],
+              [
+                520,
+                531
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                711,
+                ""
+              ],
+              [
+                726,
+                882,
+                "കാണിയും ക"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                711,
+                ""
+              ],
+              [
+                726,
+                882,
+                "പട്ടിളം ക"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                711,
+                ""
+              ],
+              [
+                726,
+                882,
+                "മണ്ണിടത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK151-page-1-system-3.png",
+      "width": 910,
+      "height": 143.94911504424778,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                98,
+                136
+              ]
+            ],
+            "2": [
+              [
+                240,
+                276
+              ]
+            ],
+            "3": [
+              [
+                379,
+                418
+              ]
+            ],
+            "4": [
+              [
+                532,
+                568
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                882,
+                "രുണയെന്യേ പാണികളിലാണി ചേർത്തു"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                882,
+                "ളേബരത്തിൽ കൂർത്തകുന്തം തറയ്ക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                882,
+                "മർത്യവേഷം കൈവരിച്ചു ജാതനായ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK151-page-1-system-4.png",
+      "width": 910,
+      "height": 134.88938053097345,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                137,
+                174
+              ]
+            ],
+            "2": [
+              [
+                277,
+                314
+              ]
+            ],
+            "3": [
+              [
+                419,
+                460
+              ]
+            ],
+            "4": [
+              [
+                569,
+                612
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                882,
+                "വൻകുരിശിലേറ്റിടുന്നു പാതകർ യൂദർ"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                882,
+                "പൊൻമകുടം ചൂടിടേണ്ടേ തൻശിരസ്സതിൽ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                882,
+                "ക്രിസ്തുദേവൻ പാപികൾക്കായ് തൻതിരുജീവൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK151-page-1-system-5.png",
+      "width": 910,
+      "height": 152.00221238938053,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                175,
+                211
+              ]
+            ],
+            "2": [
+              [
+                315,
+                349
+              ]
+            ],
+            "3": [
+              [
+                461,
+                503
+              ]
+            ],
+            "4": [
+              [
+                613,
+                652
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                882,
+                "പാതകർ യൂദർ സുരലോകപാലകനെ"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                882,
+                "തൻശിരസ്സതിൽ ഹന്ത! മുൾമുടി ചൂടി"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                882,
+                "തൻതിരുജീവൻ ഹന്ത! കൈവെടിയുന്നു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0151-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Sodarare paapamaargam thedippokaathe\n\n\n\nThedippokaathe - vegam neduvin mukthi…"
-    },
-    "1": {
-      "manglish": "1. Kallum mullhum aarnnidunna kaalvaryil kaanhmathenthu?\nMohapaasham neekkidunna sneharoopamo?\nSneharoopamo - mahaa thyaagadeepamo?\n\n-sodarare…"
-    },
-    "2": {
-      "manglish": "2. Kaanhiyum karunhayenye paanhikalhilaanhi cherthu\nVankurishilettidunnu paathakar yoodar\nPaathakar yoodar - suralokapaalane\n\n\n-sodarare…"
-    },
-    "3": {
-      "manglish": "3. Pattilham kalhembarathil koorthakuntham tharakkunnu\nPon makudam choodidenda than shirassathil\nThan shirassathil hantha! -mulhmudi choodi\n\n-sodarare…"
-    },
-    "4": {
-      "manglish": "4. Mannidathil marthyavesham kaivarichu jaathanaaya\nKristhudevan paapikalhkkai than thirujeevan\nThan thirujeevan - hantha! Kaivediyunnu\n\n\n-sodarare…\n\n\n\n\nUyirththezhunelppu"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins after Fine on system 2. The return from system 5 ends at Fine. Check the later verse pickups at the end of system 2."
 }
