@@ -4,15 +4,12 @@
   "malTitle": "സ്തുതിഗീതം പാടുക നാം",
   "source": "Sthuthigeetham paaduka naam\nUyarththuka jayanaamam\n\n1. Sthuthikku yogyanavan\nSarvva shakthan Yehovayavan\n\nNammey snehichchu nammeyveendeduthu\nSwanthajanamaai theerththathinaal\n\n\n-Sthuthi...\n\n2. Rôgikku vaidyan Avan\nSarvva shakthan Yehovayavan\nSoukhyam nalki thaan – shakthiyèkidum\nEnnum aashwaasam pakarumavan\n\n\n-Sthuthi...\n\n3. Sènakalhin Naayakan\nSarvva shakthan Yehovayavan\nAvan mumbilum Avan pimbilum\nNammey jayaththodey nadaththeedumey\n\n\n-Sthuthi...\n\n4. Raajaadi Raajanavan\nSarvva shakthan Yehovayavan\nSthuthi sthothravum ellaa pukazhchayum\nAvanennennum aa-men\n\n\n\n\n-Sthuthi...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,472 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 957.1035242290749,
-      "image": "../../choir/KK-0109-notation-1.jpg",
-      "lanes": []
+      "height": 326.7180616740088,
+      "image": "../review-100-125/KK109-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              154,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                48
+              ]
+            ],
+            "2": [
+              [
+                0,
+                48
+              ]
+            ],
+            "3": [
+              [
+                0,
+                48
+              ]
+            ],
+            "4": [
+              [
+                0,
+                48
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                154,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                154,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                154,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 138.30396475770925,
+      "image": "../review-100-125/KK109-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              167
+            ],
+            [
+              171,
+              492
+            ],
+            [
+              499,
+              873
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                50
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "2": [
+              [
+                48,
+                50
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "3": [
+              [
+                48,
+                50
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "4": [
+              [
+                48,
+                50
+              ],
+              [
+                0,
+                27
+              ],
+              [
+                28,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                167,
+                ""
+              ],
+              [
+                171,
+                492,
+                ""
+              ],
+              [
+                499,
+                873,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                106,
+                167,
+                ""
+              ],
+              [
+                171,
+                492,
+                ""
+              ],
+              [
+                499,
+                873,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                106,
+                167,
+                ""
+              ],
+              [
+                171,
+                492,
+                ""
+              ],
+              [
+                499,
+                873,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 138.30396475770925,
+      "image": "../review-100-125/KK109-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              440
+            ],
+            [
+              443,
+              733
+            ],
+            [
+              737,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                55,
+                76
+              ],
+              [
+                77,
+                104
+              ],
+              [
+                106,
+                112
+              ]
+            ],
+            "2": [
+              [
+                194,
+                214
+              ],
+              [
+                215,
+                242
+              ],
+              [
+                243,
+                251
+              ]
+            ],
+            "3": [
+              [
+                328,
+                347
+              ],
+              [
+                348,
+                375
+              ],
+              [
+                376,
+                380
+              ]
+            ],
+            "4": [
+              [
+                458,
+                477
+              ],
+              [
+                478,
+                505
+              ],
+              [
+                506,
+                513
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                440,
+                "രോഗിക്കു വൈദ്യനവൻ"
+              ],
+              [
+                443,
+                733,
+                "സർവ്വശക്തൻ യഹോവ അവൻ"
+              ],
+              [
+                737,
+                889,
+                "സൗഖ്യം"
+              ]
+            ],
+            "3": [
+              [
+                139,
+                440,
+                "സേനകളിൻ നായകൻ"
+              ],
+              [
+                443,
+                733,
+                "സർവ്വശക്തൻ യഹോവ അവൻ"
+              ],
+              [
+                737,
+                889,
+                "അവൻ"
+              ]
+            ],
+            "4": [
+              [
+                139,
+                440,
+                "രാജാധിരാജനവൻ"
+              ],
+              [
+                443,
+                733,
+                "സർവ്വശക്തൻ യഹോവയവൻ"
+              ],
+              [
+                737,
+                889,
+                "സ്തുതി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 143.3149779735683,
+      "image": "../review-100-125/KK109-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              872
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                113,
+                175
+              ]
+            ],
+            "2": [
+              [
+                252,
+                309
+              ]
+            ],
+            "3": [
+              [
+                381,
+                439
+              ]
+            ],
+            "4": [
+              [
+                514,
+                564
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                872,
+                "നൽകി താൻ ശക്തിയേകിടും എന്നും ആശ്വാസം പകരുമവൻ"
+              ]
+            ],
+            "3": [
+              [
+                118,
+                872,
+                "മുമ്പിലും അവൻ പിമ്പിലും നമ്മെ ജയത്തോടെ നടത്തീടുമേ"
+              ]
+            ],
+            "4": [
+              [
+                118,
+                872,
+                "സ്തോത്രവും എല്ലാ പുകഴ്ചയും അവനെന്നെന്നും ആമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "width": 910,
+      "height": 210.4625550660793,
+      "image": "../review-100-125/KK109-page-1-system-5.png",
+      "lanes": [
+        {
+          "name": "Measure 10 alternate",
+          "phraseRegions": [
+            [
+              113,
+              422
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                194,
+                211
+              ]
+            ],
+            "3": [
+              [
+                328,
+                338
+              ]
+            ],
+            "4": [
+              [
+                458,
+                474
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0109-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Sthuthigeetham paaduka naam\nUyarththuka jayanaamam"
-    },
-    "1": {
-      "manglish": "1. Sthuthikku yogyanavan\nSarvva shakthan Yehovayavan\n\nNammey snehichchu nammeyveendeduthu\nSwanthajanamaai theerththathinaal\n\n\n-Sthuthi..."
-    },
-    "2": {
-      "manglish": "2. Rôgikku vaidyan Avan\nSarvva shakthan Yehovayavan\nSoukhyam nalki thaan – shakthiyèkidum\nEnnum aashwaasam pakarumavan\n\n\n-Sthuthi..."
-    },
-    "3": {
-      "manglish": "3. Sènakalhin Naayakan\nSarvva shakthan Yehovayavan\nAvan mumbilum Avan pimbilum\nNammey jayaththodey nadaththeedumey\n\n\n-Sthuthi..."
-    },
-    "4": {
-      "manglish": "4. Raajaadi Raajanavan\nSarvva shakthan Yehovayavan\nSthuthi sthothravum ellaa pukazhchayum\nAvanennennum aa-men\n\n\n\n\n-Sthuthi..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "Use the printed measure 10 variation below the score for stanzas 2–4, then continue on system 3. At D.C. al Fine return to the opening and stop at Fine."
 }
