@@ -4,7 +4,7 @@
   "malTitle": "സ്തുതിച്ചിടുവിൻ കീർത്തനങ്ങൾ",
   "source": "Stuthichcheeduvin keerththangalh Devannu paadiduvin\nSthuthi uchitham manoharavum nallathumennarivin\n\n\nDevaadidevanee paaril vannu Paapiyé thèdi vannu\n\nVallabhanaai marichchuyarthu Jeevikkunnu namukkaai\n\n1. Thirukkarangalh niraththivechchu Thaarakangalh gaganey\nOrukkeeyavan namukku rakshaa Maarggamathinnu munney\n\n-devaa...\n\n2. Kandilla kannhukalhee Karunhayin karachalanam\nKètilla maanavarin kaathukalh Than vachanam\n\n\n\n-devaa...\n\n3. Dhyaanikkuvin than kripakalh Pukazhththuvin than kriyakalh\nMaanithanaam than naama Mahimakalh varnnhikkuvin\n\n\n-devaa...\n\n4. Thalamurayaayavan namukku Nalloru sankèthamaam\nPalamura naam paadiduka Paramanu sankeerththanam\n\n\n-devaa...\n\n5. Manam thakarnnôr- kkarulhumavan Kripayodey paricharanham\nDhanam sukham san-thoshamellaam Namukku Than thirucharanham\n-devaa...\n\n\n\n\n\n\n\n\n\n\n          (M. E. Cherian)",
   "stanzas": [
-    0,
+    6,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "6": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1
@@ -21,37 +26,338 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 777.4172185430464,
-      "image": "../../choir/KK-0106-notation-1.jpg",
-      "lanes": []
+      "height": 333.46578366445914,
+      "image": "../review-100-125/KK106-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              863
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                0,
+                51
+              ]
+            ],
+            "1": [
+              [
+                206,
+                260
+              ]
+            ],
+            "2": [
+              [
+                328,
+                373
+              ]
+            ],
+            "3": [
+              [
+                435,
+                493
+              ]
+            ],
+            "4": [
+              [
+                559,
+                605
+              ]
+            ],
+            "5": [
+              [
+                671,
+                727
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                863,
+                "തിരുക്കരങ്ങൾ നിരത്തിവെച്ചു താരകങ്ങൾ ഗഗനേ"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                863,
+                "കില്ല കണ്ണുകളീ കരുണയിൻ കരചലനം"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                863,
+                "ധ്യാനിക്കുവിൻ തൻകൃപകൾ പുകഴ്ത്തുവിൻ തൻ ക്രിയകൾ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                863,
+                "തലമുറയായവൻ നമുക്കു നല്ലൊരു സങ്കേതമാം"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                863,
+                "മനം തകർന്നോർക്കരുളുമവൻ കൃപയുടെ പരിചരണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 134.5916114790287,
+      "image": "../review-100-125/KK106-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              863
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                52,
+                99
+              ]
+            ],
+            "1": [
+              [
+                261,
+                312
+              ]
+            ],
+            "2": [
+              [
+                374,
+                417
+              ]
+            ],
+            "3": [
+              [
+                494,
+                542
+              ]
+            ],
+            "4": [
+              [
+                606,
+                654
+              ]
+            ],
+            "5": [
+              [
+                728,
+                787
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                112,
+                863,
+                "ഒരുക്കിയവൻ നമുക്കു രക്ഷാമാർഗ്ഗമതിന്നു മുന്നേ"
+              ]
+            ],
+            "2": [
+              [
+                112,
+                863,
+                "കേട്ടില്ല മാനവരിൻ കാതുകൾ തൻവചനം"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                863,
+                "മാനിതനാം തൻനാമമഹിമകൾ വർണ്ണിക്കുവിൻ"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                863,
+                "പലമുറ നാം പാടിടുക പരമനു സങ്കീർത്തനം"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                863,
+                "ധനം സുഖം സന്തോഷമെല്ലാം നമുക്കു തൻ തിരുചരണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 155.68432671081678,
+      "image": "../review-100-125/KK106-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                102,
+                149
+              ]
+            ],
+            "1": [
+              [
+                102,
+                149
+              ]
+            ],
+            "2": [
+              [
+                102,
+                149
+              ]
+            ],
+            "3": [
+              [
+                102,
+                149
+              ]
+            ],
+            "4": [
+              [
+                102,
+                149
+              ]
+            ],
+            "5": [
+              [
+                102,
+                149
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 153.67549668874173,
+      "image": "../review-100-125/KK106-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                151,
+                201
+              ]
+            ],
+            "1": [
+              [
+                151,
+                201
+              ]
+            ],
+            "2": [
+              [
+                151,
+                201
+              ]
+            ],
+            "3": [
+              [
+                151,
+                201
+              ]
+            ],
+            "4": [
+              [
+                151,
+                201
+              ]
+            ],
+            "5": [
+              [
+                151,
+                201
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "6",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0106-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Stuthichcheeduvin keerththangalh Devannu paadiduvin\nSthuthi uchitham manoharavum nallathumennarivin\n\n\nDevaadidevanee paaril vannu Paapiyé thèdi vannu\n\nVallabhanaai marichchuyarthu Jeevikkunnu namukkaai"
-    },
-    "1": {
-      "manglish": "1. Thirukkarangalh niraththivechchu Thaarakangalh gaganey\nOrukkeeyavan namukku rakshaa Maarggamathinnu munney\n\n-devaa..."
-    },
-    "2": {
-      "manglish": "2. Kandilla kannhukalhee Karunhayin karachalanam\nKètilla maanavarin kaathukalh Than vachanam\n\n\n\n-devaa..."
-    },
-    "3": {
-      "manglish": "3. Dhyaanikkuvin than kripakalh Pukazhththuvin than kriyakalh\nMaanithanaam than naama Mahimakalh varnnhikkuvin\n\n\n-devaa..."
-    },
-    "4": {
-      "manglish": "4. Thalamurayaayavan namukku Nalloru sankèthamaam\nPalamura naam paadiduka Paramanu sankeerththanam\n\n\n-devaa..."
-    },
-    "5": {
-      "manglish": "5. Manam thakarnnôr- kkarulhumavan Kripayodey paricharanham\nDhanam sukham san-thoshamellaam Namukku Than thirucharanham\n-devaa...\n\n\n\n\n\n\n\n\n\n\n          (M. E. Cherian)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The last two systems carry the shared chorus."
 }

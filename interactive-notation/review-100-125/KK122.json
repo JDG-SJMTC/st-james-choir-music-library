@@ -4,7 +4,7 @@
   "malTitle": "രാജരാജ ദൈവജാതൻ",
   "source": "Raajaraaja daivaraajan - yeshu mahaa raajan thaan\n\n\nNeecha neecha maanavaril jaathanai bhavichinnaalh\n\n1. Raajanam daaveedin vamshe...jaathayaaya kanyakayil\nDaasaveshamodu vannu - jaathi paalanam cheyvaan\n\n-raaja…\n\n2. Bheethi maanusharkkakannu.... Mode poorthiyaakuvaan\nNeethiman mashiha vannu - mediniyil bethlehem\n\n-raaja…\n\n3. Kaananathilaadumecha… gnaanamattidayarodu\nVaanasena koodivannu… gaanamothu paaduvaan\n\n-raaja…\n\n4. Thaarakam than shobha kandu - dooradesharaajarum\nMooru ponnu kunthurukkam - kaazhcha vechu kaanhuvaan\n-raaja…\n\n5. Naariyil pirhanna deva-nere vedana sahichu\nPaaridathil vannu chathuyirthu vismayam param...\n\n-raaja…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
+    6,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "6": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1
@@ -21,37 +26,287 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 488.7596899224806,
-      "image": "../../choir/KK-0122-notation-1.jpg",
-      "lanes": []
+      "height": 334.5736434108527,
+      "image": "../review-100-125/KK122-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              853
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                0,
+                49
+              ]
+            ],
+            "1": [
+              [
+                0,
+                49
+              ]
+            ],
+            "2": [
+              [
+                0,
+                49
+              ]
+            ],
+            "3": [
+              [
+                0,
+                49
+              ]
+            ],
+            "4": [
+              [
+                0,
+                49
+              ]
+            ],
+            "5": [
+              [
+                0,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                144,
+                853,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                144,
+                853,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                853,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                853,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                144,
+                853,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 154.1860465116279,
+      "image": "../review-100-125/KK122-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              843
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "6": [
+              [
+                52,
+                101
+              ]
+            ],
+            "1": [
+              [
+                106,
+                156
+              ]
+            ],
+            "2": [
+              [
+                218,
+                269
+              ]
+            ],
+            "3": [
+              [
+                329,
+                370
+              ]
+            ],
+            "4": [
+              [
+                427,
+                475
+              ]
+            ],
+            "5": [
+              [
+                541,
+                583
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                120,
+                843,
+                "രാജനാം ദാവീദിൻ വംശേജാതയായ കന്യകയിൽ"
+              ]
+            ],
+            "2": [
+              [
+                120,
+                843,
+                "ഭീതിമാനുഷർക്കകന്നു മോദപൂർ‍ത്തിയാകുവാൻ"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                843,
+                "കാനനത്തിലാടുമേച്ച ജ്ഞാനമറ്റിടയരോടു"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                843,
+                "താരകം തൻ ശോഭകു ദൂരദേശരാജരും"
+              ]
+            ],
+            "5": [
+              [
+                120,
+                843,
+                "നാരിയിൽ പിറന്ന ദേവനേറെ വേദന സഹിച്ചു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              843
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                157,
+                204
+              ]
+            ],
+            "2": [
+              [
+                270,
+                315
+              ]
+            ],
+            "3": [
+              [
+                371,
+                413
+              ]
+            ],
+            "4": [
+              [
+                476,
+                528
+              ]
+            ],
+            "5": [
+              [
+                584,
+                632
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                120,
+                843,
+                "ദാസവേഷമോടു വന്നു ജാതി പാലനം ചെയ്‌വാൻ"
+              ]
+            ],
+            "2": [
+              [
+                120,
+                843,
+                "നീതിമാൻ മശിഹാ വന്നു മേദിനിയിൽ ബേത്‌ലഹേ"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                843,
+                "വാനസേന കൂടിവന്നു ഗാനമൊത്തു പാടുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                843,
+                "മൂരുപൊന്നു കുന്തുരുക്കം കാഴ്ചവെച്ചു കാണുവാൻ"
+              ]
+            ],
+            "5": [
+              [
+                120,
+                843,
+                "പാരിടത്തിൽ വന്നു ചത്തുയിർത്തു വിസ്മയംപരം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "6",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0122-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Raajaraaja daivaraajan - yeshu mahaa raajan thaan\n\n\nNeecha neecha maanavaril jaathanai bhavichinnaalh"
-    },
-    "1": {
-      "manglish": "1. Raajanam daaveedin vamshe...jaathayaaya kanyakayil\nDaasaveshamodu vannu - jaathi paalanam cheyvaan\n\n-raaja…"
-    },
-    "2": {
-      "manglish": "2. Bheethi maanusharkkakannu.... Mode poorthiyaakuvaan\nNeethiman mashiha vannu - mediniyil bethlehem\n\n-raaja…"
-    },
-    "3": {
-      "manglish": "3. Kaananathilaadumecha… gnaanamattidayarodu\nVaanasena koodivannu… gaanamothu paaduvaan\n\n-raaja…"
-    },
-    "4": {
-      "manglish": "4. Thaarakam than shobha kandu - dooradesharaajarum\nMooru ponnu kunthurukkam - kaazhcha vechu kaanhuvaan\n-raaja…"
-    },
-    "5": {
-      "manglish": "5. Naariyil pirhanna deva-nere vedana sahichu\nPaaridathil vannu chathuyirthu vismayam param...\n\n-raaja…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Sing the upper lyric row of the second system first, then its lower row on the written repeat. The lyric cue returns to Raajaraaja."
 }

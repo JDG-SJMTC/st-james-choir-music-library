@@ -15,31 +15,538 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 1283.2304299889747,
-      "image": "../../choir/KK-0120-notation-1.jpg",
-      "lanes": []
+      "height": 331.0915104740904,
+      "image": "../review-100-125/KK120-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              181,
+              684
+            ],
+            [
+              702,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                28
+              ],
+              [
+                3,
+                16
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 133.43991179713342,
+      "image": "../review-100-125/KK120-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              867
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                16,
+                54
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 133.43991179713342,
+      "image": "../review-100-125/KK120-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              853
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                55,
+                89
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 120.39691289966925,
+      "image": "../review-100-125/KK120-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              654
+            ],
+            [
+              735,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                89,
+                92
+              ],
+              [
+                95,
+                103
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "width": 910,
+      "height": 147.4862183020948,
+      "image": "../review-100-125/KK120-page-1-system-5.png",
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              699
+            ],
+            [
+              721,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                104,
+                114
+              ],
+              [
+                95,
+                103
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "width": 910,
+      "height": 131.43329658213892,
+      "image": "../review-100-125/KK120-page-1-system-6.png",
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                104,
+                159
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "width": 910,
+      "height": 137.45314222712238,
+      "image": "../review-100-125/KK120-page-1-system-7.png",
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                159,
+                214
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 8,
+      "width": 910,
+      "height": 148.48952590959206,
+      "image": "../review-100-125/KK120-page-1-system-8.png",
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              841
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                214,
+                246
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 9,
       "width": 910,
-      "height": 1290.673289183223,
-      "image": "../../choir/KK-0120-notation-2.jpg",
-      "lanes": []
+      "height": 148.65342163355407,
+      "image": "../review-100-125/KK120-page-2-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                251,
+                303
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 10,
+      "width": 910,
+      "height": 139.61368653421633,
+      "image": "../review-100-125/KK120-page-2-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                304,
+                363
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 11,
+      "width": 910,
+      "height": 135.59602649006624,
+      "image": "../review-100-125/KK120-page-2-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                364,
+                420
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 12,
+      "width": 910,
+      "height": 130.57395143487858,
+      "image": "../review-100-125/KK120-page-2-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              575
+            ],
+            [
+              647,
+              838
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                421,
+                440
+              ],
+              [
+                444,
+                453
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 13,
+      "width": 910,
+      "height": 143.63134657836645,
+      "image": "../review-100-125/KK120-page-2-system-5.png",
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              844
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                453,
+                465
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 14,
+      "width": 910,
+      "height": 137.60485651214128,
+      "image": "../review-100-125/KK120-page-2-system-6.png",
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              891
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                444,
+                505
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 15,
+      "width": 910,
+      "height": 141.6225165562914,
+      "image": "../review-100-125/KK120-page-2-system-7.png",
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              873
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                506,
+                557
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 16,
+      "width": 910,
+      "height": 152.6710816777042,
+      "image": "../review-100-125/KK120-page-2-system-8.png",
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                557,
+                619
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 17,
+      "width": 910,
+      "height": 160.7064017660044,
+      "image": "../review-100-125/KK120-page-2-system-9.png",
+      "lanes": [
+        {
+          "name": "System 9 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              811
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                622,
+                668
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
+  "awaitingAlignment": false,
   "printed": [],
-  "pending": {
-    "1": {
-      "manglish": "1. Vaagdatha samboorthiyaayi thiruvavathaaram naranaai\nThiruvavathaaram eduthu narakuladevan -\nGoshaala thanniloru - pulthottiyil jaatham cheytha\nParishudha devaathmajane - anudinam paadi sthuthippin\nNaraganham koodi vannippin - thirumalar paadam"
-    },
-    "2": {
-      "manglish": "2. Thaalolathaarattathine ketturangeedaan - maattidayil\nPallhikondidaan - aattidayaraal sthuthiyelpaan\nMaalakhamaar koodi paadidaan - thaarakathe kandarinjeedaan\nMannavarum kaazhcha nalkeedaan\n\n\n\nRaajaavaachaarya guru - sthaanathrayam aetulakil\n\nKanyasthree amma thante - nirmala karangalh thannil\n\nKanmashaharan paramalokathin naadhan shishuvai\n\nMaaviye naamam japichaal - evarkkum moksham\nNirantharam cherum soubhagyam\n\n\n- vaagdatha..."
-    }
-  }
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "Stanza 1 is on the first page and stanza 2 on the second. Both pages retain their printed Malayalam. The final cue returns to Vaagdatha."
 }

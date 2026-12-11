@@ -4,11 +4,13 @@
   "malTitle": "കരുണാകരനാം പരനേ ശരണം",
   "source": "Karunhaakaranaam parane! - sharanham\nKanivishaharane! Thirukripa sharanham\nKaatharulhka sharanham - thriyekaa\nKaralhalinjeedanhame - kripaalo\nArunhodayamarulh vadive sharanham\nAlpha omegaave! Sharanham\nArulhvaradaa! Sharanham thriyekaa!\nAashishamarulhanhame kripaalo!\nAdhipathi vedanaadha! Sharanham\nAadhikalh theerkkuka thaatha sharanham\nAthugunhane! Sharanham thriyekaa!\nAamayam neekkanhame kripaalo!\nSharanham - sharanham - sharanham naadha!\nThiru arulh chorikayi-\nThtharunham thaatha\nVaranham kripatharanham thriyekaa!\nDurithamakattanhame kripaalo!\nNithyaa! Suradevaa! Sharanham\nSthuthyan eeshomashihaa! Sharanham\nSathyaathman! Sharanham thriyekaa!\nPadhyam varamarulhka kripaalo\n\n\n\n\n(Daveed Issahak)",
   "stanzas": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5
   ],
-  "stanzaLabels": {
-    "1": "Full lyrics"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -16,22 +18,343 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 776.2651933701658,
-      "image": "../../choir/KK-0102-notation-1.jpg",
-      "lanes": []
+      "height": 322.77348066298345,
+      "image": "../review-100-125/KK102-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              864
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                36
+              ]
+            ],
+            "2": [
+              [
+                142,
+                175
+              ]
+            ],
+            "3": [
+              [
+                268,
+                299
+              ]
+            ],
+            "4": [
+              [
+                403,
+                444
+              ]
+            ],
+            "5": [
+              [
+                553,
+                582
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                864,
+                "അരുണോദയമരുൾ വടിവേ ശരണം"
+              ]
+            ],
+            "3": [
+              [
+                138,
+                864,
+                "അധിപതി വേദനാഥാ! ശരണം"
+              ]
+            ],
+            "4": [
+              [
+                138,
+                864,
+                "ശരണം ശരണം ശരണം നാഥാ"
+              ]
+            ],
+            "5": [
+              [
+                138,
+                864,
+                "നിത്യാ! സുരവരദേവാ ശരണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 146.80662983425415,
+      "image": "../review-100-125/KK102-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              850
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                37,
+                74
+              ]
+            ],
+            "2": [
+              [
+                176,
+                201
+              ]
+            ],
+            "3": [
+              [
+                300,
+                338
+              ]
+            ],
+            "4": [
+              [
+                445,
+                487
+              ]
+            ],
+            "5": [
+              [
+                583,
+                617
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                850,
+                "അൽഫാ ഓമേഗാവേ! ശരണം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                850,
+                "ആധികൾ തീർക്കുക താതാ ശരണം"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                850,
+                "തിരുഅരുൾ ചൊരികയിത്തരുണം താതാ!"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                850,
+                "സ്തുത്യൻ ഈശോമശിഹാ ശരണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 140.77348066298342,
+      "image": "../review-100-125/KK102-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              867
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                75,
+                109
+              ]
+            ],
+            "2": [
+              [
+                202,
+                236
+              ]
+            ],
+            "3": [
+              [
+                339,
+                372
+              ]
+            ],
+            "4": [
+              [
+                488,
+                522
+              ]
+            ],
+            "5": [
+              [
+                618,
+                652
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                867,
+                "അരുൾവരദാ! ശരണം ത്രിയേകാ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                867,
+                "അതിഗുണനേ! ശരണം ത്രിയേകാ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                867,
+                "വരണം കൃപ തരണം ത്രിയേകാ!"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                867,
+                "സത്യാത്മൻ ശരണം ത്രിയേകാ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 165.91160220994476,
+      "image": "../review-100-125/KK102-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              853
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                110,
+                141
+              ]
+            ],
+            "2": [
+              [
+                237,
+                267
+              ]
+            ],
+            "3": [
+              [
+                373,
+                402
+              ]
+            ],
+            "4": [
+              [
+                523,
+                552
+              ]
+            ],
+            "5": [
+              [
+                653,
+                682
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                853,
+                "ആശിഷമരുളണമേ കൃപാലോ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                853,
+                "ആമയം നീക്കണമേ കൃപാലോ!"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                853,
+                "ദുരിതമകറ്റണമേ കൃപാലോ!"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                853,
+                "പഥ്യം വരമരുൾക കൃപാലോ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0102-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "Karunhaakaranaam parane! - sharanham\nKanivishaharane! Thirukripa sharanham\nKaatharulhka sharanham - thriyekaa\nKaralhalinjeedanhame - kripaalo\nArunhodayamarulh vadive sharanham\nAlpha omegaave! Sharanham\nArulhvaradaa! Sharanham thriyekaa!\nAashishamarulhanhame kripaalo!\nAdhipathi vedanaadha! Sharanham\nAadhikalh theerkkuka thaatha sharanham\nAthugunhane! Sharanham thriyekaa!\nAamayam neekkanhame kripaalo!\nSharanham - sharanham - sharanham naadha!\nThiru arulh chorikayi-\nThtharunham thaatha\nVaranham kripatharanham thriyekaa!\nDurithamakattanhame kripaalo!\nNithyaa! Suradevaa! Sharanham\nSthuthyan eeshomashihaa! Sharanham\nSathyaathman! Sharanham thriyekaa!\nPadhyam varamarulhka kripaalo\n\n\n\n\n(Daveed Issahak)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23
 }

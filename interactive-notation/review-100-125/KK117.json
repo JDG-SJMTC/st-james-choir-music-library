@@ -4,16 +4,13 @@
   "malTitle": "അത്യത്ഭുതമേ അത്യത്ഭുതമേ",
   "source": "Athyalbhuthamey Athyalbhuthamey\nPaavana Dèvèshan\nSurapuramee nararudey pèr-kkaai vedinju\n\n-Athyalbhuthamey...\n\n1. Maattin shaalayil shishu avatharichchu\nAattidayar surar vaachakam kèttu\nKeettusheelakalhil Rajaney kandu (2)\n\n\n-Dèvèshan sura…\n\n2. Lôkôddhaarakan Yeshu janichchu\nLôkôlpaththikk-aadhaaramavan\nLôkaththin velhicham irulhiludichchu (2)\n\n\n-Dèvèshan sura…\n\n3. Poorvadigvaasikalh shaastrikalh moovar\nDooravey kandu thaaraka shobha\nKaaranham grahichchu kaazhchakalh vechchu (2)\n-Dèvèshan sura…\n\n4. Maanavanaathan neethiyin sooryan\nKanyaka suthanaai vishudhdhaamthajanaai\nManushyanaai theernnu vachanamaam Daivam (2)\n-Dèvèshan sura…\n\n\n5. Naathaa! Thaavakasannidhou njangalh\nAadaravodey vanhangeedunnu\nEe drisha sneham nithyam shlaaghyam (2)\n\n-Dèvèshan sura…\n\n\n\n\n\n\n\n\n\n\n       (Rev. K.P. Philip)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,528 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 1040.7182320441989,
-      "image": "../../choir/KK-0117-notation-1.jpg",
-      "lanes": []
+      "height": 335.8453038674033,
+      "image": "../review-100-125/KK117-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              155,
+              864
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                48
+              ]
+            ],
+            "2": [
+              [
+                0,
+                48
+              ]
+            ],
+            "3": [
+              [
+                0,
+                48
+              ]
+            ],
+            "4": [
+              [
+                0,
+                48
+              ]
+            ],
+            "5": [
+              [
+                0,
+                48
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                155,
+                864,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                155,
+                864,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                155,
+                864,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                155,
+                864,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 129.71270718232043,
+      "image": "../review-100-125/KK117-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              864
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                49,
+                88
+              ]
+            ],
+            "2": [
+              [
+                49,
+                88
+              ]
+            ],
+            "3": [
+              [
+                49,
+                88
+              ]
+            ],
+            "4": [
+              [
+                49,
+                88
+              ]
+            ],
+            "5": [
+              [
+                49,
+                88
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                864,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                864,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                122,
+                864,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                122,
+                864,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 153.84530386740332,
+      "image": "../review-100-125/KK117-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              802
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                31
+              ]
+            ],
+            "2": [
+              [
+                0,
+                31
+              ]
+            ],
+            "3": [
+              [
+                0,
+                31
+              ]
+            ],
+            "4": [
+              [
+                0,
+                31
+              ]
+            ],
+            "5": [
+              [
+                0,
+                31
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                802,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                802,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                122,
+                802,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                122,
+                802,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 135.74585635359117,
+      "image": "../review-100-125/KK117-page-1-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              870
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                114,
+                169
+              ]
+            ],
+            "2": [
+              [
+                245,
+                291
+              ]
+            ],
+            "3": [
+              [
+                368,
+                421
+              ]
+            ],
+            "4": [
+              [
+                504,
+                554
+              ]
+            ],
+            "5": [
+              [
+                643,
+                690
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                120,
+                870,
+                "ലോകോദ്ധാരകൻ യേശു ജനിച്ചു ലോകോൽപത്തിക്ക്"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                870,
+                "പൂർവ്വദിഗ്വാസികൾ ശാസ്ത്രികൾ മൂവർ ദൂരവേ കണ്ടു"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                870,
+                "മാനവനാഥൻ നീതിയിൻ സൂര്യൻ കന്യകസുതനായ്"
+              ]
+            ],
+            "5": [
+              [
+                120,
+                870,
+                "നാഥാ! താവകസന്നിധൗ ഞങ്ങൾ ആദരവോടെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "width": 910,
+      "height": 141.77900552486187,
+      "image": "../review-100-125/KK117-page-1-system-5.png",
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              372
+            ],
+            [
+              376,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                170,
+                185
+              ],
+              [
+                186,
+                218
+              ]
+            ],
+            "2": [
+              [
+                291,
+                304
+              ],
+              [
+                305,
+                341
+              ]
+            ],
+            "3": [
+              [
+                422,
+                437
+              ],
+              [
+                438,
+                479
+              ]
+            ],
+            "4": [
+              [
+                555,
+                576
+              ],
+              [
+                577,
+                617
+              ]
+            ],
+            "5": [
+              [
+                691,
+                705
+              ],
+              [
+                706,
+                741
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                372,
+                "ആധാരമവൻ"
+              ],
+              [
+                376,
+                877,
+                "ലോകത്തിൻ വെളിച്ചം ഇരുളിലുദിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                372,
+                "താരകശോഭ"
+              ],
+              [
+                376,
+                877,
+                "കാരണം ഗ്രഹിച്ചു കാഴ്ചകൾ വെച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                372,
+                "വിശുദ്ധാത്മജനായ്"
+              ],
+              [
+                376,
+                877,
+                "മനുഷ്യനായ് തീർന്നു വചനമാം ദൈവം"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                372,
+                "വണങ്ങീടുന്നു"
+              ],
+              [
+                376,
+                877,
+                "ഈ ദൃശസ്നേഹം നിത്യം ശ്ലാഘ്യം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "width": 910,
+      "height": 143.79005524861878,
+      "image": "../review-100-125/KK117-page-1-system-6.png",
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                88
+              ]
+            ],
+            "2": [
+              [
+                40,
+                88
+              ]
+            ],
+            "3": [
+              [
+                40,
+                88
+              ]
+            ],
+            "4": [
+              [
+                40,
+                88
+              ]
+            ],
+            "5": [
+              [
+                40,
+                88
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0117-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Athyalbhuthamey Athyalbhuthamey\nPaavana Dèvèshan\nSurapuramee nararudey pèr-kkaai vedinju\n\n-Athyalbhuthamey..."
-    },
-    "1": {
-      "manglish": "1. Maattin shaalayil shishu avatharichchu\nAattidayar surar vaachakam kèttu\nKeettusheelakalhil Rajaney kandu (2)\n\n\n-Dèvèshan sura…"
-    },
-    "2": {
-      "manglish": "2. Lôkôddhaarakan Yeshu janichchu\nLôkôlpaththikk-aadhaaramavan\nLôkaththin velhicham irulhiludichchu (2)\n\n\n-Dèvèshan sura…"
-    },
-    "3": {
-      "manglish": "3. Poorvadigvaasikalh shaastrikalh moovar\nDooravey kandu thaaraka shobha\nKaaranham grahichchu kaazhchakalh vechchu (2)\n-Dèvèshan sura…"
-    },
-    "4": {
-      "manglish": "4. Maanavanaathan neethiyin sooryan\nKanyaka suthanaai vishudhdhaamthajanaai\nManushyanaai theernnu vachanamaam Daivam (2)\n-Dèvèshan sura…"
-    },
-    "5": {
-      "manglish": "5. Naathaa! Thaavakasannidhou njangalh\nAadaravodey vanhangeedunnu\nEe drisha sneham nithyam shlaaghyam (2)\n\n-Dèvèshan sura…\n\n\n\n\n\n\n\n\n\n\n       (Rev. K.P. Philip)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "Repeat the marked phrase on system 5. At D.S. al Fine, return to Athyalbhuthamey on system 3."
 }

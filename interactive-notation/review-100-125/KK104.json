@@ -18,34 +18,324 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 508.35176991150445,
-      "image": "../../choir/KK-0104-notation-1.jpg",
-      "lanes": []
+      "height": 344.2699115044248,
+      "image": "../review-100-125/KK104-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              165,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                50
+              ]
+            ],
+            "2": [
+              [
+                196,
+                236
+              ]
+            ],
+            "3": [
+              [
+                372,
+                411
+              ]
+            ],
+            "4": [
+              [
+                543,
+                584
+              ]
+            ],
+            "5": [
+              [
+                725,
+                770
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                165,
+                875,
+                "ആദിമനുഷ്യൻ ചതിവിൽ ആയതിനെ കു"
+              ]
+            ],
+            "3": [
+              [
+                165,
+                875,
+                "ബാലഗണമേ! വരുവിൻ ശീലമുടൻ കൂടി"
+              ]
+            ],
+            "4": [
+              [
+                165,
+                875,
+                "ദൂതരെല്ലാം മോദമുടൻ നാഥനെക്കൊണ്ടാടി"
+              ]
+            ],
+            "5": [
+              [
+                165,
+                875,
+                "ശക്തിയാൽ ചരാചരങ്ങൾ ഒക്കെയും ഉണ്ടാക്കി"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              165,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                102,
+                143
+              ]
+            ],
+            "2": [
+              [
+                280,
+                320
+              ]
+            ],
+            "3": [
+              [
+                451,
+                494
+              ]
+            ],
+            "4": [
+              [
+                627,
+                674
+              ]
+            ],
+            "5": [
+              [
+                816,
+                857
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                165,
+                875,
+                "വേദപരൻ നീതി തികവാവതിനായ്പു"
+              ]
+            ],
+            "3": [
+              [
+                165,
+                875,
+                "ചേലോടു പാദം വണങ്ങാൻ ഗീതഗണം തേടി"
+              ]
+            ],
+            "4": [
+              [
+                165,
+                875,
+                "താതസുതാത്മാക്കൾക്കു നൽഗീതങ്ങളെ പാടി"
+              ]
+            ],
+            "5": [
+              [
+                165,
+                875,
+                "ഭക്തിയായ് നടപ്പതിന്നു മാർഗ്ഗമൊന്നുമാക്കി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 164.08185840707964,
+      "image": "../review-100-125/KK104-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              863
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                101
+              ]
+            ],
+            "2": [
+              [
+                237,
+                279
+              ]
+            ],
+            "3": [
+              [
+                412,
+                450
+              ]
+            ],
+            "4": [
+              [
+                585,
+                626
+              ]
+            ],
+            "5": [
+              [
+                771,
+                815
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                863,
+                "ഭീതിഭുവനത്തിൽനിന്നു പോവതിനായ്ക്കൊ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                863,
+                "കോലാഹലവാണികളാലല്ലേലുയ്യാ പാടി"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                863,
+                "സാദരം സിംഹാസനത്തിൽ നാലു ചുറ്റും കൂടി"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                863,
+                "യുക്തിയാൽ തരാതരത്തിൽ എത്രയും നന്നാക്കി"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              863
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                144,
+                191
+              ]
+            ],
+            "2": [
+              [
+                321,
+                367
+              ]
+            ],
+            "3": [
+              [
+                495,
+                538
+              ]
+            ],
+            "4": [
+              [
+                675,
+                720
+              ]
+            ],
+            "5": [
+              [
+                858,
+                903
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                863,
+                "ഖേദമൊഴിപ്പാൻ മരണം ജയിച്ചവന്നു സ്തോത്രം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                863,
+                "ഏലോഹിം പിതാസുതനാത്മാവിനെയും സ്തുതിപ്പിൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                863,
+                "ശ്വേതവസ്ത്രങ്ങൾ ധരിച്ചു കൂടുന്നതു മോടി"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                863,
+                "മുക്തിയിൽ നടത്തുന്ന ത്രിയേകനെന്നും സ്തോത്രം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0104-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Aadithya chandraadikalhe chamachavanu sthothram\nBodhichathellaam kshanathil thikachavanu sthothram\nAeden kaavil aadam havvayodum palavrindam\nModamudan srishticheytha naadhanennum sthothram"
-    },
-    "2": {
-      "manglish": "2. Aadi manushyan chathivil aayathine kandu\nBheethi bhuvanathil ninnupovathinaaykkondu\nVaedaparan-neethi thikavaavathinai pandu\nKhedamozhippaan maranham jayichavanu sthothram"
-    },
-    "3": {
-      "manglish": "3. Baalaganhame! Varuvin sheelamudan koodi\nKolahala vaanhikalhai haaleluyya paadi\nChelodu paadam vanangaan geethaganham thedi\nAeloheem pithaasuthanaathmavine sthuthippin"
-    },
-    "4": {
-      "manglish": "4. Dootharellaam modamudan naadhanekkondaadi\nSaadaram simhasanathin naaluchuttim koodi\nThaathasuthaathmaakalhkku nalgeethangalhe paadi\nShwethavasthrangalh dharichu koodunnathu modi"
-    },
-    "5": {
-      "manglish": "5. Shakthiyaal charaacharangalh okkeyum undaakki\nYukthiyaal tharaatharathil ethrayum nannakki\nBhakthiyay nadappathinu maargamonnundakki\nMukthiyil nadathunna thriyekanennum sthothram\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "Sing the upper lyric row across both systems first, then repeat with the lower lyric row."
 }
