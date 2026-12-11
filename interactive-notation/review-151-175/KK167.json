@@ -1,0 +1,353 @@
+{
+  "song": "KK-0167",
+  "title": "Paramaanandam Anubhavippan",
+  "malTitle": "പരമാനന്ദം അനുഭവിപ്പാൻ",
+  "source": "1. Paramaanandamanubhavipaan\nVaruvin narare viranjodi - ningal\n\n2. Paramonnathaneshu ithaa!\nArikil varuvaanura cheythidunnu\n\n3. Paripaavanamee vachanam\nOru kaalathilum varikilla bhetham\n\n4. Paramonnatha vaakyamithaa\nshariyaayi ninnodaru cheythidunnu\n\n5. Varika thirusannidhiyil\nParamaarththamellaam paranjeeduka nee\n\n6. Oru maathrayum paartheedaathe\nVeruththettu parhanjozhinjidu-paapam\n\n7. Thiruchorayinaale ninte\nPeriyoru paapam kazhukeedumavan\n\n8. Pirhakotterhinjeedamennu\nParhayunnathine arinjeeduka nee\n  (T.J. Varkey)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK167-page-1-system-1.png",
+      "width": 910,
+      "height": 331.8232044198895,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                48
+              ]
+            ],
+            "2": [
+              [
+                67,
+                110
+              ]
+            ],
+            "3": [
+              [
+                128,
+                172
+              ]
+            ],
+            "4": [
+              [
+                190,
+                236
+              ]
+            ],
+            "5": [
+              [
+                254,
+                303
+              ]
+            ],
+            "6": [
+              [
+                320,
+                371
+              ]
+            ],
+            "7": [
+              [
+                391,
+                436
+              ]
+            ],
+            "8": [
+              [
+                451,
+                496
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                883,
+                "പരമോന്നതനേശു ഇതാ അരികിൽ വരുവാനുര"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                883,
+                "പരിപാവനമീവചനം ഒരുകാലത്തിലും വരി"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                883,
+                "പരമോന്നതവാക്യമിതാ ശരിയായ് നിന്നോടിന്നുര"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                883,
+                "വരിക തിരുസന്നിധിയിൽ പരമാർത്ഥമെല്ലാം പറ"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                883,
+                "ഒരു മാത്രയും പാർത്തിടാതെ വെറുത്തേറ്റു പറഞ്ഞൊ"
+              ]
+            ],
+            "7": [
+              [
+                143,
+                883,
+                "തിരുച്ചോരയിനാലെ നിന്റെ പെരിയൊരു പാപം കഴു"
+              ]
+            ],
+            "8": [
+              [
+                143,
+                883,
+                "പിറകോട്ടെറിഞ്ഞീടാമെന്നു പറയുന്നതിനെ അറി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK167-page-1-system-2.png",
+      "width": 910,
+      "height": 206.13259668508286,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              103,
+              340
+            ],
+            [
+              348,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                62
+              ],
+              [
+                29,
+                62
+              ]
+            ],
+            "2": [
+              [
+                111,
+                123
+              ],
+              [
+                92,
+                123
+              ]
+            ],
+            "3": [
+              [
+                172,
+                185
+              ],
+              [
+                152,
+                185
+              ]
+            ],
+            "4": [
+              [
+                237,
+                249
+              ],
+              [
+                216,
+                249
+              ]
+            ],
+            "5": [
+              [
+                303,
+                315
+              ],
+              [
+                278,
+                315
+              ]
+            ],
+            "6": [
+              [
+                371,
+                386
+              ],
+              [
+                350,
+                386
+              ]
+            ],
+            "7": [
+              [
+                436,
+                446
+              ],
+              [
+                415,
+                446
+              ]
+            ],
+            "8": [
+              [
+                496,
+                507
+              ],
+              [
+                476,
+                507
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                103,
+                340,
+                "ചെയ്തിടുന്നു"
+              ],
+              [
+                348,
+                879,
+                "അരികിൽ വരുവാനുരചെയ്തിടുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                340,
+                "കില്ല ഭേദം"
+              ],
+              [
+                348,
+                879,
+                "ഒരുകാലത്തിലും വരികില്ല ഭേദം"
+              ]
+            ],
+            "4": [
+              [
+                103,
+                340,
+                "ചെയ്തീടുന്നു"
+              ],
+              [
+                348,
+                879,
+                "ശരിയായ് നിന്നോടിന്നുരചെയ്തീടുന്നു"
+              ]
+            ],
+            "5": [
+              [
+                103,
+                340,
+                "ഞ്ഞീടുക നീ"
+              ],
+              [
+                348,
+                879,
+                "പരമാർത്ഥമെല്ലാം പറഞ്ഞീടുക നീ"
+              ]
+            ],
+            "6": [
+              [
+                103,
+                340,
+                "ഴിഞ്ഞീടു പാപം"
+              ],
+              [
+                348,
+                879,
+                "വെറുത്തേറ്റു പറഞ്ഞൊഴിഞ്ഞീടു പാപം"
+              ]
+            ],
+            "7": [
+              [
+                103,
+                340,
+                "കീടുമവൻ"
+              ],
+              [
+                348,
+                879,
+                "പെരിയൊരു പാപം കഴുകീടുമവൻ"
+              ]
+            ],
+            "8": [
+              [
+                103,
+                340,
+                "ഞ്ഞീടുക നീ"
+              ],
+              [
+                348,
+                879,
+                "പറയുന്നതിനെ അറിഞ്ഞീടുക നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second verse line begins on system 1 and repeats on system 2. Check the point where each verse crosses onto system 2."
+}

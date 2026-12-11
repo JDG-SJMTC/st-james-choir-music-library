@@ -1,0 +1,62 @@
+{
+  "song": "KK-0175",
+  "title": "Odi Vaa Krupayaam Nadiyarikil",
+  "malTitle": "ഓടി വാ കൃപയാം നദിയരികിൽ",
+  "source": "Odivaa kripayaam nathiyarikil – nintey\nmalinatha neekkaan paapi\nOdivaa kripayaam nathiyarikil\n\n1. Thèdi ninney kaanhmaanèttam\nVaadi vazhannavannullham -\nÔdivannu paadukalhangèttu kurishil\nNèdi nintey raksha Yeshu\nMôdiyoduyirththu Pithaa-\nvôdirunnu madhyasthanaa-\naikkenhapèkshikkunnu vegam       -odivaa...\n\n2.Ashudhdhikalhozhichchu nin\nAkruthyangalhakatteedaan\nVishudhdhiyinnuravayeththuranna maarvil\nKulhichu nee anudinam\nVelhuppinchchankiye pinney\nKudichcheedil thadichchu nee\nVishudhdhanaai valharneedum      -odivaa...\n\n3. Parishudhdhaathmaavu nintey\nMaranhaavasthaye kandu\nKaralhalinjarikil vanneduththu ninney\nThirujeevan oothi ninnil\nMaruroopamaakki ninney\nThirusnaanam nalkiyavan\nParishudhdhanaai nadaththum      -odivaa...\n\n4. Sathyamaam thiruvachanam\nShuddhivaruththidum ninney\nShuddhiyin vazhiyathil nadaththum vachanam\nNithyam nintey paadangalhkku\nSathyavelhichcham thannittu\nShuddhathayin shuddhasthala\nThhetthuvôlham thunhachcheedum  -odivaa...\n\n5. Shuddhiyinnalankaaraththil\nShuddhimaanmaarey sthuthippin\nShuddhathayil vasikkum Yahovaye ningalh\nNithyam nithyam valharnnu naam\nShuddhathayil muthirnnu paa-\npaththey nashippichcheedukil\nKristhuvil jeevichcheedumnaam     -odivaa...\n(M. Mathen)",
+  "stanzas": [
+    0,
+    1,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 755.1491712707183,
+      "image": "../../choir/KK-0175-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 1443.6542669584246,
+      "image": "../../choir/KK-0175-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0175-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Odivaa kripayaam nathiyarikil – nintey\nmalinatha neekkaan paapi\nOdivaa kripayaam nathiyarikil"
+    },
+    "1": {
+      "manglish": "1. Thèdi ninney kaanhmaanèttam\nVaadi vazhannavannullham -\nÔdivannu paadukalhangèttu kurishil\nNèdi nintey raksha Yeshu\nMôdiyoduyirththu Pithaa-\nvôdirunnu madhyasthanaa-\naikkenhapèkshikkunnu vegam       -odivaa...\n\n2.Ashudhdhikalhozhichchu nin\nAkruthyangalhakatteedaan\nVishudhdhiyinnuravayeththuranna maarvil\nKulhichu nee anudinam\nVelhuppinchchankiye pinney\nKudichcheedil thadichchu nee\nVishudhdhanaai valharneedum      -odivaa..."
+    },
+    "3": {
+      "manglish": "3. Parishudhdhaathmaavu nintey\nMaranhaavasthaye kandu\nKaralhalinjarikil vanneduththu ninney\nThirujeevan oothi ninnil\nMaruroopamaakki ninney\nThirusnaanam nalkiyavan\nParishudhdhanaai nadaththum      -odivaa..."
+    },
+    "4": {
+      "manglish": "4. Sathyamaam thiruvachanam\nShuddhivaruththidum ninney\nShuddhiyin vazhiyathil nadaththum vachanam\nNithyam nintey paadangalhkku\nSathyavelhichcham thannittu\nShuddhathayin shuddhasthala\nThhetthuvôlham thunhachcheedum  -odivaa..."
+    },
+    "5": {
+      "manglish": "5. Shuddhiyinnalankaaraththil\nShuddhimaanmaarey sthuthippin\nShuddhathayil vasikkum Yahovaye ningalh\nNithyam nithyam valharnnu naam\nShuddhathayil muthirnnu paa-\npaththey nashippichcheedukil\nKristhuvil jeevichcheedumnaam     -odivaa...\n(M. Mathen)"
+    }
+  }
+}

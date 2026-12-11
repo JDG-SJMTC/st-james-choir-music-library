@@ -1,0 +1,226 @@
+{
+  "song": "KK-0165",
+  "title": "Mannamayamaam Eeyulakil",
+  "malTitle": "മണ്ണമയമാം ഈയുലകിൽ",
+  "source": "1. Manhmayamaam ee ulakil  Kaanhmathum maaya\nVan mahima dhanam sukhangalh Sakalavum maaya\n\n 2. Mannil nammalh jeevithamo Pulliney polèy\nInnu kandu naalhey vaadum Pookkalhey polèy\n\n\n-Manh...\n\n3. Dhaanyam dhanam laabham keerthi Haa! Nashtamaakum\nMaanya mithraraakey nammey Pirinjinim pôkum\n\n\n-Manh...\n\n4. Èzhu paththo èréyaayaal enhpathu maathram\nNeelhum aayussathu ninachchaal Kashtatha maathram\n\n-Manh...\n\n5. Loka marubhoovil marthyar Aashrayam thèdi\nShôka kodum veyililayyo Veezhunnu vaadi\n\n\n-Manh...\n\n6. Daiva makkalh namukku swarggam Haa! Swantha dèsham\nKèvalamippaaridamo verum paradèsham\n\n\n-Manh…\n\n\n\n\n\n\n\n\n\n\n\n\n(M.E. Cherian)\n\n\n\n\n\n\n\n\n\n\nKristhuvinkalekkullha Kshanham",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK165-page-1-system-1.png",
+      "width": 910,
+      "height": 334.20353982300884,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                44
+              ]
+            ],
+            "2": [
+              [
+                95,
+                135
+              ]
+            ],
+            "3": [
+              [
+                194,
+                243
+              ]
+            ],
+            "4": [
+              [
+                303,
+                344
+              ]
+            ],
+            "5": [
+              [
+                409,
+                450
+              ]
+            ],
+            "6": [
+              [
+                506,
+                556
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "മണ്ണിൽ നമ്മൾ ജീവിതമോ പുല്ലിനെപ്പോലെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ധാന്യം ധനം ലാഭം കീർത്തി ഹാ! നഷ്ടമാകും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ഏഴു പത്തോ ഏറെയായാൽ എൺപതോ മാത്രം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ലോകമരുഭൂവിൽ മർത്യർ ആശ്രയം തേടി"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ദൈവമക്കൾ നമുക്കു സ്വർഗ്ഗം ഹാ! സ്വന്ത ദേശം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK165-page-1-system-2.png",
+      "width": 910,
+      "height": 141.93584070796462,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                89
+              ]
+            ],
+            "2": [
+              [
+                136,
+                178
+              ]
+            ],
+            "3": [
+              [
+                244,
+                287
+              ]
+            ],
+            "4": [
+              [
+                345,
+                394
+              ]
+            ],
+            "5": [
+              [
+                451,
+                490
+              ]
+            ],
+            "6": [
+              [
+                557,
+                592
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ഇന്നു കണ്ടു നാളെ വാടും പൂക്കളെപ്പോലെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മാന്യമിത്രരാകെ നമ്മെ പിരിഞ്ഞിനി പോകും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നീളും ആയുസ്സതു നിനച്ചാൽ കഷ്ടത മാത്രം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ശോകക്കൊടുംവെയിലിലയ്യോ വീഴുന്നു വാടി"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "കേവലമിപ്പാരിടമോ വെറും പരദേശം"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the two systems carries one printed verse line."
+}

@@ -1,0 +1,65 @@
+{
+  "song": "KK-0170",
+  "title": "Njaan Cheytha Paathakam",
+  "malTitle": "ഞാൻ ചെയ്ത പാതകം",
+  "source": "Tune: There’s a glorious kingdom\n\n\n1. Njaan cheitha paathakam enganey pom paapa-\nNaashakan evideyundey?\nShreeyeshu rakshakan paapikalhkaayi krooshil\nPraanhaney vittillayyo\n\n\nKodum paapiyenney rakshippaan rakshippaan\nKodum paapiyenney rakshippaan rakshippaan\n\nThiru thalayil Avan mulhmudi dharichchaan\n\nKodum paapiyenney rakshikkaan\n\n2. Lokaththin paapikalh moksham chèraan Avan\nKannhuneerozhukki yallo\nDaahikkunna narar jeevayaattil daaham\nTheerppathinaai varattey\n\n\n\n-kodum...\n\n3. Paapiyaa mennude paapamorthu mana-\nsthaapaththodey vannappolh\nKallullham neekki Than aathmaavinaal en\nUllham thrippaadey cherththaan\n\n\n-kodum...\n\n4. Ethu paapikalhkkum raksha nalkaan Avan\nPraapthanaam Karthanallo\nPaapathey veruththu  Karththanil nee nambu\nMoksham chèraam ninakku\n\n\n-kodum...\n\n5. Ithrabhaagyam thanna Yeshuvinu prathi\nNjaanenthu kodukendu-entey\nPoornha shakthiyodey Thannaamaththey ennum\nvaazhthipukazhththeedumey\n\n\n-kodum...\n\n\n\n\n\n\n\n\n\n          (John Easow: Malabar)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1381.8886462882097,
+      "image": "../../choir/KK-0170-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 928.9375684556408,
+      "image": "../../choir/KK-0170-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0170-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Tune: There’s a glorious kingdom"
+    },
+    "1": {
+      "manglish": "1. Njaan cheitha paathakam enganey pom paapa-\nNaashakan evideyundey?\nShreeyeshu rakshakan paapikalhkaayi krooshil\nPraanhaney vittillayyo\n\n\nKodum paapiyenney rakshippaan rakshippaan\nKodum paapiyenney rakshippaan rakshippaan\n\nThiru thalayil Avan mulhmudi dharichchaan\n\nKodum paapiyenney rakshikkaan"
+    },
+    "2": {
+      "manglish": "2. Lokaththin paapikalh moksham chèraan Avan\nKannhuneerozhukki yallo\nDaahikkunna narar jeevayaattil daaham\nTheerppathinaai varattey\n\n\n\n-kodum..."
+    },
+    "3": {
+      "manglish": "3. Paapiyaa mennude paapamorthu mana-\nsthaapaththodey vannappolh\nKallullham neekki Than aathmaavinaal en\nUllham thrippaadey cherththaan\n\n\n-kodum..."
+    },
+    "4": {
+      "manglish": "4. Ethu paapikalhkkum raksha nalkaan Avan\nPraapthanaam Karthanallo\nPaapathey veruththu  Karththanil nee nambu\nMoksham chèraam ninakku\n\n\n-kodum..."
+    },
+    "5": {
+      "manglish": "5. Ithrabhaagyam thanna Yeshuvinu prathi\nNjaanenthu kodukendu-entey\nPoornha shakthiyodey Thannaamaththey ennum\nvaazhthipukazhththeedumey\n\n\n-kodum...\n\n\n\n\n\n\n\n\n\n          (John Easow: Malabar)"
+    }
+  }
+}

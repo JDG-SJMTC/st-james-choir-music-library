@@ -1,0 +1,57 @@
+{
+  "song": "KK-0162",
+  "title": "Deham Mannaakum Munpe",
+  "malTitle": "ദേഹം മണ്ണാകും മുമ്പേ",
+  "source": "Deham mannhaakum mumbe thedikolh! Daiva-kripa\n\n\n\nLokavazhcha odungum kaalam vaazhuvaan\n\n\n\nEka rakshaakaranaam - yeshuve chernnukolhka\n\n-deham…\n\n1. Baalatha, komalhathvam - vaadum poovodu thulyam\nBalavum rakthathilhappum soukhyavum elaam\nPaaril aarhkkum urhappaan - paadullhathallayallo\n\n-deham...\n\n2. Rogangal angumingum dehathil paarthidunnu\nEkan kalpicheedumbolh ekamaayava\nVegam koodi njerukkum - pokum jeevan athinaal\n\n-deham...\n\n3. Chuttilum aapathukalh thuka bahuvaayingunde!\nThetti nilpaan ninakku sheshiyillayyo\nPattikolh nee parane - bhayannukolh neramellaam\n\n-deham…\n\n4. Kaazhcha mangidum mumbe - kaathadacheedum mumbe-\nKaayamengum tharichu maravikkum mumbe-\nBodham neengidum mumbe - bheethi pidikoodum mumbe\n-deham…\n\n5. Kroorapekkoottam vannu - kondupoyidum mumbe-\nGhorapaathalhatheeyil veenhu pom mumbe-\nKaarunhya karthan yeshu naadhane chernnukolhka\n\n-deham…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 774.2541436464088,
+      "image": "../../choir/KK-0162-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0162-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Deham mannhaakum mumbe thedikolh! Daiva-kripa\n\n\n\nLokavazhcha odungum kaalam vaazhuvaan\n\n\n\nEka rakshaakaranaam - yeshuve chernnukolhka\n\n-deham…"
+    },
+    "1": {
+      "manglish": "1. Baalatha, komalhathvam - vaadum poovodu thulyam\nBalavum rakthathilhappum soukhyavum elaam\nPaaril aarhkkum urhappaan - paadullhathallayallo\n\n-deham..."
+    },
+    "2": {
+      "manglish": "2. Rogangal angumingum dehathil paarthidunnu\nEkan kalpicheedumbolh ekamaayava\nVegam koodi njerukkum - pokum jeevan athinaal\n\n-deham..."
+    },
+    "3": {
+      "manglish": "3. Chuttilum aapathukalh thuka bahuvaayingunde!\nThetti nilpaan ninakku sheshiyillayyo\nPattikolh nee parane - bhayannukolh neramellaam\n\n-deham…"
+    },
+    "4": {
+      "manglish": "4. Kaazhcha mangidum mumbe - kaathadacheedum mumbe-\nKaayamengum tharichu maravikkum mumbe-\nBodham neengidum mumbe - bheethi pidikoodum mumbe\n-deham…"
+    },
+    "5": {
+      "manglish": "5. Kroorapekkoottam vannu - kondupoyidum mumbe-\nGhorapaathalhatheeyil veenhu pom mumbe-\nKaarunhya karthan yeshu naadhane chernnukolhka\n\n-deham…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
+    }
+  }
+}

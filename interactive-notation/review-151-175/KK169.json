@@ -1,0 +1,57 @@
+{
+  "song": "KK-0169",
+  "title": "Paapi Paranarikil Varika Nee",
+  "malTitle": "പാപി പരനരികിൽ വരിക നീ",
+  "source": "Paa-pee paranarikil varika nee-\n\n\nNinte durithamakattumavan -\n\n-paapee…\n\n\nDeenaril manassalivudayavanaamivane\n\n\nKandu ke-nhu pizha thaa-nhu paranjeeduka\n-paapee…\n\n1. Mahathwa simhaasanathe vedinju ninperkku\nBahuthwa senakalhude sthuthikalh marhannu\nIhathil naravadivu dharichelhiyavanayi\nMahathwam ninakku varuthuvathinnithu ninachu\n\n-paapee...\n\n\n\n2. Thala chaayicheeduvathinidam kidayaathe\nAlanju ninnude paapavalayarhuppaanai\nValiya daivam ninnodu balamai vaaducheedunna-\nThalivu kondallayo nin malinatha neekkumavan\n\n-papee…\n\n3. Alanju vazhi vedinju nadannalanjoro-\ndanhanju varunnathinu paranju vaikathe\nNiranja karunhayode paranjidunnippozhum nee\nMaranjidaathodivaa nin niranja paapamakattum\n\n-paapee…\n\n4. Periya paadukalhettu karunhaye kaatti\nThiruninham chorinju ninnude kadam veetti\nArikil varunnavere anhappaan thrikaram neetti\nMaruvinnorakhilesha-nnarikil vaa thinma vittu\n\n-papee…\n\n5. Elhiyavarodu thirukkarunhakalh thonni\nThelhiyichu vishudha vazhiyunnupadesham\nKalhiyallinnithu ninte manathalhiril pathikki-\nllazhiyaa bhaagyam labhikkumathinu samshayamilla\n-papee...\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1004.1034103410341,
+      "image": "../../choir/KK-0169-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0169-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paa-pee paranarikil varika nee-\n\n\nNinte durithamakattumavan -\n\n-paapee…\n\n\nDeenaril manassalivudayavanaamivane\n\n\nKandu ke-nhu pizha thaa-nhu paranjeeduka\n-paapee…"
+    },
+    "1": {
+      "manglish": "1. Mahathwa simhaasanathe vedinju ninperkku\nBahuthwa senakalhude sthuthikalh marhannu\nIhathil naravadivu dharichelhiyavanayi\nMahathwam ninakku varuthuvathinnithu ninachu\n\n-paapee..."
+    },
+    "2": {
+      "manglish": "2. Thala chaayicheeduvathinidam kidayaathe\nAlanju ninnude paapavalayarhuppaanai\nValiya daivam ninnodu balamai vaaducheedunna-\nThalivu kondallayo nin malinatha neekkumavan\n\n-papee…"
+    },
+    "3": {
+      "manglish": "3. Alanju vazhi vedinju nadannalanjoro-\ndanhanju varunnathinu paranju vaikathe\nNiranja karunhayode paranjidunnippozhum nee\nMaranjidaathodivaa nin niranja paapamakattum\n\n-paapee…"
+    },
+    "4": {
+      "manglish": "4. Periya paadukalhettu karunhaye kaatti\nThiruninham chorinju ninnude kadam veetti\nArikil varunnavere anhappaan thrikaram neetti\nMaruvinnorakhilesha-nnarikil vaa thinma vittu\n\n-papee…"
+    },
+    "5": {
+      "manglish": "5. Elhiyavarodu thirukkarunhakalh thonni\nThelhiyichu vishudha vazhiyunnupadesham\nKalhiyallinnithu ninte manathalhiril pathikki-\nllazhiyaa bhaagyam labhikkumathinu samshayamilla\n-papee...\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "song": "KK-0173",
+  "title": "Enthu Nallor Sakhi Yeshu",
+  "malTitle": "എന്തു നല്ലോർ സഖി യേശു",
+  "source": "What a friend we have in Jesus\n- Joseph Scriven\n1. Enthu nallor sakhi Yeshu! Paapa dukham vahikkum\nEllaam Yeshuvodu chennu Cholleedumbolh Thaan kelhkum\nNombaramerey sahichchu Samaadhaanangalh nashtham\nEllaam Yeshuvodu chennu Cholleedaaika nimiththam\n\n2. Kashtam shodhanakalhundo Evvidha dukhanghalhum?\nLèshavum adhairyam venda Chollaam Yeshuvodellaam\nDukham sarvvam vahikkunna Mithram mattaarumundo?\nKsheenhamellaam ariyunna Yeshuvodu cholleedaam\n\n3. Undô bhaaram vaishamyangalh Thumbangalhum asankhyam\nRakshakanallo sanketham Yeshuvodariyikkaam\nMithrangalh nindikkunnundô? Poi cholleshuvodellaam\nUllham kayyil Eeshan kaakkum angundaashwaasamellaam",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK173-page-1-system-1.png",
+      "width": 910,
+      "height": 437.117903930131,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                98
+              ]
+            ],
+            "2": [
+              [
+                254,
+                301
+              ]
+            ],
+            "3": [
+              [
+                451,
+                502
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കഷ്ടം ശോധനകളുണ്ടോ എവ്വിധ ദുഃഖങ്ങളും?"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഉണ്ടോ ഭാരം വൈഷമ്യങ്ങൾ തുമ്പങ്ങളും അസംഖ്യം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK173-page-1-system-2.png",
+      "width": 910,
+      "height": 264.2576419213974,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                151
+              ]
+            ],
+            "2": [
+              [
+                302,
+                350
+              ]
+            ],
+            "3": [
+              [
+                503,
+                545
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ലേശവുമധൈര്യം വേണ്ട ചൊല്ലാം യേശുവോടെല്ലാം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "രക്ഷകനല്ലോ സങ്കേതം യേശുവോടറിയിക്കാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK173-page-1-system-3.png",
+      "width": 910,
+      "height": 258.29694323144105,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                152,
+                200
+              ]
+            ],
+            "2": [
+              [
+                351,
+                399
+              ]
+            ],
+            "3": [
+              [
+                546,
+                596
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ദുഃഖം സർവ്വം വഹിക്കുന്ന മിത്രം മറ്റാരുമുണ്ടോ?"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മിത്രങ്ങൾ നിന്ദിക്കുന്നുണ്ടോ? പോയ് ചൊല്ലേശുവോടെല്ലാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK173-page-1-system-4.png",
+      "width": 910,
+      "height": 436.1244541484716,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                201,
+                249
+              ]
+            ],
+            "2": [
+              [
+                400,
+                446
+              ]
+            ],
+            "3": [
+              [
+                597,
+                648
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ക്ഷീണമെല്ലാം അറിയുന്ന യേശുവോടു ചൊല്ലിടാം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഉള്ളം കയ്യിൽ ഈശൻകാക്കും അങ്ങണ്ടാശ്വാസമെല്ലാം"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the four systems carries one printed verse line."
+}

@@ -1,0 +1,51 @@
+{
+  "song": "KK-0161",
+  "title": "Mulkireedathaal Murivetta",
+  "malTitle": "മുൾക്കിരീടത്താൽ മുറിവേറ്റ",
+  "source": "1. Mulhkireedathaal murhivetta yeshuvin thala\nModiyerhum maamahathwa makudam choodunnu\nJayamakudam choodunnu\n\n2. Swargathil mahaa uyarathil vaazhunnon athi\nShobhayodu maamahathwa raajaraajan thaan\nKarthaadhi karthan thaan\n\n3. Vaanalokathil paramaanandam thanne thiru\nMaamahathwam ingarinja bhaktharkkaanandam\nThirusnehamaanandam\n\n4. Kurishin lajjakalh tharum nithya bhaagyangalh bahu\nKodi kodi kaalam vaazhum swarga raajyathil\nThiruraksha nediyorh\n\n5. Pandu thaan petta-kashtapaadum maranhavum - nara\nPaapikalhkku nithyamoksha bhaagya kaaranham\nSuvishesha ghoshanham\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)\n\n\nGunhadosham",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 632.4751381215469,
+      "image": "../../choir/KK-0161-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0161-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Mulhkireedathaal murhivetta yeshuvin thala\nModiyerhum maamahathwa makudam choodunnu\nJayamakudam choodunnu"
+    },
+    "2": {
+      "manglish": "2. Swargathil mahaa uyarathil vaazhunnon athi\nShobhayodu maamahathwa raajaraajan thaan\nKarthaadhi karthan thaan"
+    },
+    "3": {
+      "manglish": "3. Vaanalokathil paramaanandam thanne thiru\nMaamahathwam ingarinja bhaktharkkaanandam\nThirusnehamaanandam"
+    },
+    "4": {
+      "manglish": "4. Kurishin lajjakalh tharum nithya bhaagyangalh bahu\nKodi kodi kaalam vaazhum swarga raajyathil\nThiruraksha nediyorh"
+    },
+    "5": {
+      "manglish": "5. Pandu thaan petta-kashtapaadum maranhavum - nara\nPaapikalhkku nithyamoksha bhaagya kaaranham\nSuvishesha ghoshanham\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)\n\n\nGunhadosham"
+    }
+  }
+}

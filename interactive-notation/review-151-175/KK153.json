@@ -1,0 +1,71 @@
+{
+  "song": "KK-0153",
+  "title": "Jayam Jayam Yeshuvinu",
+  "malTitle": "ജയം ജയം യേശുവിനു",
+  "source": "Tune: Hallelujah, He is Risen\n\n1. Jayam jayam Yeshuvinu Divya rakshakan ithaa!\nChaavin kallarayil ninnu uyirththu halleluyyah\n\nJayam jayam halleluyyah! Vaazhka jeeva daayakaa!\n\nJayam jayam halleluyyah! Vaazhka jeeva naayakaa!\n\n2. Chaththa karmangalhil ninnum Yeshu nammey rakshichchu\nNammil jeevikkunnathinu Thanney Thaan prathishtichchu\n-jayam...\n\n3. Mruthyuvin bhayankarathwam neengi Than uyirppinaal\nNithya jeevantey imbangalh vannu suvisheshaththaal\n\n-jayam...\n\n4. Manhmayamaam ee shareeram aathma mayamaakuvaan\nKaahalham dhwanikkunnéram kalppichcheedum Rakshakan\n-jayam...\n\n5. Neduveerppum kannhu neerum Dukhavum vilaapavum\nNodi nèramkondu theerum Pinneyilla shaapavum\n\n-jayam...\n\n6. Jeevanullha Rakshithaavin  Koodey naamum jeevikkum\nEnnennekum Than Pithaavin Raajyaththil aanandikkum\n\n-jayam...\n\n\n\n\n\n\n\n\n\n\n\n\n(V. Nagal)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 770.0774336283185,
+      "image": "../../choir/KK-0153-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 1403.8293216630198,
+      "image": "../../choir/KK-0153-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0153-malayalam-1.jpg",
+    "../../choir/KK-0153-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Tune: Hallelujah, He is Risen"
+    },
+    "1": {
+      "manglish": "1. Jayam jayam Yeshuvinu Divya rakshakan ithaa!\nChaavin kallarayil ninnu uyirththu halleluyyah\n\nJayam jayam halleluyyah! Vaazhka jeeva daayakaa!\n\nJayam jayam halleluyyah! Vaazhka jeeva naayakaa!"
+    },
+    "2": {
+      "manglish": "2. Chaththa karmangalhil ninnum Yeshu nammey rakshichchu\nNammil jeevikkunnathinu Thanney Thaan prathishtichchu\n-jayam..."
+    },
+    "3": {
+      "manglish": "3. Mruthyuvin bhayankarathwam neengi Than uyirppinaal\nNithya jeevantey imbangalh vannu suvisheshaththaal\n\n-jayam..."
+    },
+    "4": {
+      "manglish": "4. Manhmayamaam ee shareeram aathma mayamaakuvaan\nKaahalham dhwanikkunnéram kalppichcheedum Rakshakan\n-jayam..."
+    },
+    "5": {
+      "manglish": "5. Neduveerppum kannhu neerum Dukhavum vilaapavum\nNodi nèramkondu theerum Pinneyilla shaapavum\n\n-jayam..."
+    },
+    "6": {
+      "manglish": "6. Jeevanullha Rakshithaavin  Koodey naamum jeevikkum\nEnnennekum Than Pithaavin Raajyaththil aanandikkum\n\n-jayam...\n\n\n\n\n\n\n\n\n\n\n\n\n(V. Nagal)"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "song": "KK-0156",
+  "title": "Inneshu Raajanuyirthezhunnettalleluyyaa",
+  "malTitle": "ഇന്നേശു രാജനുയിർത്തെഴുന്നേറ്റല്ലേലുയ്യാ",
+  "source": "1.Inneshuraajanu-yirthezhunnett allèlu-yya!\nVan naasha shaapa chaavukalh jayichchallèlu-yya!\n\n\nMahaa santhoshamey! Mahaa santhoshamey!\n\nParaa para sutha neshunaathaney vaazhththippaaduvin\n\nJayageetham paaduvin - Jayageetham paaduvin\n\nPakalo nudhi chchiralhodi olhichchithaa vanniduvin\nMahaa santhoshamey! Mahaa santhoshamey!\n\n2. Daiva doothar kallurutti neekki vaathilil ninnu\naakaavalkaar marichcha varey poleyaai vannu\n\n-mahaa...\n\n3. Athi-raavil Pèthra Yohannanmaarôdi vannaho!\nShava kallaraikkullhil nôkki vishwasichchee dee naaraho\n-mahaa...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1103.2394366197184,
+      "image": "../../choir/KK-0156-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0156-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "1.Inneshuraajanu-yirthezhunnett allèlu-yya!\nVan naasha shaapa chaavukalh jayichchallèlu-yya!\n\n\nMahaa santhoshamey! Mahaa santhoshamey!\n\nParaa para sutha neshunaathaney vaazhththippaaduvin\n\nJayageetham paaduvin - Jayageetham paaduvin\n\nPakalo nudhi chchiralhodi olhichchithaa vanniduvin\nMahaa santhoshamey! Mahaa santhoshamey!"
+    },
+    "2": {
+      "manglish": "2. Daiva doothar kallurutti neekki vaathilil ninnu\naakaavalkaar marichcha varey poleyaai vannu\n\n-mahaa..."
+    },
+    "3": {
+      "manglish": "3. Athi-raavil Pèthra Yohannanmaarôdi vannaho!\nShava kallaraikkullhil nôkki vishwasichchee dee naaraho\n-mahaa...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

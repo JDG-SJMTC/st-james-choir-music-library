@@ -1,0 +1,53 @@
+{
+  "song": "KK-0160",
+  "title": "Vaanalokathezhunnallinaan",
+  "malTitle": "വാനലോകത്തെഴുന്നള്ളിനാൻ",
+  "source": "Vaanalokathezhunnellhinaan shreeyeshu naadhan\n\n\nVaanalokathiezhunnellhinaan\nVaanalokathezhunnellhinaanolivu malayil ninnananamuyarthi\nShishyar vaanil nokki ninnidave\n\n\n\n\n-vaana…\n\n1. Vinnhulakaththil ninnirhangi - manujanaayi Vannu malguruvay vilhanghi\nChonnu shishyarodupadesham - nanma cheythu nadannariyichu suvishesham\nMannidathullhorkku chora chinni marichu maranham\nVennuyirhthu naalpathaam naalhinnilam vittu jayamai\n\n-vaana…\n\n2. Melkisedekkinte kramathil - purohithavelakku thante swantha rakthathe\nThrikarathankaththalhikayil - enthiya thinkal mukkiya viralullhavanaai\nIkkula paapamokkaykkum thakka parihaaram cheyvaan\nSwargamaam vishudhasthalam nokki mahaa purohithan\n\n-vaana…\n\n3. Thannil vishwasikkunnorkkayi-ttazhivillatha mandiramorukkuvaanayi\nEnnumavarodiripponai sathyaathmave pakarnnaverkku koduppanaayi\nUnnathan valabhaagathirunnu pakshavaadam cheythu\nThannudayorkku mochanam thannu rakshippathinayi\n\n-vaana…\n\n4. Senayin karthan parishudhan - ennu swargeeya senakalh sthuthichu paadave\nVaanamaarnna shishyar mukhathil - thirukadaksham veenhu vilhangave\nVaanavar saakshi nilkave - maanavar paapam neengave\nKaanhikalh kaazhchayil ninnu vaanameghathil marhanju\n\n-vaana…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1250.0,
+      "image": "../../choir/KK-0160-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0160-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vaanalokathezhunnellhinaan shreeyeshu naadhan\n\n\nVaanalokathiezhunnellhinaan\nVaanalokathezhunnellhinaanolivu malayil ninnananamuyarthi\nShishyar vaanil nokki ninnidave\n\n\n\n\n-vaana…"
+    },
+    "1": {
+      "manglish": "1. Vinnhulakaththil ninnirhangi - manujanaayi Vannu malguruvay vilhanghi\nChonnu shishyarodupadesham - nanma cheythu nadannariyichu suvishesham\nMannidathullhorkku chora chinni marichu maranham\nVennuyirhthu naalpathaam naalhinnilam vittu jayamai\n\n-vaana…"
+    },
+    "2": {
+      "manglish": "2. Melkisedekkinte kramathil - purohithavelakku thante swantha rakthathe\nThrikarathankaththalhikayil - enthiya thinkal mukkiya viralullhavanaai\nIkkula paapamokkaykkum thakka parihaaram cheyvaan\nSwargamaam vishudhasthalam nokki mahaa purohithan\n\n-vaana…"
+    },
+    "3": {
+      "manglish": "3. Thannil vishwasikkunnorkkayi-ttazhivillatha mandiramorukkuvaanayi\nEnnumavarodiripponai sathyaathmave pakarnnaverkku koduppanaayi\nUnnathan valabhaagathirunnu pakshavaadam cheythu\nThannudayorkku mochanam thannu rakshippathinayi\n\n-vaana…"
+    },
+    "4": {
+      "manglish": "4. Senayin karthan parishudhan - ennu swargeeya senakalh sthuthichu paadave\nVaanamaarnna shishyar mukhathil - thirukadaksham veenhu vilhangave\nVaanavar saakshi nilkave - maanavar paapam neengave\nKaanhikalh kaazhchayil ninnu vaanameghathil marhanju\n\n-vaana…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

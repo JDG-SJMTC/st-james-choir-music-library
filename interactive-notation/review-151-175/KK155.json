@@ -1,0 +1,718 @@
+{
+  "song": "KK-0155",
+  "title": "Maranam Jayicha Veera",
+  "malTitle": "മരണം ജയിച്ച വീരാ",
+  "source": "Tune: Savior, like a Shepherd\n\n1. Maranham jayicha Veera\nEn Karthaavaam Yeshuvey\nEntey maranhavum theerey\nVizhungiya jeevaney\nNintey jeevan ennilvenham\nVenda swantha jeevitham\nNee ennullhil vasikkenham\nEnnathrey en thaalparyam\n\n2. Lokaththinum paapaththinum\nKrushinmel njaan marichu\nJeevantey puthukaththinum\nUdan ninney dharichchu\nSwargaththilhippolen jeevan\nYeshu thaanen paarpidam\nUnnathangalhil ee heenan\nVaazhunnenthoraascharyam\n\n\n\n\n\n\n\n\n\n\n3. Jeevavellham ozhukkunnu\nNanaikunnen hridayam\nPushpangalhaai pushpikunnu\nShaanthisneham aanandam\nIthen priyanullha thottam\nIthil nadakkunnu Thaan\nRavum pakalum than nôttam\nUndathinmel kaakkuvaan\n\n4. Nintey shakthi entey shakthi\nEllaattinum mathi njaan\nNintey shakthi entey bhakthi\nHa! Ninnil njaan dhanavaan\nEntey priyanenikkullhon\nAvanullhon njaanumaai\nKrushil swantharaktham thannon\nEnney vaangi thanikkaai\n\n5. Yeshu! En vishwaasakannhu\nKaathu sookshikkenhamey\nAthil iha loka mannhu\nVeenhumayakkaruthey\nSaathaan oro chinthakalhey\nEechakalhey enna pol\nAyachaal kanhpolhakalhey\nUdan nee adachukolh.\n\n6. Lokam venda onnum venda\nYeshu mathi enikku\nSaathaaney nee aashikkenda\nKondupo nin sambath\nKazhukan pol parakkunnu\nMelottentey hridayam\nBhoomi thaazhey kidakkunnu\nDoorey yathin ashudhdhi\n\n7. Yeshuvey Nee jeevikkunnu\nNjaanumennum jeevikkum\nNithya jeevan Ninnil ninnu\nEnnilennum ozhukum\nSwargathil Nee irikkunnu\nVegam njaanumirikkum\nSnehaththin sam-sarggathinu\nNintey koodey vasikkum\n(V. Nagal)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK155-page-1-system-1.png",
+      "width": 910,
+      "height": 474.82570806100216,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              172,
+              530
+            ],
+            [
+              536,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                56
+              ],
+              [
+                57,
+                80
+              ]
+            ],
+            "2": [
+              [
+                231,
+                257
+              ],
+              [
+                258,
+                282
+              ]
+            ],
+            "3": [
+              [
+                447,
+                470
+              ],
+              [
+                471,
+                491
+              ]
+            ],
+            "4": [
+              [
+                645,
+                673
+              ],
+              [
+                674,
+                697
+              ]
+            ],
+            "5": [
+              [
+                859,
+                884
+              ],
+              [
+                885,
+                908
+              ]
+            ],
+            "6": [
+              [
+                1049,
+                1072
+              ],
+              [
+                1073,
+                1091
+              ]
+            ],
+            "7": [
+              [
+                1239,
+                1263
+              ],
+              [
+                1264,
+                1286
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                172,
+                530,
+                "ലോകത്തിനും പാപത്തിനും"
+              ],
+              [
+                536,
+                882,
+                "ക്രൂശിന്മേൽ ഞാൻ മരിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                172,
+                530,
+                "ജീവവെള്ളം ഒഴുകുന്നു"
+              ],
+              [
+                536,
+                882,
+                "നനയ്ക്കുന്നെൻ ഹൃദയം"
+              ]
+            ],
+            "4": [
+              [
+                172,
+                530,
+                "നിന്റെ ശക്തി എന്റെ ശക്തി"
+              ],
+              [
+                536,
+                882,
+                "എല്ലാറ്റിനും മതി ഞാൻ"
+              ]
+            ],
+            "5": [
+              [
+                172,
+                530,
+                "യേശു എൻ വിശ്വാസക്കണ്ണു"
+              ],
+              [
+                536,
+                882,
+                "കാത്തു സൂക്ഷിക്കേണമേ,"
+              ]
+            ],
+            "6": [
+              [
+                172,
+                530,
+                "ലോകം വേണ്ട ഒന്നും വേണ്ട"
+              ],
+              [
+                536,
+                882,
+                "യേശു മതി എനിക്കു"
+              ]
+            ],
+            "7": [
+              [
+                172,
+                530,
+                "യേശുവേ! നീ ജീവിക്കുന്നു"
+              ],
+              [
+                536,
+                882,
+                "ഞാനുമെന്നും ജീവിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK155-page-1-system-2.png",
+      "width": 910,
+      "height": 307.29847494553377,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              522
+            ],
+            [
+              527,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                81,
+                105
+              ],
+              [
+                106,
+                132
+              ]
+            ],
+            "2": [
+              [
+                283,
+                308
+              ],
+              [
+                309,
+                352
+              ]
+            ],
+            "3": [
+              [
+                492,
+                518
+              ],
+              [
+                519,
+                548
+              ]
+            ],
+            "4": [
+              [
+                698,
+                726
+              ],
+              [
+                727,
+                759
+              ]
+            ],
+            "5": [
+              [
+                909,
+                930
+              ],
+              [
+                931,
+                959
+              ]
+            ],
+            "6": [
+              [
+                1092,
+                1118
+              ],
+              [
+                1119,
+                1147
+              ]
+            ],
+            "7": [
+              [
+                1287,
+                1313
+              ],
+              [
+                1314,
+                1343
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                522,
+                "ജീവന്റെ പുതുക്കത്തിനും"
+              ],
+              [
+                527,
+                884,
+                "ഉടൻ നിന്നെ ധരിച്ചു സ്വർഗ്ഗത്തിലിപ്പോൾ"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                522,
+                "പുഷ്പങ്ങളായ് പുഷ്പിക്കുന്നു"
+              ],
+              [
+                527,
+                884,
+                "ശാന്തി, സ്നേഹം, ആനന്ദം ഇതെൻ"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                522,
+                "നിന്റെ ശക്തി എന്റെ ഭക്തി"
+              ],
+              [
+                527,
+                884,
+                "ഹാ! നിന്നിൽ ഞാൻ ധനവാൻ എന്റെ"
+              ]
+            ],
+            "5": [
+              [
+                130,
+                522,
+                "അതിൽ ഇഹലോക മണ്ണു"
+              ],
+              [
+                527,
+                884,
+                "വീണു മയക്കരുതേ! സാത്താൻ"
+              ]
+            ],
+            "6": [
+              [
+                130,
+                522,
+                "സാത്താനേ നീ ആശിക്കേണ്ട"
+              ],
+              [
+                527,
+                884,
+                "കൊണ്ടുപോ നിൻ സമ്പത്ത് കഴുകൻ"
+              ]
+            ],
+            "7": [
+              [
+                130,
+                522,
+                "നിത്യജീവൻ നിന്നിൽ നിന്നു"
+              ],
+              [
+                527,
+                884,
+                "എന്നിലെന്നും ഒഴുകും സ്വർഗ്ഗത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK155-page-1-system-3.png",
+      "width": 910,
+      "height": 258.72549019607845,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              133,
+              491
+            ],
+            [
+              500,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                133,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "2": [
+              [
+                353,
+                359
+              ],
+              [
+                360,
+                383
+              ]
+            ],
+            "3": [
+              [
+                549,
+                568
+              ],
+              [
+                569,
+                591
+              ]
+            ],
+            "4": [
+              [
+                760,
+                777
+              ],
+              [
+                778,
+                799
+              ]
+            ],
+            "5": [
+              [
+                960,
+                977
+              ],
+              [
+                978,
+                998
+              ]
+            ],
+            "6": [
+              [
+                1148,
+                1162
+              ],
+              [
+                1163,
+                1183
+              ]
+            ],
+            "7": [
+              [
+                1344,
+                1357
+              ],
+              [
+                1358,
+                1378
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                133,
+                491,
+                "എൻ ജീവൻ"
+              ],
+              [
+                500,
+                879,
+                "യേശു താനെൻ പാർപ്പിടം"
+              ]
+            ],
+            "3": [
+              [
+                133,
+                491,
+                "പ്രിയനുള്ള തോട്ടം"
+              ],
+              [
+                500,
+                879,
+                "ഇതിൽ നടക്കുന്നു താൻ,"
+              ]
+            ],
+            "4": [
+              [
+                133,
+                491,
+                "പ്രിയനെനിക്കുള്ളോൻ"
+              ],
+              [
+                500,
+                879,
+                "അവനുള്ളോൻ ഞാനുമായ്"
+              ]
+            ],
+            "5": [
+              [
+                133,
+                491,
+                "ഓരോ ചിന്തകളെ"
+              ],
+              [
+                500,
+                879,
+                "ഈച്ചകളെ എന്ന പോലെ"
+              ]
+            ],
+            "6": [
+              [
+                133,
+                491,
+                "പോൽ പറക്കുന്നു"
+              ],
+              [
+                500,
+                879,
+                "മേലോട്ടെന്റെ ഹൃദയം"
+              ]
+            ],
+            "7": [
+              [
+                133,
+                491,
+                "നീ ഇരിക്കുന്നു"
+              ],
+              [
+                500,
+                879,
+                "വേഗം ഞാനുമിരിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK155-page-1-system-4.png",
+      "width": 910,
+      "height": 344.9673202614379,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              516
+            ],
+            [
+              523,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                176,
+                201
+              ],
+              [
+                202,
+                226
+              ]
+            ],
+            "2": [
+              [
+                384,
+                408
+              ],
+              [
+                409,
+                433
+              ]
+            ],
+            "3": [
+              [
+                592,
+                617
+              ],
+              [
+                618,
+                640
+              ]
+            ],
+            "4": [
+              [
+                800,
+                830
+              ],
+              [
+                831,
+                854
+              ]
+            ],
+            "5": [
+              [
+                999,
+                1023
+              ],
+              [
+                1024,
+                1044
+              ]
+            ],
+            "6": [
+              [
+                1184,
+                1210
+              ],
+              [
+                1211,
+                1234
+              ]
+            ],
+            "7": [
+              [
+                1379,
+                1406
+              ],
+              [
+                1407,
+                1429
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                516,
+                "ഉന്നതങ്ങളിൽ ഈ ഹീനൻ"
+              ],
+              [
+                523,
+                879,
+                "വാഴുന്നെന്തൊരാശ്ചര്യം!"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                516,
+                "രാവും പകലും തൻ നോട്ടം"
+              ],
+              [
+                523,
+                879,
+                "ഉണ്ടതിമേൽ കാക്കുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                516,
+                "ക്രൂശിൽ സ്വന്തരക്തം തന്നോൻ"
+              ],
+              [
+                523,
+                879,
+                "എന്നെവാങ്ങി തനിക്കായ്"
+              ]
+            ],
+            "5": [
+              [
+                130,
+                516,
+                "അയച്ചാൽ കൺപോളകളെ"
+              ],
+              [
+                523,
+                879,
+                "ഉടൻ നീ അടച്ചുകൊൾ"
+              ]
+            ],
+            "6": [
+              [
+                130,
+                516,
+                "ഭൂമി താഴെ കിടക്കുന്നു"
+              ],
+              [
+                523,
+                879,
+                "ദൂരെയതിൻ അശുദ്ധി"
+              ]
+            ],
+            "7": [
+              [
+                130,
+                516,
+                "സ്നേഹത്തിൽ സംസർഗ്ഗത്തിനു"
+              ],
+              [
+                523,
+                879,
+                "നിന്റെ കൂടെ വസിക്കും."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The third pair of verse lines begins with a pickup at the end of system 2. Check the pickup in later stanzas."
+}

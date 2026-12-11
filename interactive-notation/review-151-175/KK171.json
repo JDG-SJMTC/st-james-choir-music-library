@@ -1,0 +1,61 @@
+{
+  "song": "KK-0171",
+  "title": "Melveettil En Yeshu",
+  "malTitle": "മേൽവീട്ടിൽ എൻ യേശു",
+  "source": "Jesus is tenderly calling\n- Fanny J Crosby\n\n1. Melveettil enneshu ha! Snehamai vilhikkunnu vilhikkunnu\nSneha prakaasham vittakonnanai doore pokunnathenthu!\n\n\nNee-innuvaa nee innu vaa\n\nKri-sthuhaa snehamaai vilhikunnu innuvaa\n\n2. Ksheenichone yeshu swasthamaakkum vilhikunnu - vilhikkunnu\nPaapabhaaram kondu chelluka nee aattukayilla ninne\n\n-nee…\n\n3. Kaathu nilkkunneshu nee innuvaa! Ninne kaathu nilkunnu he!\nPaapavum kondu thirumumbil vaa! Thaamasikkaathe nee vaa\n-nee…\n\n4. Shredhikkeshuvin madhyastha shabdam nee shradhikka nee shradhikka\nVishwastharkkeshuvin aanandavum kittume innu kelhkka\n-nee…\n\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1380.8260869565217,
+      "image": "../../choir/KK-0171-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 324.5733041575492,
+      "image": "../../choir/KK-0171-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0171-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Jesus is tenderly calling\n- Fanny J Crosby"
+    },
+    "1": {
+      "manglish": "1. Melveettil enneshu ha! Snehamai vilhikkunnu vilhikkunnu\nSneha prakaasham vittakonnanai doore pokunnathenthu!\n\n\nNee-innuvaa nee innu vaa\n\nKri-sthuhaa snehamaai vilhikunnu innuvaa"
+    },
+    "2": {
+      "manglish": "2. Ksheenichone yeshu swasthamaakkum vilhikunnu - vilhikkunnu\nPaapabhaaram kondu chelluka nee aattukayilla ninne\n\n-nee…"
+    },
+    "3": {
+      "manglish": "3. Kaathu nilkkunneshu nee innuvaa! Ninne kaathu nilkunnu he!\nPaapavum kondu thirumumbil vaa! Thaamasikkaathe nee vaa\n-nee…"
+    },
+    "4": {
+      "manglish": "4. Shredhikkeshuvin madhyastha shabdam nee shradhikka nee shradhikka\nVishwastharkkeshuvin aanandavum kittume innu kelhkka\n-nee…\n\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)"
+    }
+  }
+}

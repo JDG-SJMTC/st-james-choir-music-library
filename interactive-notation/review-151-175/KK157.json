@@ -1,0 +1,66 @@
+{
+  "song": "KK-0157",
+  "title": "Jeevanaayakane Manuvelae",
+  "malTitle": "ജീവനായകനെ മനുവേലേ",
+  "source": "Jeevanaayakane manuvele! En-en-en-en\n\n1. Jeevakripayin nija viyarppuvellham ente\nMelozhichu paapathil ninnunharthi\nNaaviloru puthiya praarthanaye pakarnna\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n2. Thannuyirinniripathaam rudhiram thanni-\nLlennumirikkushnham thannenikku\nEnnuyiril maruvum maranhavishamozhicha\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n3. Vishudhi varumaarhu thannaathmaavenikku nalki-\nttashudhamaamirulhennil ninnakatti\nVishwasam prathyaasha snehamente hridayathil thanna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n4. Uyirthu marhiyakku prathyakshamaaya po-lippaa-\npiyaamennulhil prathyakshamaayavan\nOzhukum sneham vaakkaallennullhamokkeyum kavarhnna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n5. Thannude jadathodumasthiyodumonnaa-yenne\nEnnum piriyaathe vannham cherthukondavan\nThannullham thurhannu manamellamennodarhiyicha-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n6. Aadhikalhaalenne kaakkunnavan bhaksha-\nNhaadhikalh thanny nithyam pottunnavan\nNeethi vazhiyilenne nadathikkonduvarunna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n7. Njanavanum avanenikkum swantham\nNjan avanozhike mattareyume-\nNoonamarhiyunnillavanenikkellaamaaya-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 756.1546961325967,
+      "image": "../../choir/KK-0157-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0157-malayalam-1.jpg",
+    "../../choir/KK-0157-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Jeevanaayakane manuvele! En-en-en-en"
+    },
+    "1": {
+      "manglish": "1. Jeevakripayin nija viyarppuvellham ente\nMelozhichu paapathil ninnunharthi\nNaaviloru puthiya praarthanaye pakarnna\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "2": {
+      "manglish": "2. Thannuyirinniripathaam rudhiram thanni-\nLlennumirikkushnham thannenikku\nEnnuyiril maruvum maranhavishamozhicha\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "3": {
+      "manglish": "3. Vishudhi varumaarhu thannaathmaavenikku nalki-\nttashudhamaamirulhennil ninnakatti\nVishwasam prathyaasha snehamente hridayathil thanna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "4": {
+      "manglish": "4. Uyirthu marhiyakku prathyakshamaaya po-lippaa-\npiyaamennulhil prathyakshamaayavan\nOzhukum sneham vaakkaallennullhamokkeyum kavarhnna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "5": {
+      "manglish": "5. Thannude jadathodumasthiyodumonnaa-yenne\nEnnum piriyaathe vannham cherthukondavan\nThannullham thurhannu manamellamennodarhiyicha-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "6": {
+      "manglish": "6. Aadhikalhaalenne kaakkunnavan bhaksha-\nNhaadhikalh thanny nithyam pottunnavan\nNeethi vazhiyilenne nadathikkonduvarunna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
+    },
+    "7": {
+      "manglish": "7. Njanavanum avanenikkum swantham\nNjan avanozhike mattareyume-\nNoonamarhiyunnillavanenikkellaamaaya-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

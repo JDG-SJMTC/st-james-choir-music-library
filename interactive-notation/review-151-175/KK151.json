@@ -1,0 +1,53 @@
+{
+  "song": "KK-0151",
+  "title": "Sodarare Paapamaargam",
+  "malTitle": "സോദരരേ പാപമാർഗം",
+  "source": "Sodarare paapamaargam thedippokaathe\n\n\n\nThedippokaathe - vegam neduvin mukthi…\n\n1. Kallum mullhum aarnnidunna kaalvaryil kaanhmathenthu?\nMohapaasham neekkidunna sneharoopamo?\nSneharoopamo - mahaa thyaagadeepamo?\n\n-sodarare…\n\n2. Kaanhiyum karunhayenye paanhikalhilaanhi cherthu\nVankurishilettidunnu paathakar yoodar\nPaathakar yoodar - suralokapaalane\n\n\n-sodarare…\n\n3. Pattilham kalhembarathil koorthakuntham tharakkunnu\nPon makudam choodidenda than shirassathil\nThan shirassathil hantha! -mulhmudi choodi\n\n-sodarare…\n\n4. Mannidathil marthyavesham kaivarichu jaathanaaya\nKristhudevan paapikalhkkai than thirujeevan\nThan thirujeevan - hantha! Kaivediyunnu\n\n\n-sodarare…\n\n\n\n\nUyirththezhunelppu",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 895.9070796460177,
+      "image": "../../choir/KK-0151-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0151-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sodarare paapamaargam thedippokaathe\n\n\n\nThedippokaathe - vegam neduvin mukthi…"
+    },
+    "1": {
+      "manglish": "1. Kallum mullhum aarnnidunna kaalvaryil kaanhmathenthu?\nMohapaasham neekkidunna sneharoopamo?\nSneharoopamo - mahaa thyaagadeepamo?\n\n-sodarare…"
+    },
+    "2": {
+      "manglish": "2. Kaanhiyum karunhayenye paanhikalhilaanhi cherthu\nVankurishilettidunnu paathakar yoodar\nPaathakar yoodar - suralokapaalane\n\n\n-sodarare…"
+    },
+    "3": {
+      "manglish": "3. Pattilham kalhembarathil koorthakuntham tharakkunnu\nPon makudam choodidenda than shirassathil\nThan shirassathil hantha! -mulhmudi choodi\n\n-sodarare…"
+    },
+    "4": {
+      "manglish": "4. Mannidathil marthyavesham kaivarichu jaathanaaya\nKristhudevan paapikalhkkai than thirujeevan\nThan thirujeevan - hantha! Kaivediyunnu\n\n\n-sodarare…\n\n\n\n\nUyirththezhunelppu"
+    }
+  }
+}

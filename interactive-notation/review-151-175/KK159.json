@@ -1,0 +1,51 @@
+{
+  "song": "KK-0159",
+  "title": "Mahimaapathi Mashihaa",
+  "malTitle": "മഹിമാപതി മശിഹാ",
+  "source": "1. Mahimaapathi mashiha-megha vaahanamathinmel\nJayaprabhaavathodaho! Swarga lokaththilezhunnaan\n\nBahudootha sainyangalh jayageetham paadunnu\n\n-mahi…\n\n2 .mahassuranabhothalangalh - megha vaahaanam kadannu\nBahunira doothaganhangalh punhya paadam kumbidunnu\nMahathwathin raajanu thurhannu swardwaarangal\n\n-mahi…\n\n3. Ethirettu doothasanghom modiyerum vinhpathiye\nAthighosha-seva cheythu keerthichaarthu paadi ninnu\nparamandalangalhil , palaraagam kelhkkunnu\n\n\n-mahi…\n\n4. Naraloka rakshakanai - deham naadhan poondirunnu\nKurishil thanne baliyaayi nalki ghoshathoduyarthu\nMaranhathe paapathe saathaneyum vennu\n\n\n-mahi…\n\n5. Iha lokathil parathil engum ekadhaa niranjum\nMahimaasanathilangu - vinnhil vaazhunneshu raajam\nGrahippanathyathbhutham jadam poonda daivathvam\n\n-mahi…\n\n6. Jayikkunnu rakshakarthan - paaril jaathikalhakhilam\nMayakkangalh vittu thanne - vaazhthi vannicheeduvolalham\nVijayathin melengum vilhangunnu naayakan\n\n\n-mahi…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 753.3112582781457,
+      "image": "../../choir/KK-0159-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0159-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Mahimaapathi mashiha-megha vaahanamathinmel\nJayaprabhaavathodaho! Swarga lokaththilezhunnaan\n\nBahudootha sainyangalh jayageetham paadunnu\n\n-mahi…\n\n2 .mahassuranabhothalangalh - megha vaahaanam kadannu\nBahunira doothaganhangalh punhya paadam kumbidunnu\nMahathwathin raajanu thurhannu swardwaarangal\n\n-mahi…"
+    },
+    "3": {
+      "manglish": "3. Ethirettu doothasanghom modiyerum vinhpathiye\nAthighosha-seva cheythu keerthichaarthu paadi ninnu\nparamandalangalhil , palaraagam kelhkkunnu\n\n\n-mahi…"
+    },
+    "4": {
+      "manglish": "4. Naraloka rakshakanai - deham naadhan poondirunnu\nKurishil thanne baliyaayi nalki ghoshathoduyarthu\nMaranhathe paapathe saathaneyum vennu\n\n\n-mahi…"
+    },
+    "5": {
+      "manglish": "5. Iha lokathil parathil engum ekadhaa niranjum\nMahimaasanathilangu - vinnhil vaazhunneshu raajam\nGrahippanathyathbhutham jadam poonda daivathvam\n\n-mahi…"
+    },
+    "6": {
+      "manglish": "6. Jayikkunnu rakshakarthan - paaril jaathikalhakhilam\nMayakkangalh vittu thanne - vaazhthi vannicheeduvolalham\nVijayathin melengum vilhangunnu naayakan\n\n\n-mahi…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

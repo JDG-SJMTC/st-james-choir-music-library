@@ -1,0 +1,61 @@
+{
+  "song": "KK-0174",
+  "title": "Maruthalikkum Makane",
+  "malTitle": "മറുതലിക്കും മകനേ",
+  "source": "Where is my wandering boy?\n- R. Lowry\n1. Maruthalikkum makaney!  ee raathri nee evidey?\nNeeyenn-omana paithalum en priya puthranum\nEe raathri nee evidey? ee raathri nee evidey?\n\nhaa! Ninney njaan ethra snehikkunnu!\n\nEe raathri nee evidey?\n2. Nin maathaavanthikey ninnu praarthichcha praayaththil\nNin manam ethra nirmalam! Nin mukham maadhuryam!\n\n\n-ee raathri...\n\n3. Munkaalam pôley ninney njaan kaanhmaan kothikkunnu\nAnnu nin jeevan shudhdhavum nin veetil bhaagyavum\n\n\n-ee raathri...\n\n4. Alanju pôkum makaney! Ninney njaan thèdunney\nVaishamyamellaam kondu vaa! Vathsalaa nee vègam\n\n\n-ee raathri...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1442.9852440408627,
+      "image": "../../choir/KK-0174-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 364.4212962962963,
+      "image": "../../choir/KK-0174-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0174-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Where is my wandering boy?\n- R. Lowry"
+    },
+    "1": {
+      "manglish": "1. Maruthalikkum makaney!  ee raathri nee evidey?\nNeeyenn-omana paithalum en priya puthranum\nEe raathri nee evidey? ee raathri nee evidey?\n\nhaa! Ninney njaan ethra snehikkunnu!\n\nEe raathri nee evidey?"
+    },
+    "2": {
+      "manglish": "2. Nin maathaavanthikey ninnu praarthichcha praayaththil\nNin manam ethra nirmalam! Nin mukham maadhuryam!\n\n\n-ee raathri..."
+    },
+    "3": {
+      "manglish": "3. Munkaalam pôley ninney njaan kaanhmaan kothikkunnu\nAnnu nin jeevan shudhdhavum nin veetil bhaagyavum\n\n\n-ee raathri..."
+    },
+    "4": {
+      "manglish": "4. Alanju pôkum makaney! Ninney njaan thèdunney\nVaishamyamellaam kondu vaa! Vathsalaa nee vègam\n\n\n-ee raathri..."
+    }
+  }
+}

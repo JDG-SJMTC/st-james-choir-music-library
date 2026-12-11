@@ -1,0 +1,53 @@
+{
+  "song": "KK-0168",
+  "title": "Nazarayanaakum Yeshunaadhan",
+  "malTitle": "നസറായനാകും യേശുനാഥൻ",
+  "source": "Nassrayanaakum yeshu naa-dhan - daiva\n\n\nNannanan ezhunnarulheedunnu kripayodinneram\n\n\nNaashamundakkunna paapa naashangalakatti\n\nMaasuvishesha rakshaye mangalamai nalkeeduvaan\n\n-Nassr…\n\n1. Aanhi chertha paadangalhaal anpil nadako-ndu -\nAlivullhathiru kanhkalh chuttum nokkikondu\nKsheenamenye nanmacheyyum thrikarangalh neettikondu\nDevaneethi nivarthichu divya kripa-shobhayode\n\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n\n2. Paaparogangalkku thakka aushadhangal kondu\nPaavappettavarkku nalkaan nanma bali kondu -\nKopamillatha gunhavaan guruvaayudicha paran\nKodi lokangalhkku raajan karunhakkanhkalhullhavan\n\n-Nassr…\n\n3. Paapakushta rogikalhe pakshathodu nokki -\nPakshavaatham neekkum shakthi kaanhichidaan nokki\nShaapa kurudarkku kaazhcha chanthame nalkunnathinum\nChatha paapikalhkku jeevan shakthiyum arulhvathinum\n\n-Nassr…\n\n4. Pedi lajjayullhavare kadakkannhaal nokki -\nPizhacha maa paapikalhe alivodu nokki -\nVaadi nilkkum paapikalhe vilhichu karunhayode\nMahathwam raksha nalkeedan ezhunnarulhunnenpode\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1005.4194260485651,
+      "image": "../../choir/KK-0168-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0168-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Nassrayanaakum yeshu naa-dhan - daiva\n\n\nNannanan ezhunnarulheedunnu kripayodinneram\n\n\nNaashamundakkunna paapa naashangalakatti\n\nMaasuvishesha rakshaye mangalamai nalkeeduvaan\n\n-Nassr…"
+    },
+    "1": {
+      "manglish": "1. Aanhi chertha paadangalhaal anpil nadako-ndu -\nAlivullhathiru kanhkalh chuttum nokkikondu\nKsheenamenye nanmacheyyum thrikarangalh neettikondu\nDevaneethi nivarthichu divya kripa-shobhayode\n\n\n-Nassr…"
+    },
+    "2": {
+      "manglish": "2. Paaparogangalkku thakka aushadhangal kondu\nPaavappettavarkku nalkaan nanma bali kondu -\nKopamillatha gunhavaan guruvaayudicha paran\nKodi lokangalhkku raajan karunhakkanhkalhullhavan\n\n-Nassr…"
+    },
+    "3": {
+      "manglish": "3. Paapakushta rogikalhe pakshathodu nokki -\nPakshavaatham neekkum shakthi kaanhichidaan nokki\nShaapa kurudarkku kaazhcha chanthame nalkunnathinum\nChatha paapikalhkku jeevan shakthiyum arulhvathinum\n\n-Nassr…"
+    },
+    "4": {
+      "manglish": "4. Pedi lajjayullhavare kadakkannhaal nokki -\nPizhacha maa paapikalhe alivodu nokki -\nVaadi nilkkum paapikalhe vilhichu karunhayode\nMahathwam raksha nalkeedan ezhunnarulhunnenpode\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
+    }
+  }
+}

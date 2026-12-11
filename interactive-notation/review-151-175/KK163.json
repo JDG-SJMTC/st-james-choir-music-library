@@ -1,0 +1,57 @@
+{
+  "song": "KK-0163",
+  "title": "Paapikalin Rakshakan Thaanivan",
+  "malTitle": "പാപികളിൻ രക്ഷകൻ താനിവൻ",
+  "source": "Paapikalhin rakshakan Thaan-\nIvan paadam vanhangidu nee\n\n1.Paapam shaapam theerpaan\nPaaril janichchoru\nDèva Sutha naakumèshu\nNaayaka nivanarika\n          -paapi...\n\n2. Aadi vachanamaai\nBhèdamenye ninnu\nMèdini yôdakhilavum\nModamaai chamachchathinavan     -paapi...\n\n3. Aadi pithaakalhkku\nÈka sharanhamaai\nSaadaram ninnoru divya\nDaana vasthuvaayathivan             -paapi...\n4. Divya belikalhkko\nravyaaja shakthiyaai\nBhavyamaayirunna nithya\nDivya vasthuvaayathivan\n          -paapi...\n\n5. Krooshil marichchathaal\nNaashamozhichchu than\nAashayam thelhinjudan pra-\nthyaashayin vazhi thurannaal           -paapi...\n\n6. Jeevanil pookènda\nVaathilaam thannilu\nDaavalaayaduppor divya\nJeevanil kadannidunnu\n          -paapi...\n\n(K.V. Simon)",
+  "stanzas": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 747.2847682119206,
+      "image": "../../choir/KK-0163-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0163-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paapikalhin rakshakan Thaan-\nIvan paadam vanhangidu nee\n\n1.Paapam shaapam theerpaan\nPaaril janichchoru\nDèva Sutha naakumèshu\nNaayaka nivanarika\n          -paapi..."
+    },
+    "2": {
+      "manglish": "2. Aadi vachanamaai\nBhèdamenye ninnu\nMèdini yôdakhilavum\nModamaai chamachchathinavan     -paapi..."
+    },
+    "3": {
+      "manglish": "3. Aadi pithaakalhkku\nÈka sharanhamaai\nSaadaram ninnoru divya\nDaana vasthuvaayathivan             -paapi..."
+    },
+    "4": {
+      "manglish": "4. Divya belikalhkko\nravyaaja shakthiyaai\nBhavyamaayirunna nithya\nDivya vasthuvaayathivan\n          -paapi..."
+    },
+    "5": {
+      "manglish": "5. Krooshil marichchathaal\nNaashamozhichchu than\nAashayam thelhinjudan pra-\nthyaashayin vazhi thurannaal           -paapi..."
+    },
+    "6": {
+      "manglish": "6. Jeevanil pookènda\nVaathilaam thannilu\nDaavalaayaduppor divya\nJeevanil kadannidunnu\n          -paapi...\n\n(K.V. Simon)"
+    }
+  }
+}

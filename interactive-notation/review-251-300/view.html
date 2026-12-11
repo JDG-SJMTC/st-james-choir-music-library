@@ -416,7 +416,7 @@ License-Reference: /usr/share/common-licenses/GPL-3
 const params = new URLSearchParams(location.search);
 const songNumber = params.get('song');
 const songId = Number(songNumber);
-const earlyBeta = songId >= 100 && songId <= 149;
+const earlyBeta = songId >= 100 && songId <= 175 && songId !== 150;
 if (!/^\d{3}$/.test(songNumber ?? '') || !(earlyBeta || (songId >= 252 && songId <= 299))) {
   throw new Error('Choose a song from the beta catalogue.');
 }
@@ -427,7 +427,7 @@ if (fromLibrary) {
   libraryLink.textContent = '‹ Library';
 }
 const edition = !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
-const directory = earlyBeta ? (songId <= 125 ? "../review-100-125/" : "../review-126-150/") : "";
+const directory = !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : "../review-151-175/";
 const response = await fetch(`${directory}KK${songNumber}.json${edition}`);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();

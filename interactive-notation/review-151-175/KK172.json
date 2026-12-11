@@ -1,0 +1,254 @@
+{
+  "song": "KK-0172",
+  "title": "Nee Ksheenicho Nee Valanjo",
+  "malTitle": "നീ ക്ഷീണിച്ചോ നീ വലഞ്ഞോ",
+  "source": "Art thou weary\n- Trans. J.M. Neale\n\n1. Nee ksheenichcho, Nee valanjo, Vyaakulappetto?\nEnkal vishramikkennèshu Chollunnu\n\n2. Thaan naayakanaakil Thantey lakshyam enthaakum?\nPaatham kai vilaavukalhil paadukalh\n\n3. Raajaavinenna pôlundo raajamudiyum\nMudiyundu sookshmam thanney mulhmudi\n\n4. Than pin chennaal thaanihaththil tharunnathenth?\nMahaadukham mahaayathnam maa klèsham\n\n5. Ennum thannil pattichèrnnaal enthundavanil?\nDukham theernnu yathnam neengi swarpraapthi\n\n6. Enney chèrppaan njaan yaachichchaal Enney thallhumo?\nIllillaakaasham bhoomiyum pôyaalum\n\n7. Bhadram chèrnnu nithyam paarththaal bhaagyam labhyamo?\nVishudhdha vaakyam chollunnu ‘labhyamaam’",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK172-page-1-system-1.png",
+      "width": 910,
+      "height": 454.00655021834064,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                85
+              ]
+            ],
+            "2": [
+              [
+                124,
+                171
+              ]
+            ],
+            "3": [
+              [
+                212,
+                246
+              ]
+            ],
+            "4": [
+              [
+                288,
+                336
+              ]
+            ],
+            "5": [
+              [
+                378,
+                421
+              ]
+            ],
+            "6": [
+              [
+                470,
+                522
+              ]
+            ],
+            "7": [
+              [
+                562,
+                616
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "താൻ നായകനാകിൽ തന്റെ ലക്ഷ്യം എന്താകും?"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "രാജാവിനെന്നപോലുണ്ടോ രാജമുടിയും?"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "തൻ പിൻചെന്നാൽ താനിഹത്തിൽ തരുന്നതെന്ത്?"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എന്നും തന്നിൽ പറ്റിച്ചേർന്നാൽ എന്തുവന്നിൽ?"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "എന്നെ ചേർപ്പാൻ ഞാൻ യാചിച്ചാൽ എന്നെ തള്ളുമോ?"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ഭദ്രം ചേർന്നു നിത്യം പാർത്താൽ ഭാഗ്യം ലഭ്യമോ?"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK172-page-1-system-2.png",
+      "width": 910,
+      "height": 270.2183406113537,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                86,
+                119
+              ]
+            ],
+            "2": [
+              [
+                172,
+                207
+              ]
+            ],
+            "3": [
+              [
+                247,
+                283
+              ]
+            ],
+            "4": [
+              [
+                337,
+                373
+              ]
+            ],
+            "5": [
+              [
+                422,
+                465
+              ]
+            ],
+            "6": [
+              [
+                523,
+                557
+              ]
+            ],
+            "7": [
+              [
+                617,
+                658
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പാദം കൈ വിലാവുകളിൽ പാടുകൾ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മുടിയുണ്ട് സൂക്ഷ്മം തന്നെ മുൾമുടി"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മഹാദുഃഖം മഹായത്നം മാ ക്ലേശം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ദുഃഖം തീർന്നു യത്നം നീങ്ങി സ്വർപ്രാപ്തി"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ഇല്ലില്ലാകാശം ഭൂമിയും പോയാലും"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "വിശുദ്ധവാക്യം ചൊല്ലുന്നു ‘ലഭ്യമാം’"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the two systems carries one printed verse line."
+}

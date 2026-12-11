@@ -1,0 +1,65 @@
+{
+  "song": "KK-0166",
+  "title": "Yeshuvinnarikil Vaa Paapi",
+  "malTitle": "യേശുവിന്നരികിൽ വാ പാപി",
+  "source": "Yeshuvinnarikil vaa paapi!\n\nEeshan nin durithangal\nmochikkum vegaal\n-yeshu…\n\n1. Paapathil kidannu nee\nNarakatheeyathil veenhu\nEriyathee nimisham nee\nVarika vaikathe\n\n-yeshu…\n\n2. Nin paapamakhilavum\nThan kannhinu mumbaake\nKaanhunnaayathinaale\nThaanhu nee vegam\n-yeshu…\n\n3. Paapikkashrayamaayi\nThaanllatheyillarum\nPaade chernnidunnore\nPaalikkunnoru\n\n-yeshu…\n\n\n\n4. Aanhippaadullha\nPaanhi neettiyum kondu\nKsheenhanmaare vilhikkunnu\nKaanhunnille nee!\n\n-yeshu…\n\n5. Onnukondumen chaare\nVannidum narare njaan\nNinnichu thyajikkayi-\nLlennu chonnoru\n\n-yeshu…\n\n6. Ninne nokkiyum kondu\nKannhuneer choriyunnu\nPinneyangu nee chiththe\nChinthicheedaathe\n\n-yeshu…\n\n7. Unnathan vilhi kettu\nPinnale varikayennaal\nPonnulokathilennum\nSammodaal vaazhaam\n-yeshu…\n\n  (T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 978.4513274336283,
+      "image": "../../choir/KK-0166-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0166-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshuvinnarikil vaa paapi!\n\nEeshan nin durithangal\nmochikkum vegaal\n-yeshu…"
+    },
+    "1": {
+      "manglish": "1. Paapathil kidannu nee\nNarakatheeyathil veenhu\nEriyathee nimisham nee\nVarika vaikathe\n\n-yeshu…"
+    },
+    "2": {
+      "manglish": "2. Nin paapamakhilavum\nThan kannhinu mumbaake\nKaanhunnaayathinaale\nThaanhu nee vegam\n-yeshu…"
+    },
+    "3": {
+      "manglish": "3. Paapikkashrayamaayi\nThaanllatheyillarum\nPaade chernnidunnore\nPaalikkunnoru\n\n-yeshu…"
+    },
+    "4": {
+      "manglish": "4. Aanhippaadullha\nPaanhi neettiyum kondu\nKsheenhanmaare vilhikkunnu\nKaanhunnille nee!\n\n-yeshu…"
+    },
+    "5": {
+      "manglish": "5. Onnukondumen chaare\nVannidum narare njaan\nNinnichu thyajikkayi-\nLlennu chonnoru\n\n-yeshu…"
+    },
+    "6": {
+      "manglish": "6. Ninne nokkiyum kondu\nKannhuneer choriyunnu\nPinneyangu nee chiththe\nChinthicheedaathe\n\n-yeshu…"
+    },
+    "7": {
+      "manglish": "7. Unnathan vilhi kettu\nPinnale varikayennaal\nPonnulokathilennum\nSammodaal vaazhaam\n-yeshu…\n\n  (T.J. Varkey)"
+    }
+  }
+}

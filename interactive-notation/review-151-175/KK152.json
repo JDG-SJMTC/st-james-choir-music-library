@@ -1,0 +1,274 @@
+{
+  "song": "KK-0152",
+  "title": "Kalashichu Katora Por",
+  "malTitle": "കലശിച്ചു കഠോര പോർ",
+  "source": "The Strife is o’er - Tran (F Proft 8.8 8 4 with Alleluias)\n\nHallelu-yah Hallelu-yah Hallelu-yah!\n\n1. Kalaashichchu kadora pôr Karththaavu Thaan jayaalhiyaai\nKarthru sthuthi geetham paadin\n\n\n-Hallelu-yah\n\n2. Maranha sènakalhellaam Mannantey munbil ninnôdi\nMashihaaikku sthuthi paadin\n\n\n-Hallelu-yah\n\n3. Uyirththu Thaan moonaam dinam  Unnathanaai vaanhiduvaan\nUnharnnu paadin avannu\n\n\n\n-Hallelu-yah\n\n4. Nee ettathaam adikalhaal Ninnadiyaar swathanthraraai\nNin munbilennum paadidum\n\n\n-Hallelu-yah",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK152-page-1-system-1.png",
+      "width": 910,
+      "height": 452.5136612021858,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              210,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                96
+              ]
+            ],
+            "2": [
+              [
+                60,
+                96
+              ]
+            ],
+            "3": [
+              [
+                60,
+                96
+              ]
+            ],
+            "4": [
+              [
+                60,
+                96
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                210,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                210,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                210,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK152-page-1-system-2.png",
+      "width": 910,
+      "height": 284.43715846994536,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                101,
+                156
+              ]
+            ],
+            "2": [
+              [
+                207,
+                254
+              ]
+            ],
+            "3": [
+              [
+                302,
+                357
+              ]
+            ],
+            "4": [
+              [
+                401,
+                453
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                888,
+                "മരണസേനകളെല്ലാം മന്നന്റെ മുമ്പിൽ നിന്നോടി"
+              ]
+            ],
+            "3": [
+              [
+                149,
+                888,
+                "ഉയിർത്തു താൻ മൂന്നാംദിനം ഉന്നതനായ് വാണിടുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                149,
+                888,
+                "നീ ഏറ്റതാം അടികളാൽ നിന്നടിയാർ സ്വതന്ത്രരായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK152-page-1-system-3.png",
+      "width": 910,
+      "height": 267.53005464480873,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              589
+            ],
+            [
+              623,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                157,
+                187
+              ],
+              [
+                60,
+                71
+              ]
+            ],
+            "2": [
+              [
+                255,
+                282
+              ],
+              [
+                60,
+                71
+              ]
+            ],
+            "3": [
+              [
+                358,
+                380
+              ],
+              [
+                60,
+                71
+              ]
+            ],
+            "4": [
+              [
+                454,
+                478
+              ],
+              [
+                60,
+                71
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                589,
+                "മശിഹായ്ക്കു സ്തുതി പാടിൻ"
+              ],
+              [
+                623,
+                878,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                143,
+                589,
+                "ഉണർന്നു പാടിൻ അവനു"
+              ],
+              [
+                623,
+                878,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                143,
+                589,
+                "നിൻ മുമ്പിലെന്നും പാടിടും"
+              ],
+              [
+                623,
+                878,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The opening Hallelujah is shared. Each verse ends with the final Hallelujah on system 3."
+}
