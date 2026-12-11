@@ -4,7 +4,6 @@
   "malTitle": "യേശുവിന്നരികിൽ വാ പാപി",
   "source": "Yeshuvinnarikil vaa paapi!\n\nEeshan nin durithangal\nmochikkum vegaal\n-yeshu…\n\n1. Paapathil kidannu nee\nNarakatheeyathil veenhu\nEriyathee nimisham nee\nVarika vaikathe\n\n-yeshu…\n\n2. Nin paapamakhilavum\nThan kannhinu mumbaake\nKaanhunnaayathinaale\nThaanhu nee vegam\n-yeshu…\n\n3. Paapikkashrayamaayi\nThaanllatheyillarum\nPaade chernnidunnore\nPaalikkunnoru\n\n-yeshu…\n\n\n\n4. Aanhippaadullha\nPaanhi neettiyum kondu\nKsheenhanmaare vilhikkunnu\nKaanhunnille nee!\n\n-yeshu…\n\n5. Onnukondumen chaare\nVannidum narare njaan\nNinnichu thyajikkayi-\nLlennu chonnoru\n\n-yeshu…\n\n6. Ninne nokkiyum kondu\nKannhuneer choriyunnu\nPinneyangu nee chiththe\nChinthicheedaathe\n\n-yeshu…\n\n7. Unnathan vilhi kettu\nPinnale varikayennaal\nPonnulokathilennum\nSammodaal vaazhaam\n-yeshu…\n\n  (T.J. Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -13,9 +12,7 @@
     6,
     7
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -23,43 +20,559 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK166-page-1-system-1.png",
       "width": 910,
-      "height": 978.4513274336283,
-      "image": "../../choir/KK-0166-notation-1.jpg",
-      "lanes": []
+      "height": 332.19026548672565,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              147,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                26
+              ]
+            ],
+            "2": [
+              [
+                0,
+                26
+              ]
+            ],
+            "3": [
+              [
+                0,
+                26
+              ]
+            ],
+            "4": [
+              [
+                0,
+                26
+              ]
+            ],
+            "5": [
+              [
+                0,
+                26
+              ]
+            ],
+            "6": [
+              [
+                0,
+                26
+              ]
+            ],
+            "7": [
+              [
+                0,
+                26
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                147,
+                869,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK166-page-1-system-2.png",
+      "width": 910,
+      "height": 133.88274336283186,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                28,
+                67
+              ]
+            ],
+            "2": [
+              [
+                28,
+                67
+              ]
+            ],
+            "3": [
+              [
+                28,
+                67
+              ]
+            ],
+            "4": [
+              [
+                28,
+                67
+              ]
+            ],
+            "5": [
+              [
+                28,
+                67
+              ]
+            ],
+            "6": [
+              [
+                28,
+                67
+              ]
+            ],
+            "7": [
+              [
+                28,
+                67
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                110,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK166-page-1-system-3.png",
+      "width": 910,
+      "height": 137.90929203539824,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              870
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                26
+              ]
+            ],
+            "2": [
+              [
+                0,
+                26
+              ]
+            ],
+            "3": [
+              [
+                0,
+                26
+              ]
+            ],
+            "4": [
+              [
+                0,
+                26
+              ]
+            ],
+            "5": [
+              [
+                0,
+                26
+              ]
+            ],
+            "6": [
+              [
+                0,
+                26
+              ]
+            ],
+            "7": [
+              [
+                0,
+                26
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                110,
+                870,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK166-page-1-system-4.png",
+      "width": 910,
+      "height": 140.92920353982302,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                80,
+                135
+              ]
+            ],
+            "2": [
+              [
+                178,
+                241
+              ]
+            ],
+            "3": [
+              [
+                272,
+                317
+              ]
+            ],
+            "4": [
+              [
+                362,
+                415
+              ]
+            ],
+            "5": [
+              [
+                459,
+                509
+              ]
+            ],
+            "6": [
+              [
+                552,
+                609
+              ]
+            ],
+            "7": [
+              [
+                650,
+                706
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                880,
+                "നിൻ പാപമഖിലവും തൻകണ്ണിനു മുമ്പാകെ കാണുന്നതായതിനാലെ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                880,
+                "പാപിക്കാശ്രയമായി താനല്ലാതെയില്ലാരും പാടേ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                880,
+                "ആണിപ്പാടുകളുള്ള പാണി നീട്ടിയുംകൊണ്ടു ക്ഷീണരെ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                880,
+                "ഒന്നുകൊണ്ടുമെൻ ചാരെ വന്നിടും നരരെ ഞാൻ നിന്ദിച്ചു"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                880,
+                "നിന്നെ നോക്കിയുംകൊണ്ടു കണ്ണുനീർ ചൊരിയുന്നു പിന്നെയങ്ങു നീ"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                880,
+                "ഉന്നതൻ വിളികേട്ടു പിന്നാലെ വരികെന്നാൽ പൊന്നുലോകത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK166-page-1-system-5.png",
+      "width": 910,
+      "height": 126.83628318584071,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              860
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                136,
+                164
+              ]
+            ],
+            "2": [
+              [
+                242,
+                259
+              ]
+            ],
+            "3": [
+              [
+                318,
+                346
+              ]
+            ],
+            "4": [
+              [
+                416,
+                445
+              ]
+            ],
+            "5": [
+              [
+                510,
+                538
+              ]
+            ],
+            "6": [
+              [
+                610,
+                636
+              ]
+            ],
+            "7": [
+              [
+                706,
+                730
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                860,
+                "താണു നീ വേഗം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                860,
+                "ചേർന്നിടുന്നോരെ പാലിക്കുന്നോരു"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                860,
+                "വിളിക്കുന്നു കാണുന്നില്ലേ നീ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                860,
+                "ത്യജിക്കയില്ലെന്നു ചൊന്നോരു"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                860,
+                "ചിത്തേ ചിന്തിച്ചീടാതെ"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                860,
+                "എന്നും സമ്മോദാൽ വാഴാം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0166-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshuvinnarikil vaa paapi!\n\nEeshan nin durithangal\nmochikkum vegaal\n-yeshu…"
-    },
-    "1": {
-      "manglish": "1. Paapathil kidannu nee\nNarakatheeyathil veenhu\nEriyathee nimisham nee\nVarika vaikathe\n\n-yeshu…"
-    },
-    "2": {
-      "manglish": "2. Nin paapamakhilavum\nThan kannhinu mumbaake\nKaanhunnaayathinaale\nThaanhu nee vegam\n-yeshu…"
-    },
-    "3": {
-      "manglish": "3. Paapikkashrayamaayi\nThaanllatheyillarum\nPaade chernnidunnore\nPaalikkunnoru\n\n-yeshu…"
-    },
-    "4": {
-      "manglish": "4. Aanhippaadullha\nPaanhi neettiyum kondu\nKsheenhanmaare vilhikkunnu\nKaanhunnille nee!\n\n-yeshu…"
-    },
-    "5": {
-      "manglish": "5. Onnukondumen chaare\nVannidum narare njaan\nNinnichu thyajikkayi-\nLlennu chonnoru\n\n-yeshu…"
-    },
-    "6": {
-      "manglish": "6. Ninne nokkiyum kondu\nKannhuneer choriyunnu\nPinneyangu nee chiththe\nChinthicheedaathe\n\n-yeshu…"
-    },
-    "7": {
-      "manglish": "7. Unnathan vilhi kettu\nPinnale varikayennaal\nPonnulokathilennum\nSammodaal vaazhaam\n-yeshu…\n\n  (T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first three systems are shared. The verse begins on system 4 and crosses into system 5 before the return to Fine."
 }

@@ -4,11 +4,12 @@
   "malTitle": "ക്രിസ്തു വീണ്ടും ജീവിച്ചു",
   "source": "Christ the Lord is risen today\n- Charles Wesley\n\nKristhu veendum jeevichchu - Haa-aaley-luyya\nShathru koottam thottithu - Haa-aaley-luyya\nMèl lokangalh paadattey -Haa-aaley-luyya\nBhoo-mi-sthuthi cheyyattey -Haa-aaley-luyya\nMurivèttu Thirukaal -Haa-aaley-luyya\nMrithyuvintey kayyinaal - Haa-aaley-luyya\nShathruvintey thalayé - Haa-aaley-luyya\nKristhu chathachchudaney - Haa-aaley-luyya\n\nKeezhlokaththin vaathilin - Haa-aaley-luyya\nThaakkol kitti prabhu thaan - Haa-aaley-luyya\nThurannittu vishudhdhar - Haa-aaley-luyya\nEzhunnettanekam pèr - Haa-aaley-luyya\nGhoshippin Than janamey - Haa-aaley-luyya\nVaazhththuvin Than naamathey - Haa-aaley-luyya\nKrishthu Yeshu Rakshakan -Haa-aaley-luyya\nEnnumey paraaparan - Haa-aaley-luyya\n\n\n\n\n\n\n\n\n\n\nSwarggaarohanham",
   "stanzas": [
-    1
+    1,
+    2,
+    3,
+    4
   ],
-  "stanzaLabels": {
-    "1": "Full lyrics"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -16,22 +17,432 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK158-page-1-system-1.png",
       "width": 910,
-      "height": 1410.5,
-      "image": "../../choir/KK-0158-notation-1.jpg",
-      "lanes": []
+      "height": 467.85869565217394,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              500
+            ],
+            [
+              503,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                49,
+                75
+              ],
+              [
+                76,
+                93
+              ]
+            ],
+            "2": [
+              [
+                223,
+                242
+              ],
+              [
+                243,
+                259
+              ]
+            ],
+            "3": [
+              [
+                386,
+                411
+              ],
+              [
+                412,
+                429
+              ]
+            ],
+            "4": [
+              [
+                556,
+                579
+              ],
+              [
+                580,
+                597
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                500,
+                "മുറിവേറ്റു തിരുകാൽ"
+              ],
+              [
+                503,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                500,
+                "കീഴ്ലോകത്തിൻ വാതിലിൻ"
+              ],
+              [
+                503,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                500,
+                "ഘോഷിപ്പിൻ തൻ ജനമേ"
+              ],
+              [
+                503,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK158-page-1-system-2.png",
+      "width": 910,
+      "height": 283.8804347826087,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              497
+            ],
+            [
+              500,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                94,
+                119
+              ],
+              [
+                76,
+                93
+              ]
+            ],
+            "2": [
+              [
+                260,
+                283
+              ],
+              [
+                284,
+                301
+              ]
+            ],
+            "3": [
+              [
+                430,
+                457
+              ],
+              [
+                412,
+                429
+              ]
+            ],
+            "4": [
+              [
+                598,
+                626
+              ],
+              [
+                580,
+                597
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                497,
+                "മൃത്യുവിന്റെ കയ്യിനാൽ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                497,
+                "താക്കോൽകിട്ടി പ്രഭുതാൻ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                497,
+                "വാഴ്ത്തുവിൻ തൻ നാമത്തെ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK158-page-1-system-3.png",
+      "width": 910,
+      "height": 286.8478260869565,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              497
+            ],
+            [
+              500,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                138,
+                161
+              ],
+              [
+                162,
+                178
+              ]
+            ],
+            "2": [
+              [
+                302,
+                323
+              ],
+              [
+                284,
+                301
+              ]
+            ],
+            "3": [
+              [
+                476,
+                499
+              ],
+              [
+                412,
+                429
+              ]
+            ],
+            "4": [
+              [
+                645,
+                669
+              ],
+              [
+                670,
+                686
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                497,
+                "ശത്രുവിന്റെ തലയെ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                497,
+                "തുറന്നിട്ടു വിശുദ്ധർ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                497,
+                "ക്രിസ്തുയേശു രക്ഷകൻ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK158-page-1-system-4.png",
+      "width": 910,
+      "height": 371.9130434782609,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              497
+            ],
+            [
+              500,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                179,
+                205
+              ],
+              [
+                162,
+                178
+              ]
+            ],
+            "2": [
+              [
+                342,
+                366
+              ],
+              [
+                284,
+                301
+              ]
+            ],
+            "3": [
+              [
+                518,
+                537
+              ],
+              [
+                412,
+                429
+              ]
+            ],
+            "4": [
+              [
+                687,
+                705
+              ],
+              [
+                580,
+                597
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                497,
+                "ക്രിസ്തു ചതച്ചുടനെ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                497,
+                "എഴുന്നേറ്റനേകം പേർ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                497,
+                "എന്നുമേ പരാപരൻ"
+              ],
+              [
+                500,
+                885,
+                "ഹാലേലുയ്യാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0158-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "Christ the Lord is risen today\n- Charles Wesley\n\nKristhu veendum jeevichchu - Haa-aaley-luyya\nShathru koottam thottithu - Haa-aaley-luyya\nMèl lokangalh paadattey -Haa-aaley-luyya\nBhoo-mi-sthuthi cheyyattey -Haa-aaley-luyya\nMurivèttu Thirukaal -Haa-aaley-luyya\nMrithyuvintey kayyinaal - Haa-aaley-luyya\nShathruvintey thalayé - Haa-aaley-luyya\nKristhu chathachchudaney - Haa-aaley-luyya\n\nKeezhlokaththin vaathilin - Haa-aaley-luyya\nThaakkol kitti prabhu thaan - Haa-aaley-luyya\nThurannittu vishudhdhar - Haa-aaley-luyya\nEzhunnettanekam pèr - Haa-aaley-luyya\nGhoshippin Than janamey - Haa-aaley-luyya\nVaazhththuvin Than naamathey - Haa-aaley-luyya\nKrishthu Yeshu Rakshakan -Haa-aaley-luyya\nEnnumey paraaparan - Haa-aaley-luyya\n\n\n\n\n\n\n\n\n\n\nSwarggaarohanham"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each stanza sings across four systems, with Hallelujah at the end of each line."
 }

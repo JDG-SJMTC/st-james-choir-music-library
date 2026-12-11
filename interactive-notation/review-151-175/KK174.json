@@ -4,15 +4,12 @@
   "malTitle": "മറുതലിക്കും മകനേ",
   "source": "Where is my wandering boy?\n- R. Lowry\n1. Maruthalikkum makaney!  ee raathri nee evidey?\nNeeyenn-omana paithalum en priya puthranum\nEe raathri nee evidey? ee raathri nee evidey?\n\nhaa! Ninney njaan ethra snehikkunnu!\n\nEe raathri nee evidey?\n2. Nin maathaavanthikey ninnu praarthichcha praayaththil\nNin manam ethra nirmalam! Nin mukham maadhuryam!\n\n\n-ee raathri...\n\n3. Munkaalam pôley ninney njaan kaanhmaan kothikkunnu\nAnnu nin jeevan shudhdhavum nin veetil bhaagyavum\n\n\n-ee raathri...\n\n4. Alanju pôkum makaney! Ninney njaan thèdunney\nVaishamyamellaam kondu vaa! Vathsalaa nee vègam\n\n\n-ee raathri...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,397 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK174-page-1-system-1.png",
       "width": 910,
-      "height": 1442.9852440408627,
-      "image": "../../choir/KK-0174-notation-1.jpg",
-      "lanes": []
+      "height": 602.1906923950057,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              155,
+              755
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                41,
+                87
+              ]
+            ],
+            "2": [
+              [
+                242,
+                295
+              ]
+            ],
+            "3": [
+              [
+                366,
+                416
+              ]
+            ],
+            "4": [
+              [
+                488,
+                532
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                155,
+                755,
+                "നിൻ മാതാവന്തികെ നിന്നു പ്രാർത്ഥിച്ച പ്രായത്തിൽ"
+              ]
+            ],
+            "3": [
+              [
+                155,
+                755,
+                "മുൻകാലം പോലെ നിന്നെ ഞാൻ കാൺമാൻ കൊതിക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                155,
+                755,
+                "അലഞ്ഞു പോകും മകനേ! നിന്നെ ഞാൻ തേടുന്നേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK174-page-1-system-2.png",
+      "width": 910,
+      "height": 420.39727582292846,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              853
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                88,
+                130
+              ]
+            ],
+            "2": [
+              [
+                296,
+                344
+              ]
+            ],
+            "3": [
+              [
+                417,
+                466
+              ]
+            ],
+            "4": [
+              [
+                533,
+                580
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                853,
+                "നിൻ മനം എത്ര നിർമ്മലം! നിൻ മുഖം മാധുര്യം!"
+              ]
+            ],
+            "3": [
+              [
+                122,
+                853,
+                "അന്നു നിൻ ജീവൻ ശുദ്ധവും നിൻ വീട്ടിൽ ഭാഗ്യവും"
+              ]
+            ],
+            "4": [
+              [
+                122,
+                853,
+                "വൈഷമ്യമെല്ലാം കൊണ്ടുവാ! വത്സലാ! നീ വേഗം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK174-page-1-system-3.png",
+      "width": 910,
+      "height": 420.39727582292846,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              488
+            ],
+            [
+              494,
+              803
+            ],
+            [
+              808,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                131,
+                153
+              ],
+              [
+                65,
+                87
+              ],
+              [
+                178,
+                182
+              ]
+            ],
+            "2": [
+              [
+                131,
+                153
+              ],
+              [
+                65,
+                87
+              ],
+              [
+                178,
+                182
+              ]
+            ],
+            "3": [
+              [
+                131,
+                153
+              ],
+              [
+                65,
+                87
+              ],
+              [
+                178,
+                182
+              ]
+            ],
+            "4": [
+              [
+                131,
+                153
+              ],
+              [
+                65,
+                87
+              ],
+              [
+                178,
+                182
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                488,
+                ""
+              ],
+              [
+                494,
+                803,
+                ""
+              ],
+              [
+                808,
+                889,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                488,
+                ""
+              ],
+              [
+                494,
+                803,
+                ""
+              ],
+              [
+                808,
+                889,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                122,
+                488,
+                ""
+              ],
+              [
+                494,
+                803,
+                ""
+              ],
+              [
+                808,
+                889,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK174-page-2-system-1.png",
       "width": 910,
       "height": 364.4212962962963,
-      "image": "../../choir/KK-0174-notation-2.jpg",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              540
+            ],
+            [
+              547,
+              862
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                183,
+                214
+              ],
+              [
+                131,
+                153
+              ]
+            ],
+            "2": [
+              [
+                183,
+                214
+              ],
+              [
+                131,
+                153
+              ]
+            ],
+            "3": [
+              [
+                183,
+                214
+              ],
+              [
+                131,
+                153
+              ]
+            ],
+            "4": [
+              [
+                183,
+                214
+              ],
+              [
+                131,
+                153
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                540,
+                ""
+              ],
+              [
+                547,
+                862,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                109,
+                540,
+                ""
+              ],
+              [
+                547,
+                862,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                109,
+                540,
+                ""
+              ],
+              [
+                547,
+                862,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0174-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Where is my wandering boy?\n- R. Lowry"
-    },
-    "1": {
-      "manglish": "1. Maruthalikkum makaney!  ee raathri nee evidey?\nNeeyenn-omana paithalum en priya puthranum\nEe raathri nee evidey? ee raathri nee evidey?\n\nhaa! Ninney njaan ethra snehikkunnu!\n\nEe raathri nee evidey?"
-    },
-    "2": {
-      "manglish": "2. Nin maathaavanthikey ninnu praarthichcha praayaththil\nNin manam ethra nirmalam! Nin mukham maadhuryam!\n\n\n-ee raathri..."
-    },
-    "3": {
-      "manglish": "3. Munkaalam pôley ninney njaan kaanhmaan kothikkunnu\nAnnu nin jeevan shudhdhavum nin veetil bhaagyavum\n\n\n-ee raathri..."
-    },
-    "4": {
-      "manglish": "4. Alanju pôkum makaney! Ninney njaan thèdunney\nVaishamyamellaam kondu vaa! Vathsalaa nee vègam\n\n\n-ee raathri..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first two systems change by stanza. The shared chorus begins on the last system of page 1 and continues on page 2."
 }
