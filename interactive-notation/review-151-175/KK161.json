@@ -18,34 +18,351 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK161-page-1-system-1.png",
       "width": 910,
-      "height": 632.4751381215469,
-      "image": "../../choir/KK-0161-notation-1.jpg",
-      "lanes": []
+      "height": 320.76243093922653,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                45
+              ]
+            ],
+            "2": [
+              [
+                113,
+                150
+              ]
+            ],
+            "3": [
+              [
+                226,
+                260
+              ]
+            ],
+            "4": [
+              [
+                333,
+                378
+              ]
+            ],
+            "5": [
+              [
+                452,
+                493
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                875,
+                "സ്വർഗ്ഗത്തിൽ മഹാഉയരത്തിൽ വാഴുന്നോൻ"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                875,
+                "വാനലോകത്തിൽ പരമാനന്ദം തന്നേ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                875,
+                "കുരിശിൻ ലജ്ജകൾ തരും നിത്യഭാഗ്യങ്ങൾ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                875,
+                "പു താൻ പെട്ട കഷ്ടപ്പാടും മരണവും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK161-page-1-system-2.png",
+      "width": 910,
+      "height": 148.81767955801104,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              89,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                86
+              ]
+            ],
+            "2": [
+              [
+                151,
+                196
+              ]
+            ],
+            "3": [
+              [
+                261,
+                308
+              ]
+            ],
+            "4": [
+              [
+                379,
+                426
+              ]
+            ],
+            "5": [
+              [
+                496,
+                544
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                89,
+                865,
+                "അതിശോഭയോടു മാമഹത്വ രാജരാജൻ താൻ"
+              ]
+            ],
+            "3": [
+              [
+                89,
+                865,
+                "തിരുമാമഹത്വം ഇങ്ങറിഞ്ഞ ഭക്തർക്കാനന്ദം"
+              ]
+            ],
+            "4": [
+              [
+                89,
+                865,
+                "ബഹുകോടികോടി കാലം വാഴും സ്വർഗ്ഗരാജ്യത്തിൽ"
+              ]
+            ],
+            "5": [
+              [
+                89,
+                865,
+                "നരപാപികൾക്കു നിത്യമോക്ഷ ഭാഗ്യകാരണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK161-page-1-system-3.png",
+      "width": 910,
+      "height": 162.8950276243094,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              83,
+              405
+            ],
+            [
+              413,
+              795
+            ],
+            [
+              803,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                69,
+                86
+              ],
+              [
+                87,
+                108
+              ],
+              [
+                40,
+                45
+              ]
+            ],
+            "2": [
+              [
+                179,
+                196
+              ],
+              [
+                197,
+                215
+              ],
+              [
+                191,
+                196
+              ]
+            ],
+            "3": [
+              [
+                290,
+                308
+              ],
+              [
+                309,
+                328
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "4": [
+              [
+                409,
+                426
+              ],
+              [
+                427,
+                447
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "5": [
+              [
+                527,
+                544
+              ],
+              [
+                545,
+                566
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                83,
+                405,
+                "രാജരാജൻ താൻ"
+              ],
+              [
+                413,
+                795,
+                "കർത്താധി കർത്തൻ"
+              ],
+              [
+                803,
+                878,
+                "താൻ"
+              ]
+            ],
+            "3": [
+              [
+                83,
+                405,
+                "ഭക്തർക്കാനന്ദം"
+              ],
+              [
+                413,
+                795,
+                "തിരുസ്നേഹമാനന്ദം"
+              ],
+              [
+                803,
+                878,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                83,
+                405,
+                "സ്വർഗ്ഗരാജ്യത്തിൽ"
+              ],
+              [
+                413,
+                795,
+                "തിരുരക്ഷ നേടിയോർ"
+              ],
+              [
+                803,
+                878,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                83,
+                405,
+                "ഭാഗ്യകാരണം"
+              ],
+              [
+                413,
+                795,
+                "സുവിശേഷ ഘോഷണം"
+              ],
+              [
+                803,
+                878,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0161-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Mulhkireedathaal murhivetta yeshuvin thala\nModiyerhum maamahathwa makudam choodunnu\nJayamakudam choodunnu"
-    },
-    "2": {
-      "manglish": "2. Swargathil mahaa uyarathil vaazhunnon athi\nShobhayodu maamahathwa raajaraajan thaan\nKarthaadhi karthan thaan"
-    },
-    "3": {
-      "manglish": "3. Vaanalokathil paramaanandam thanne thiru\nMaamahathwam ingarinja bhaktharkkaanandam\nThirusnehamaanandam"
-    },
-    "4": {
-      "manglish": "4. Kurishin lajjakalh tharum nithya bhaagyangalh bahu\nKodi kodi kaalam vaazhum swarga raajyathil\nThiruraksha nediyorh"
-    },
-    "5": {
-      "manglish": "5. Pandu thaan petta-kashtapaadum maranhavum - nara\nPaapikalhkku nithyamoksha bhaagya kaaranham\nSuvishesha ghoshanham\n\n\n\n\n\n\n\n\n           (Translation: Moshavatsalam)\n\n\nGunhadosham"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The sign at system 2 is the return point. System 3 reuses the end of system 2 before the return to Fine."
 }
