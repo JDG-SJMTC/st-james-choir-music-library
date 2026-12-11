@@ -4,7 +4,7 @@
   "malTitle": "അതിശയകാരുണ്യമഹാ",
   "source": "Athishaya kaarunhya mahaadevaa maayoney Eesho!\nAayiram naavin varam thaa nin sthuthi paadaan\n\n1. Naayakaney! Rakshakaney nin kripaykkaayi - sthothram\nNaadarikey paadiduvaan nee thunhaykkenham naadhaa!\n\n2. Engum bahumaanamullha nin thiru naamam - Eesho!\nEn bhayangalh sankadavum neekkumennekum naadhaa!\n\n3. Imba sangeetham thirupèr paapikalhkkellaam - jeevan\nIllayennu vannavarkku Jeevan nin naamam naadha!\n\n4. Paapa kuttam shakthi yadhikaaravum neekkum Eesho!\nPaapiyaamen pèrku raktham vaartha nin punhyam - naadha!\n\n5. Nin swaraththaal kaazhcha kelhvi shakthi aarogyam - ellaam\nNishchayam paapikku kittum rakshakarthaavey naadha!\n\n6. Oomakalhey paadiduvin Andharey kaanhmin mahaa\nUnnathanaam rakshakaney vaazhthi kondaadin - nithyam\n\n7. Kodikalhaayidum swargga vaasikalhodum koodi\nPaadi Yeshunaama sthuthi njangalh kondaadum naadha!\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
+    8,
     1,
     2,
     3,
@@ -14,7 +14,14 @@
     7
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "8": "Opening",
+    "1": "Stanza 1 of 7",
+    "2": "Stanza 2 of 7",
+    "3": "Stanza 3 of 7",
+    "4": "Stanza 4 of 7",
+    "5": "Stanza 5 of 7",
+    "6": "Stanza 6 of 7",
+    "7": "Stanza 7 of 7"
   },
   "tunes": [
     1
@@ -23,43 +30,383 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
       "width": 910,
-      "height": 648.5635359116022,
-      "image": "../../choir/KK-0100-notation-1.jpg",
-      "lanes": []
+      "height": 338.8618784530387,
+      "image": "../review-100-125/KK100-page-1-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              854
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "8": [
+              [
+                0,
+                39
+              ]
+            ],
+            "1": [
+              [
+                97,
+                137
+              ]
+            ],
+            "2": [
+              [
+                205,
+                243
+              ]
+            ],
+            "3": [
+              [
+                306,
+                348
+              ]
+            ],
+            "4": [
+              [
+                410,
+                452
+              ]
+            ],
+            "5": [
+              [
+                520,
+                569
+              ]
+            ],
+            "6": [
+              [
+                635,
+                674
+              ]
+            ],
+            "7": [
+              [
+                738,
+                775
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                854,
+                "നായകനേ! രക്ഷകനേ നിൻ കൃപയ്ക്കായി"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                854,
+                "എങ്ങും ബഹുമാനമുള്ള നിൻ തിരുനാമം"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                854,
+                "ഇമ്പസംഗീതം തിരുപേർ പാപികൾക്കെല്ലാം"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                854,
+                "പാപകുറ്റം ശക്തിയധികാരവും നീക്കും"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                854,
+                "നിൻ സ്വരത്താൽ കാഴ്ച കേൾവി ശക്തി ആരോഗ്യം"
+              ]
+            ],
+            "6": [
+              [
+                145,
+                854,
+                "ഊമകളേ പാടിടുവിൻ അന്ധരേ കാണ്മിൻ"
+              ]
+            ],
+            "7": [
+              [
+                145,
+                854,
+                "കോടികളായിടും സ്വർഗ്ഗവാസികളോടും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 152.83977900552486,
+      "image": "../review-100-125/KK100-page-1-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              872
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "8": [
+              [
+                0,
+                46
+              ]
+            ],
+            "1": [
+              [
+                97,
+                149
+              ]
+            ],
+            "2": [
+              [
+                205,
+                252
+              ]
+            ],
+            "3": [
+              [
+                306,
+                357
+              ]
+            ],
+            "4": [
+              [
+                410,
+                459
+              ]
+            ],
+            "5": [
+              [
+                520,
+                578
+              ]
+            ],
+            "6": [
+              [
+                635,
+                680
+              ]
+            ],
+            "7": [
+              [
+                738,
+                781
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                872,
+                "നായകനേ! രക്ഷകനേ നിൻ കൃപയ്ക്കായി സ്തോത്രം"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                872,
+                "എങ്ങും ബഹുമാനമുള്ള നിൻ തിരുനാമം ഈശോ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                872,
+                "ഇമ്പസംഗീതം തിരുപേർ പാപികൾക്കെല്ലാം ജീവൻ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                872,
+                "പാപകുറ്റം ശക്തിയധികാരവും നീക്കും ഈശോ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                872,
+                "നിൻ സ്വരത്താൽ കാഴ്ച കേൾവി ശക്തി ആരോഗ്യം എല്ലാം"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                872,
+                "ഊമകളേ പാടിടുവിൻ അന്ധരേ കാണ്മിൻ മഹാ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                872,
+                "കോടികളായിടും സ്വർഗ്ഗവാസികളോടും കൂടി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 156.86187845303868,
+      "image": "../review-100-125/KK100-page-1-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "8": [
+              [
+                47,
+                92
+              ]
+            ],
+            "1": [
+              [
+                150,
+                200
+              ]
+            ],
+            "2": [
+              [
+                253,
+                301
+              ]
+            ],
+            "3": [
+              [
+                358,
+                405
+              ]
+            ],
+            "4": [
+              [
+                460,
+                515
+              ]
+            ],
+            "5": [
+              [
+                579,
+                630
+              ]
+            ],
+            "6": [
+              [
+                681,
+                733
+              ]
+            ],
+            "7": [
+              [
+                782,
+                833
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                874,
+                "നാടരികെ പാടിടുവാൻ നീ തുണയ്ക്കേണം നാഥാ!"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                874,
+                "എൻ ഭയങ്ങൾ സങ്കടവും നീക്കുമെന്നേക്കും നാഥാ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                874,
+                "ഇല്ലയെന്നു വന്നവർക്കു ജീവൻ നിൻനാമം നാഥാ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                874,
+                "പാപിയാമെൻപേർക്കു രക്തം വാർത്തെ നിൻ പുണ്യം നാഥാ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                874,
+                "നിശ്ചയം പാപിക്കു കിട്ടും രക്ഷകർത്താവേ നാഥാ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                874,
+                "ഉന്നതനാം രക്ഷകനെ വാഴ്ത്തിക്കൊണ്ടാടിൻ നിത്യം"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                874,
+                "പാടി യേശുനാമസ്തുതി ഞങ്ങൾ കൊണ്ടാടും നാഥാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "8",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0100-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Athishaya kaarunhya mahaadevaa maayoney Eesho!\nAayiram naavin varam thaa nin sthuthi paadaan"
-    },
-    "1": {
-      "manglish": "1. Naayakaney! Rakshakaney nin kripaykkaayi - sthothram\nNaadarikey paadiduvaan nee thunhaykkenham naadhaa!"
-    },
-    "2": {
-      "manglish": "2. Engum bahumaanamullha nin thiru naamam - Eesho!\nEn bhayangalh sankadavum neekkumennekum naadhaa!"
-    },
-    "3": {
-      "manglish": "3. Imba sangeetham thirupèr paapikalhkkellaam - jeevan\nIllayennu vannavarkku Jeevan nin naamam naadha!"
-    },
-    "4": {
-      "manglish": "4. Paapa kuttam shakthi yadhikaaravum neekkum Eesho!\nPaapiyaamen pèrku raktham vaartha nin punhyam - naadha!"
-    },
-    "5": {
-      "manglish": "5. Nin swaraththaal kaazhcha kelhvi shakthi aarogyam - ellaam\nNishchayam paapikku kittum rakshakarthaavey naadha!"
-    },
-    "6": {
-      "manglish": "6. Oomakalhey paadiduvin Andharey kaanhmin mahaa\nUnnathanaam rakshakaney vaazhthi kondaadin - nithyam"
-    },
-    "7": {
-      "manglish": "7. Kodikalhaayidum swargga vaasikalhodum koodi\nPaadi Yeshunaama sthuthi njangalh kondaadum naadha!\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The first line starts on system 1 and repeats with its full ending on system 2. System 3 carries the second line."
 }
