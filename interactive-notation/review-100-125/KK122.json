@@ -1,0 +1,57 @@
+{
+  "song": "KK-0122",
+  "title": "Raajaraaja Daivajaathan",
+  "malTitle": "രാജരാജ ദൈവജാതൻ",
+  "source": "Raajaraaja daivaraajan - yeshu mahaa raajan thaan\n\n\nNeecha neecha maanavaril jaathanai bhavichinnaalh\n\n1. Raajanam daaveedin vamshe...jaathayaaya kanyakayil\nDaasaveshamodu vannu - jaathi paalanam cheyvaan\n\n-raaja…\n\n2. Bheethi maanusharkkakannu.... Mode poorthiyaakuvaan\nNeethiman mashiha vannu - mediniyil bethlehem\n\n-raaja…\n\n3. Kaananathilaadumecha… gnaanamattidayarodu\nVaanasena koodivannu… gaanamothu paaduvaan\n\n-raaja…\n\n4. Thaarakam than shobha kandu - dooradesharaajarum\nMooru ponnu kunthurukkam - kaazhcha vechu kaanhuvaan\n-raaja…\n\n5. Naariyil pirhanna deva-nere vedana sahichu\nPaaridathil vannu chathuyirthu vismayam param...\n\n-raaja…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 488.7596899224806,
+      "image": "../../choir/KK-0122-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0122-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Raajaraaja daivaraajan - yeshu mahaa raajan thaan\n\n\nNeecha neecha maanavaril jaathanai bhavichinnaalh"
+    },
+    "1": {
+      "manglish": "1. Raajanam daaveedin vamshe...jaathayaaya kanyakayil\nDaasaveshamodu vannu - jaathi paalanam cheyvaan\n\n-raaja…"
+    },
+    "2": {
+      "manglish": "2. Bheethi maanusharkkakannu.... Mode poorthiyaakuvaan\nNeethiman mashiha vannu - mediniyil bethlehem\n\n-raaja…"
+    },
+    "3": {
+      "manglish": "3. Kaananathilaadumecha… gnaanamattidayarodu\nVaanasena koodivannu… gaanamothu paaduvaan\n\n-raaja…"
+    },
+    "4": {
+      "manglish": "4. Thaarakam than shobha kandu - dooradesharaajarum\nMooru ponnu kunthurukkam - kaazhcha vechu kaanhuvaan\n-raaja…"
+    },
+    "5": {
+      "manglish": "5. Naariyil pirhanna deva-nere vedana sahichu\nPaaridathil vannu chathuyirthu vismayam param...\n\n-raaja…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

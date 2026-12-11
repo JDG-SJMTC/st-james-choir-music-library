@@ -1,0 +1,357 @@
+{
+  "song": "KK-0105",
+  "title": "Paramapithaavinu Sthuthi Paadaam",
+  "malTitle": "പരമപിതാവിനു സ്തുതി പാടാം",
+  "source": "1. Parama Pithaavinu sthuthi paadaam Avanallo jeevaney nalkeedunnu\nPaapangalhokkeyum kshamichcheedunnu Rôgangalhaakavey neekkidunnu\n-parama...\n\n2. Idayaneypol nammey thédi vannu Paapakuzhiyil ninnèttiyavan\nSwanthamaakki nammey theerthiduvaan swantha rakhtham namukkèkiyathaal\n-parama...\n\n3. Ammayepol nammey ômanichchu Apakadavèlhayil paalichchavan\nAahaara paaniyamèkiyavan Nithyamaam jeevanum nalkeedunnu\n\n-parama...\n\n4. Koodukalheykkoodey kkudilhakki Parakkuvaanaai nammey sheelippichchu\nChirakukalhathinmél vahichchu nammey Nilam parichaainaam nashichcheedaathey   -parama...\n\n5. Sthothram cheyyaam hridayangamaayi Kumbidaam avan munbilaadaravaai\nHalleluyya paadaam modamodey Avanallo nammudey rakshayin paara\n\n-parama...\n\n     (Chacko Kuruvilla)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "width": 910,
+      "height": 333.46578366445914,
+      "image": "../review-100-125/KK105-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "refs": {
+            "1": [
+              [
+                3,
+                36
+              ]
+            ],
+            "2": [
+              [
+                147,
+                177
+              ]
+            ],
+            "3": [
+              [
+                291,
+                318
+              ]
+            ],
+            "4": [
+              [
+                422,
+                452
+              ]
+            ],
+            "5": [
+              [
+                583,
+                617
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              174,
+              850
+            ]
+          ],
+          "malayalam": {
+            "2": [
+              [
+                174,
+                850,
+                "ഇടയനെപോൽ നമ്മെ തേടി വന്നു"
+              ]
+            ],
+            "3": [
+              [
+                174,
+                850,
+                "അമ്മയെപ്പോൽ നമ്മെ ഓമനിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                174,
+                850,
+                "കൂടുകളെക്കൂടെക്കുടിളാക്കി"
+              ]
+            ],
+            "5": [
+              [
+                174,
+                850,
+                "സ്തോത്രം ചെയ്യാം ഹൃദയംഗമായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 144.63576158940398,
+      "image": "../review-100-125/KK105-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "refs": {
+            "1": [
+              [
+                37,
+                66
+              ]
+            ],
+            "2": [
+              [
+                178,
+                205
+              ]
+            ],
+            "3": [
+              [
+                319,
+                348
+              ]
+            ],
+            "4": [
+              [
+                453,
+                489
+              ]
+            ],
+            "5": [
+              [
+                618,
+                649
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              134,
+              850
+            ]
+          ],
+          "malayalam": {
+            "2": [
+              [
+                134,
+                850,
+                "പാപക്കുഴിയിൽ നിന്നേറ്റിയവൻ"
+              ]
+            ],
+            "3": [
+              [
+                134,
+                850,
+                "അപകടവേളയിൽ പാലിച്ചവൻ"
+              ]
+            ],
+            "4": [
+              [
+                134,
+                850,
+                "പറക്കുവാനായ് നമ്മെ ശീലിപ്പിച്ചു"
+              ]
+            ],
+            "5": [
+              [
+                134,
+                850,
+                "കുമ്പിടാം അവൻ മുമ്പിലാദരവായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 145.6401766004415,
+      "image": "../review-100-125/KK105-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "refs": {
+            "1": [
+              [
+                67,
+                102
+              ]
+            ],
+            "2": [
+              [
+                206,
+                241
+              ]
+            ],
+            "3": [
+              [
+                349,
+                373
+              ]
+            ],
+            "4": [
+              [
+                490,
+                526
+              ]
+            ],
+            "5": [
+              [
+                650,
+                678
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              134,
+              850
+            ]
+          ],
+          "malayalam": {
+            "2": [
+              [
+                134,
+                850,
+                "സ്വന്തമാക്കി നമ്മെ തീർത്തിടുവാൻ"
+              ]
+            ],
+            "3": [
+              [
+                134,
+                850,
+                "ആഹാരപാനീയമേകിയവൻ"
+              ]
+            ],
+            "4": [
+              [
+                134,
+                850,
+                "ചിറകുകളതിന്മേൽ വഹിച്ചു നമ്മെ"
+              ]
+            ],
+            "5": [
+              [
+                134,
+                850,
+                "ഹല്ലേലുയ്യാ പാടാം മോദമോടെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 154.67991169977924,
+      "image": "../review-100-125/KK105-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "refs": {
+            "1": [
+              [
+                103,
+                131
+              ]
+            ],
+            "2": [
+              [
+                242,
+                275
+              ]
+            ],
+            "3": [
+              [
+                374,
+                405
+              ]
+            ],
+            "4": [
+              [
+                527,
+                565
+              ]
+            ],
+            "5": [
+              [
+                679,
+                712
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              134,
+              850
+            ]
+          ],
+          "malayalam": {
+            "2": [
+              [
+                134,
+                850,
+                "സ്വന്തരക്തം നമുക്കേകിയതാൽ"
+              ]
+            ],
+            "3": [
+              [
+                134,
+                850,
+                "നിത്യമാം ജീവനും നൽകിടുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                134,
+                850,
+                "നിലംപരിചായ് നാം നശിച്ചിടാതെ"
+              ]
+            ],
+            "5": [
+              [
+                134,
+                850,
+                "അവനല്ലോ നമ്മുടെ രക്ഷയിൻ പാറ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "The printed return cue calls for Parama Pithaavinu after each stanza. Select stanza 1 to show it."
+}

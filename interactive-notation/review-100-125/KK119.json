@@ -1,0 +1,51 @@
+{
+  "song": "KK-0119",
+  "title": "Paaridam Mangalageethiyaal Niranju",
+  "malTitle": "പാരിടം മംഗളഗീതിയാൽ നിറഞ്ഞു",
+  "source": "1. Paaridam mangalha geethiyaal niranju\nPaarichcha aananda maadhuryam\nBethlehem aalayil divya paithaliney\nBhakthiyodey narar veekshichchu\n\n\nVaazhthunnu sanghamaay\nDoothanmaar vaanaththilimbamaay\n\nChernnidaam saadaram gaana manhdaley naam\n\nChèlezhum paadangalh vandikkaam\n\n2. Moovaraam nyupanmaar  Eththi ninnarikil\nMookamaay kaazhchakalh arpichchu\nNakshathra jaalangalh nokki punchirichchu\nNavya modarangam kaankayaal\n\n\n-Vazhthunnu...\n\n3. Swargeeya mahaathmyam vittuthaanhirangi\nSwanthamaam makkalhey rakshippaan\nJeernhamaam sheelakalh ithin saakshikalhaayi\nJeevichchu mathrukaparamay\n\n\n-Vazhthunnu...\n\n\n\n\n\n\n\n\n\n\n(Stanly Hutton)",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1332.2875816993464,
+      "image": "../../choir/KK-0119-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 292.03723986856517,
+      "image": "../../choir/KK-0119-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0119-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Paaridam mangalha geethiyaal niranju\nPaarichcha aananda maadhuryam\nBethlehem aalayil divya paithaliney\nBhakthiyodey narar veekshichchu\n\n\nVaazhthunnu sanghamaay\nDoothanmaar vaanaththilimbamaay\n\nChernnidaam saadaram gaana manhdaley naam\n\nChèlezhum paadangalh vandikkaam"
+    },
+    "2": {
+      "manglish": "2. Moovaraam nyupanmaar  Eththi ninnarikil\nMookamaay kaazhchakalh arpichchu\nNakshathra jaalangalh nokki punchirichchu\nNavya modarangam kaankayaal\n\n\n-Vazhthunnu..."
+    },
+    "3": {
+      "manglish": "3. Swargeeya mahaathmyam vittuthaanhirangi\nSwanthamaam makkalhey rakshippaan\nJeernhamaam sheelakalh ithin saakshikalhaayi\nJeevichchu mathrukaparamay\n\n\n-Vazhthunnu...\n\n\n\n\n\n\n\n\n\n\n(Stanly Hutton)"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "song": "KK-0108",
+  "title": "Ennullame Sthuthikka Nee",
+  "malTitle": "എന്നുള്ളമേ സ്തുതിക്ക നീ",
+  "source": "Ennullhame sthuthikka nee parane than\n\n\nNanmakalhkai sthuthikkam sthuthikkam\n\n\nEnnantharangame anudinavum\n\n\nNanniyode paadi pukazhthaam\n\n1. Suralokasukham vedinju - ninne\nThedivanna idayan - thante\nDehamenna thirasheela chinthi thava\nMokshamaargam thurannu\n\n\n-ennullhame…\n\n2. Paaparogathaal nee valanju - thellum\nAashayillathalanju - paaram\nKaenhidumbol thirumeniyathil ninte\nVyaadhiyellaam vahichu\n\n\n\n-ennullhame…\n\n3. Pala shodhanakalh varumbolh\nBhaarangal perukidumbolh\nNinne kaathu sookshichoru kaanthanallo ninte\nBhaaramellaam chumannu\n\n\n-ennullhame…\n\n4. Aathmaavinaale nirhachu\nAanandamullhil pakarnnu\nPrathyaasha vardhippichu paalicheedum thava\nsnehamathishayame\n\n\n\n-ennullhame…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 892.924944812362,
+      "image": "../../choir/KK-0108-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0108-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Ennullhame sthuthikka nee parane than\n\n\nNanmakalhkai sthuthikkam sthuthikkam\n\n\nEnnantharangame anudinavum\n\n\nNanniyode paadi pukazhthaam"
+    },
+    "1": {
+      "manglish": "1. Suralokasukham vedinju - ninne\nThedivanna idayan - thante\nDehamenna thirasheela chinthi thava\nMokshamaargam thurannu\n\n\n-ennullhame…"
+    },
+    "2": {
+      "manglish": "2. Paaparogathaal nee valanju - thellum\nAashayillathalanju - paaram\nKaenhidumbol thirumeniyathil ninte\nVyaadhiyellaam vahichu\n\n\n\n-ennullhame…"
+    },
+    "3": {
+      "manglish": "3. Pala shodhanakalh varumbolh\nBhaarangal perukidumbolh\nNinne kaathu sookshichoru kaanthanallo ninte\nBhaaramellaam chumannu\n\n\n-ennullhame…"
+    },
+    "4": {
+      "manglish": "4. Aathmaavinaale nirhachu\nAanandamullhil pakarnnu\nPrathyaasha vardhippichu paalicheedum thava\nsnehamathishayame\n\n\n\n-ennullhame…"
+    }
+  }
+}

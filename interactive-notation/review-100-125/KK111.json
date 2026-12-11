@@ -1,0 +1,81 @@
+{
+  "song": "KK-0111",
+  "title": "Vaazhthen Dehi",
+  "malTitle": "വാഴ്ത്തെൻ ദേഹി",
+  "source": "Praise my soul, the king of heaven\n\n1. Vaazhthen dèhi, swar Raajaney\nKaazhcha vekku, than paathey\nThannaal raksha, sukham, kshama\nninney pôlaar sthuthikkum\nSthuthi cholka (2)\nNithya raajaa sthuthi chol\n\n2. Pithaakkalh aapaththil cheitha\nKripakalhkkaai sthuthikka\nInnum aasheervaadikkunna\nYathaavaney sthuthikka\nSthuthi cholka (2)\nvishwasthathaapoornhanaai\n\n3. Pithaavaai Thaan nammey pôttum\nMarthyan mannhennariyum\nNammey thrikkaiyil vahikkum\nShathruvil ninnu kaakkum\nSthuthi cholka (2)\nVistheernnhamaam kripakkaai\n\n4. Than mukham kaanhum dootharey\nSthuthi cheivaan thunhaika\nSoorya chandraadi srishtiye\nKumbideen avan munbil\nSthuthi cholka (2)\nKripaaluvey sthuthikkaam",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2,
+    3
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1379.3893129770993,
+      "image": "../../choir/KK-0111-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 1068.304157549234,
+      "image": "../../choir/KK-0111-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 5,
+      "tune": 3,
+      "width": 910,
+      "height": 1388.894967177243,
+      "image": "../../choir/KK-0111-notation-3.jpg",
+      "lanes": []
+    },
+    {
+      "page": 6,
+      "tune": 3,
+      "width": 910,
+      "height": 618.2822757111597,
+      "image": "../../choir/KK-0111-notation-4.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0111-malayalam-1.jpg",
+    "../../choir/KK-0111-malayalam-2.jpg",
+    "../../choir/KK-0111-malayalam-3.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Praise my soul, the king of heaven"
+    },
+    "1": {
+      "manglish": "1. Vaazhthen dèhi, swar Raajaney\nKaazhcha vekku, than paathey\nThannaal raksha, sukham, kshama\nninney pôlaar sthuthikkum\nSthuthi cholka (2)\nNithya raajaa sthuthi chol"
+    },
+    "2": {
+      "manglish": "2. Pithaakkalh aapaththil cheitha\nKripakalhkkaai sthuthikka\nInnum aasheervaadikkunna\nYathaavaney sthuthikka\nSthuthi cholka (2)\nvishwasthathaapoornhanaai"
+    },
+    "3": {
+      "manglish": "3. Pithaavaai Thaan nammey pôttum\nMarthyan mannhennariyum\nNammey thrikkaiyil vahikkum\nShathruvil ninnu kaakkum\nSthuthi cholka (2)\nVistheernnhamaam kripakkaai"
+    },
+    "4": {
+      "manglish": "4. Than mukham kaanhum dootharey\nSthuthi cheivaan thunhaika\nSoorya chandraadi srishtiye\nKumbideen avan munbil\nSthuthi cholka (2)\nKripaaluvey sthuthikkaam"
+    }
+  }
+}

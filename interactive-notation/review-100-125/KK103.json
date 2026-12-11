@@ -1,0 +1,67 @@
+{
+  "song": "KK-0103",
+  "title": "Paradevaa Sarvvapuradevaa",
+  "malTitle": "പരദേവാ സർവ്വപുരദേവാ",
+  "source": "1.Paradevaa swargge puradeva bahu-\nVaradevaa pankaharadevaa yeshu devaa!\n\n2. Paralokamvittu naraloke oru\nCherubaalan aaya parasoono! Yeshudeva!\n\n3. Aanandame paramaanandame - sadaa\nAanandame ninakke vandanam yeshu deva!\nNithyam\n\n4. Halleluyya pithaavinallelluyya ennum\nHalleluyya engum halleluyya - amen\n\n5. Aeloheem thirusuthan immanuvelinum\nEe lokam paralokam engum halleluyyah –\namen\n\n6. Shudhaathmaavinum nithyam halleluyyaa\nParishudhaathma devanennum halleluyya –\namen.\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 779.137168141593,
+      "image": "../../choir/KK-0103-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 753.9712389380531,
+      "image": "../../choir/KK-0103-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0103-malayalam-1.jpg",
+    "../../choir/KK-0103-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "1.Paradevaa swargge puradeva bahu-\nVaradevaa pankaharadevaa yeshu devaa!"
+    },
+    "2": {
+      "manglish": "2. Paralokamvittu naraloke oru\nCherubaalan aaya parasoono! Yeshudeva!"
+    },
+    "3": {
+      "manglish": "3. Aanandame paramaanandame - sadaa\nAanandame ninakke vandanam yeshu deva!\nNithyam"
+    },
+    "4": {
+      "manglish": "4. Halleluyya pithaavinallelluyya ennum\nHalleluyya engum halleluyya - amen"
+    },
+    "5": {
+      "manglish": "5. Aeloheem thirusuthan immanuvelinum\nEe lokam paralokam engum halleluyyah –\namen"
+    },
+    "6": {
+      "manglish": "6. Shudhaathmaavinum nithyam halleluyyaa\nParishudhaathma devanennum halleluyya –\namen.\n       (Moshavatsalam)"
+    }
+  }
+}

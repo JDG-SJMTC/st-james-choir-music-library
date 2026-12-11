@@ -1,0 +1,61 @@
+{
+  "song": "KK-0110",
+  "title": "Onnumillaaykayil Ninnenne",
+  "malTitle": "ഒന്നുമില്ലായ്കയിൽ നിന്നെന്നെ",
+  "source": "1.Onnum illaaikayil ninnenney\nNinnudey chaayayil srishtichu\nNithyamaai snehichenney nintey\nPuthraney thannu rakshichchu nee\n\nNin mahaa kripakkaai\nNinney njaan sthuthicheedum\nennum (2)\n\n\n2. Ee lokaththil vanneshu entey\nMaalozhippaan sahichu bahu\nPeedakalh sankadangalh panka-\nppaadukalh neecha maranhavum\n-nin...\n\n3. Mochanam veendum jananavum\nNeecha paapi ennil vasippaan\nNinnaathmavintey daanavum nee\nThannu swargga anugrahangalhum -nin..\n\n4. Anna vasthraadi nanmakalhey\nEnnhamillaathenmel chorinju\nThinmakalh sarvaththil ninnenney\nKanhmanhi poley kaakkunnu nee\n-nin...\n\n5. Naashamillaath avakaashavum\nYeshuvin bhaagya sannidhiyum\nNeethiyin vaadmudiyathum\nNin makkalhku swarggey labhikkum -nin...",
+  "stanzas": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1333.672131147541,
+      "image": "../../choir/KK-0110-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 314.61706783369806,
+      "image": "../../choir/KK-0110-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0110-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "1.Onnum illaaikayil ninnenney\nNinnudey chaayayil srishtichu\nNithyamaai snehichenney nintey\nPuthraney thannu rakshichchu nee\n\nNin mahaa kripakkaai\nNinney njaan sthuthicheedum\nennum (2)"
+    },
+    "2": {
+      "manglish": "2. Ee lokaththil vanneshu entey\nMaalozhippaan sahichu bahu\nPeedakalh sankadangalh panka-\nppaadukalh neecha maranhavum\n-nin..."
+    },
+    "3": {
+      "manglish": "3. Mochanam veendum jananavum\nNeecha paapi ennil vasippaan\nNinnaathmavintey daanavum nee\nThannu swargga anugrahangalhum -nin.."
+    },
+    "4": {
+      "manglish": "4. Anna vasthraadi nanmakalhey\nEnnhamillaathenmel chorinju\nThinmakalh sarvaththil ninnenney\nKanhmanhi poley kaakkunnu nee\n-nin..."
+    },
+    "5": {
+      "manglish": "5. Naashamillaath avakaashavum\nYeshuvin bhaagya sannidhiyum\nNeethiyin vaadmudiyathum\nNin makkalhku swarggey labhikkum -nin..."
+    }
+  }
+}

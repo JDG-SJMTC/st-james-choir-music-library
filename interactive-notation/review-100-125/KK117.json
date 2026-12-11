@@ -1,0 +1,57 @@
+{
+  "song": "KK-0117",
+  "title": "Athyathbhuthame Athyathbhuthame",
+  "malTitle": "അത്യത്ഭുതമേ അത്യത്ഭുതമേ",
+  "source": "Athyalbhuthamey Athyalbhuthamey\nPaavana Dèvèshan\nSurapuramee nararudey pèr-kkaai vedinju\n\n-Athyalbhuthamey...\n\n1. Maattin shaalayil shishu avatharichchu\nAattidayar surar vaachakam kèttu\nKeettusheelakalhil Rajaney kandu (2)\n\n\n-Dèvèshan sura…\n\n2. Lôkôddhaarakan Yeshu janichchu\nLôkôlpaththikk-aadhaaramavan\nLôkaththin velhicham irulhiludichchu (2)\n\n\n-Dèvèshan sura…\n\n3. Poorvadigvaasikalh shaastrikalh moovar\nDooravey kandu thaaraka shobha\nKaaranham grahichchu kaazhchakalh vechchu (2)\n-Dèvèshan sura…\n\n4. Maanavanaathan neethiyin sooryan\nKanyaka suthanaai vishudhdhaamthajanaai\nManushyanaai theernnu vachanamaam Daivam (2)\n-Dèvèshan sura…\n\n\n5. Naathaa! Thaavakasannidhou njangalh\nAadaravodey vanhangeedunnu\nEe drisha sneham nithyam shlaaghyam (2)\n\n-Dèvèshan sura…\n\n\n\n\n\n\n\n\n\n\n       (Rev. K.P. Philip)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1040.7182320441989,
+      "image": "../../choir/KK-0117-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0117-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Athyalbhuthamey Athyalbhuthamey\nPaavana Dèvèshan\nSurapuramee nararudey pèr-kkaai vedinju\n\n-Athyalbhuthamey..."
+    },
+    "1": {
+      "manglish": "1. Maattin shaalayil shishu avatharichchu\nAattidayar surar vaachakam kèttu\nKeettusheelakalhil Rajaney kandu (2)\n\n\n-Dèvèshan sura…"
+    },
+    "2": {
+      "manglish": "2. Lôkôddhaarakan Yeshu janichchu\nLôkôlpaththikk-aadhaaramavan\nLôkaththin velhicham irulhiludichchu (2)\n\n\n-Dèvèshan sura…"
+    },
+    "3": {
+      "manglish": "3. Poorvadigvaasikalh shaastrikalh moovar\nDooravey kandu thaaraka shobha\nKaaranham grahichchu kaazhchakalh vechchu (2)\n-Dèvèshan sura…"
+    },
+    "4": {
+      "manglish": "4. Maanavanaathan neethiyin sooryan\nKanyaka suthanaai vishudhdhaamthajanaai\nManushyanaai theernnu vachanamaam Daivam (2)\n-Dèvèshan sura…"
+    },
+    "5": {
+      "manglish": "5. Naathaa! Thaavakasannidhou njangalh\nAadaravodey vanhangeedunnu\nEe drisha sneham nithyam shlaaghyam (2)\n\n-Dèvèshan sura…\n\n\n\n\n\n\n\n\n\n\n       (Rev. K.P. Philip)"
+    }
+  }
+}

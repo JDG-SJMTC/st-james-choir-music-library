@@ -1,0 +1,330 @@
+{
+  "song": "KK-0116",
+  "title": "Aattidayar Raathrikaale",
+  "malTitle": "ആട്ടിടയർ രാത്രികാലേ",
+  "source": "While shepherds watched\n- Nahum Tate\n\n1. Aattidayar raathrikaaley\nKoottamaai paarkkaavey\nDaiva doothar vannirangi\nDivya shobhayodey\n\n2. Vendaabhayam ningalhkippolh\nLokaththinnorupol\nSantho-sham preethichernneedum\nVaartha cholvèninnu\n\n3. Inneebhoomau ningalhkaayi\nKristhuvaam rakshithaa\nBethlehemil jaathanaayi\nChihnamathinnithaa\n\n4. Thathrakaanhum Swarga shishu\nHeenamaam goshaalay\nJeernha vasthram moodi kaanhmu-\nSaadhuvaam paithaley\n\n5. Evam doothan chollum néram\nHaa! Vandootha sangham\nVannu – koodi bhoori shobha\nEngumey niranju\n\n6. Uracheithaar unnathaththil\nDaivaththinu paaram\nMaha-thwa mathyadhikamaai\nBhoomiyil shaanthiyum",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "width": 910,
+      "height": 472.882096069869,
+      "image": "../review-100-125/KK116-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "refs": {
+            "1": [
+              [
+                41,
+                65
+              ],
+              [
+                66,
+                88
+              ]
+            ],
+            "2": [
+              [
+                136,
+                163
+              ],
+              [
+                164,
+                181
+              ]
+            ],
+            "3": [
+              [
+                237,
+                262
+              ],
+              [
+                263,
+                285
+              ]
+            ],
+            "4": [
+              [
+                333,
+                361
+              ],
+              [
+                362,
+                381
+              ]
+            ],
+            "5": [
+              [
+                439,
+                465
+              ],
+              [
+                466,
+                488
+              ]
+            ],
+            "6": [
+              [
+                537,
+                563
+              ],
+              [
+                564,
+                583
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              148,
+              535
+            ],
+            [
+              535,
+              848
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                148,
+                535,
+                "വേണ്ടാ ഭയം നിങ്ങൾക്കിപ്പോൾ"
+              ],
+              [
+                535,
+                848,
+                "ലോകത്തിന്നൊരുപോൽ"
+              ]
+            ],
+            "3": [
+              [
+                148,
+                535,
+                "ഇന്നീഭൂമൗ നിങ്ങൾക്കായി"
+              ],
+              [
+                535,
+                848,
+                "ക്രിസ്തുവാം രക്ഷിതാ"
+              ]
+            ],
+            "4": [
+              [
+                148,
+                535,
+                "തത്രകാണും സ്വർഗ്ഗശിശു"
+              ],
+              [
+                535,
+                848,
+                "ഹീനമാം ഗോശാലെ"
+              ]
+            ],
+            "5": [
+              [
+                148,
+                535,
+                "ഏവം ദൂതൻ ചൊല്ലും നേരം"
+              ],
+              [
+                535,
+                848,
+                "ഹാ! വൻദൂതസംഘം"
+              ]
+            ],
+            "6": [
+              [
+                148,
+                535,
+                "ഉറചെയ്താർ ഉന്നതത്തിൽ"
+              ],
+              [
+                535,
+                848,
+                "ദൈവത്തിനുപാരം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 313.9301310043668,
+      "image": "../review-100-125/KK116-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "refs": {
+            "1": [
+              [
+                89,
+                113
+              ],
+              [
+                114,
+                131
+              ]
+            ],
+            "2": [
+              [
+                182,
+                212
+              ],
+              [
+                213,
+                232
+              ]
+            ],
+            "3": [
+              [
+                286,
+                309
+              ],
+              [
+                310,
+                328
+              ]
+            ],
+            "4": [
+              [
+                382,
+                413
+              ],
+              [
+                414,
+                434
+              ]
+            ],
+            "5": [
+              [
+                489,
+                516
+              ],
+              [
+                517,
+                532
+              ]
+            ],
+            "6": [
+              [
+                584,
+                609
+              ],
+              [
+                610,
+                631
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              109,
+              541
+            ],
+            [
+              541,
+              863
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                109,
+                541,
+                "സന്തോഷം പ്രീതിചേർന്നിടും"
+              ],
+              [
+                541,
+                863,
+                "വാർത്ത ചൊൽവേനിന്നു"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                541,
+                "ബേത്‌ലഹേമിൽ ജാതനായി"
+              ],
+              [
+                541,
+                863,
+                "ചിഹ്നമതിന്നിതാ"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                541,
+                "ജീർണ്ണവസ്ത്രം മൂടി കാണ്മു"
+              ],
+              [
+                541,
+                863,
+                "സാധുവാം പൈതലേ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                541,
+                "വന്നു കൂടി ഭൂരിശോഭ"
+              ],
+              [
+                541,
+                863,
+                "എങ്ങുമേ നിറഞ്ഞു"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                541,
+                "മഹത്വമത്യധികമായ്"
+              ],
+              [
+                541,
+                863,
+                "ഭൂമിയിൽ ശാന്തിയും"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23
+}

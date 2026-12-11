@@ -1,0 +1,79 @@
+{
+  "song": "KK-0101",
+  "title": "Nithyavandanam Ninakku",
+  "malTitle": "നിത്യവന്ദനം നിനക്കു",
+  "source": "1. Nithyavandanam ninakku sathyadaivame!\nSthothravum jayavum yogyam athyunnathane!\n\n2. Marthyakulathin srishtaave! Nithyapithaave!\nSathyavishwaasikalh cheyyum - sthothram ninakke!\n\n3. Ethrayo manoharam nin-krithikalhellaam\nChithramathi chithramiva - ethrayo shreshtam!\n\n4. Keroobukalh madhye vasikkum - sarvashakthane!\nUrhviyengum vyaapicheedum - ninkennum sthothram\n\n5. Maanavakulathin paapam - mochanam cheyvaan\nHeenamaam kurishin shaapam - theertha parane\n\n6. Thannil vishwasikkunnarkennekkum moksham\nThannarulhaan- unnathathil chernna parane!\n\n7. Sarva bahumaanam sarva mahathwam sthuthiyum\nSarveshvaranaaya yahovaykku thaan - aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2,
+    3
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 492.24557522123894,
+      "image": "../../choir/KK-0101-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 778.4216335540839,
+      "image": "../../choir/KK-0101-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 3,
+      "width": 910,
+      "height": 640.5193370165746,
+      "image": "../../choir/KK-0101-notation-3.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0101-malayalam-1.jpg",
+    "../../choir/KK-0101-malayalam-2.jpg",
+    "../../choir/KK-0101-malayalam-3.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Nithyavandanam ninakku sathyadaivame!\nSthothravum jayavum yogyam athyunnathane!"
+    },
+    "2": {
+      "manglish": "2. Marthyakulathin srishtaave! Nithyapithaave!\nSathyavishwaasikalh cheyyum - sthothram ninakke!"
+    },
+    "3": {
+      "manglish": "3. Ethrayo manoharam nin-krithikalhellaam\nChithramathi chithramiva - ethrayo shreshtam!"
+    },
+    "4": {
+      "manglish": "4. Keroobukalh madhye vasikkum - sarvashakthane!\nUrhviyengum vyaapicheedum - ninkennum sthothram"
+    },
+    "5": {
+      "manglish": "5. Maanavakulathin paapam - mochanam cheyvaan\nHeenamaam kurishin shaapam - theertha parane"
+    },
+    "6": {
+      "manglish": "6. Thannil vishwasikkunnarkennekkum moksham\nThannarulhaan- unnathathil chernna parane!"
+    },
+    "7": {
+      "manglish": "7. Sarva bahumaanam sarva mahathwam sthuthiyum\nSarveshvaranaaya yahovaykku thaan - aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

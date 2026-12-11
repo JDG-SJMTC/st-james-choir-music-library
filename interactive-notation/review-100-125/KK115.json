@@ -1,0 +1,69 @@
+{
+  "song": "KK-0115",
+  "title": "Kraisthavare Vandanaykkunerin",
+  "malTitle": "ക്രൈസ്തവരേ വന്ദനായ്ക്കുനേരിൻ",
+  "source": "Christians awake salute the happu morn\n\n- John Byrom\n\n1. Kraisthavarey vandanakkunharin\nKri-sthu kanyaa jaatham cheithanaalhil\nBhaagyodayey athbhudam ee sneham\nAa-gocharamallo ithin marmam\nVaaney doothanmaar paadi ithaadyam\nMaanu – shyaavathaaram ghoshichchivar\n\n2. Kaaval kaakkum idayarum kèttu\nDaiva doothaswaram ‘bhayam venda\nNalla vaarththa-konduvarunnu njaan\nEllavarkkum ullhoru rakshakan\ninnu janichchu’ Daiva vaagdaththam\nOnnu polum pizhaykka nishchayam\n\n3. Dootha ganham aakasham muzhakkum\nGeetham paadi aarthu ‘Unnathaththil\nDaivaththinu mahathwam bhoomiyil\nDaiva-prasaadamullhorkku saamam’\nVeendeduppin sne-ham doothanmaarkkum\nPandey aashcharyam geethavumathu\n\n4. Aattidayar odi bethleminnu\nKuttiyaay pulthottiyil kandavar\nRakshkaney ammayodu koodey\nSookshmam doothavaakyam ennarinju\nSaakshichengum athbhuda kaazhchaye\nGhoshichchor aadyam Yeshuvey ivar\n\n5. Kristhumasmodam aattidayareypol\nPrasthaavikkaam sthothraswaraththodey\nNashtam theerkkum ee shishuviney naam\nThotteethottu krusholham nokkikaanh\nNishtayodey pin-chelka kripayaal\nNashta-swargam veendum praapippolham\n\n6. Geetham paadaam rakshyin-modaththaal\nDoothar madhye nilkaam jayam kondu\nInnu pirannavantey mahathwam\nMi-nnunnundallo nammuey chuttum\nNithyam paadum rakshapettor sthuthi\nNithyam-naam swarggeeya raajavinnu",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1390.4162102957284,
+      "image": "../../choir/KK-0115-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 431.57721796276013,
+      "image": "../../choir/KK-0115-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0115-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Christians awake salute the happu morn\n\n- John Byrom"
+    },
+    "1": {
+      "manglish": "1. Kraisthavarey vandanakkunharin\nKri-sthu kanyaa jaatham cheithanaalhil\nBhaagyodayey athbhudam ee sneham\nAa-gocharamallo ithin marmam\nVaaney doothanmaar paadi ithaadyam\nMaanu – shyaavathaaram ghoshichchivar"
+    },
+    "2": {
+      "manglish": "2. Kaaval kaakkum idayarum kèttu\nDaiva doothaswaram ‘bhayam venda\nNalla vaarththa-konduvarunnu njaan\nEllavarkkum ullhoru rakshakan\ninnu janichchu’ Daiva vaagdaththam\nOnnu polum pizhaykka nishchayam"
+    },
+    "3": {
+      "manglish": "3. Dootha ganham aakasham muzhakkum\nGeetham paadi aarthu ‘Unnathaththil\nDaivaththinu mahathwam bhoomiyil\nDaiva-prasaadamullhorkku saamam’\nVeendeduppin sne-ham doothanmaarkkum\nPandey aashcharyam geethavumathu"
+    },
+    "4": {
+      "manglish": "4. Aattidayar odi bethleminnu\nKuttiyaay pulthottiyil kandavar\nRakshkaney ammayodu koodey\nSookshmam doothavaakyam ennarinju\nSaakshichengum athbhuda kaazhchaye\nGhoshichchor aadyam Yeshuvey ivar"
+    },
+    "5": {
+      "manglish": "5. Kristhumasmodam aattidayareypol\nPrasthaavikkaam sthothraswaraththodey\nNashtam theerkkum ee shishuviney naam\nThotteethottu krusholham nokkikaanh\nNishtayodey pin-chelka kripayaal\nNashta-swargam veendum praapippolham"
+    },
+    "6": {
+      "manglish": "6. Geetham paadaam rakshyin-modaththaal\nDoothar madhye nilkaam jayam kondu\nInnu pirannavantey mahathwam\nMi-nnunnundallo nammuey chuttum\nNithyam paadum rakshapettor sthuthi\nNithyam-naam swarggeeya raajavinnu"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "song": "KK-0104",
+  "title": "Aadithyachandraadikale Chamachavanu",
+  "malTitle": "ആദിത്യചന്ദ്രാദികളെ ചമച്ചവനു",
+  "source": "1. Aadithya chandraadikalhe chamachavanu sthothram\nBodhichathellaam kshanathil thikachavanu sthothram\nAeden kaavil aadam havvayodum palavrindam\nModamudan srishticheytha naadhanennum sthothram\n\n2. Aadi manushyan chathivil aayathine kandu\nBheethi bhuvanathil ninnupovathinaaykkondu\nVaedaparan-neethi thikavaavathinai pandu\nKhedamozhippaan maranham jayichavanu sthothram\n\n3. Baalaganhame! Varuvin sheelamudan koodi\nKolahala vaanhikalhai haaleluyya paadi\nChelodu paadam vanangaan geethaganham thedi\nAeloheem pithaasuthanaathmavine sthuthippin\n\n4. Dootharellaam modamudan naadhanekkondaadi\nSaadaram simhasanathin naaluchuttim koodi\nThaathasuthaathmaakalhkku nalgeethangalhe paadi\nShwethavasthrangalh dharichu koodunnathu modi\n\n5. Shakthiyaal charaacharangalh okkeyum undaakki\nYukthiyaal tharaatharathil ethrayum nannakki\nBhakthiyay nadappathinu maargamonnundakki\nMukthiyil nadathunna thriyekanennum sthothram\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 508.35176991150445,
+      "image": "../../choir/KK-0104-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0104-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Aadithya chandraadikalhe chamachavanu sthothram\nBodhichathellaam kshanathil thikachavanu sthothram\nAeden kaavil aadam havvayodum palavrindam\nModamudan srishticheytha naadhanennum sthothram"
+    },
+    "2": {
+      "manglish": "2. Aadi manushyan chathivil aayathine kandu\nBheethi bhuvanathil ninnupovathinaaykkondu\nVaedaparan-neethi thikavaavathinai pandu\nKhedamozhippaan maranham jayichavanu sthothram"
+    },
+    "3": {
+      "manglish": "3. Baalaganhame! Varuvin sheelamudan koodi\nKolahala vaanhikalhai haaleluyya paadi\nChelodu paadam vanangaan geethaganham thedi\nAeloheem pithaasuthanaathmavine sthuthippin"
+    },
+    "4": {
+      "manglish": "4. Dootharellaam modamudan naadhanekkondaadi\nSaadaram simhasanathin naaluchuttim koodi\nThaathasuthaathmaakalhkku nalgeethangalhe paadi\nShwethavasthrangalh dharichu koodunnathu modi"
+    },
+    "5": {
+      "manglish": "5. Shakthiyaal charaacharangalh okkeyum undaakki\nYukthiyaal tharaatharathil ethrayum nannakki\nBhakthiyay nadappathinu maargamonnundakki\nMukthiyil nadathunna thriyekanennum sthothram\n(Moshavatsalam)"
+    }
+  }
+}

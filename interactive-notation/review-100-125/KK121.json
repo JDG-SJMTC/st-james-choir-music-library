@@ -1,0 +1,47 @@
+{
+  "song": "KK-0121",
+  "title": "Snehamam Devaa",
+  "malTitle": "സ്നേഹമാം ദേവാ",
+  "source": "1. Snehamam devaa! Swargeeya thaathaa!\nAhamahamaayavane!... yahove! Iha paripaalakane!\nBahulamaam kripayaal thiruhithamathinaal\nMahithale suthanethanna - deveshaa! Thava paadam kumbidunnen -thava\n\n2. Naariyiluruvai bethle janichu\nPaaride koorirulh neekkithannu - aarithu maalaakhare!-\nVeeranaam daivam neethiyin sooryan,\nIrunnavan vachanamai ni...thyakaale-\n\n\n\n-thava\n\n\n\n\n\n\n\n\n\n\n\n3. ‘Unnathe mahathwam nararkku sampreethy\nMannide shaanthi’ ennumpaadunnu - vinnhile maalakhamaar-\nMannhile janathin paapangalhakhilam\nMannippan vannavanaaya naadha!\n\n\n\n-thava\n\n4. Praanhanaadha! Nee thaanhihe vannu\nKshoniye veendedutha maasneham kaanhunnu doshiyaam njaan-\nThaanhuvanhangi namichidunnadiyaan\nPaanhiyil thaangenhame…...kripaalo!\n\n\n\n-thava\n\n\n\n\n\n\n\n\n\n\n(Rev. K.P. Philip)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 792.4834437086092,
+      "image": "../../choir/KK-0121-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0121-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Snehamam devaa! Swargeeya thaathaa!\nAhamahamaayavane!... yahove! Iha paripaalakane!\nBahulamaam kripayaal thiruhithamathinaal\nMahithale suthanethanna - deveshaa! Thava paadam kumbidunnen -thava"
+    },
+    "2": {
+      "manglish": "2. Naariyiluruvai bethle janichu\nPaaride koorirulh neekkithannu - aarithu maalaakhare!-\nVeeranaam daivam neethiyin sooryan,\nIrunnavan vachanamai ni...thyakaale-\n\n\n\n-thava"
+    },
+    "3": {
+      "manglish": "3. ‘Unnathe mahathwam nararkku sampreethy\nMannide shaanthi’ ennumpaadunnu - vinnhile maalakhamaar-\nMannhile janathin paapangalhakhilam\nMannippan vannavanaaya naadha!\n\n\n\n-thava"
+    },
+    "4": {
+      "manglish": "4. Praanhanaadha! Nee thaanhihe vannu\nKshoniye veendedutha maasneham kaanhunnu doshiyaam njaan-\nThaanhuvanhangi namichidunnadiyaan\nPaanhiyil thaangenhame…...kripaalo!\n\n\n\n-thava\n\n\n\n\n\n\n\n\n\n\n(Rev. K.P. Philip)"
+    }
+  }
+}

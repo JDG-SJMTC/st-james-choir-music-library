@@ -1,0 +1,67 @@
+{
+  "song": "KK-0123",
+  "title": "Athimangala Kaaranane",
+  "malTitle": "അതിമംഗല കാരണനേ",
+  "source": "Athimangala kaaranhaney\nSthuthi thingiya pooranhaney! - Narar\nVaazhuvaan vinhthurannuzhiyil – piranna\nVallabha thaarakamey!\n\n\n\n1. Mathi mangiya njangalheyum Vidhi thingiyor thangalheyum Nintey\nmaa mahathwam divya shreethwavum kaattuvaan vanno vallabhaney\n\n\n-Athi...\n\n2. Mudi mannavar medeyeyum – mahaa unnatha veedineyum – vittu\nMaattidayil pirannaattidayar thozhaan Vannuvo ee tharayil\n\n\n\n-Athi...\n\n3. Thankakattilukalh vedinju pashu thottiyathil kidannu – paaram\nKaattum manjum prayaasangalhumèttu van kashtam sahichchuvo nee\n\n\n-Athi...\n\n4. Dushta pey ganham oduvaanum – shishtar vaay ganham paaduvaanum – ninney\nPinthudarnnavar thumbamenye vaazhaan Ettanin kolamitho?\n\n\n\n-Athi...\n\n5. Ellaa paapangalhum akalaan  deva varam labhippaan – ee nin\nPaangenye maanushya – pungavaa! Nin thirumenikku kandilayo\n\n\n-Athi…\n\n\n\n\n\n\n\n\n\n\n\n  (David Isaac)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 489.69060773480663,
+      "image": "../../choir/KK-0123-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 489.22566371681415,
+      "image": "../../choir/KK-0123-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0123-malayalam-1.jpg",
+    "../../choir/KK-0123-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Athimangala kaaranhaney\nSthuthi thingiya pooranhaney! - Narar\nVaazhuvaan vinhthurannuzhiyil – piranna\nVallabha thaarakamey!"
+    },
+    "1": {
+      "manglish": "1. Mathi mangiya njangalheyum Vidhi thingiyor thangalheyum Nintey\nmaa mahathwam divya shreethwavum kaattuvaan vanno vallabhaney\n\n\n-Athi..."
+    },
+    "2": {
+      "manglish": "2. Mudi mannavar medeyeyum – mahaa unnatha veedineyum – vittu\nMaattidayil pirannaattidayar thozhaan Vannuvo ee tharayil\n\n\n\n-Athi..."
+    },
+    "3": {
+      "manglish": "3. Thankakattilukalh vedinju pashu thottiyathil kidannu – paaram\nKaattum manjum prayaasangalhumèttu van kashtam sahichchuvo nee\n\n\n-Athi..."
+    },
+    "4": {
+      "manglish": "4. Dushta pey ganham oduvaanum – shishtar vaay ganham paaduvaanum – ninney\nPinthudarnnavar thumbamenye vaazhaan Ettanin kolamitho?\n\n\n\n-Athi..."
+    },
+    "5": {
+      "manglish": "5. Ellaa paapangalhum akalaan  deva varam labhippaan – ee nin\nPaangenye maanushya – pungavaa! Nin thirumenikku kandilayo\n\n\n-Athi…\n\n\n\n\n\n\n\n\n\n\n\n  (David Isaac)"
+    }
+  }
+}

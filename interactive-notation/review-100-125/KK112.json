@@ -1,0 +1,57 @@
+{
+  "song": "KK-0112",
+  "title": "Yeshu Naamam Ethra Impam",
+  "malTitle": "യേശു നാമം എത്ര ഇമ്പം",
+  "source": "How sweet the name of Jesus sounds  - John Newton\n\n1. Yeshu naamam Ethra imbam\nKèlhppaan vishwsasikku\nEn dukham bhayavum pokum\nEn aalasyam neekkum\n\n2. Aathma murivin oushadham\nHridayé shaanthatha\nKsheenhikkunnorkku vishramam\nVishakkukil mannaa\n\n3. Aa paaramèl njaan panhiyum\nAa naamam paricha\nAazhamèrum kripaakadal\nAarkkum nal sankètham\n\n4. Yeshu Naathaa Ennidayaa\nEnnaachaarya guro\nEn jeevan, vazhi, anthamey\nEn sthuthi kèlhkkanhey\n\n5. Alhavatta Nin snehaththey\nNivarnnu ghoshikkum\nNin naamamaam punhyaswaram\nNishchayam en raksha\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChristmas Geethangalh",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 751.6958424507659,
+      "image": "../../choir/KK-0112-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0112-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "How sweet the name of Jesus sounds  - John Newton"
+    },
+    "1": {
+      "manglish": "1. Yeshu naamam Ethra imbam\nKèlhppaan vishwsasikku\nEn dukham bhayavum pokum\nEn aalasyam neekkum"
+    },
+    "2": {
+      "manglish": "2. Aathma murivin oushadham\nHridayé shaanthatha\nKsheenhikkunnorkku vishramam\nVishakkukil mannaa"
+    },
+    "3": {
+      "manglish": "3. Aa paaramèl njaan panhiyum\nAa naamam paricha\nAazhamèrum kripaakadal\nAarkkum nal sankètham"
+    },
+    "4": {
+      "manglish": "4. Yeshu Naathaa Ennidayaa\nEnnaachaarya guro\nEn jeevan, vazhi, anthamey\nEn sthuthi kèlhkkanhey"
+    },
+    "5": {
+      "manglish": "5. Alhavatta Nin snehaththey\nNivarnnu ghoshikkum\nNin naamamaam punhyaswaram\nNishchayam en raksha\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChristmas Geethangalh"
+    }
+  }
+}

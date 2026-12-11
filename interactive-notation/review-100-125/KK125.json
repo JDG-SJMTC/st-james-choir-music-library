@@ -1,0 +1,51 @@
+{
+  "song": "KK-0125",
+  "title": "Athbhuthane Yeshunaathaa",
+  "malTitle": "അത്ഭുതനേ യേശുനാഥാ",
+  "source": "1. Athbuthane! Yeshunaadha! Athynatha daivasuthaa! Swami! Bhavaan\nAdimayeppol pulkkoottil avatharichathathishayame naadha\n\n2. Aarkkum aduppan aruthaam aanandamokshamahima ellaam - bhavaan\nAakave vittinguvannu yaachakaneppoludicho? Naadha!\n\n3. Unnathaa! Maheshvarane ulkkarunha eriyathaalallo - bhavaan\nUllha prabhaavam vedinju pullilurangaan thuninju naadha!\n\n4. Ennhamenye doothasangom ennum ninne keerthichallo - swami! Bhavaan\nEngum vyaapi aayirikke enneppol jadam dharicho naadha!\n\n5. Odivanno! En nimiththam orthalinjorenmanamen swami! Bhavaan\nOru adimapol nilathil omanayillathe pallhikondo!\n       (Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 633.8759689922481,
+      "image": "../../choir/KK-0125-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0125-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Athbuthane! Yeshunaadha! Athynatha daivasuthaa! Swami! Bhavaan\nAdimayeppol pulkkoottil avatharichathathishayame naadha"
+    },
+    "2": {
+      "manglish": "2. Aarkkum aduppan aruthaam aanandamokshamahima ellaam - bhavaan\nAakave vittinguvannu yaachakaneppoludicho? Naadha!"
+    },
+    "3": {
+      "manglish": "3. Unnathaa! Maheshvarane ulkkarunha eriyathaalallo - bhavaan\nUllha prabhaavam vedinju pullilurangaan thuninju naadha!"
+    },
+    "4": {
+      "manglish": "4. Ennhamenye doothasangom ennum ninne keerthichallo - swami! Bhavaan\nEngum vyaapi aayirikke enneppol jadam dharicho naadha!"
+    },
+    "5": {
+      "manglish": "5. Odivanno! En nimiththam orthalinjorenmanamen swami! Bhavaan\nOru adimapol nilathil omanayillathe pallhikondo!\n       (Moshavatsalam)"
+    }
+  }
+}

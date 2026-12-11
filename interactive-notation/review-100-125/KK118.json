@@ -1,0 +1,43 @@
+{
+  "song": "KK-0118",
+  "title": "Jaathanaay Jaathanaayinnu",
+  "malTitle": "ജാതനായ് ജാതനായിന്നു",
+  "source": "1. Jaathanaai jaathanaainnu - lok rakshakaneshumashihaa-\nUnnathan than aaviyathaal - uruvay kanyaka maryil\nAthbutha shishuvine kaanhaan - vanhangeedaan -\nSthuthicheedaan orungeedaam vegam pokaam\n\nLokathin-prathyaasha avan maathram\n\n\nPaapathil-ninnudharippon aekan\n\nAapathil sthirasankethamavan\n\nDaivathin puthranu mahathwan sadaa -\n\n2. Poyidaam poyidaam namukku bethele janichu devajaathan\nAakashe udichuyarnna thaaram shobhichu naaluchuttupaadum\nMoovaraam shaasthragnanmaar kandu badhapettu\nPonnumoorukunthurukkam kaiyyilenthi\n\nRaajanmumbil kaazhcha veyppan poyi\n\nHerodaavin kottarathil chennu\n\nYoodaraa-jan janmam evide?\n\nChodichu-grahichu poyi kumbittu\n\n3. Paadidaam paadidaam ennum nithyaraajane pukazhtheedam\nAattidayar kettu suvaartha-karthaavam kristhu janichennu\nSwargathil doothaganham koodi - geetham paadi\nUnnathathil daivathinu haaleluyya\n\nBhoomiyil - daivapreethiyullorkku\n\nShaanthiyu-ndaakattennavar paadi\n\nSheelakalh-chutti pashuthottiyil\n\nKidakkum-kunjine kaanhmaan poyavarh\n\n\n\n(Rev. K.P. Philip)",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1017.5911602209944,
+      "image": "../../choir/KK-0118-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0118-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Jaathanaai jaathanaainnu - lok rakshakaneshumashihaa-\nUnnathan than aaviyathaal - uruvay kanyaka maryil\nAthbutha shishuvine kaanhaan - vanhangeedaan -\nSthuthicheedaan orungeedaam vegam pokaam\n\nLokathin-prathyaasha avan maathram\n\n\nPaapathil-ninnudharippon aekan\n\nAapathil sthirasankethamavan\n\nDaivathin puthranu mahathwan sadaa -"
+    },
+    "2": {
+      "manglish": "2. Poyidaam poyidaam namukku bethele janichu devajaathan\nAakashe udichuyarnna thaaram shobhichu naaluchuttupaadum\nMoovaraam shaasthragnanmaar kandu badhapettu\nPonnumoorukunthurukkam kaiyyilenthi\n\nRaajanmumbil kaazhcha veyppan poyi\n\nHerodaavin kottarathil chennu\n\nYoodaraa-jan janmam evide?\n\nChodichu-grahichu poyi kumbittu"
+    },
+    "3": {
+      "manglish": "3. Paadidaam paadidaam ennum nithyaraajane pukazhtheedam\nAattidayar kettu suvaartha-karthaavam kristhu janichennu\nSwargathil doothaganham koodi - geetham paadi\nUnnathathil daivathinu haaleluyya\n\nBhoomiyil - daivapreethiyullorkku\n\nShaanthiyu-ndaakattennavar paadi\n\nSheelakalh-chutti pashuthottiyil\n\nKidakkum-kunjine kaanhmaan poyavarh\n\n\n\n(Rev. K.P. Philip)"
+    }
+  }
+}

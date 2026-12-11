@@ -1,0 +1,55 @@
+{
+  "song": "KK-0124",
+  "title": "Narar Rakshapeduvaan Thirujeevan",
+  "malTitle": "നരർ രക്ഷപെടുവാൻ തിരുജീവൻ",
+  "source": "1. Narar rakshapeduvaan thirujeevan\nvedivaan\nDharanhiyil yeshu devan\nVannaan vannaan… nenje dharanhi\n\n2. Vaanathin raajansenakalhkeeshan\ngnjaanasalguru naadhan\nVannaan vannaan - nenje dharanhi\n\n3. Daivapithavin divyakumaaran\nBhoovil than hitham chollaan\nVannaan vannaan - nenje dharanhi\n\n4. Mrithyu illathon nithyanumaayon\nMarthyanaai paaridathil\nVannaan vannaan - nenje dharanhi\n\n5. Shaapangal theerpaan - vaazhvengum\ncherppaan\nDevan manushyanaayi\nVannaan vannaan - nenje dharanhi\n\n6. Aashakku yogyan, Yeshu enpriyan\nMoshanaashangalh theerppaan\nVannaan vannaan - nenje dharanhi\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 720.5426356589147,
+      "image": "../../choir/KK-0124-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0124-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Narar rakshapeduvaan thirujeevan\nvedivaan\nDharanhiyil yeshu devan\nVannaan vannaan… nenje dharanhi"
+    },
+    "2": {
+      "manglish": "2. Vaanathin raajansenakalhkeeshan\ngnjaanasalguru naadhan\nVannaan vannaan - nenje dharanhi"
+    },
+    "3": {
+      "manglish": "3. Daivapithavin divyakumaaran\nBhoovil than hitham chollaan\nVannaan vannaan - nenje dharanhi"
+    },
+    "4": {
+      "manglish": "4. Mrithyu illathon nithyanumaayon\nMarthyanaai paaridathil\nVannaan vannaan - nenje dharanhi"
+    },
+    "5": {
+      "manglish": "5. Shaapangal theerpaan - vaazhvengum\ncherppaan\nDevan manushyanaayi\nVannaan vannaan - nenje dharanhi"
+    },
+    "6": {
+      "manglish": "6. Aashakku yogyan, Yeshu enpriyan\nMoshanaashangalh theerppaan\nVannaan vannaan - nenje dharanhi\n(Moshavatsalam)"
+    }
+  }
+}

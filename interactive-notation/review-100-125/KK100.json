@@ -1,0 +1,65 @@
+{
+  "song": "KK-0100",
+  "title": "Athishayakaarunyamahaa",
+  "malTitle": "അതിശയകാരുണ്യമഹാ",
+  "source": "Athishaya kaarunhya mahaadevaa maayoney Eesho!\nAayiram naavin varam thaa nin sthuthi paadaan\n\n1. Naayakaney! Rakshakaney nin kripaykkaayi - sthothram\nNaadarikey paadiduvaan nee thunhaykkenham naadhaa!\n\n2. Engum bahumaanamullha nin thiru naamam - Eesho!\nEn bhayangalh sankadavum neekkumennekum naadhaa!\n\n3. Imba sangeetham thirupèr paapikalhkkellaam - jeevan\nIllayennu vannavarkku Jeevan nin naamam naadha!\n\n4. Paapa kuttam shakthi yadhikaaravum neekkum Eesho!\nPaapiyaamen pèrku raktham vaartha nin punhyam - naadha!\n\n5. Nin swaraththaal kaazhcha kelhvi shakthi aarogyam - ellaam\nNishchayam paapikku kittum rakshakarthaavey naadha!\n\n6. Oomakalhey paadiduvin Andharey kaanhmin mahaa\nUnnathanaam rakshakaney vaazhthi kondaadin - nithyam\n\n7. Kodikalhaayidum swargga vaasikalhodum koodi\nPaadi Yeshunaama sthuthi njangalh kondaadum naadha!\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 648.5635359116022,
+      "image": "../../choir/KK-0100-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0100-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Athishaya kaarunhya mahaadevaa maayoney Eesho!\nAayiram naavin varam thaa nin sthuthi paadaan"
+    },
+    "1": {
+      "manglish": "1. Naayakaney! Rakshakaney nin kripaykkaayi - sthothram\nNaadarikey paadiduvaan nee thunhaykkenham naadhaa!"
+    },
+    "2": {
+      "manglish": "2. Engum bahumaanamullha nin thiru naamam - Eesho!\nEn bhayangalh sankadavum neekkumennekum naadhaa!"
+    },
+    "3": {
+      "manglish": "3. Imba sangeetham thirupèr paapikalhkkellaam - jeevan\nIllayennu vannavarkku Jeevan nin naamam naadha!"
+    },
+    "4": {
+      "manglish": "4. Paapa kuttam shakthi yadhikaaravum neekkum Eesho!\nPaapiyaamen pèrku raktham vaartha nin punhyam - naadha!"
+    },
+    "5": {
+      "manglish": "5. Nin swaraththaal kaazhcha kelhvi shakthi aarogyam - ellaam\nNishchayam paapikku kittum rakshakarthaavey naadha!"
+    },
+    "6": {
+      "manglish": "6. Oomakalhey paadiduvin Andharey kaanhmin mahaa\nUnnathanaam rakshakaney vaazhthi kondaadin - nithyam"
+    },
+    "7": {
+      "manglish": "7. Kodikalhaayidum swargga vaasikalhodum koodi\nPaadi Yeshunaama sthuthi njangalh kondaadum naadha!\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

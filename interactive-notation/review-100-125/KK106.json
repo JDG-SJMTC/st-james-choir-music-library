@@ -1,0 +1,57 @@
+{
+  "song": "KK-0106",
+  "title": "Sthuthichiduvin Keerthanangal",
+  "malTitle": "സ്തുതിച്ചിടുവിൻ കീർത്തനങ്ങൾ",
+  "source": "Stuthichcheeduvin keerththangalh Devannu paadiduvin\nSthuthi uchitham manoharavum nallathumennarivin\n\n\nDevaadidevanee paaril vannu Paapiyé thèdi vannu\n\nVallabhanaai marichchuyarthu Jeevikkunnu namukkaai\n\n1. Thirukkarangalh niraththivechchu Thaarakangalh gaganey\nOrukkeeyavan namukku rakshaa Maarggamathinnu munney\n\n-devaa...\n\n2. Kandilla kannhukalhee Karunhayin karachalanam\nKètilla maanavarin kaathukalh Than vachanam\n\n\n\n-devaa...\n\n3. Dhyaanikkuvin than kripakalh Pukazhththuvin than kriyakalh\nMaanithanaam than naama Mahimakalh varnnhikkuvin\n\n\n-devaa...\n\n4. Thalamurayaayavan namukku Nalloru sankèthamaam\nPalamura naam paadiduka Paramanu sankeerththanam\n\n\n-devaa...\n\n5. Manam thakarnnôr- kkarulhumavan Kripayodey paricharanham\nDhanam sukham san-thoshamellaam Namukku Than thirucharanham\n-devaa...\n\n\n\n\n\n\n\n\n\n\n          (M. E. Cherian)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 777.4172185430464,
+      "image": "../../choir/KK-0106-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0106-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Stuthichcheeduvin keerththangalh Devannu paadiduvin\nSthuthi uchitham manoharavum nallathumennarivin\n\n\nDevaadidevanee paaril vannu Paapiyé thèdi vannu\n\nVallabhanaai marichchuyarthu Jeevikkunnu namukkaai"
+    },
+    "1": {
+      "manglish": "1. Thirukkarangalh niraththivechchu Thaarakangalh gaganey\nOrukkeeyavan namukku rakshaa Maarggamathinnu munney\n\n-devaa..."
+    },
+    "2": {
+      "manglish": "2. Kandilla kannhukalhee Karunhayin karachalanam\nKètilla maanavarin kaathukalh Than vachanam\n\n\n\n-devaa..."
+    },
+    "3": {
+      "manglish": "3. Dhyaanikkuvin than kripakalh Pukazhththuvin than kriyakalh\nMaanithanaam than naama Mahimakalh varnnhikkuvin\n\n\n-devaa..."
+    },
+    "4": {
+      "manglish": "4. Thalamurayaayavan namukku Nalloru sankèthamaam\nPalamura naam paadiduka Paramanu sankeerththanam\n\n\n-devaa..."
+    },
+    "5": {
+      "manglish": "5. Manam thakarnnôr- kkarulhumavan Kripayodey paricharanham\nDhanam sukham san-thoshamellaam Namukku Than thirucharanham\n-devaa...\n\n\n\n\n\n\n\n\n\n\n          (M. E. Cherian)"
+    }
+  }
+}

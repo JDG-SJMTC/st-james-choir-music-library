@@ -1,0 +1,45 @@
+{
+  "song": "KK-0120",
+  "title": "Vaagdathasampoorthiyaayi",
+  "malTitle": "വാഗ്ദത്തസമ്പൂർത്തിയായി",
+  "source": "1. Vaagdatha samboorthiyaayi thiruvavathaaram naranaai\nThiruvavathaaram eduthu narakuladevan -\nGoshaala thanniloru - pulthottiyil jaatham cheytha\nParishudha devaathmajane - anudinam paadi sthuthippin\nNaraganham koodi vannippin - thirumalar paadam\n\n2. Thaalolathaarattathine ketturangeedaan - maattidayil\nPallhikondidaan - aattidayaraal sthuthiyelpaan\nMaalakhamaar koodi paadidaan - thaarakathe kandarinjeedaan\nMannavarum kaazhcha nalkeedaan\n\n\n\nRaajaavaachaarya guru - sthaanathrayam aetulakil\n\nKanyasthree amma thante - nirmala karangalh thannil\n\nKanmashaharan paramalokathin naadhan shishuvai\n\nMaaviye naamam japichaal - evarkkum moksham\nNirantharam cherum soubhagyam\n\n\n- vaagdatha...",
+  "stanzas": [
+    1,
+    2
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1283.2304299889747,
+      "image": "../../choir/KK-0120-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 1290.673289183223,
+      "image": "../../choir/KK-0120-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [],
+  "pending": {
+    "1": {
+      "manglish": "1. Vaagdatha samboorthiyaayi thiruvavathaaram naranaai\nThiruvavathaaram eduthu narakuladevan -\nGoshaala thanniloru - pulthottiyil jaatham cheytha\nParishudha devaathmajane - anudinam paadi sthuthippin\nNaraganham koodi vannippin - thirumalar paadam"
+    },
+    "2": {
+      "manglish": "2. Thaalolathaarattathine ketturangeedaan - maattidayil\nPallhikondidaan - aattidayaraal sthuthiyelpaan\nMaalakhamaar koodi paadidaan - thaarakathe kandarinjeedaan\nMannavarum kaazhcha nalkeedaan\n\n\n\nRaajaavaachaarya guru - sthaanathrayam aetulakil\n\nKanyasthree amma thante - nirmala karangalh thannil\n\nKanmashaharan paramalokathin naadhan shishuvai\n\nMaaviye naamam japichaal - evarkkum moksham\nNirantharam cherum soubhagyam\n\n\n- vaagdatha..."
+    }
+  }
+}

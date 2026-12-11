@@ -1,0 +1,53 @@
+{
+  "song": "KK-0109",
+  "title": "Sthuthigeetham Paaduka Naam",
+  "malTitle": "സ്തുതിഗീതം പാടുക നാം",
+  "source": "Sthuthigeetham paaduka naam\nUyarththuka jayanaamam\n\n1. Sthuthikku yogyanavan\nSarvva shakthan Yehovayavan\n\nNammey snehichchu nammeyveendeduthu\nSwanthajanamaai theerththathinaal\n\n\n-Sthuthi...\n\n2. Rôgikku vaidyan Avan\nSarvva shakthan Yehovayavan\nSoukhyam nalki thaan – shakthiyèkidum\nEnnum aashwaasam pakarumavan\n\n\n-Sthuthi...\n\n3. Sènakalhin Naayakan\nSarvva shakthan Yehovayavan\nAvan mumbilum Avan pimbilum\nNammey jayaththodey nadaththeedumey\n\n\n-Sthuthi...\n\n4. Raajaadi Raajanavan\nSarvva shakthan Yehovayavan\nSthuthi sthothravum ellaa pukazhchayum\nAvanennennum aa-men\n\n\n\n\n-Sthuthi...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 957.1035242290749,
+      "image": "../../choir/KK-0109-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0109-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthuthigeetham paaduka naam\nUyarththuka jayanaamam"
+    },
+    "1": {
+      "manglish": "1. Sthuthikku yogyanavan\nSarvva shakthan Yehovayavan\n\nNammey snehichchu nammeyveendeduthu\nSwanthajanamaai theerththathinaal\n\n\n-Sthuthi..."
+    },
+    "2": {
+      "manglish": "2. Rôgikku vaidyan Avan\nSarvva shakthan Yehovayavan\nSoukhyam nalki thaan – shakthiyèkidum\nEnnum aashwaasam pakarumavan\n\n\n-Sthuthi..."
+    },
+    "3": {
+      "manglish": "3. Sènakalhin Naayakan\nSarvva shakthan Yehovayavan\nAvan mumbilum Avan pimbilum\nNammey jayaththodey nadaththeedumey\n\n\n-Sthuthi..."
+    },
+    "4": {
+      "manglish": "4. Raajaadi Raajanavan\nSarvva shakthan Yehovayavan\nSthuthi sthothravum ellaa pukazhchayum\nAvanennennum aa-men\n\n\n\n\n-Sthuthi..."
+    }
+  }
+}

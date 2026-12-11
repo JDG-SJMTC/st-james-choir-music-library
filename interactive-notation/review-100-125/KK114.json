@@ -1,0 +1,252 @@
+{
+  "song": "KK-0114",
+  "title": "Nararodathisneham Poontu",
+  "malTitle": "നരരോടതിസ്നേഹം പൂണ്ടു",
+  "source": "1. Nararodathi sneham poondu Paaridam thannil vanneshu\nNaranaayavathaaram cheithu Naariyin soonuvaai-jayamaai\nDaivakumaaranaayi Raajakumaaranaayi\nBethelehemin goshala Neethisamburththiyaai varuvaan\n\n2. Jayamangalhamaaya vaartha Maayam koodaathey kondaadi\nBhaya bhakthiyathettam koodi Maalaakha-maarkoodi paadiyudan\nAattin koottangalh kaatthu Koottangalhaayi paartha\nAattidayarkkariveki pettennu raavil doothanidam\n\n3. ‘Nara rakshakanayinneshu Ningalhkaai pulkoottil vannu\nNaranaayavathaaram cheithu-pokuvin kaanhuvin vegamaho\nJeernhamaayullhoraada Poornhamallaathey choodi\nMaattinthozhuththathil kaanhaam Kaanhmaanaai poyikkumbiduvin’",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "width": 910,
+      "height": 331.8232044198895,
+      "image": "../review-100-125/KK114-system-1.png",
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "refs": {
+            "1": [
+              [
+                3,
+                54
+              ]
+            ],
+            "2": [
+              [
+                202,
+                254
+              ]
+            ],
+            "3": [
+              [
+                418,
+                471
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              158,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                158,
+                875,
+                "ജയമംഗളമായ വാർത്ത മായം കൂടാതെ കൊണ്ടാടി"
+              ]
+            ],
+            "3": [
+              [
+                158,
+                875,
+                "‘നരരക്ഷകനായിന്നേശു നിങ്ങൾക്കായ് പുൽക്കൂട്ടിൽ വന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "width": 910,
+      "height": 136.75138121546962,
+      "image": "../review-100-125/KK114-system-2.png",
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "refs": {
+            "1": [
+              [
+                55,
+                109
+              ]
+            ],
+            "2": [
+              [
+                255,
+                314
+              ]
+            ],
+            "3": [
+              [
+                472,
+                525
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              123,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                123,
+                875,
+                "ഭയഭക്തിയതേറ്റം കൂടി മാലാഖമാർ കൂടിപ്പാടിയുടൻ"
+              ]
+            ],
+            "3": [
+              [
+                123,
+                875,
+                "നരനായവതാരം ചെയ്തു പോകുവിൻ കാണുവിൻ വേഗമഹോ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "width": 910,
+      "height": 137.75690607734808,
+      "image": "../review-100-125/KK114-system-3.png",
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "refs": {
+            "1": [
+              [
+                110,
+                145
+              ]
+            ],
+            "2": [
+              [
+                315,
+                365
+              ]
+            ],
+            "3": [
+              [
+                526,
+                572
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              123,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                123,
+                875,
+                "ആട്ടിൻകൂട്ടങ്ങൾ കാത്തു കൂട്ടങ്ങളായി പാർത്ത"
+              ]
+            ],
+            "3": [
+              [
+                123,
+                875,
+                "ജീർണ്ണമായുള്ളൊരാട പൂർണ്ണമല്ലാതെ ചൂടി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "width": 910,
+      "height": 150.82872928176795,
+      "image": "../review-100-125/KK114-system-4.png",
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "refs": {
+            "1": [
+              [
+                146,
+                197
+              ]
+            ],
+            "2": [
+              [
+                366,
+                413
+              ]
+            ],
+            "3": [
+              [
+                573,
+                634
+              ]
+            ]
+          },
+          "phraseRegions": [
+            [
+              123,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "malayalam": {
+            "2": [
+              [
+                123,
+                875,
+                "ആട്ടിടയർക്കറിവേകി പെട്ടെന്നു രാവിൽ ദൂതനിടം"
+              ]
+            ],
+            "3": [
+              [
+                123,
+                875,
+                "മാട്ടിൻതൊഴുത്തതിൽ കാണാം കാണ്മാനായ് പോയിക്കുമ്പിടുവിൻ’"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23
+}

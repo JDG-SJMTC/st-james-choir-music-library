@@ -415,7 +415,9 @@ License-Reference: /usr/share/common-licenses/GPL-3
 (async () => {
 const params = new URLSearchParams(location.search);
 const songNumber = params.get('song');
-if (!/^\d{3}$/.test(songNumber ?? '') || Number(songNumber)<252 || Number(songNumber)>299) {
+const songId = Number(songNumber);
+const earlyBeta = songId >= 100 && songId <= 125;
+if (!/^\d{3}$/.test(songNumber ?? '') || !(earlyBeta || (songId >= 252 && songId <= 299))) {
   throw new Error('Choose a song from the beta catalogue.');
 }
 const fromLibrary = params.get('from') === 'library';
@@ -424,9 +426,9 @@ if (fromLibrary) {
   libraryLink.href = '../../index.html';
   libraryLink.textContent = '‹ Library';
 }
-if (!/^(\d{3})$/.test(songNumber || '')) throw new Error('Choose a song from the beta catalogue.');
-const edition = Number(songNumber) <= 260 ? "?edition=251-260" : "";
-const response = await fetch(`KK${songNumber}.json${edition}`);
+const edition = !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
+const directory = earlyBeta ? "../review-100-125/" : "";
+const response = await fetch(`${directory}KK${songNumber}.json${edition}`);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();
 const byId = id => document.getElementById(id);
@@ -448,7 +450,7 @@ const viewer = byId('viewer');
 const stanza = byId('stanza');
 const language = byId('language');
 const hasFixedRegions = data.pages.some(strip => strip.lanes.some(lane => lane.phraseRegions));
-const hasMalayalam = hasFixedRegions || data.pages.some(strip =>
+const hasMalayalam = data.awaitingAlignment || hasFixedRegions || data.pages.some(strip =>
   strip.lanes.some(lane => Object.values(lane.malayalam ?? {}).some(phrases => phrases.length))
 );
 if (hasMalayalam) language.closest('label').style.removeProperty('display');
@@ -679,7 +681,7 @@ function render() {
     printed.open = inMalayalam && data.printed.length > 0;
     byId('status').textContent = inMalayalam
       ? 'Printed Malayalam in the score. Stanza overlays are awaiting staff alignment.'
-      : 'Staff alignment is pending. The selected production stanza appears below the score.';
+      : 'Staff alignment is pending. The selected production lyrics appear above the score.';
   }
   if (data.approximate.includes(Number(stanza.value))) byId('status').textContent = 'Approximate phrase alignment based on the printed score.';
   if (score.querySelector('[data-phrase-overflow]')) {
@@ -714,7 +716,7 @@ function showStanza() {
 stanza.onchange = showStanza;
 byId('guides').onchange = render;
 language.value = 'manglish';
-if (hasFixedRegions) {
+if (hasFixedRegions || data.awaitingAlignment) {
   try { language.value = localStorage.getItem('kk-choir-language') === 'malayalam' ? 'malayalam' : 'manglish'; } catch {}
   const initialLanguage = params.get('lyrics');
   if (initialLanguage === 'malayalam' || initialLanguage === 'manglish') language.value = initialLanguage;
