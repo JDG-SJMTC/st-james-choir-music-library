@@ -17,31 +17,432 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK121-page-1-system-1.png",
       "width": 910,
-      "height": 792.4834437086092,
-      "image": "../../choir/KK-0121-notation-1.jpg",
-      "lanes": []
+      "height": 338.4878587196468,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              151,
+              641
+            ],
+            [
+              649,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                38
+              ],
+              [
+                39,
+                53
+              ]
+            ],
+            "2": [
+              [
+                200,
+                229
+              ],
+              [
+                230,
+                254
+              ]
+            ],
+            "3": [
+              [
+                382,
+                420
+              ],
+              [
+                421,
+                444
+              ]
+            ],
+            "4": [
+              [
+                559,
+                593
+              ],
+              [
+                594,
+                614
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                151,
+                641,
+                "നാരിയിലുരുവായ് ബേതലേ ജനിച്ചു"
+              ],
+              [
+                649,
+                878,
+                "പാരിടെ കൂരിരുൾ നീക്കി"
+              ]
+            ],
+            "3": [
+              [
+                151,
+                641,
+                "‘ഉന്നതേ മഹത്വം നരർക്കു സംപ്രീതി"
+              ],
+              [
+                649,
+                878,
+                "മന്നിടെ ശാന്തി’ എന്നും"
+              ]
+            ],
+            "4": [
+              [
+                151,
+                641,
+                "പ്രാണനാഥാ! നീ താണിഹ വന്നു"
+              ],
+              [
+                649,
+                878,
+                "ക്ഷോണിയെ വീണ്ടെടുത്ത"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK121-page-1-system-2.png",
+      "width": 910,
+      "height": 145.6401766004415,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              624
+            ],
+            [
+              650,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                86
+              ],
+              [
+                87,
+                107
+              ]
+            ],
+            "2": [
+              [
+                254,
+                284
+              ],
+              [
+                285,
+                301
+              ]
+            ],
+            "3": [
+              [
+                444,
+                477
+              ],
+              [
+                478,
+                495
+              ]
+            ],
+            "4": [
+              [
+                615,
+                651
+              ],
+              [
+                652,
+                667
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                624,
+                "ത്തന്നു ആരിതു മാലോകരേ!"
+              ],
+              [
+                650,
+                880,
+                "വീരനാം ദൈവം"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                624,
+                "പാടുന്നു വിണ്ണിലെ മാലാഖമാർ"
+              ],
+              [
+                650,
+                880,
+                "മണ്ണിലെ ജനത്തിൻ"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                624,
+                "മാസ്നേഹം കാണുന്നു ദോഷിയാം ഞാൻ"
+              ],
+              [
+                650,
+                880,
+                "താണുവണങ്ങി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK121-page-1-system-3.png",
+      "width": 910,
+      "height": 141.6225165562914,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              380
+            ],
+            [
+              381,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                108,
+                127
+              ],
+              [
+                128,
+                163
+              ]
+            ],
+            "2": [
+              [
+                302,
+                320
+              ],
+              [
+                321,
+                357
+              ]
+            ],
+            "3": [
+              [
+                496,
+                513
+              ],
+              [
+                514,
+                544
+              ]
+            ],
+            "4": [
+              [
+                668,
+                686
+              ],
+              [
+                687,
+                722
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                120,
+                380,
+                "നീതിയിൻ സൂര്യൻ,"
+              ],
+              [
+                381,
+                876,
+                "ഇരുന്നവൻ വചനമായ് നിത്യകാലേ"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                380,
+                "പാപങ്ങളഖിലം"
+              ],
+              [
+                381,
+                876,
+                "മന്നിപ്പാൻ വന്നവനായ നാഥാ!"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                380,
+                "നമിച്ചിടുന്നടിയാൻ"
+              ],
+              [
+                381,
+                876,
+                "പാണിയിൽ താങ്ങണമേ കൃപാലോ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK121-page-1-system-4.png",
+      "width": 910,
+      "height": 166.73289183222957,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              554
+            ],
+            [
+              555,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                164,
+                188
+              ],
+              [
+                164,
+                188
+              ]
+            ],
+            "2": [
+              [
+                164,
+                188
+              ],
+              [
+                164,
+                188
+              ]
+            ],
+            "3": [
+              [
+                164,
+                188
+              ],
+              [
+                164,
+                188
+              ]
+            ],
+            "4": [
+              [
+                164,
+                188
+              ],
+              [
+                164,
+                188
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                554,
+                ""
+              ],
+              [
+                555,
+                876,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                118,
+                554,
+                ""
+              ],
+              [
+                555,
+                876,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                118,
+                554,
+                ""
+              ],
+              [
+                555,
+                876,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0121-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Snehamam devaa! Swargeeya thaathaa!\nAhamahamaayavane!... yahove! Iha paripaalakane!\nBahulamaam kripayaal thiruhithamathinaal\nMahithale suthanethanna - deveshaa! Thava paadam kumbidunnen -thava"
-    },
-    "2": {
-      "manglish": "2. Naariyiluruvai bethle janichu\nPaaride koorirulh neekkithannu - aarithu maalaakhare!-\nVeeranaam daivam neethiyin sooryan,\nIrunnavan vachanamai ni...thyakaale-\n\n\n\n-thava"
-    },
-    "3": {
-      "manglish": "3. ‘Unnathe mahathwam nararkku sampreethy\nMannide shaanthi’ ennumpaadunnu - vinnhile maalakhamaar-\nMannhile janathin paapangalhakhilam\nMannippan vannavanaaya naadha!\n\n\n\n-thava"
-    },
-    "4": {
-      "manglish": "4. Praanhanaadha! Nee thaanhihe vannu\nKshoniye veendedutha maasneham kaanhunnu doshiyaam njaan-\nThaanhuvanhangi namichidunnadiyaan\nPaanhiyil thaangenhame…...kripaalo!\n\n\n\n-thava\n\n\n\n\n\n\n\n\n\n\n(Rev. K.P. Philip)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "The final system repeats the printed Thava paadam refrain. Check the staff carryovers when singing stanzas 2–4.",
+  "firstVerseOverlay": false
 }

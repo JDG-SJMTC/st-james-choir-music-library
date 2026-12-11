@@ -4,15 +4,12 @@
   "malTitle": "എന്നുള്ളമേ സ്തുതിക്ക നീ",
   "source": "Ennullhame sthuthikka nee parane than\n\n\nNanmakalhkai sthuthikkam sthuthikkam\n\n\nEnnantharangame anudinavum\n\n\nNanniyode paadi pukazhthaam\n\n1. Suralokasukham vedinju - ninne\nThedivanna idayan - thante\nDehamenna thirasheela chinthi thava\nMokshamaargam thurannu\n\n\n-ennullhame…\n\n2. Paaparogathaal nee valanju - thellum\nAashayillathalanju - paaram\nKaenhidumbol thirumeniyathil ninte\nVyaadhiyellaam vahichu\n\n\n\n-ennullhame…\n\n3. Pala shodhanakalh varumbolh\nBhaarangal perukidumbolh\nNinne kaathu sookshichoru kaanthanallo ninte\nBhaaramellaam chumannu\n\n\n-ennullhame…\n\n4. Aathmaavinaale nirhachu\nAanandamullhil pakarnnu\nPrathyaasha vardhippichu paalicheedum thava\nsnehamathishayame\n\n\n\n-ennullhame…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,431 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK108-page-1-system-1.png",
       "width": 910,
-      "height": 892.924944812362,
-      "image": "../../choir/KK-0108-notation-1.jpg",
-      "lanes": []
+      "height": 330.45253863134656,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                60
+              ]
+            ],
+            "2": [
+              [
+                0,
+                60
+              ]
+            ],
+            "3": [
+              [
+                0,
+                60
+              ]
+            ],
+            "4": [
+              [
+                0,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK108-page-1-system-2.png",
+      "width": 910,
+      "height": 133.58719646799116,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              305
+            ],
+            [
+              337,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                76
+              ],
+              [
+                79,
+                113
+              ]
+            ],
+            "2": [
+              [
+                60,
+                76
+              ],
+              [
+                79,
+                113
+              ]
+            ],
+            "3": [
+              [
+                60,
+                76
+              ],
+              [
+                79,
+                113
+              ]
+            ],
+            "4": [
+              [
+                60,
+                76
+              ],
+              [
+                79,
+                113
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                305,
+                ""
+              ],
+              [
+                337,
+                876,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                106,
+                305,
+                ""
+              ],
+              [
+                337,
+                876,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                106,
+                305,
+                ""
+              ],
+              [
+                337,
+                876,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK108-page-1-system-3.png",
+      "width": 910,
+      "height": 134.5916114790287,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              466
+            ],
+            [
+              489,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                113,
+                135
+              ],
+              [
+                140,
+                160
+              ]
+            ],
+            "2": [
+              [
+                113,
+                135
+              ],
+              [
+                276,
+                300
+              ]
+            ],
+            "3": [
+              [
+                113,
+                135
+              ],
+              [
+                419,
+                442
+              ]
+            ],
+            "4": [
+              [
+                113,
+                135
+              ],
+              [
+                559,
+                579
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                466,
+                ""
+              ],
+              [
+                489,
+                876,
+                "പാപരോഗത്താൽ നീ വള"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                466,
+                ""
+              ],
+              [
+                489,
+                876,
+                "പല ശോധനകൾ വരും"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                466,
+                ""
+              ],
+              [
+                489,
+                876,
+                "ആത്മാവിനാലേ നിറ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK108-page-1-system-4.png",
+      "width": 910,
+      "height": 140.61810154525386,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                160,
+                213
+              ]
+            ],
+            "2": [
+              [
+                300,
+                363
+              ]
+            ],
+            "3": [
+              [
+                442,
+                497
+              ]
+            ],
+            "4": [
+              [
+                579,
+                631
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                876,
+                "ഞ്ഞു തെല്ലും ആശയില്ലാതലഞ്ഞു പാരം കേണിടുമ്പോൾ തിരുമേനി"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                876,
+                "പോൾ ഭാരങ്ങൾ പെരുകിടുമ്പോൾ നിന്നെ കാത്തു സൂക്ഷിച്ചൊരു"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                876,
+                "ച്ചു ആനന്ദമുള്ളിൽ പകർന്നു പ്രത്യാശ വർദ്ധിപ്പിച്ചു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-100-125/KK108-page-1-system-5.png",
+      "width": 910,
+      "height": 153.67549668874173,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              868
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                213,
+                256
+              ]
+            ],
+            "2": [
+              [
+                363,
+                398
+              ]
+            ],
+            "3": [
+              [
+                498,
+                539
+              ]
+            ],
+            "4": [
+              [
+                632,
+                668
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                868,
+                "യതിൽ നിന്റെ വ്യാധിയെല്ലാം വഹിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                868,
+                "കാന്തനല്ലോ നിന്റെ ഭാരമെല്ലാം ചുമന്നു"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                868,
+                "പാലിച്ചിടും തവസ്നേഹമതിശയമേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0108-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Ennullhame sthuthikka nee parane than\n\n\nNanmakalhkai sthuthikkam sthuthikkam\n\n\nEnnantharangame anudinavum\n\n\nNanniyode paadi pukazhthaam"
-    },
-    "1": {
-      "manglish": "1. Suralokasukham vedinju - ninne\nThedivanna idayan - thante\nDehamenna thirasheela chinthi thava\nMokshamaargam thurannu\n\n\n-ennullhame…"
-    },
-    "2": {
-      "manglish": "2. Paaparogathaal nee valanju - thellum\nAashayillathalanju - paaram\nKaenhidumbol thirumeniyathil ninte\nVyaadhiyellaam vahichu\n\n\n\n-ennullhame…"
-    },
-    "3": {
-      "manglish": "3. Pala shodhanakalh varumbolh\nBhaarangal perukidumbolh\nNinne kaathu sookshichoru kaanthanallo ninte\nBhaaramellaam chumannu\n\n\n-ennullhame…"
-    },
-    "4": {
-      "manglish": "4. Aathmaavinaale nirhachu\nAanandamullhil pakarnnu\nPrathyaasha vardhippichu paalicheedum thava\nsnehamathishayame\n\n\n\n-ennullhame…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "stanzaStatus": "The opening returns at D.C. al Fine. Check the verse pickup on system 3 and the later-stanza carryovers.",
+  "firstVerseOverlay": false
 }

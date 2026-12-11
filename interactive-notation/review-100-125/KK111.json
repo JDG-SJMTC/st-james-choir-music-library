@@ -4,15 +4,12 @@
   "malTitle": "വാഴ്ത്തെൻ ദേഹി",
   "source": "Praise my soul, the king of heaven\n\n1. Vaazhthen dèhi, swar Raajaney\nKaazhcha vekku, than paathey\nThannaal raksha, sukham, kshama\nninney pôlaar sthuthikkum\nSthuthi cholka (2)\nNithya raajaa sthuthi chol\n\n2. Pithaakkalh aapaththil cheitha\nKripakalhkkaai sthuthikka\nInnum aasheervaadikkunna\nYathaavaney sthuthikka\nSthuthi cholka (2)\nvishwasthathaapoornhanaai\n\n3. Pithaavaai Thaan nammey pôttum\nMarthyan mannhennariyum\nNammey thrikkaiyil vahikkum\nShathruvil ninnu kaakkum\nSthuthi cholka (2)\nVistheernnhamaam kripakkaai\n\n4. Than mukham kaanhum dootharey\nSthuthi cheivaan thunhaika\nSoorya chandraadi srishtiye\nKumbideen avan munbil\nSthuthi cholka (2)\nKripaaluvey sthuthikkaam",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2,
@@ -22,60 +19,1298 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK111-page-1-system-1.png",
       "width": 910,
-      "height": 1379.3893129770993,
-      "image": "../../choir/KK-0111-notation-1.jpg",
-      "lanes": []
+      "height": 463.4351145038168,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              155,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                84
+              ]
+            ],
+            "2": [
+              [
+                206,
+                251
+              ]
+            ],
+            "3": [
+              [
+                360,
+                399
+              ]
+            ],
+            "4": [
+              [
+                519,
+                565
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                155,
+                878,
+                "പിതാക്കൾക്കാപത്തിൽ ചെയ്ത കൃപകൾക്കായ്"
+              ]
+            ],
+            "3": [
+              [
+                155,
+                878,
+                "പിതാവായ് താൻ നമ്മെ പോറ്റും മർത്യൻ"
+              ]
+            ],
+            "4": [
+              [
+                155,
+                878,
+                "തൻമുഖം കാണും ദൂതരേ സ്തുതി ചെയ്‌വാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK111-page-1-system-2.png",
+      "width": 910,
+      "height": 290.76335877862596,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                136
+              ]
+            ],
+            "2": [
+              [
+                252,
+                299
+              ]
+            ],
+            "3": [
+              [
+                400,
+                453
+              ]
+            ],
+            "4": [
+              [
+                566,
+                613
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                875,
+                "സ്തുതിക്ക ഇന്നും ആശീർവ്വദിക്കുന്ന യഥാവാനെ"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                875,
+                "മണ്ണെന്നറിയും നമ്മെ തൃക്കൈയിൽ വഹിക്കും ശത്രുവിൽ"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                875,
+                "തുണയ്ക്ക സൂര്യചന്ദ്രാദി സൃഷ്ടിയേ കുമ്പിടീനവൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK111-page-1-system-3.png",
+      "width": 910,
+      "height": 297.70992366412213,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              470
+            ],
+            [
+              478,
+              755
+            ],
+            [
+              761,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                137,
+                155
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "2": [
+              [
+                252,
+                262
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "3": [
+              [
+                454,
+                467
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "4": [
+              [
+                614,
+                625
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                163
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                470,
+                "സ്തുതിക്ക"
+              ],
+              [
+                478,
+                755,
+                ""
+              ],
+              [
+                761,
+                890,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                470,
+                "നിന്നു കാക്കും"
+              ],
+              [
+                478,
+                755,
+                ""
+              ],
+              [
+                761,
+                890,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                470,
+                "മുമ്പിൽ"
+              ],
+              [
+                478,
+                755,
+                ""
+              ],
+              [
+                761,
+                890,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK111-page-1-system-4.png",
+      "width": 910,
+      "height": 327.48091603053433,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              271
+            ],
+            [
+              278,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                164,
+                170
+              ],
+              [
+                175,
+                201
+              ]
+            ],
+            "2": [
+              [
+                164,
+                170
+              ],
+              [
+                330,
+                355
+              ]
+            ],
+            "3": [
+              [
+                164,
+                170
+              ],
+              [
+                487,
+                514
+              ]
+            ],
+            "4": [
+              [
+                164,
+                170
+              ],
+              [
+                645,
+                669
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                271,
+                ""
+              ],
+              [
+                278,
+                887,
+                "വിശ്വസ്തതാപൂർണ്ണനായ്"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                271,
+                ""
+              ],
+              [
+                278,
+                887,
+                "വിസ്തീർണ്ണമാം കൃപയ്ക്കായ്"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                271,
+                ""
+              ],
+              [
+                278,
+                887,
+                "കൃപാലുവെ സ്തുതിക്കാം"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 3,
       "tune": 2,
+      "system": 5,
+      "image": "../review-100-125/KK111-page-3-system-1.png",
       "width": 910,
-      "height": 1068.304157549234,
-      "image": "../../choir/KK-0111-notation-2.jpg",
-      "lanes": []
+      "height": 477.89934354485774,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                97
+              ]
+            ],
+            "2": [
+              [
+                206,
+                262
+              ]
+            ],
+            "3": [
+              [
+                360,
+                414
+              ]
+            ],
+            "4": [
+              [
+                519,
+                575
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                890,
+                "പിതാക്കൾക്കാപത്തിൽ ചെയ്ത കൃപകൾക്കായ് സ്തുതിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                890,
+                "പിതാവായ് താൻ നമ്മെ പോറ്റും മർത്യൻ മണ്ണെന്നറിയും"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                890,
+                "തൻമുഖം കാണും ദൂതരേ സ്തുതി ചെയ്‌വാൻ തുണയ്ക്ക"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-100-125/KK111-page-3-system-2.png",
+      "width": 910,
+      "height": 286.7396061269147,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              103,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                98,
+                155
+              ]
+            ],
+            "2": [
+              [
+                263,
+                310
+              ]
+            ],
+            "3": [
+              [
+                415,
+                467
+              ]
+            ],
+            "4": [
+              [
+                576,
+                625
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                103,
+                890,
+                "ഇന്നും ആശീർവ്വദിക്കുന്ന യഥാവാനെ സ്തുതിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                890,
+                "നമ്മെ തൃക്കൈയിൽ വഹിക്കും ശത്രുവിൽ നിന്നു കാക്കും"
+              ]
+            ],
+            "4": [
+              [
+                103,
+                890,
+                "സൂര്യചന്ദ്രാദി സൃഷ്ടിയേ കുമ്പിടീനവൻ മുമ്പിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-100-125/KK111-page-3-system-3.png",
+      "width": 910,
+      "height": 303.6652078774617,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              102,
+              304
+            ],
+            [
+              310,
+              510
+            ],
+            [
+              515,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                175,
+                201
+              ]
+            ],
+            "2": [
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                330,
+                355
+              ]
+            ],
+            "3": [
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                487,
+                514
+              ]
+            ],
+            "4": [
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                645,
+                669
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                102,
+                304,
+                ""
+              ],
+              [
+                310,
+                510,
+                ""
+              ],
+              [
+                515,
+                889,
+                "വിശ്വസ്തതാപൂർണ്ണനായ്"
+              ]
+            ],
+            "3": [
+              [
+                102,
+                304,
+                ""
+              ],
+              [
+                310,
+                510,
+                ""
+              ],
+              [
+                515,
+                889,
+                "വിസ്തീർണ്ണമാം കൃപയ്ക്കായ്"
+              ]
+            ],
+            "4": [
+              [
+                102,
+                304,
+                ""
+              ],
+              [
+                310,
+                510,
+                ""
+              ],
+              [
+                515,
+                889,
+                "കൃപാലുവെ സ്തുതിക്കാം"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 5,
       "tune": 3,
+      "system": 8,
+      "image": "../review-100-125/KK111-page-5-system-1.png",
       "width": 910,
-      "height": 1388.894967177243,
-      "image": "../../choir/KK-0111-notation-3.jpg",
-      "lanes": []
+      "height": 455.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              133,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                84
+              ]
+            ],
+            "2": [
+              [
+                206,
+                251
+              ]
+            ],
+            "3": [
+              [
+                360,
+                399
+              ]
+            ],
+            "4": [
+              [
+                519,
+                565
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                133,
+                885,
+                "പിതാക്കൾക്കാപത്തിൽ ചെയ്ത കൃപകൾക്കായ്"
+              ]
+            ],
+            "3": [
+              [
+                133,
+                885,
+                "പിതാവായ് താൻ നമ്മെ പോറ്റും മർത്യൻ"
+              ]
+            ],
+            "4": [
+              [
+                133,
+                885,
+                "തൻമുഖം കാണും ദൂതരേ സ്തുതി ചെയ്‌വാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "tune": 3,
+      "system": 9,
+      "image": "../review-100-125/KK111-page-5-system-2.png",
+      "width": 910,
+      "height": 267.82275711159735,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                143
+              ]
+            ],
+            "2": [
+              [
+                252,
+                299
+              ]
+            ],
+            "3": [
+              [
+                400,
+                459
+              ]
+            ],
+            "4": [
+              [
+                566,
+                613
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                104,
+                889,
+                "സ്തുതിക്ക ഇന്നും ആശീർവ്വദിക്കുന്ന യഥാവാനെ"
+              ]
+            ],
+            "3": [
+              [
+                104,
+                889,
+                "മണ്ണെന്നറിയും നമ്മെ തൃക്കൈയിൽ വഹിക്കും ശത്രുവിൽ നിന്നു"
+              ]
+            ],
+            "4": [
+              [
+                104,
+                889,
+                "തുണയ്ക്ക സൂര്യചന്ദ്രാദി സൃഷ്ടിയേ കുമ്പിടീനവൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "tune": 3,
+      "system": 10,
+      "image": "../review-100-125/KK111-page-5-system-3.png",
+      "width": 910,
+      "height": 323.5776805251641,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              282
+            ],
+            [
+              287,
+              586
+            ],
+            [
+              591,
+              896
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                144,
+                155
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ]
+            ],
+            "2": [
+              [
+                252,
+                262
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ]
+            ],
+            "3": [
+              [
+                460,
+                467
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ]
+            ],
+            "4": [
+              [
+                614,
+                625
+              ],
+              [
+                156,
+                170
+              ],
+              [
+                156,
+                170
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                282,
+                "സ്തുതിക്ക"
+              ],
+              [
+                287,
+                586,
+                ""
+              ],
+              [
+                591,
+                896,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                107,
+                282,
+                "കാക്കും"
+              ],
+              [
+                287,
+                586,
+                ""
+              ],
+              [
+                591,
+                896,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                107,
+                282,
+                "മുമ്പിൽ"
+              ],
+              [
+                287,
+                586,
+                ""
+              ],
+              [
+                591,
+                896,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "tune": 3,
+      "system": 11,
+      "image": "../review-100-125/KK111-page-5-system-4.png",
+      "width": 910,
+      "height": 342.4945295404814,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              559
+            ],
+            [
+              565,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                175,
+                201
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "2": [
+              [
+                330,
+                355
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "3": [
+              [
+                487,
+                514
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "4": [
+              [
+                645,
+                669
+              ],
+              [
+                156,
+                163
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                559,
+                "വിശ്വസ്തതാപൂർണ്ണനായ്"
+              ],
+              [
+                565,
+                886,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                559,
+                "വിസ്തീർണ്ണമാം കൃപയ്ക്കായ്"
+              ],
+              [
+                565,
+                886,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                559,
+                "കൃപാലുവെ സ്തുതിക്കാം"
+              ],
+              [
+                565,
+                886,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 6,
       "tune": 3,
+      "system": 12,
+      "image": "../review-100-125/KK111-page-6-system-1.png",
       "width": 910,
-      "height": 618.2822757111597,
-      "image": "../../choir/KK-0111-notation-4.jpg",
-      "lanes": []
+      "height": 320.59080962800874,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              88,
+              300
+            ],
+            [
+              350,
+              584
+            ],
+            [
+              623,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "2": [
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "3": [
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ]
+            ],
+            "4": [
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ],
+              [
+                156,
+                163
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                88,
+                300,
+                ""
+              ],
+              [
+                350,
+                584,
+                ""
+              ],
+              [
+                623,
+                876,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                88,
+                300,
+                ""
+              ],
+              [
+                350,
+                584,
+                ""
+              ],
+              [
+                623,
+                876,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                88,
+                300,
+                ""
+              ],
+              [
+                350,
+                584,
+                ""
+              ],
+              [
+                623,
+                876,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "tune": 3,
+      "system": 13,
+      "image": "../review-100-125/KK111-page-6-system-2.png",
+      "width": 910,
+      "height": 297.691466083151,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              325
+            ],
+            [
+              330,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                156,
+                170
+              ],
+              [
+                175,
+                201
+              ]
+            ],
+            "2": [
+              [
+                156,
+                170
+              ],
+              [
+                330,
+                355
+              ]
+            ],
+            "3": [
+              [
+                156,
+                170
+              ],
+              [
+                487,
+                514
+              ]
+            ],
+            "4": [
+              [
+                156,
+                170
+              ],
+              [
+                645,
+                669
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                325,
+                ""
+              ],
+              [
+                330,
+                892,
+                "വിശ്വസ്തതാപൂർണ്ണനായ്"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                325,
+                ""
+              ],
+              [
+                330,
+                892,
+                "വിസ്തീർണ്ണമാം കൃപയ്ക്കായ്"
+              ]
+            ],
+            "4": [
+              [
+                98,
+                325,
+                ""
+              ],
+              [
+                330,
+                892,
+                "കൃപാലുവെ സ്തുതിക്കാം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0111-malayalam-1.jpg",
-    "../../choir/KK-0111-malayalam-2.jpg",
-    "../../choir/KK-0111-malayalam-3.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Praise my soul, the king of heaven"
-    },
-    "1": {
-      "manglish": "1. Vaazhthen dèhi, swar Raajaney\nKaazhcha vekku, than paathey\nThannaal raksha, sukham, kshama\nninney pôlaar sthuthikkum\nSthuthi cholka (2)\nNithya raajaa sthuthi chol"
-    },
-    "2": {
-      "manglish": "2. Pithaakkalh aapaththil cheitha\nKripakalhkkaai sthuthikka\nInnum aasheervaadikkunna\nYathaavaney sthuthikka\nSthuthi cholka (2)\nvishwasthathaapoornhanaai"
-    },
-    "3": {
-      "manglish": "3. Pithaavaai Thaan nammey pôttum\nMarthyan mannhennariyum\nNammey thrikkaiyil vahikkum\nShathruvil ninnu kaakkum\nSthuthi cholka (2)\nVistheernnhamaam kripakkaai"
-    },
-    "4": {
-      "manglish": "4. Than mukham kaanhum dootharey\nSthuthi cheivaan thunhaika\nSoorya chandraadi srishtiye\nKumbideen avan munbil\nSthuthi cholka (2)\nKripaaluvey sthuthikkaam"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the verse carryovers in each tune. Tune 3 continues its chorus on page 2, including the printed lower-voice responses."
 }

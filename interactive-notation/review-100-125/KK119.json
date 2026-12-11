@@ -16,36 +16,399 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK119-page-1-system-1.png",
       "width": 910,
-      "height": 1332.2875816993464,
-      "image": "../../choir/KK-0119-notation-1.jpg",
-      "lanes": []
+      "height": 461.93899782135077,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              157,
+              668
+            ],
+            [
+              672,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                39
+              ],
+              [
+                40,
+                58
+              ]
+            ],
+            "2": [
+              [
+                275,
+                314
+              ],
+              [
+                315,
+                337
+              ]
+            ],
+            "3": [
+              [
+                439,
+                478
+              ],
+              [
+                479,
+                500
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                157,
+                668,
+                "മൂവരാം നൃപന്മാർ എത്തി നിന്നരികിൽ"
+              ],
+              [
+                672,
+                874,
+                "മൂകമായ് കാഴ്ചകൾ"
+              ]
+            ],
+            "3": [
+              [
+                157,
+                668,
+                "സ്വർഗ്ഗീയമാഹാത്മ്യം വിട്ടുതാണിറങ്ങി"
+              ],
+              [
+                672,
+                874,
+                "സ്വന്തമാം മക്കളെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK119-page-1-system-2.png",
+      "width": 910,
+      "height": 264.6732026143791,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              119,
+              266
+            ],
+            [
+              271,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                59,
+                69
+              ],
+              [
+                70,
+                105
+              ]
+            ],
+            "2": [
+              [
+                338,
+                347
+              ],
+              [
+                348,
+                389
+              ]
+            ],
+            "3": [
+              [
+                501,
+                512
+              ],
+              [
+                513,
+                557
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                119,
+                266,
+                "അർപ്പിച്ചു"
+              ],
+              [
+                271,
+                869,
+                "നക്ഷത്രജാലങ്ങൾ നോക്കി പുഞ്ചിരിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                119,
+                266,
+                "രക്ഷിപ്പാൻ"
+              ],
+              [
+                271,
+                869,
+                "ജീർണ്ണമാം ശീലകൾ ഇതിൻ സാക്ഷികളായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK119-page-1-system-3.png",
+      "width": 910,
+      "height": 307.29847494553377,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              471
+            ],
+            [
+              500,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                106,
+                137
+              ],
+              [
+                140,
+                162
+              ]
+            ],
+            "2": [
+              [
+                390,
+                417
+              ],
+              [
+                140,
+                162
+              ]
+            ],
+            "3": [
+              [
+                558,
+                584
+              ],
+              [
+                140,
+                162
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                471,
+                "നവ്യമോദരംഗം കാൺകയാൽ"
+              ],
+              [
+                500,
+                876,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                471,
+                "ജീവിച്ചു മാതൃകാപരമായ്"
+              ],
+              [
+                500,
+                876,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK119-page-1-system-4.png",
+      "width": 910,
+      "height": 298.3769063180828,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              121,
+              503
+            ],
+            [
+              624,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                163,
+                194
+              ],
+              [
+                196,
+                216
+              ]
+            ],
+            "2": [
+              [
+                163,
+                194
+              ],
+              [
+                196,
+                216
+              ]
+            ],
+            "3": [
+              [
+                163,
+                194
+              ],
+              [
+                196,
+                216
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                121,
+                503,
+                ""
+              ],
+              [
+                624,
+                874,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                121,
+                503,
+                ""
+              ],
+              [
+                624,
+                874,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-100-125/KK119-page-2-system-1.png",
       "width": 910,
       "height": 292.03723986856517,
-      "image": "../../choir/KK-0119-notation-2.jpg",
-      "lanes": []
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                217,
+                270
+              ]
+            ],
+            "2": [
+              [
+                217,
+                270
+              ]
+            ],
+            "3": [
+              [
+                217,
+                270
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                888,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                118,
+                888,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0119-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Paaridam mangalha geethiyaal niranju\nPaarichcha aananda maadhuryam\nBethlehem aalayil divya paithaliney\nBhakthiyodey narar veekshichchu\n\n\nVaazhthunnu sanghamaay\nDoothanmaar vaanaththilimbamaay\n\nChernnidaam saadaram gaana manhdaley naam\n\nChèlezhum paadangalh vandikkaam"
-    },
-    "2": {
-      "manglish": "2. Moovaraam nyupanmaar  Eththi ninnarikil\nMookamaay kaazhchakalh arpichchu\nNakshathra jaalangalh nokki punchirichchu\nNavya modarangam kaankayaal\n\n\n-Vazhthunnu..."
-    },
-    "3": {
-      "manglish": "3. Swargeeya mahaathmyam vittuthaanhirangi\nSwanthamaam makkalhey rakshippaan\nJeernhamaam sheelakalh ithin saakshikalhaayi\nJeevichchu mathrukaparamay\n\n\n-Vazhthunnu...\n\n\n\n\n\n\n\n\n\n\n(Stanly Hutton)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The chorus begins midway through system 3 and continues onto page 2. Check the verse carryover into system 2."
 }

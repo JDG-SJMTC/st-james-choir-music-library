@@ -4,7 +4,7 @@
   "malTitle": "അതിമംഗല കാരണനേ",
   "source": "Athimangala kaaranhaney\nSthuthi thingiya pooranhaney! - Narar\nVaazhuvaan vinhthurannuzhiyil – piranna\nVallabha thaarakamey!\n\n\n\n1. Mathi mangiya njangalheyum Vidhi thingiyor thangalheyum Nintey\nmaa mahathwam divya shreethwavum kaattuvaan vanno vallabhaney\n\n\n-Athi...\n\n2. Mudi mannavar medeyeyum – mahaa unnatha veedineyum – vittu\nMaattidayil pirannaattidayar thozhaan Vannuvo ee tharayil\n\n\n\n-Athi...\n\n3. Thankakattilukalh vedinju pashu thottiyathil kidannu – paaram\nKaattum manjum prayaasangalhumèttu van kashtam sahichchuvo nee\n\n\n-Athi...\n\n4. Dushta pey ganham oduvaanum – shishtar vaay ganham paaduvaanum – ninney\nPinthudarnnavar thumbamenye vaazhaan Ettanin kolamitho?\n\n\n\n-Athi...\n\n5. Ellaa paapangalhum akalaan  deva varam labhippaan – ee nin\nPaangenye maanushya – pungavaa! Nin thirumenikku kandilayo\n\n\n-Athi…\n\n\n\n\n\n\n\n\n\n\n\n  (David Isaac)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1,
@@ -22,46 +27,398 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK123-page-1-system-1.png",
       "width": 910,
-      "height": 489.69060773480663,
-      "image": "../../choir/KK-0123-notation-1.jpg",
-      "lanes": []
+      "height": 328.8066298342541,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                130,
+                192
+              ]
+            ],
+            "2": [
+              [
+                270,
+                328
+              ]
+            ],
+            "3": [
+              [
+                403,
+                464
+              ]
+            ],
+            "4": [
+              [
+                543,
+                614
+              ]
+            ],
+            "5": [
+              [
+                687,
+                745
+              ]
+            ],
+            "9": [
+              [
+                0,
+                61
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "മതി മങ്ങിയ ഞങ്ങളെയും വിധി തിങ്ങിയോർ തങ്ങളെയും നിന്റെ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മുടിമന്നവർ മേടയെയും മഹാ ഉന്നത വീടിനെയും വിട്ടു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "തങ്കക്കട്ടിലുകൾ വെടിഞ്ഞു പശുത്തൊട്ടിയതിൽ കിടന്നു പാരം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദുഷ്ടപേയ് ഗണം ഓടുവാനും ശിഷ്ടർ വായ്ഗണം പാടുവാനും നിന്നെ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എല്ലാ പാപങ്ങളുമകലാൻ ജീവദേവവരം ലഭിപ്പാൻ ഈ നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK123-page-1-system-2.png",
+      "width": 910,
+      "height": 160.88397790055248,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                193,
+                254
+              ]
+            ],
+            "2": [
+              [
+                329,
+                386
+              ]
+            ],
+            "3": [
+              [
+                465,
+                527
+              ]
+            ],
+            "4": [
+              [
+                615,
+                670
+              ]
+            ],
+            "5": [
+              [
+                746,
+                804
+              ]
+            ],
+            "9": [
+              [
+                62,
+                123
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "മാമഹത്വം ദിവ്യശ്രീത്വവും കാട്ടുവാൻ വന്നോ വല്ലഭനേ!"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മാട്ടിടയിൽ പിറന്നാട്ടിടയർ തൊഴാൻ വന്നുവോ ഈ തറയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കാറ്റും മഞ്ഞും പ്രയാസങ്ങളുമേറ്റു വൻ കഷ്ടം സഹിച്ചുവോ നീ?"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പിന്തുടരുന്നവർ തുമ്പമെന്യേ വാഴാൻ ഏറ്റ നിൻ കോലമിതോ?"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "പാങ്ങെന്യേ മാനുഷപുംഗവാ! നിൻതിരുമേനിക്കു കീലയോ?"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 3,
+      "image": "../review-100-125/KK123-page-2-system-1.png",
       "width": 910,
-      "height": 489.22566371681415,
-      "image": "../../choir/KK-0123-notation-2.jpg",
-      "lanes": []
+      "height": 329.17035398230087,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                130,
+                192
+              ]
+            ],
+            "2": [
+              [
+                270,
+                328
+              ]
+            ],
+            "3": [
+              [
+                403,
+                464
+              ]
+            ],
+            "4": [
+              [
+                543,
+                614
+              ]
+            ],
+            "5": [
+              [
+                687,
+                745
+              ]
+            ],
+            "9": [
+              [
+                0,
+                61
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "മതി മങ്ങിയ ഞങ്ങളെയും വിധി തിങ്ങിയോർ തങ്ങളെയും നിന്റെ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മുടിമന്നവർ മേടയെയും മഹാ ഉന്നത വീടിനെയും വിട്ടു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "തങ്കക്കട്ടിലുകൾ വെടിഞ്ഞു പശുത്തൊട്ടിയതിൽ കിടന്നു പാരം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദുഷ്ടപേയ് ഗണം ഓടുവാനും ശിഷ്ടർ വായ്ഗണം പാടുവാനും നിന്നെ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എല്ലാ പാപങ്ങളുമകലാൻ ജീവദേവവരം ലഭിപ്പാൻ ഈ നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 4,
+      "image": "../review-100-125/KK123-page-2-system-2.png",
+      "width": 910,
+      "height": 160.0553097345133,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                193,
+                254
+              ]
+            ],
+            "2": [
+              [
+                329,
+                386
+              ]
+            ],
+            "3": [
+              [
+                465,
+                527
+              ]
+            ],
+            "4": [
+              [
+                615,
+                670
+              ]
+            ],
+            "5": [
+              [
+                746,
+                804
+              ]
+            ],
+            "9": [
+              [
+                62,
+                123
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "മാമഹത്വം ദിവ്യശ്രീത്വവും കാട്ടുവാൻ വന്നോ വല്ലഭനേ!"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മാട്ടിടയിൽ പിറന്നാട്ടിടയർ തൊഴാൻ വന്നുവോ ഈ തറയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കാറ്റും മഞ്ഞും പ്രയാസങ്ങളുമേറ്റു വൻ കഷ്ടം സഹിച്ചുവോ നീ?"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പിന്തുടരുന്നവർ തുമ്പമെന്യേ വാഴാൻ ഏറ്റ നിൻ കോലമിതോ?"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "പാങ്ങെന്യേ മാനുഷപുംഗവാ! നിൻതിരുമേനിക്കു കീലയോ?"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0123-malayalam-1.jpg",
-    "../../choir/KK-0123-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Athimangala kaaranhaney\nSthuthi thingiya pooranhaney! - Narar\nVaazhuvaan vinhthurannuzhiyil – piranna\nVallabha thaarakamey!"
-    },
-    "1": {
-      "manglish": "1. Mathi mangiya njangalheyum Vidhi thingiyor thangalheyum Nintey\nmaa mahathwam divya shreethwavum kaattuvaan vanno vallabhaney\n\n\n-Athi..."
-    },
-    "2": {
-      "manglish": "2. Mudi mannavar medeyeyum – mahaa unnatha veedineyum – vittu\nMaattidayil pirannaattidayar thozhaan Vannuvo ee tharayil\n\n\n\n-Athi..."
-    },
-    "3": {
-      "manglish": "3. Thankakattilukalh vedinju pashu thottiyathil kidannu – paaram\nKaattum manjum prayaasangalhumèttu van kashtam sahichchuvo nee\n\n\n-Athi..."
-    },
-    "4": {
-      "manglish": "4. Dushta pey ganham oduvaanum – shishtar vaay ganham paaduvaanum – ninney\nPinthudarnnavar thumbamenye vaazhaan Ettanin kolamitho?\n\n\n\n-Athi..."
-    },
-    "5": {
-      "manglish": "5. Ellaa paapangalhum akalaan  deva varam labhippaan – ee nin\nPaangenye maanushya – pungavaa! Nin thirumenikku kandilayo\n\n\n-Athi…\n\n\n\n\n\n\n\n\n\n\n\n  (David Isaac)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The printed refrain is available under Opening. In Tune 1, follow the D.C. al Fine marking. Each numbered stanza begins on system 1."
 }

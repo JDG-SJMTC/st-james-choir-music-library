@@ -4,7 +4,6 @@
   "malTitle": "ക്രൈസ്തവരേ വന്ദനായ്ക്കുനേരിൻ",
   "source": "Christians awake salute the happu morn\n\n- John Byrom\n\n1. Kraisthavarey vandanakkunharin\nKri-sthu kanyaa jaatham cheithanaalhil\nBhaagyodayey athbhudam ee sneham\nAa-gocharamallo ithin marmam\nVaaney doothanmaar paadi ithaadyam\nMaanu – shyaavathaaram ghoshichchivar\n\n2. Kaaval kaakkum idayarum kèttu\nDaiva doothaswaram ‘bhayam venda\nNalla vaarththa-konduvarunnu njaan\nEllavarkkum ullhoru rakshakan\ninnu janichchu’ Daiva vaagdaththam\nOnnu polum pizhaykka nishchayam\n\n3. Dootha ganham aakasham muzhakkum\nGeetham paadi aarthu ‘Unnathaththil\nDaivaththinu mahathwam bhoomiyil\nDaiva-prasaadamullhorkku saamam’\nVeendeduppin sne-ham doothanmaarkkum\nPandey aashcharyam geethavumathu\n\n4. Aattidayar odi bethleminnu\nKuttiyaay pulthottiyil kandavar\nRakshkaney ammayodu koodey\nSookshmam doothavaakyam ennarinju\nSaakshichengum athbhuda kaazhchaye\nGhoshichchor aadyam Yeshuvey ivar\n\n5. Kristhumasmodam aattidayareypol\nPrasthaavikkaam sthothraswaraththodey\nNashtam theerkkum ee shishuviney naam\nThotteethottu krusholham nokkikaanh\nNishtayodey pin-chelka kripayaal\nNashta-swargam veendum praapippolham\n\n6. Geetham paadaam rakshyin-modaththaal\nDoothar madhye nilkaam jayam kondu\nInnu pirannavantey mahathwam\nMi-nnunnundallo nammuey chuttum\nNithyam paadum rakshapettor sthuthi\nNithyam-naam swarggeeya raajavinnu",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,48 +19,493 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK115-page-1-system-1.png",
       "width": 910,
-      "height": 1390.4162102957284,
-      "image": "../../choir/KK-0115-notation-1.jpg",
-      "lanes": []
+      "height": 468.4556407447974,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                57,
+                99
+              ]
+            ],
+            "2": [
+              [
+                266,
+                301
+              ]
+            ],
+            "3": [
+              [
+                465,
+                505
+              ]
+            ],
+            "4": [
+              [
+                674,
+                710
+              ]
+            ],
+            "5": [
+              [
+                867,
+                909
+              ]
+            ],
+            "6": [
+              [
+                1085,
+                1129
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കാവൽ കാക്കും ഇടയരും കേട്ടു ദൈവ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദൂതഗണം ആകാശം മുഴക്കും ഗീതം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ആട്ടിടയർ ഓടി ബേത്‌ലേമിന്നു കുട്ടിയായ്"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ക്രിസ്തുമസ്മോദം ആട്ടിടയരെപ്പോൽ പ്രസ്താവി"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ഗീതംപാടാം രക്ഷയിൻമോദത്താൽ ദൂതർ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK115-page-1-system-2.png",
+      "width": 910,
+      "height": 289.0470974808324,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                143
+              ]
+            ],
+            "2": [
+              [
+                302,
+                345
+              ]
+            ],
+            "3": [
+              [
+                506,
+                546
+              ]
+            ],
+            "4": [
+              [
+                711,
+                743
+              ]
+            ],
+            "5": [
+              [
+                909,
+                944
+              ]
+            ],
+            "6": [
+              [
+                1130,
+                1161
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ദൂതസ്വരം ‘ഭയം വേണ്ട നല്ലവാർത്ത"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പാടി ആർത്തു ‘ഉന്നതത്തിൽ ദൈവത്തിനു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പുൽത്തൊട്ടിയിൽ കണ്ടവർ രക്ഷകനെ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ക്കാം സ്തോത്രസ്വരത്തോടെ നഷ്ടം"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "മദ്ധ്യേ നിൽക്കാം ജയം കൊണ്ടു ഇന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK115-page-1-system-3.png",
+      "width": 910,
+      "height": 289.0470974808324,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                177
+              ]
+            ],
+            "2": [
+              [
+                345,
+                383
+              ]
+            ],
+            "3": [
+              [
+                547,
+                591
+              ]
+            ],
+            "4": [
+              [
+                744,
+                783
+              ]
+            ],
+            "5": [
+              [
+                945,
+                988
+              ]
+            ],
+            "6": [
+              [
+                1162,
+                1201
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കൊണ്ടുവരുന്നു ഞാൻ എല്ലാവർക്കുമുള്ളൊരു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മഹത്വം ഭൂമിയിൽ ദൈവപ്രസാദമുള്ളോർക്കു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "അമ്മയോടു കൂടെ സൂക്ഷ്മം ദൂതവാക്യം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "തീർക്കും ഈ ശിശുവിനെ നാം തൊട്ടീതൊട്ടു"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "പിറന്നവന്റെ മഹത്വം മിന്നുന്നുല്ലോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK115-page-1-system-4.png",
+      "width": 910,
+      "height": 343.8663745892662,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                177,
+                219
+              ]
+            ],
+            "2": [
+              [
+                384,
+                420
+              ]
+            ],
+            "3": [
+              [
+                592,
+                632
+              ]
+            ],
+            "4": [
+              [
+                784,
+                817
+              ]
+            ],
+            "5": [
+              [
+                989,
+                1031
+              ]
+            ],
+            "6": [
+              [
+                1202,
+                1245
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "രക്ഷകൻ ഇന്നു ജനിച്ചു’ ദൈവവാഗ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സാമം’ വീണ്ടെടുപ്പിൻ സ്നേഹം ദൂതമാർ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "എന്നറിഞ്ഞു സാക്ഷിച്ചെങ്ങും അത്ഭുത"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ക്രൂശോളം നോക്കിക്കാൺ നിഷ്ഠയോടെ പിൻചെൽ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "നമ്മുടെ ചുറ്റും നിത്യം പാടും രക്ഷപ്പെട്ടോർ"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-100-125/KK115-page-2-system-1.png",
       "width": 910,
-      "height": 431.57721796276013,
-      "image": "../../choir/KK-0115-notation-2.jpg",
-      "lanes": []
+      "height": 284.0635268346112,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              97,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                219,
+                261
+              ]
+            ],
+            "2": [
+              [
+                420,
+                460
+              ]
+            ],
+            "3": [
+              [
+                632,
+                669
+              ]
+            ],
+            "4": [
+              [
+                818,
+                862
+              ]
+            ],
+            "5": [
+              [
+                1031,
+                1080
+              ]
+            ],
+            "6": [
+              [
+                1246,
+                1288
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                97,
+                890,
+                "ദത്തം ഒന്നു പോലും പിഴയ്ക്കാ നിശ്ചയം"
+              ]
+            ],
+            "3": [
+              [
+                97,
+                890,
+                "ക്കും പണ്ടേ ആശ്ചര്യം ഗീതവുമത്"
+              ]
+            ],
+            "4": [
+              [
+                97,
+                890,
+                "കാഴ്ചയെ ഘോഷിച്ചോരാദ്യം യേശുവെ ഇവർ"
+              ]
+            ],
+            "5": [
+              [
+                97,
+                890,
+                "ക കൃപയാൽ നഷ്ടസ്വർഗ്ഗം വീണ്ടും പ്രാപിപ്പോളം"
+              ]
+            ],
+            "6": [
+              [
+                97,
+                890,
+                "സ്തുതി നിത്യം നാം സ്വർഗ്ഗീയ രാജാവിനു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0115-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Christians awake salute the happu morn\n\n- John Byrom"
-    },
-    "1": {
-      "manglish": "1. Kraisthavarey vandanakkunharin\nKri-sthu kanyaa jaatham cheithanaalhil\nBhaagyodayey athbhudam ee sneham\nAa-gocharamallo ithin marmam\nVaaney doothanmaar paadi ithaadyam\nMaanu – shyaavathaaram ghoshichchivar"
-    },
-    "2": {
-      "manglish": "2. Kaaval kaakkum idayarum kèttu\nDaiva doothaswaram ‘bhayam venda\nNalla vaarththa-konduvarunnu njaan\nEllavarkkum ullhoru rakshakan\ninnu janichchu’ Daiva vaagdaththam\nOnnu polum pizhaykka nishchayam"
-    },
-    "3": {
-      "manglish": "3. Dootha ganham aakasham muzhakkum\nGeetham paadi aarthu ‘Unnathaththil\nDaivaththinu mahathwam bhoomiyil\nDaiva-prasaadamullhorkku saamam’\nVeendeduppin sne-ham doothanmaarkkum\nPandey aashcharyam geethavumathu"
-    },
-    "4": {
-      "manglish": "4. Aattidayar odi bethleminnu\nKuttiyaay pulthottiyil kandavar\nRakshkaney ammayodu koodey\nSookshmam doothavaakyam ennarinju\nSaakshichengum athbhuda kaazhchaye\nGhoshichchor aadyam Yeshuvey ivar"
-    },
-    "5": {
-      "manglish": "5. Kristhumasmodam aattidayareypol\nPrasthaavikkaam sthothraswaraththodey\nNashtam theerkkum ee shishuviney naam\nThotteethottu krusholham nokkikaanh\nNishtayodey pin-chelka kripayaal\nNashta-swargam veendum praapippolham"
-    },
-    "6": {
-      "manglish": "6. Geetham paadaam rakshyin-modaththaal\nDoothar madhye nilkaam jayam kondu\nInnu pirannavantey mahathwam\nMi-nnunnundallo nammuey chuttum\nNithyam paadum rakshapettor sthuthi\nNithyam-naam swarggeeya raajavinnu"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The final system is on page 2. Check the lyric carryovers across the staff lines in later stanzas."
 }

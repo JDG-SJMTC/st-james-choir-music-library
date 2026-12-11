@@ -16,28 +16,351 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-100-125/KK118-page-1-system-1.png",
       "width": 910,
-      "height": 1017.5911602209944,
-      "image": "../../choir/KK-0118-notation-1.jpg",
-      "lanes": []
+      "height": 329.8121546961326,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                56
+              ]
+            ],
+            "2": [
+              [
+                336,
+                389
+              ]
+            ],
+            "3": [
+              [
+                660,
+                713
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പോയിടാം പോയിടാം നമുക്കു ബേതലേ ജനിച്ചു ദേവജാതൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പാടിടാം പാടിടാം എന്നും നിത്യരാജാവിനെ പുകഴ്ത്തീടാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-100-125/KK118-page-1-system-2.png",
+      "width": 910,
+      "height": 137.75690607734808,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                57,
+                106
+              ]
+            ],
+            "2": [
+              [
+                390,
+                446
+              ]
+            ],
+            "3": [
+              [
+                714,
+                770
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ആകാശേ ഉദിച്ചുയർന്ന താരം ശോഭിച്ചു നാലുചുറ്റുപാടും"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ആട്ടിടയർ കേട്ടു സുവാർത്ത കർത്താവാം ക്രിസ്തു ജനിച്ചെന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-100-125/KK118-page-1-system-3.png",
+      "width": 910,
+      "height": 135.74585635359117,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                107,
+                181
+              ]
+            ],
+            "2": [
+              [
+                447,
+                514
+              ]
+            ],
+            "3": [
+              [
+                771,
+                839
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "മൂവരാം ശാസ്ത്രജ്ഞന്മാർ കു ബദ്ധപ്പെട്ടു പൊന്നുമൂരുകുന്തുരുക്കം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സ്വർഗ്ഗത്തിൽ ദൂതഗണംകൂടി ഗീതംപാടി ഉന്നതത്തിൽ ദൈവത്തിനു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-100-125/KK118-page-1-system-4.png",
+      "width": 910,
+      "height": 134.7403314917127,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                182,
+                245
+              ]
+            ],
+            "2": [
+              [
+                515,
+                575
+              ]
+            ],
+            "3": [
+              [
+                840,
+                898
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കയ്യിലേന്തി രാജൻമുമ്പിൽ കാഴ്ചവെയ്പാൻപോയി ഹെരോദാവിൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഹാലേലുയ്യാ ഭൂമിയിൽ ദൈവപ്രീതിയുള്ളോർക്കു ശാന്തിയു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-100-125/KK118-page-1-system-5.png",
+      "width": 910,
+      "height": 132.7292817679558,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                245,
+                293
+              ]
+            ],
+            "2": [
+              [
+                576,
+                622
+              ]
+            ],
+            "3": [
+              [
+                898,
+                953
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കൊട്ടാരത്തിൽ ചെന്നു യൂദരാജൻ ജനനം എവിടെ?"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ണ്ടാകട്ടെന്നവർ പാടി ശീലകൾ ചുറ്റി പശുത്തൊട്ടിയിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-100-125/KK118-page-1-system-6.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                295,
+                331
+              ]
+            ],
+            "2": [
+              [
+                624,
+                655
+              ]
+            ],
+            "3": [
+              [
+                955,
+                990
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ചോദിച്ചു ഗ്രഹിച്ചു പോയി കുമ്പിട്ടു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കിടക്കും കുഞ്ഞിനെ കാണ്മാൻ പോയവർ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0118-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Jaathanaai jaathanaainnu - lok rakshakaneshumashihaa-\nUnnathan than aaviyathaal - uruvay kanyaka maryil\nAthbutha shishuvine kaanhaan - vanhangeedaan -\nSthuthicheedaan orungeedaam vegam pokaam\n\nLokathin-prathyaasha avan maathram\n\n\nPaapathil-ninnudharippon aekan\n\nAapathil sthirasankethamavan\n\nDaivathin puthranu mahathwan sadaa -"
-    },
-    "2": {
-      "manglish": "2. Poyidaam poyidaam namukku bethele janichu devajaathan\nAakashe udichuyarnna thaaram shobhichu naaluchuttupaadum\nMoovaraam shaasthragnanmaar kandu badhapettu\nPonnumoorukunthurukkam kaiyyilenthi\n\nRaajanmumbil kaazhcha veyppan poyi\n\nHerodaavin kottarathil chennu\n\nYoodaraa-jan janmam evide?\n\nChodichu-grahichu poyi kumbittu"
-    },
-    "3": {
-      "manglish": "3. Paadidaam paadidaam ennum nithyaraajane pukazhtheedam\nAattidayar kettu suvaartha-karthaavam kristhu janichennu\nSwargathil doothaganham koodi - geetham paadi\nUnnathathil daivathinu haaleluyya\n\nBhoomiyil - daivapreethiyullorkku\n\nShaanthiyu-ndaakattennavar paadi\n\nSheelakalh-chutti pashuthottiyil\n\nKidakkum-kunjine kaanhmaan poyavarh\n\n\n\n(Rev. K.P. Philip)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the carryovers across systems 3–5 for stanzas 2 and 3."
 }
