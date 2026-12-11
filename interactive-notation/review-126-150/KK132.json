@@ -1,0 +1,338 @@
+{
+  "song": "KK-0132",
+  "title": "Marudivasam Mariyamakan",
+  "malTitle": "മറുദിവസം മറിയമകൻ",
+  "source": "1. Marudivasam Mariyamakan Yerushalemil varunnundennu\nArinju behu janamavaney Ethirèlpaan purappettupoi\n\n2. Eeththapana kuruththôlakalh Cherththu kaiyyil ethirèttu\nCheerththamodam poondavaney Vaazhthi mahaanandaththodey\n\n3. Mannavanaam Daavidintey Nandananu Hoshanna!\nUnnathanghalhil Hoshanna! Ennattahasichchu cholli\n\n4. Karthaavintey Thirunaamathil Varum Israyelin Raajaavu\nVaazhthapettonaakayennu Aarthavar keerthichchidinaar\n\n5. Kazhuthakutti kanditteshu Kayariyathin mèlirunnu\nAruthu bhayam ninakkethum Parama seeyon malamakalhey\n\n6. Kandaalum ninmahipan Kazhuthakutti puraththu keri\nKondu varunnennezhutheettundathupol nivruththivannu\n\n7.Paramanodu koodey vanna Purushaaram mun nadannu\nMarichchavaril ninnavan Laazarintey naalaam dina munharththi\n\n8. Ennu saakshi pakarnirunnaa rennathu kettudan janangalh\nVannu mahaanandaththodey Mannavaney ethirettu\n\n9. Arisham poondu parishar thammil Paranju namukkoru phalavum\nVarunnillennu kandu lokam avanodithaa chernnu poyi\n\n10. Azhakiyoru manhavaalhaney! Kazha linhaye karuthi vanna\nAzhukiyaalhaam puzhu vaamenney Kazhuki Nintey kaanthayaaka\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK132-page-1-system-1.png",
+      "width": 910,
+      "height": 335.8453038674033,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                53
+              ]
+            ],
+            "2": [
+              [
+                108,
+                163
+              ]
+            ],
+            "3": [
+              [
+                224,
+                267
+              ]
+            ],
+            "4": [
+              [
+                322,
+                375
+              ]
+            ],
+            "5": [
+              [
+                433,
+                481
+              ]
+            ],
+            "6": [
+              [
+                539,
+                588
+              ]
+            ],
+            "7": [
+              [
+                644,
+                691
+              ]
+            ],
+            "8": [
+              [
+                757,
+                811
+              ]
+            ],
+            "9": [
+              [
+                862,
+                920
+              ]
+            ],
+            "10": [
+              [
+                977,
+                1031
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                882,
+                "ഈത്തപ്പന കുരുത്തോലകൾ ചേർത്തു കൈയിൽ എതിരേറ്റു"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                882,
+                "മന്നവനാം ദാവീദിന്റെ നന്ദനനു ഹോശന്നാ!"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                882,
+                "കർത്താവിന്റെ തിരുനാമത്തിൽ വരും ഇസ്രായേലിൻ രാജാവു"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                882,
+                "കഴുതക്കുട്ടി കിട്ടേശു കയറിയതിന്മേലിരുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                115,
+                882,
+                "കാളും നിൻമഹിപൻ കഴുതക്കുട്ടിപ്പുറത്തു കേറി-"
+              ]
+            ],
+            "7": [
+              [
+                115,
+                882,
+                "പരമനോടു കൂടെവന്ന പുരുഷാരം മുൻനടന്നു"
+              ]
+            ],
+            "8": [
+              [
+                115,
+                882,
+                "എന്നു സാക്ഷിപകർന്നിരുന്നാറെന്നതു കേട്ടുടൻ ജനങ്ങൾ"
+              ]
+            ],
+            "9": [
+              [
+                115,
+                882,
+                "അരിശം പൂണ്ടു പരീശർ തമ്മിൽ പറഞ്ഞു നമുക്കൊരു ഫലവും"
+              ]
+            ],
+            "10": [
+              [
+                115,
+                882,
+                "അഴകിയൊരു മണവാളനേ! കഴലിണയെ കരുതി വന്ന"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK132-page-1-system-2.png",
+      "width": 910,
+      "height": 155.85635359116023,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              82,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                54,
+                103
+              ]
+            ],
+            "2": [
+              [
+                164,
+                219
+              ]
+            ],
+            "3": [
+              [
+                268,
+                317
+              ]
+            ],
+            "4": [
+              [
+                376,
+                428
+              ]
+            ],
+            "5": [
+              [
+                482,
+                534
+              ]
+            ],
+            "6": [
+              [
+                589,
+                640
+              ]
+            ],
+            "7": [
+              [
+                692,
+                752
+              ]
+            ],
+            "8": [
+              [
+                812,
+                857
+              ]
+            ],
+            "9": [
+              [
+                921,
+                971
+              ]
+            ],
+            "10": [
+              [
+                1032,
+                1090
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                82,
+                890,
+                "ചീർത്തമോദം പൂണ്ടവനെ വാഴ്ത്തി മഹാനന്ദത്തോടെ"
+              ]
+            ],
+            "3": [
+              [
+                82,
+                890,
+                "ഉന്നതങ്ങളിൽ ഹോശന്നാ എന്നട്ടഹസിച്ചു ചൊല്ലി"
+              ]
+            ],
+            "4": [
+              [
+                82,
+                890,
+                "വാഴ്ത്തപ്പെട്ടോനാകയെന്നു ആർത്തവർ കീർത്തിച്ചീടിനാർ"
+              ]
+            ],
+            "5": [
+              [
+                82,
+                890,
+                "അരുതു ഭയം നിനക്കേതും പരമസീയോൻ മലമകളേ!"
+              ]
+            ],
+            "6": [
+              [
+                82,
+                890,
+                "ക്കൊണ്ടു വരുന്നെന്നെഴുതീട്ടുണ്ടതുപോൽ നിവൃത്തിവന്നു"
+              ]
+            ],
+            "7": [
+              [
+                82,
+                890,
+                "മരിച്ചവരിൽ നിന്നവൻ ലാസറിനെ നാലാം ദിനമുണർത്തി"
+              ]
+            ],
+            "8": [
+              [
+                82,
+                890,
+                "വന്നു മഹാനന്ദത്തോടെ മന്നവനെ എതിരേറ്റു"
+              ]
+            ],
+            "9": [
+              [
+                82,
+                890,
+                "വരുന്നില്ലെന്നു കണ്ടോ ലോകം അവനോടിതാ ചേർന്നുപോയി"
+              ]
+            ],
+            "10": [
+              [
+                82,
+                890,
+                "അഴുകിയാളാം പുഴുവാമെന്നെ കഴുകി നിന്റെ കാന്തയാക്ക"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the two systems carries one printed verse line."
+}

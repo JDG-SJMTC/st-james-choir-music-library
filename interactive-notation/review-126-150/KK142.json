@@ -1,0 +1,53 @@
+{
+  "song": "KK-0142",
+  "title": "Vannen Kaalvari Kurishathin Arike",
+  "malTitle": "വന്നേൻ കാൽവരി കുരിശതിൻ അരികെ",
+  "source": "Vannen Kaalvari kurishathin arikey - nôkki\nNinnen en paapa beliyaayavaney\n\n1. Enneyprathi murinja Kaalkarangalh - ksheenam\nèrey sahichchathiru aruma jadam\nThannil thanney vyasanam Adakkiyathum – praanhan\nThaanaayi vittadivyanilayeyum njaan - kandu\n\n\n-vannen...\n\n2. Kandonennodu Thirusnehabali – Thiru\nKarunha neethiyum onnaai chernnavidham\nPandeyaagaththey paapaththin nimiththam cheivaan\nParudeesaayil niyogichchathin nivruthi - kandu\n\n\n-vannen...\n\n3. En pèrkku konda adi murivukalhum – kaayam\nEngum nurungi raktham ôdiyathum\nEn pèrkku vitta deerghashwaasangalhum – ellaam\nIppaapi ennum dhyaanichchiha vasippen - thaanhu\n\n-vannen...\n\n4. Ayyo! Paapaththin shiksha bhayankaramey – ini\nadiyan en Eesho! ninakkaayirippen\nMeyyaayen deham dehi aathmaavum – melaal\nVinayaththodey ninakkaai chelaviduven - paapi\n\n\n-vannen...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 485.6685082872928,
+      "image": "../../choir/KK-0142-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0142-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vannen Kaalvari kurishathin arikey - nôkki\nNinnen en paapa beliyaayavaney"
+    },
+    "1": {
+      "manglish": "1. Enneyprathi murinja Kaalkarangalh - ksheenam\nèrey sahichchathiru aruma jadam\nThannil thanney vyasanam Adakkiyathum – praanhan\nThaanaayi vittadivyanilayeyum njaan - kandu\n\n\n-vannen..."
+    },
+    "2": {
+      "manglish": "2. Kandonennodu Thirusnehabali – Thiru\nKarunha neethiyum onnaai chernnavidham\nPandeyaagaththey paapaththin nimiththam cheivaan\nParudeesaayil niyogichchathin nivruthi - kandu\n\n\n-vannen..."
+    },
+    "3": {
+      "manglish": "3. En pèrkku konda adi murivukalhum – kaayam\nEngum nurungi raktham ôdiyathum\nEn pèrkku vitta deerghashwaasangalhum – ellaam\nIppaapi ennum dhyaanichchiha vasippen - thaanhu\n\n-vannen..."
+    },
+    "4": {
+      "manglish": "4. Ayyo! Paapaththin shiksha bhayankaramey – ini\nadiyan en Eesho! ninakkaayirippen\nMeyyaayen deham dehi aathmaavum – melaal\nVinayaththodey ninakkaai chelaviduven - paapi\n\n\n-vannen..."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "song": "KK-0127",
+  "title": "Bethlehem Nal Nagariyil",
+  "malTitle": "ബേത്ലഹേം നൽ നഗരിയിൽ",
+  "source": "When Christ was born\n\n1. Bethlehem nal nagariyil yeshu - kristhu janichanaalh\nDoothaganhangal ghoshichu - ‘unnathathil ma-ha-thvam’\n\n\nUnnathathil mahathvam - unnathathil mahathvam\n\nUnnathathil mahathvam - unnathathil mahathvam\n\n2. Aattidayar kandavaraam prabha chernna vaanaganham\nYeshu pirhannennu cholli - Unnathathil mahathvam\n\n3. Vedavaakyam chonnapole eva-reyum rakshicheedaan\nYeshu maharaajan vannu - Unnathathil mahathvam\n\n4. Nin kripa venham karthave! Ninmu-kham kaandennum swarge\nThirumumbil anpai paaduvaan - Unnathathil mahathvam",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1384.3934426229507,
+      "image": "../../choir/KK-0127-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 334.52954048140043,
+      "image": "../../choir/KK-0127-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0127-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "When Christ was born"
+    },
+    "1": {
+      "manglish": "1. Bethlehem nal nagariyil yeshu - kristhu janichanaalh\nDoothaganhangal ghoshichu - ‘unnathathil ma-ha-thvam’\n\n\nUnnathathil mahathvam - unnathathil mahathvam\n\nUnnathathil mahathvam - unnathathil mahathvam"
+    },
+    "2": {
+      "manglish": "2. Aattidayar kandavaraam prabha chernna vaanaganham\nYeshu pirhannennu cholli - Unnathathil mahathvam"
+    },
+    "3": {
+      "manglish": "3. Vedavaakyam chonnapole eva-reyum rakshicheedaan\nYeshu maharaajan vannu - Unnathathil mahathvam"
+    },
+    "4": {
+      "manglish": "4. Nin kripa venham karthave! Ninmu-kham kaandennum swarge\nThirumumbil anpai paaduvaan - Unnathathil mahathvam"
+    }
+  }
+}

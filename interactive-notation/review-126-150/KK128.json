@@ -1,0 +1,61 @@
+{
+  "song": "KK-0128",
+  "title": "Vishwaasikale Vaa",
+  "malTitle": "വിശ്വാസികളെ വാ",
+  "source": "O Come all ye faithful\n\n1. Vishwaasikalhe! Vaa thushta maanasaraai\nVanniduka vaa, ningalh bethlehemil\nVaa, vannu kaanhmeen thrivishta paraajan!\n\n\n\nHaa! Vegam vannu paadeen\nHaa! Vegam vannu vazhtheen\nHaa! Vegam vannu vazhtheen - karthave\n\n2. Devaadhi maa devan shreeyeshu karthaavu\nEe loke vannudichu kanyakayil\nRaajaadhi raajan, srishtiyalla jaathan\n\n-Haa! …\n\n3. Maalaakhamaarodu melham koodu paadin\nSwarloka nivaasikalhe padin\nMahonnathththin daivaththinu sthothram\n\n-Haa!...\n\n4. Ee bhoomiyil jaathan prabhayerhum raajan\nEesho thamburaanu sthothram paadin\nPaarilullhore! Vandanam karettin\n\n\n-Haa!...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1373.921568627451,
+      "image": "../../choir/KK-0128-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 287.7352297592998,
+      "image": "../../choir/KK-0128-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0128-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "O Come all ye faithful"
+    },
+    "1": {
+      "manglish": "1. Vishwaasikalhe! Vaa thushta maanasaraai\nVanniduka vaa, ningalh bethlehemil\nVaa, vannu kaanhmeen thrivishta paraajan!\n\n\n\nHaa! Vegam vannu paadeen\nHaa! Vegam vannu vazhtheen\nHaa! Vegam vannu vazhtheen - karthave"
+    },
+    "2": {
+      "manglish": "2. Devaadhi maa devan shreeyeshu karthaavu\nEe loke vannudichu kanyakayil\nRaajaadhi raajan, srishtiyalla jaathan\n\n-Haa! …"
+    },
+    "3": {
+      "manglish": "3. Maalaakhamaarodu melham koodu paadin\nSwarloka nivaasikalhe padin\nMahonnathththin daivaththinu sthothram\n\n-Haa!..."
+    },
+    "4": {
+      "manglish": "4. Ee bhoomiyil jaathan prabhayerhum raajan\nEesho thamburaanu sthothram paadin\nPaarilullhore! Vandanam karettin\n\n\n-Haa!..."
+    }
+  }
+}

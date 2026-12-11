@@ -1,0 +1,53 @@
+{
+  "song": "KK-0133",
+  "title": "Shaalemin Adhipathi",
+  "malTitle": "ശാലേമിൻ അധിപതി",
+  "source": "Shaalemin adhipathi Varunnathiney – kandu\nSeeyon malayil baalar sthuthichcheedunnu\n\nKarthaavin naamaththil Varunnavanu sthuthi\nNithyam bhavikkattey Hoshaannaa amen!\n\n1. Kuttiyaam gardabhaththinmel Yeshu thamburaan - Upa\nDishtaraam shishyarod ezhunnarulhi vannu (2)\nvetti yangu pachchilakalh Yooda ganhangalh - palar\nrodukalh nedukey vaari vithari ninnu (2)\n\n\n-shaale...\n\n2. Lakshopalaksham doothar nirannu ninnu – thantey\nMokshaa sanaththin chuttum paadi vannu (2)\nRakshitharaam baalaganham koodidunnu – thanney\nRakshithaa vennaarththidunnu modithanney (2)\n\n-shaale...\n\n\n\n\n\n\n\n\n\n\n\n3. Kolaahalamaai Yeshu mahipathi thaan – bahu\nMaalokarodu Daivaalayaththil chennu (2)\nChèlodezhunnarulhi avan varavey – palar\nMélankikalhey vazhiyathil virichchu (2)\n\n\n-shaale...\n\n4. Koottamaai thiru Suthanu namellaarum – innu\nPaattukalh paadenham Thantey karunha kondu (2)\nKottenham thamburuvodum thaalhangalhodum - vazhi\nKaattenham palarum thanney sthuthichcheeduvaan (2)\n-shaale...\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 514.696802646086,
+      "image": "../../choir/KK-0133-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0133-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Shaalemin adhipathi Varunnathiney – kandu\nSeeyon malayil baalar sthuthichcheedunnu\n\nKarthaavin naamaththil Varunnavanu sthuthi\nNithyam bhavikkattey Hoshaannaa amen!"
+    },
+    "1": {
+      "manglish": "1. Kuttiyaam gardabhaththinmel Yeshu thamburaan - Upa\nDishtaraam shishyarod ezhunnarulhi vannu (2)\nvetti yangu pachchilakalh Yooda ganhangalh - palar\nrodukalh nedukey vaari vithari ninnu (2)\n\n\n-shaale..."
+    },
+    "2": {
+      "manglish": "2. Lakshopalaksham doothar nirannu ninnu – thantey\nMokshaa sanaththin chuttum paadi vannu (2)\nRakshitharaam baalaganham koodidunnu – thanney\nRakshithaa vennaarththidunnu modithanney (2)\n\n-shaale..."
+    },
+    "3": {
+      "manglish": "3. Kolaahalamaai Yeshu mahipathi thaan – bahu\nMaalokarodu Daivaalayaththil chennu (2)\nChèlodezhunnarulhi avan varavey – palar\nMélankikalhey vazhiyathil virichchu (2)\n\n\n-shaale..."
+    },
+    "4": {
+      "manglish": "4. Koottamaai thiru Suthanu namellaarum – innu\nPaattukalh paadenham Thantey karunha kondu (2)\nKottenham thamburuvodum thaalhangalhodum - vazhi\nKaattenham palarum thanney sthuthichcheeduvaan (2)\n-shaale...\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

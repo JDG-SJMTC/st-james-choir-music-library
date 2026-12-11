@@ -1,0 +1,332 @@
+{
+  "song": "KK-0138",
+  "title": "Ayyayo Mahaa Aascharyam Ithayo",
+  "malTitle": "അയ്യയോ മഹാ ആശ്ചര്യം ഇതയോ",
+  "source": "1. Ayyayyo! Mahaa aashcharyam ithayyo\nYeshudevan, priya naathan\nNilkunna bhaavaththey nokki...\nchintha cheiveen\n\n2. Puzhuvaam Peelaathosin munbilithaa\nPunhya naathan poornha Devan\nNilkunna bhaavaththey nokki …\n\n3. Aadupol anangaathey ponnudayon\nPaadu nèdaan nammey nèdaan\nNilkunna bhaavaththey nokki ...\n\n4. Thiruvulh irippenthithaarkariyaam\nDevaraajan bhoovin naathan\nNilkunna bhaavaththey nokki …\n\n5. Jagaththin paapa bhaaraththaal njarangi\nSwargga naathan ulhkalanghi\nNilkunna bhaavaththey nokki …\n\n6. Ninakkaay kelhkkakallaam paapi\nnenchey\nNirmalan thaan nithya Devan\nNilkunna bhaavaththey nokki …\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK138-page-1-system-1.png",
+      "width": 910,
+      "height": 333.73348017621146,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              689
+            ],
+            [
+              693,
+              891
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                37
+              ],
+              [
+                38,
+                49
+              ]
+            ],
+            "2": [
+              [
+                116,
+                150
+              ],
+              [
+                151,
+                165
+              ]
+            ],
+            "3": [
+              [
+                214,
+                244
+              ],
+              [
+                245,
+                257
+              ]
+            ],
+            "4": [
+              [
+                308,
+                341
+              ],
+              [
+                342,
+                352
+              ]
+            ],
+            "5": [
+              [
+                403,
+                442
+              ],
+              [
+                443,
+                458
+              ]
+            ],
+            "6": [
+              [
+                505,
+                543
+              ],
+              [
+                544,
+                558
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                689,
+                "പുഴുവാം പീലാത്തോസിൻ മുമ്പിലിതാ"
+              ],
+              [
+                693,
+                891,
+                "പുണ്യനാഥൻ"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                689,
+                "ആടുപോൽ അനങ്ങാതെ പൊന്നുടയോൻ"
+              ],
+              [
+                693,
+                891,
+                "പാടുനേടാൻ"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                689,
+                "തിരുവുൾ ഇരിപ്പെന്തിതാർക്കറിയാം?"
+              ],
+              [
+                693,
+                891,
+                "ദേവജാതൻ"
+              ]
+            ],
+            "5": [
+              [
+                106,
+                689,
+                "ജഗത്തിൻ പാപഭാരത്താൽ ഞരങ്ങി"
+              ],
+              [
+                693,
+                891,
+                "സ്വർഗ്ഗനാഥൻ"
+              ]
+            ],
+            "6": [
+              [
+                106,
+                689,
+                "നിനക്കായ് കേൾക്ക കല്ലാം പാപിനെഞ്ചേ"
+              ],
+              [
+                693,
+                891,
+                "നിർമ്മലൻ താൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK138-page-1-system-2.png",
+      "width": 910,
+      "height": 153.33700440528634,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              79,
+              263
+            ],
+            [
+              267,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                63
+              ],
+              [
+                64,
+                111
+              ]
+            ],
+            "2": [
+              [
+                166,
+                179
+              ],
+              [
+                64,
+                111
+              ]
+            ],
+            "3": [
+              [
+                258,
+                271
+              ],
+              [
+                64,
+                111
+              ]
+            ],
+            "4": [
+              [
+                353,
+                368
+              ],
+              [
+                64,
+                111
+              ]
+            ],
+            "5": [
+              [
+                459,
+                470
+              ],
+              [
+                64,
+                111
+              ]
+            ],
+            "6": [
+              [
+                559,
+                571
+              ],
+              [
+                64,
+                111
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                79,
+                263,
+                "പൂർണ്ണദേവൻ"
+              ],
+              [
+                267,
+                889,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                79,
+                263,
+                "നമ്മെ നേടാൻ"
+              ],
+              [
+                267,
+                889,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                79,
+                263,
+                "ഭൂവിൻനാഥൻ"
+              ],
+              [
+                267,
+                889,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                79,
+                263,
+                "ഉൾക്കലങ്ങി"
+              ],
+              [
+                267,
+                889,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                79,
+                263,
+                "നിത്യദേവൻ"
+              ],
+              [
+                267,
+                889,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The last phrase of the second system is shared across all stanzas. Check the pickup where each verse leads into it."
+}

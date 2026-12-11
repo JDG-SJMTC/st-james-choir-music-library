@@ -1,0 +1,338 @@
+{
+  "song": "KK-0146",
+  "title": "Krooshinmel Krooshinmel",
+  "malTitle": "ക്രൂശിന്മേൽ ക്രൂശിന്മേൽ",
+  "source": "1. Krushinmel krushinmel kaanhunnathaaritha\nPraanhanaadhan praanhanaadhan enperkaay chaakunnu\n\n2. Aathmaavey paapathin kaazhcha nee kaanhuka\nDaivathin puthran ee shaapathilaayallo\n\n3. Ithramaam snehaththey ethra naalh thallhi njaan\nEe mahaa paapathey Daivame orkalley\n\n4. Paapatthey snehippaan njaanini pokumo?\nDaivathin paithalaay jeevikkum njaanineem\n\n5. Kashtangal vannaalum nashtangal vannaalum\nKrushinmel kaanhunna snehaththey orkum njaan\n\n6. Shathrukalh nindayum dooshyavum chollumbol\nKrushinmel kaanhunna snehaththey orkum njaan\n\n7. Paapathin shodana bheemamaay varumbol\nKrushinmel kaanhunna snehaththey orkum njaan\n\n8. Aapaththin olhangal saadhuvey thallhumbol\nKrushinmel kaanhunna snehaththey orkum njaan\n\n9. Shathruthwam vardhichaal peedakal koodiyaal\nKrushinmel kaanhunna snehaththey orkum njaan\n\n10. Aathmaavey orkka nee ee mahaa snehaththey\nDaivathin Puthran ee saadhuvey snehichu\n              (Muthampakkal Kochukunju Upadeshi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK146-page-1-system-1.png",
+      "width": 910,
+      "height": 339.2367256637168,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                43
+              ]
+            ],
+            "2": [
+              [
+                98,
+                140
+              ]
+            ],
+            "3": [
+              [
+                184,
+                231
+              ]
+            ],
+            "4": [
+              [
+                272,
+                310
+              ]
+            ],
+            "5": [
+              [
+                357,
+                398
+              ]
+            ],
+            "6": [
+              [
+                448,
+                490
+              ]
+            ],
+            "7": [
+              [
+                540,
+                577
+              ]
+            ],
+            "8": [
+              [
+                627,
+                668
+              ]
+            ],
+            "9": [
+              [
+                718,
+                761
+              ]
+            ],
+            "10": [
+              [
+                812,
+                853
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                882,
+                "ആത്മാവേ! പാപത്തിൻ കാഴ്ച നീ കാണുക!"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                882,
+                "ഇത്രമാം സ്നേഹത്തെ എത്രനാൾ തള്ളി ഞാൻ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                882,
+                "പാപത്തെ സ്നേഹിപ്പാൻ ഞാനിനി പോകുമോ?"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                882,
+                "കഷ്ടങ്ങൾ വന്നാലും നഷ്ടങ്ങൾ വന്നാലും"
+              ]
+            ],
+            "6": [
+              [
+                115,
+                882,
+                "ശത്രുക്കൾ നിന്ദയും ദുഷ്ട്യവും ചൊല്ലുമ്പോൾ"
+              ]
+            ],
+            "7": [
+              [
+                115,
+                882,
+                "പാപത്തിൻ ശോധന ഭീമമായ് വരുമ്പോൾ"
+              ]
+            ],
+            "8": [
+              [
+                115,
+                882,
+                "ആപത്തിൻ ഓളങ്ങൾ സാധുവെ തള്ളുമ്പോൾ"
+              ]
+            ],
+            "9": [
+              [
+                115,
+                882,
+                "ശത്രുത്വം വർദ്ധിച്ചാൽ പീഡകൾ കൂടിയാൽ"
+              ]
+            ],
+            "10": [
+              [
+                115,
+                882,
+                "ആത്മാവേ! ഓർക്ക നീ ഈ മഹാസ്നേഹത്തെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK146-page-1-system-2.png",
+      "width": 910,
+      "height": 150.99557522123894,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              82,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                93
+              ]
+            ],
+            "2": [
+              [
+                141,
+                179
+              ]
+            ],
+            "3": [
+              [
+                232,
+                267
+              ]
+            ],
+            "4": [
+              [
+                311,
+                352
+              ]
+            ],
+            "5": [
+              [
+                399,
+                443
+              ]
+            ],
+            "6": [
+              [
+                491,
+                535
+              ]
+            ],
+            "7": [
+              [
+                578,
+                622
+              ]
+            ],
+            "8": [
+              [
+                669,
+                713
+              ]
+            ],
+            "9": [
+              [
+                762,
+                806
+              ]
+            ],
+            "10": [
+              [
+                854,
+                893
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                82,
+                890,
+                "ദൈവത്തിൻ പുത്രൻ ഈ ശാപത്തിലായല്ലോ!"
+              ]
+            ],
+            "3": [
+              [
+                82,
+                890,
+                "ഈ മഹാപാപത്തെ ദൈവമേ! ഓർക്കല്ലേ"
+              ]
+            ],
+            "4": [
+              [
+                82,
+                890,
+                "ദൈവത്തിൻ പൈതലായ് ജീവിക്കും ഞാനിനി"
+              ]
+            ],
+            "5": [
+              [
+                82,
+                890,
+                "ക്രൂശിന്മേൽ കാണുന്ന സ്നേഹത്തെ ഓർക്കും ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                82,
+                890,
+                "ക്രൂശിന്മേൽ കാണുന്ന സ്നേഹത്തെ ഓർക്കും ഞാൻ"
+              ]
+            ],
+            "7": [
+              [
+                82,
+                890,
+                "ക്രൂശിന്മേൽ കാണുന്ന സ്നേഹത്തെ ഓർക്കും ഞാൻ"
+              ]
+            ],
+            "8": [
+              [
+                82,
+                890,
+                "ക്രൂശിന്മേൽ കാണുന്ന സ്നേഹത്തെ ഓർക്കും ഞാൻ"
+              ]
+            ],
+            "9": [
+              [
+                82,
+                890,
+                "ക്രൂശിന്മേൽ കാണുന്ന സ്നേഹത്തെ ഓർക്കും ഞാൻ"
+              ]
+            ],
+            "10": [
+              [
+                82,
+                890,
+                "ദൈവത്തിൻ പുത്രൻ ഈ സാധുവെ സ്നേഹിച്ചു"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the two systems carries one printed verse line."
+}

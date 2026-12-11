@@ -1,0 +1,61 @@
+{
+  "song": "KK-0144",
+  "title": "Daivathinte Ekaputhram",
+  "malTitle": "ദൈവത്തിന്റെ ഏകപുത്രം",
+  "source": "1. Daivaththintey Ekaputhran\nPaapikalhey rakshippaan\nMaanushanaai paadupettu\nKurishinmel marichu\n\nIthra sneham, ithra sneham\nIthra sneham erivaan\nMaanushyerilenthu nanma\nKandu Nee Rakshakaraa!\n\n2. Paapikalhum drohikalhum\nAaya nara vargaththey\nVeendeduppaan ethra kashtam\nSahichchu Nee shaanthamaai\n-ithra...\n\n3. Nirmalanmaar bhujikkunna\nparaloka appam thaan\nPaapikalhku Jeevan nalki\nRakshikkunnee Rakshakan\n-ithra...\n\n4. Kripayaaley rakshapetta\nPaapiyaaya njaanithaa\nHridayaththil Daiva sneham\nErivaan vaanchikkunnu\n\n-ithra...\n\n5. Paapiyil pradhaani aayi-\nrunna enney rakshippaan\nShaapa mrithyuvetta ninney\nNithyakaalam vaazhthum njaan\n-ithra...\n\n       (V. Nagal)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 536.1240310077519,
+      "image": "../../choir/KK-0144-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 696.5929203539823,
+      "image": "../../choir/KK-0144-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0144-malayalam-1.jpg",
+    "../../choir/KK-0144-malayalam-2.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Daivaththintey Ekaputhran\nPaapikalhey rakshippaan\nMaanushanaai paadupettu\nKurishinmel marichu\n\nIthra sneham, ithra sneham\nIthra sneham erivaan\nMaanushyerilenthu nanma\nKandu Nee Rakshakaraa!"
+    },
+    "2": {
+      "manglish": "2. Paapikalhum drohikalhum\nAaya nara vargaththey\nVeendeduppaan ethra kashtam\nSahichchu Nee shaanthamaai\n-ithra..."
+    },
+    "3": {
+      "manglish": "3. Nirmalanmaar bhujikkunna\nparaloka appam thaan\nPaapikalhku Jeevan nalki\nRakshikkunnee Rakshakan\n-ithra..."
+    },
+    "4": {
+      "manglish": "4. Kripayaaley rakshapetta\nPaapiyaaya njaanithaa\nHridayaththil Daiva sneham\nErivaan vaanchikkunnu\n\n-ithra..."
+    },
+    "5": {
+      "manglish": "5. Paapiyil pradhaani aayi-\nrunna enney rakshippaan\nShaapa mrithyuvetta ninney\nNithyakaalam vaazhthum njaan\n-ithra...\n\n       (V. Nagal)"
+    }
+  }
+}

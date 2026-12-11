@@ -1,0 +1,73 @@
+{
+  "song": "KK-0136",
+  "title": "Paramathanayanaakum Yeshu",
+  "malTitle": "പരമതനയനാകും യേശു",
+  "source": "Parama thanayanaakum\nYeshudèvanèttavum\nParibhramichchum valanjum-\nVyasanappettum thudangi\n\n1. Maranham vareyumentey\nDèhi mahaadukhaththil\nMaruvunnennodu koodey-\nNingalhunharnnirippin\n-parama...\n\n2. Ennavarôdu cholli-\nMunnôttalpam chennudan\nMannhil mukhamkavinnhu-\nVeenhu prarthihchaanèshu -parama...\n\n3. Kazhiyumen naalaanèram\nOzhinju neengippôkènham\nKazhiyumey Ninnaalellaam\nAbbaa! Pithaavey! Thaathaa! -parama...\n\n4. Ippaana paathramennil\nNinnu neekkikkollhuka\nAbbaa! Pithaavey! Pari-\nShudhdhanaakum Daivamey -parama...\n\n5. Ennaalum ennichchayin\nVannhamalla Pithaavey!\nNinnichchayin vannhamaa-\nkunnathu nallathennaal\n-parama...\n\n6. Vaanil ninnoru Daiva\nDoothanèshu Naathanu\nKaanhaai vannithanneram\nAvaney shakthippeduththaan -parama...\n\n7. Athyaasannasthithiyi\nlaayivaroralhavil\nAthyanthantha shraddhayodey\nPrarthichchaan Yeshudevan -parama...\n\n8. Thirumeniyil ninnaayo\nKarayillaaththa viyarppu\nTharayil veenhu valiya\nChôraththullhikalh pôley\n-parama...\n\n9. Ippaadukalhèlpathi\nnnippaapiyallo hèthu\nIppunhyaththinneedaamô\nIppuzhu ninnadima\n\n-parama...\n    (Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 617.0341786108048,
+      "image": "../../choir/KK-0136-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0136-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Parama thanayanaakum\nYeshudèvanèttavum\nParibhramichchum valanjum-\nVyasanappettum thudangi"
+    },
+    "1": {
+      "manglish": "1. Maranham vareyumentey\nDèhi mahaadukhaththil\nMaruvunnennodu koodey-\nNingalhunharnnirippin\n-parama..."
+    },
+    "2": {
+      "manglish": "2. Ennavarôdu cholli-\nMunnôttalpam chennudan\nMannhil mukhamkavinnhu-\nVeenhu prarthihchaanèshu -parama..."
+    },
+    "3": {
+      "manglish": "3. Kazhiyumen naalaanèram\nOzhinju neengippôkènham\nKazhiyumey Ninnaalellaam\nAbbaa! Pithaavey! Thaathaa! -parama..."
+    },
+    "4": {
+      "manglish": "4. Ippaana paathramennil\nNinnu neekkikkollhuka\nAbbaa! Pithaavey! Pari-\nShudhdhanaakum Daivamey -parama..."
+    },
+    "5": {
+      "manglish": "5. Ennaalum ennichchayin\nVannhamalla Pithaavey!\nNinnichchayin vannhamaa-\nkunnathu nallathennaal\n-parama..."
+    },
+    "6": {
+      "manglish": "6. Vaanil ninnoru Daiva\nDoothanèshu Naathanu\nKaanhaai vannithanneram\nAvaney shakthippeduththaan -parama..."
+    },
+    "7": {
+      "manglish": "7. Athyaasannasthithiyi\nlaayivaroralhavil\nAthyanthantha shraddhayodey\nPrarthichchaan Yeshudevan -parama..."
+    },
+    "8": {
+      "manglish": "8. Thirumeniyil ninnaayo\nKarayillaaththa viyarppu\nTharayil veenhu valiya\nChôraththullhikalh pôley\n-parama..."
+    },
+    "9": {
+      "manglish": "9. Ippaadukalhèlpathi\nnnippaapiyallo hèthu\nIppunhyaththinneedaamô\nIppuzhu ninnadima\n\n-parama...\n    (Yusthus Youseph)"
+    }
+  }
+}

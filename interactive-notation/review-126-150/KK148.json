@@ -1,0 +1,65 @@
+{
+  "song": "KK-0148",
+  "title": "Sarvapaapakarakal Theerthu",
+  "malTitle": "സർവ്വപാപക്കറകൾ തീർത്തു",
+  "source": "1. Sarvva paapa karakalh theerthu\nNararey rakshichcheduvaan\nUrvinaathan Yeshu devan\nchorinja Thiru rakhthamey\n\n2. Yeshuvodee lokar cheitha-\nthorkka ee poonkaavaney\nVedanayodeshu devan\nChorinja Thiru rakhthamey\n\n3. Kaattu chennaay koottamaayo-\nraadiney pidichchapol\nKoottamaay dushtaradichcha-\nppolh chorinja rakhthamey\n\n4. Mullhu kondullhor mudiyaal\nMannavan thiruththala-\naikkullhilum puraththumaayi\npaanja Thiru rakhthamey\n\n5. Neenda irumbaanhi kondu\nDushtaraa kaikaalhkalhey\nThondiya nèram chorinja\nRakshithaavin rakhthamey\n\n6. Vanchaka saaththaaney bandhich-\nandhakaaram neekkuvaan\nAnchu kaayangalh vazhiyaai\nVazhinja Thiru rakhthamey\n\n(Muthampakkal Kochukunju Upadesi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 648.5635359116022,
+      "image": "../../choir/KK-0148-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 491.70165745856355,
+      "image": "../../choir/KK-0148-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0148-malayalam-1.jpg",
+    "../../choir/KK-0148-malayalam-2.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Sarvva paapa karakalh theerthu\nNararey rakshichcheduvaan\nUrvinaathan Yeshu devan\nchorinja Thiru rakhthamey"
+    },
+    "2": {
+      "manglish": "2. Yeshuvodee lokar cheitha-\nthorkka ee poonkaavaney\nVedanayodeshu devan\nChorinja Thiru rakhthamey"
+    },
+    "3": {
+      "manglish": "3. Kaattu chennaay koottamaayo-\nraadiney pidichchapol\nKoottamaay dushtaradichcha-\nppolh chorinja rakhthamey"
+    },
+    "4": {
+      "manglish": "4. Mullhu kondullhor mudiyaal\nMannavan thiruththala-\naikkullhilum puraththumaayi\npaanja Thiru rakhthamey"
+    },
+    "5": {
+      "manglish": "5. Neenda irumbaanhi kondu\nDushtaraa kaikaalhkalhey\nThondiya nèram chorinja\nRakshithaavin rakhthamey"
+    },
+    "6": {
+      "manglish": "6. Vanchaka saaththaaney bandhich-\nandhakaaram neekkuvaan\nAnchu kaayangalh vazhiyaai\nVazhinja Thiru rakhthamey\n\n(Muthampakkal Kochukunju Upadesi)"
+    }
+  }
+}

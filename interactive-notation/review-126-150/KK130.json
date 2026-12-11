@@ -1,0 +1,55 @@
+{
+  "song": "KK-0130",
+  "title": "Yeshuvin Jananathe",
+  "malTitle": "യേശുവിൻ ജനനത്തെ",
+  "source": "1. Yeshuvin jananaththe naam - paadi santhoshikka\nAashayodu than daasar naam - aanandicheeduka\n\n\nYeshuvinnavathaaram… theerththu peyadhikaaram\n\nKooduka naam paaduka naam… bahu santhoshame\n\n2. Vaana denakalhkkeeshan thaan marthyare snehichu\nVaanavar gaanamodangalh - aake-yupekshichu\nHeenamaanusha vesham - poondu vannu santhosham\n\n-kooduka…\n\n3. Poornha manushya soonuvaai - parnhaka shaalayil\nJeernha vasthramanhinjonaai - mathru madiyathil\nKaanhum shishuvine naam - thaanhu vanhangeedenham\n-kooduka....\n\n4. Marthyare ellaam paapaththil ninnum rakshikkuvaan\nSathyavachanam lokaththil - marthyanaai vannaho\nBhootha ganhangalhaake - bheethi poondavarodum\nKooduka naam paaduka naam shathrukkalh thottu poi\n\n-kooduka…\n\n(P. V Thommi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1378.8779956427015,
+      "image": "../../choir/KK-0130-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 512.3110624315443,
+      "image": "../../choir/KK-0130-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0130-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Yeshuvin jananaththe naam - paadi santhoshikka\nAashayodu than daasar naam - aanandicheeduka\n\n\nYeshuvinnavathaaram… theerththu peyadhikaaram\n\nKooduka naam paaduka naam… bahu santhoshame"
+    },
+    "2": {
+      "manglish": "2. Vaana denakalhkkeeshan thaan marthyare snehichu\nVaanavar gaanamodangalh - aake-yupekshichu\nHeenamaanusha vesham - poondu vannu santhosham\n\n-kooduka…"
+    },
+    "3": {
+      "manglish": "3. Poornha manushya soonuvaai - parnhaka shaalayil\nJeernha vasthramanhinjonaai - mathru madiyathil\nKaanhum shishuvine naam - thaanhu vanhangeedenham\n-kooduka...."
+    },
+    "4": {
+      "manglish": "4. Marthyare ellaam paapaththil ninnum rakshikkuvaan\nSathyavachanam lokaththil - marthyanaai vannaho\nBhootha ganhangalhaake - bheethi poondavarodum\nKooduka naam paaduka naam shathrukkalh thottu poi\n\n-kooduka…\n\n(P. V Thommi)"
+    }
+  }
+}

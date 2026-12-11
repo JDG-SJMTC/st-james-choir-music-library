@@ -1,0 +1,43 @@
+{
+  "song": "KK-0131",
+  "title": "Mahiyil Maanushaveshameduthu",
+  "malTitle": "മഹിയിൽ മാനുഷവേഷമെടുത്തു",
+  "source": "1. Mahiyil maanusha veshameduththu pulkkoottil maana-\nRahithanaai purhannoru manuvelaa!\nMathimukhi kulamanhi - manhiyaakum marhiyammi-\nNnaruma nannananaakum anukoola\n\n2. Thava mrithiyathu moolam kanivisham hanichone!\nCharanha neerajadwayam sharanhame\nVaranhamenikku thunha - tharanham durithahara!\nRudhiram nararkku vendi - chorinjonne!\n\n3. Suruchiravilochana! Sudhikula sukhakaraa!\nSumadhira thararoopa! Sura paala!\nSuravara! Sulalhitha! Sumamukha! Manasime\nSuchiram vilasiduka - sukrithaathman!\n\n\n\n\n\n\n\n\n\n\n\n\nHosanna Njayarazhcha",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 780.0,
+      "image": "../../choir/KK-0131-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0131-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Mahiyil maanusha veshameduththu pulkkoottil maana-\nRahithanaai purhannoru manuvelaa!\nMathimukhi kulamanhi - manhiyaakum marhiyammi-\nNnaruma nannananaakum anukoola"
+    },
+    "2": {
+      "manglish": "2. Thava mrithiyathu moolam kanivisham hanichone!\nCharanha neerajadwayam sharanhame\nVaranhamenikku thunha - tharanham durithahara!\nRudhiram nararkku vendi - chorinjonne!"
+    },
+    "3": {
+      "manglish": "3. Suruchiravilochana! Sudhikula sukhakaraa!\nSumadhira thararoopa! Sura paala!\nSuravara! Sulalhitha! Sumamukha! Manasime\nSuchiram vilasiduka - sukrithaathman!\n\n\n\n\n\n\n\n\n\n\n\n\nHosanna Njayarazhcha"
+    }
+  }
+}

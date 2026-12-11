@@ -1,0 +1,470 @@
+{
+  "song": "KK-0140",
+  "title": "Daivame En Daivame",
+  "malTitle": "ദൈവമേ എൻ ദൈവമേ",
+  "source": "1. Daivamey! En Daivamey!\nEnney Nee kaivittathu\nEnthinennimmaanuvel\nSanthaapal vilhichithu\n\n2. Sooryashobha maarippoi\nRaathri pôl madhyaanhamaai\nKristhu Naathan paapikkaai\nKrooshil thoongunnayyayyo!\n\n3. Nanma cheivaanôdiya\nNaathaa! Nin thrippaadangalh\nVan murivu kondoraanhi-\nyil pathinju thoongunnu\n\n4. Swasthamaakkum Yeshuvin\nThrikkaikalh randaanhiyaal\nMarthyapaapathin nimiththam\nChèrththaranju thoongunnu\n\n5. Paarakalh pilharkkunnu\nPaaridam kulungunnu\nKeeri thirasheelayum\nMèlil ninnum keezhattam\n\n\n6. Paapiye! Nin paapththaal\nPunhya Naathan Yeshu Thaan\nPaarinum paraththinum\nmadhye maraththil thoongunnu\n\n7. Nintey perkku chaakuvaan\nNilkunneshu krooshinmel\nThantey shaanthabhaavam kaanhka\nThaazhmayullhoraadu pol\n\n8. Nammudey srishtaavivan\nSarvvalôka Naathan Thaan\nNammudey paapam chumannu\nTheerkkunnayyo krooshinmel\n\n9. Mannavaa! En Yeshuvey!\nEnneyorththukollhuka\nNintey punhyaththil oramsham\nEntey rakshayaakkuka\n\n       (Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK140-page-1-system-1.png",
+      "width": 910,
+      "height": 336.5891472868217,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              142,
+              509
+            ],
+            [
+              516,
+              868
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                25
+              ],
+              [
+                26,
+                47
+              ]
+            ],
+            "2": [
+              [
+                95,
+                117
+              ],
+              [
+                118,
+                144
+              ]
+            ],
+            "3": [
+              [
+                203,
+                222
+              ],
+              [
+                223,
+                251
+              ]
+            ],
+            "4": [
+              [
+                304,
+                327
+              ],
+              [
+                328,
+                354
+              ]
+            ],
+            "5": [
+              [
+                413,
+                435
+              ],
+              [
+                436,
+                455
+              ]
+            ],
+            "6": [
+              [
+                506,
+                530
+              ],
+              [
+                531,
+                557
+              ]
+            ],
+            "7": [
+              [
+                613,
+                637
+              ],
+              [
+                638,
+                661
+              ]
+            ],
+            "8": [
+              [
+                722,
+                744
+              ],
+              [
+                745,
+                769
+              ]
+            ],
+            "9": [
+              [
+                826,
+                848
+              ],
+              [
+                849,
+                869
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                142,
+                509,
+                "സൂര്യശോഭ മാറിപ്പോയ്"
+              ],
+              [
+                516,
+                868,
+                "രാത്രിപോൽ മദ്ധ്യാഹ്നമായ്"
+              ]
+            ],
+            "3": [
+              [
+                142,
+                509,
+                "നന്മ ചെയ്‌വാനോടിയ"
+              ],
+              [
+                516,
+                868,
+                "നാഥാ! നിൻ തൃപ്പാദങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                142,
+                509,
+                "സ്വസ്ഥമാക്കും യേശുവിൻ"
+              ],
+              [
+                516,
+                868,
+                "തൃക്കൈകൾ രണ്ടാണിയാൽ"
+              ]
+            ],
+            "5": [
+              [
+                142,
+                509,
+                "പാറകൾ പിളരുന്നു"
+              ],
+              [
+                516,
+                868,
+                "പാരിടം കുലുങ്ങുന്നു"
+              ]
+            ],
+            "6": [
+              [
+                142,
+                509,
+                "പാപിയേ! നിൻ പാപത്താൽ"
+              ],
+              [
+                516,
+                868,
+                "പുണ്യനാഥൻ യേശുതാൻ"
+              ]
+            ],
+            "7": [
+              [
+                142,
+                509,
+                "നിന്റെ പേർക്കു ചാകുവാൻ"
+              ],
+              [
+                516,
+                868,
+                "നിൽക്കുന്നേശു ക്രൂശിന്മേൽ"
+              ]
+            ],
+            "8": [
+              [
+                142,
+                509,
+                "നമ്മുടെ സ്രഷ്ടാവിവൻ"
+              ],
+              [
+                516,
+                868,
+                "സർവ്വലോകനാഥൻ താൻ"
+              ]
+            ],
+            "9": [
+              [
+                142,
+                509,
+                "മന്നവാ! എൻ യേശുവേ!"
+              ],
+              [
+                516,
+                868,
+                "എന്നെയോർത്തുകൊള്ളുക"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK140-page-1-system-2.png",
+      "width": 910,
+      "height": 145.11627906976744,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              474
+            ],
+            [
+              481,
+              868
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                67
+              ],
+              [
+                68,
+                90
+              ]
+            ],
+            "2": [
+              [
+                145,
+                171
+              ],
+              [
+                172,
+                198
+              ]
+            ],
+            "3": [
+              [
+                252,
+                275
+              ],
+              [
+                276,
+                299
+              ]
+            ],
+            "4": [
+              [
+                355,
+                382
+              ],
+              [
+                383,
+                408
+              ]
+            ],
+            "5": [
+              [
+                456,
+                476
+              ],
+              [
+                477,
+                500
+              ]
+            ],
+            "6": [
+              [
+                558,
+                579
+              ],
+              [
+                580,
+                608
+              ]
+            ],
+            "7": [
+              [
+                662,
+                693
+              ],
+              [
+                694,
+                717
+              ]
+            ],
+            "8": [
+              [
+                770,
+                794
+              ],
+              [
+                795,
+                821
+              ]
+            ],
+            "9": [
+              [
+                870,
+                898
+              ],
+              [
+                899,
+                919
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                474,
+                "ക്രിസ്തുനാഥൻ പാപിക്കായ്"
+              ],
+              [
+                481,
+                868,
+                "ക്രൂശിൽ തൂങ്ങുന്നയ്യയ്യോ!"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                474,
+                "വന്മുറിവുകൊണ്ടൊരാണി-"
+              ],
+              [
+                481,
+                868,
+                "യിൽ പതിഞ്ഞു തൂങ്ങുന്നു!"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                474,
+                "മർത്യപാപത്തിൻ നിമിത്തം"
+              ],
+              [
+                481,
+                868,
+                "ചേർത്തറഞ്ഞു തൂങ്ങുന്നു!"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                474,
+                "കീറി തിരശ്ശീലയും"
+              ],
+              [
+                481,
+                868,
+                "മേലിൽനിന്നും കീഴറ്റം!"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                474,
+                "പാരിനും പരത്തിനും"
+              ],
+              [
+                481,
+                868,
+                "മദ്ധ്യേ മരത്തിൽ തൂങ്ങുന്നു!"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                474,
+                "തന്റെ ശാന്തഭാവം കാൺക"
+              ],
+              [
+                481,
+                868,
+                "താഴ്മയുള്ളൊരാടുപോൽ!"
+              ]
+            ],
+            "8": [
+              [
+                108,
+                474,
+                "നമ്മുടെ പാപം ചുമന്നു"
+              ],
+              [
+                481,
+                868,
+                "തീർക്കുന്നയ്യോ ക്രൂശിന്മേൽ"
+              ]
+            ],
+            "9": [
+              [
+                108,
+                474,
+                "നിന്റെ പുണ്യത്തിൽ ഒരംശം"
+              ],
+              [
+                481,
+                868,
+                "എന്റെ രക്ഷയാക്കുക!"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each system carries two lines. The hyphen in stanza 3 follows the printed lyric division."
+}

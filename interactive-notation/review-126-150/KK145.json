@@ -1,0 +1,291 @@
+{
+  "song": "KK-0145",
+  "title": "Ninakkaayen Jeevane",
+  "malTitle": "നിനക്കായെൻ ജീവനെ",
+  "source": "Ninakkaai En jeevaney mara-\nkurishil vedinjen makaney\n\nDinavum ithiney marannu bhoovi nee\nvasippathenthu kanhmanhiyé\nVedinju Njaanentey paramamodangalh-\nakhilavum ninneykaruthi - nintey\nKadinapaapaththey chumannozhippathin-\nadimavesham Njaaneduththu\nParama Thaathantey Thirumunbaakey nin\nduritha bhaaraththey chumannum - Kondu\nParavashanaayi thalarnnen viyarppu\nchorathullhi polozhuki\nPeriyoru kurisheduththu kondu Njaan\nKayari kaalvari mukhalhil - Udan\nKaruththezhunnavar pidichchizhachenne\nKidaththi vankurishathinmel\n\nValichchu kaalkaram pazhuthinhayaaki\nPidichchirumbaanhi chelluththi - Ottum\nalivillaath adichchirakkiyen raktham\nTherippichchentey kanhmanhiyé\nParama daahavum vivashathayum\nkondadhikam thalharnna Entey - Naavu\nVarandu vellhaththinniranna neraththu\nthannath enthennu nee kaanhka\nKarunha illaathey padayaalhiyoru\nPeriya kunthamangeduthu - Kuththi\nthurannen chankiney athil ninnozhuki\nJalavum rakthavumudaney\nOrikkalum Entey parama snehaththey\nMarakkaamo ninakkorththaal - ninmel\nkaralhalinju njaaniva sakalavum\nsahichchen jeevaney vedinju\n      (P. V. Thommi)",
+  "stanzas": [
+    9,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "9": "Opening",
+    "1": "Stanza 1 of 7",
+    "2": "Stanza 2 of 7",
+    "3": "Stanza 3 of 7",
+    "4": "Stanza 4 of 7",
+    "5": "Stanza 5 of 7",
+    "6": "Stanza 6 of 7",
+    "7": "Stanza 7 of 7"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK145-page-1-system-1.png",
+      "width": 910,
+      "height": 334.20353982300884,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                117,
+                185
+              ]
+            ],
+            "2": [
+              [
+                250,
+                326
+              ]
+            ],
+            "3": [
+              [
+                385,
+                453
+              ]
+            ],
+            "4": [
+              [
+                521,
+                596
+              ]
+            ],
+            "5": [
+              [
+                664,
+                730
+              ]
+            ],
+            "6": [
+              [
+                799,
+                865
+              ]
+            ],
+            "7": [
+              [
+                927,
+                997
+              ]
+            ],
+            "9": [
+              [
+                0,
+                53
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "വെടിഞ്ഞു ഞാനെന്റെ പരമമോദങ്ങ- ളഖിലവും നിന്നെക്കരുതി നിന്റെ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പരമതാതന്റെ തിരുമുമ്പാകെ നിൻ ദുരിതഭാരത്തെ ചുമന്നുകൊണ്ടു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പെരിയൊരു കുരിശെടുത്തു കൊണ്ടു ഞാൻ കയറി കാൽവരി മുകളിൽ ഉടൻ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "വലിച്ചു കാൽകരം പഴുതിണയാക്കി പിടിച്ചിരുമ്പാണി ചെലുത്തി ഒട്ടും"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "പരമദാഹവും വിവശതയും കൊ- ണ്ടധികം തളർന്ന എന്റെ നാവു"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "കരുണയില്ലാത്ത പടയാളിയൊരു പെരിയകുന്തമങ്ങെടുത്തു കുത്തി-"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ഒരിക്കലും എന്റെ പരമസ്നേഹത്തെ മറക്കാമോ നിനക്കോർത്താൽ നിൻമേൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK145-page-1-system-2.png",
+      "width": 910,
+      "height": 156.0287610619469,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                186,
+                249
+              ]
+            ],
+            "2": [
+              [
+                327,
+                384
+              ]
+            ],
+            "3": [
+              [
+                454,
+                519
+              ]
+            ],
+            "4": [
+              [
+                597,
+                663
+              ]
+            ],
+            "5": [
+              [
+                731,
+                798
+              ]
+            ],
+            "6": [
+              [
+                866,
+                926
+              ]
+            ],
+            "7": [
+              [
+                998,
+                1057
+              ]
+            ],
+            "9": [
+              [
+                55,
+                116
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "കഠിനപാപത്തെ ചുമന്നൊഴിപ്പതി- ന്നടിമവേഷം ഞാനെടുത്തു"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പരവശനായി തളർന്നെൻ വിയർപ്പു ചോരത്തുള്ളി പോലൊഴുകി"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കരുത്തെഴുന്നവർ പിടിച്ചിഴച്ചെന്നെ കിടത്തി വൻകുരിശതിന്മേൽ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "അലിവില്ലാതടിച്ചിറക്കിയെൻ രക്തം തെറിപ്പിച്ചെന്റെ കൺമണിയേ!"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "വരണ്ടു വെള്ളത്തിന്നിരന്ന നേരത്തു തന്നതെന്തെന്നു നീ കാൺക"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ത്തുറന്നെൻ ചങ്കിനെ അതിൽ നിന്നൊഴുകി ജലവും രക്തവുമുടനെ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "കരളലിഞ്ഞു ഞാനിവസകലവും സഹിച്ചെൻ ജീവനെ വെടിഞ്ഞു"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "The printed Malayalam numbers the seven verses after the opening. Each system carries two printed lyric lines."
+}

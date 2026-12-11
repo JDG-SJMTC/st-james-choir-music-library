@@ -1,0 +1,57 @@
+{
+  "song": "KK-0134",
+  "title": "Maanam Mahathwam Sthothram",
+  "malTitle": "മാനം, മഹത്വം, സ്തോത്രം",
+  "source": "All Glory laud\nMaanam mahathwam sthothram Ninakku Rakshakaa!\nShishukalh Ninney vaazhthi Hoshaana aarththavar\n\n1. Israyel raajan Neeyè\nIshaayi vamshajan\nKarthaavin kristhu! Vaazhka\nVaazhthunnengalh Ninney\n-maanam...\n\n2. Maalaaha vrindam Ninney\nMèlokey vaazhthunnu\nMarthyarum srishti sarvvam\nkeerthikkunnengumey\n-maanam...\n\n3. Nin maarggey kuruththola\nAnkiyum ittavar\nYaachana, sthothram, nin mun\nEe janam arpichchu\n-maanam...\n\n4. Nin kashtanaalh mun yoodar\nPukazhththi paattinaal\nAthyunnathanaam Ninney\nvaazhthunninnengalhum\n-maanam...\n\n5. Kaikondu Nee aa sthuthi\nKelhkenghalh yaachana\nSarvva nanmayin naathaa\nKripaalo! Raajaavey!\n-maanam...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1389.890590809628,
+      "image": "../../choir/KK-0134-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0134-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "All Glory laud\nMaanam mahathwam sthothram Ninakku Rakshakaa!\nShishukalh Ninney vaazhthi Hoshaana aarththavar"
+    },
+    "1": {
+      "manglish": "1. Israyel raajan Neeyè\nIshaayi vamshajan\nKarthaavin kristhu! Vaazhka\nVaazhthunnengalh Ninney\n-maanam..."
+    },
+    "2": {
+      "manglish": "2. Maalaaha vrindam Ninney\nMèlokey vaazhthunnu\nMarthyarum srishti sarvvam\nkeerthikkunnengumey\n-maanam..."
+    },
+    "3": {
+      "manglish": "3. Nin maarggey kuruththola\nAnkiyum ittavar\nYaachana, sthothram, nin mun\nEe janam arpichchu\n-maanam..."
+    },
+    "4": {
+      "manglish": "4. Nin kashtanaalh mun yoodar\nPukazhththi paattinaal\nAthyunnathanaam Ninney\nvaazhthunninnengalhum\n-maanam..."
+    },
+    "5": {
+      "manglish": "5. Kaikondu Nee aa sthuthi\nKelhkenghalh yaachana\nSarvva nanmayin naathaa\nKripaalo! Raajaavey!\n-maanam..."
+    }
+  }
+}

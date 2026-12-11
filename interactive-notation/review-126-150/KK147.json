@@ -1,0 +1,89 @@
+{
+  "song": "KK-0147",
+  "title": "Immanuvel Than Chankathil",
+  "malTitle": "ഇമ്മാനുവേൽ തൻ ചങ്കതിൽ",
+  "source": "1. Immanuel Than chankathil ninnozhukum raktham\nPaapakkara neekumathil mungitheernaal aarum\nEn perkeshu marichennu njaan vishwasikkunnu\n\nPaapam ennil ninnum neekkaan raktham chinthi Yeshu\n\n2. Kallhan krushin uravayil kandu paapa shaanthi\nAvaneypol njaanum doshi kanden prathishaanthi\n\n\n-En perkeshu...\n\n3. Kunjaattin vilayeriya rudhirathil shakthi\n Veendukollhum Daiva sabha aakey visheshamaay\n\n-En perkeshu...\n\n4. Than murivin rakthanadi Kandathinu shesham\nVeendeduppin sneham than en chintha ennum ennum\n\n-En perkeshu...\n\n5. Vikkullhathaam entey naavu shavakuzhikkullhil\nMaunam aayaal en aathmaavu paadum unnathathil\n\n-En perkeshu...\n\n\n\n\n\n\n\n\n\n  (Translation: Rev. T. Koshy)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 800.3614457831326,
+      "image": "../../choir/KK-0147-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 1381.3740458015268,
+      "image": "../../choir/KK-0147-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 4,
+      "tune": 2,
+      "width": 910,
+      "height": 491.30054644808746,
+      "image": "../../choir/KK-0147-notation-3.jpg",
+      "lanes": []
+    },
+    {
+      "page": 5,
+      "tune": 3,
+      "width": 910,
+      "height": 1125.5786026200874,
+      "image": "../../choir/KK-0147-notation-4.jpg",
+      "lanes": []
+    },
+    {
+      "page": 6,
+      "tune": 4,
+      "width": 910,
+      "height": 1114.121546961326,
+      "image": "../../choir/KK-0147-notation-5.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0147-malayalam-1.jpg",
+    "../../choir/KK-0147-malayalam-2.jpg",
+    "../../choir/KK-0147-malayalam-3.jpg",
+    "../../choir/KK-0147-malayalam-4.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Immanuel Than chankathil ninnozhukum raktham\nPaapakkara neekumathil mungitheernaal aarum\nEn perkeshu marichennu njaan vishwasikkunnu\n\nPaapam ennil ninnum neekkaan raktham chinthi Yeshu"
+    },
+    "2": {
+      "manglish": "2. Kallhan krushin uravayil kandu paapa shaanthi\nAvaneypol njaanum doshi kanden prathishaanthi\n\n\n-En perkeshu..."
+    },
+    "3": {
+      "manglish": "3. Kunjaattin vilayeriya rudhirathil shakthi\n Veendukollhum Daiva sabha aakey visheshamaay\n\n-En perkeshu..."
+    },
+    "4": {
+      "manglish": "4. Than murivin rakthanadi Kandathinu shesham\nVeendeduppin sneham than en chintha ennum ennum\n\n-En perkeshu..."
+    },
+    "5": {
+      "manglish": "5. Vikkullhathaam entey naavu shavakuzhikkullhil\nMaunam aayaal en aathmaavu paadum unnathathil\n\n-En perkeshu...\n\n\n\n\n\n\n\n\n\n  (Translation: Rev. T. Koshy)"
+    }
+  }
+}

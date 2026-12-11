@@ -1,0 +1,61 @@
+{
+  "song": "KK-0139",
+  "title": "Devadevanandan Kurisheduthu",
+  "malTitle": "ദേവദേവനന്ദനൻ കുരിശെടുത്തു",
+  "source": "Deva devanannanan - kurisheduthu\n\nPovathu kaanhmeen priyare\n\nKaavilundaaya shaapam - povanihathil vannu\nNovettu thalharnayyo! Chaavaanay golgodhaavil\n\n-deva…\n\n1. Paramapithavinude thirumaarvilirunnavan\nParamageethangal sada - parichil kettirrunnavan\nParamadrohikalhaakum - naranil karalhalinju\nSarvamahimayum vi-tturvviyinkal vannayyo!\n\n-deva…\n\n2. Kuttamavan kani-vatta paathakanaale\nOttapettu dushtaraal - ketti variyapettu\nDushtakaikalhaaladi - pettuzhutha nilampol\nKashtam! Than thirumeni - muttum uzhunnuvaadi\n-deva…\n\n3. Thirumukhaambujithamithaa adikalhaal vaadidunnu\nThirumeniyaake chora-thuduthude olikkunnu\nArikalhinnarishamo… kurhayunnillalpavume\nKurishil tharakkayennu - theruthere vilhikkunnu\n\n-deva...\n\n4. Karunha thellumillathe-arikalh chuzhannukondu\nShirassil mulhmudi vechu - thirumukham thuppi bhaara-\nKkurishingeduppichayyo - karayettidunnithaa kaal-\nVary malayinkal thanne kurishicheeduvaanayi\n\n-deva…\n\n5. Kuttamattavar paapa-ppettavan pol pokunnu\nDushtar koottam churannu - ettam pankam cheyunnu\nPettamaathangayyo - pottikkaranjeedunnu\nUtta naarimaar koottam - ethrayumalarhunnu-\n\n-deva…\n\n6. Ethrayum kanivullha - karthave! Bharthave! Ee\nChatha chellham paapime-lethra sneham ninakku\nKarthave! Nee ninte raajyathinkal varumbolee-\nBhrithyaneyum koodeyangorthu kondeedenhame-\n-deva...\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1330.0,
+      "image": "../../choir/KK-0139-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0139-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Deva devanannanan - kurisheduthu\n\nPovathu kaanhmeen priyare\n\nKaavilundaaya shaapam - povanihathil vannu\nNovettu thalharnayyo! Chaavaanay golgodhaavil\n\n-deva…"
+    },
+    "1": {
+      "manglish": "1. Paramapithavinude thirumaarvilirunnavan\nParamageethangal sada - parichil kettirrunnavan\nParamadrohikalhaakum - naranil karalhalinju\nSarvamahimayum vi-tturvviyinkal vannayyo!\n\n-deva…"
+    },
+    "2": {
+      "manglish": "2. Kuttamavan kani-vatta paathakanaale\nOttapettu dushtaraal - ketti variyapettu\nDushtakaikalhaaladi - pettuzhutha nilampol\nKashtam! Than thirumeni - muttum uzhunnuvaadi\n-deva…"
+    },
+    "3": {
+      "manglish": "3. Thirumukhaambujithamithaa adikalhaal vaadidunnu\nThirumeniyaake chora-thuduthude olikkunnu\nArikalhinnarishamo… kurhayunnillalpavume\nKurishil tharakkayennu - theruthere vilhikkunnu\n\n-deva..."
+    },
+    "4": {
+      "manglish": "4. Karunha thellumillathe-arikalh chuzhannukondu\nShirassil mulhmudi vechu - thirumukham thuppi bhaara-\nKkurishingeduppichayyo - karayettidunnithaa kaal-\nVary malayinkal thanne kurishicheeduvaanayi\n\n-deva…"
+    },
+    "5": {
+      "manglish": "5. Kuttamattavar paapa-ppettavan pol pokunnu\nDushtar koottam churannu - ettam pankam cheyunnu\nPettamaathangayyo - pottikkaranjeedunnu\nUtta naarimaar koottam - ethrayumalarhunnu-\n\n-deva…"
+    },
+    "6": {
+      "manglish": "6. Ethrayum kanivullha - karthave! Bharthave! Ee\nChatha chellham paapime-lethra sneham ninakku\nKarthave! Nee ninte raajyathinkal varumbolee-\nBhrithyaneyum koodeyangorthu kondeedenhame-\n-deva...\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

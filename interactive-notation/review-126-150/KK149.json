@@ -1,0 +1,73 @@
+{
+  "song": "KK-0149",
+  "title": "Pilarnnoru Paaraye",
+  "malTitle": "പിളർന്നൊരു പാറയെ",
+  "source": "Rock of Ages, cleft for me\n- A.M. Toplady\n1. Pilharnnoru paarayé\nNinnil njaan marayattey\nThuranna Nin chankiley\nRaktham jalam paapathey\nNeekki sukham nalkattey\nMuttum rakshikka enney\n\n2. Kalpana kaaththiduvaan\nOttum praapthanalley njaan\nVairaagyam eriyaalum\nKannhuneer chorinjaalum\nVannidaa paapanaasham\nNee thaan rakshikka venham\n\n3. Verum kayyaai njaanangu\nKrooshil maathram nambunnu\nNagnan njaan Nin vasthram thaa\nHeenan njaan nin kripa thaa\nMlechchanaai varunnithaa\nSwachchanaakku rakshakaa\n\n4. Ennilodunnee shwaasam\nVitten kanh mangum neram\nSwarloka bhaagyam chernnu\nNinney njaan kanhunnannu\nPilharnnoru paarayé\nNinnil njaan marayattey\n          (Rev. T. Koshy)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2,
+    3
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1144.7103825136612,
+      "image": "../../choir/KK-0149-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 1150.6775956284152,
+      "image": "../../choir/KK-0149-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 3,
+      "width": 910,
+      "height": 1378.4262295081967,
+      "image": "../../choir/KK-0149-notation-3.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0149-malayalam-1.jpg",
+    "../../choir/KK-0149-malayalam-2.jpg",
+    "../../choir/KK-0149-malayalam-3.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Rock of Ages, cleft for me\n- A.M. Toplady"
+    },
+    "1": {
+      "manglish": "1. Pilharnnoru paarayé\nNinnil njaan marayattey\nThuranna Nin chankiley\nRaktham jalam paapathey\nNeekki sukham nalkattey\nMuttum rakshikka enney"
+    },
+    "2": {
+      "manglish": "2. Kalpana kaaththiduvaan\nOttum praapthanalley njaan\nVairaagyam eriyaalum\nKannhuneer chorinjaalum\nVannidaa paapanaasham\nNee thaan rakshikka venham"
+    },
+    "3": {
+      "manglish": "3. Verum kayyaai njaanangu\nKrooshil maathram nambunnu\nNagnan njaan Nin vasthram thaa\nHeenan njaan nin kripa thaa\nMlechchanaai varunnithaa\nSwachchanaakku rakshakaa"
+    },
+    "4": {
+      "manglish": "4. Ennilodunnee shwaasam\nVitten kanh mangum neram\nSwarloka bhaagyam chernnu\nNinney njaan kanhunnannu\nPilharnnoru paarayé\nNinnil njaan marayattey\n          (Rev. T. Koshy)"
+    }
+  }
+}

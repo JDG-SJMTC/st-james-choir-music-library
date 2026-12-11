@@ -1,0 +1,77 @@
+{
+  "song": "KK-0143",
+  "title": "Enthoranpithappane",
+  "malTitle": "എന്തൊരൻപിതപ്പനേ",
+  "source": "Enthoranpithappane! Ee paapimel -\nEnthoranpithappane\n\n\nEndarkone! Nee ee chandaalha drohiyil\n\nKondoranpu parhayendunnathengane?\n-enthor…\n\n1. Anpolum thamburaane! Ninte mahaa anpullhoru makane!\nInpam nirhanjullha - ninmadiyilninnu\nThumbam nirhanja paarinkalayachathum\n\n\n-enthor…\n\n2. Kanhmanhiyaam ninmakan - poonkaavinkal veenhirnnathum\nPonnin thirumeni thannilninnu chora\nMannhil veenhathum ninkannhengane kandu?\n\n-enthor…\n\n3. Karunhayatta yoodanmaar - ninmakante thirumeniyaake naadha!\nKoradaavu kondadichuzhitha nilamaakki\nKurishippathinaai-kkurisheduppikkunnu\n\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n\n4. Daaham vishappu kondu thalharnnu kaikaalkalh kuzhanjidunnu\nDehamazhalunnu dehiyuzhalunnu\nSneham perukunnee paathakanodayyo\n\n\n-enthor…\n\n5. Shathrukkal madhyekoode-pokunnitha-kuttamatta kunjaadu\nkashtam ! yerushalem - puthrikalh kandu maa-\nRathadichayyo vaa vittalarhidunnu\n\n\n-enthor…\n\n6. Karunha niranjavan than - kaikaalkalhe kurishil virichidunnu\nKarunhayatta dushtarkroora kaikalhaale\nKurishodu cherthaanhi vecheedunnaiyyayyo\n\n-enthor…\n\n7. Aakashambhoomi madhye - ninte makan ha ha thoongidunnayyo!\nKaalkarangalhude chorayozhukunnu\nVekunnu nin kopaththeeyinkal veenhavan\n\n-enthor…\n\n8. Daivame! En daivame! Enthu kondu kaivedinjathennenee\nEvamithaa ninte eka makan thante\nVaa vittalarhunnu nee kelhkkunnillottum\n\n\n-enthor…\n\n9. Chanku thurhannozhuki-yathaam rakthathinkalenne kazhuki\nPonkaram kondu nadathi puthushaale-\nMinkal cherkka yeshu-sankethame enne\n\n\n-enthor…\n\n10. Ippuzhuvineyithra snehippathippane enthullhu njan?\nIppinhyathinnadiyaanenthu cheyendu?\nAbba! Pithaave! Mahathwam ninakkennum\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 962.114537444934,
+      "image": "../../choir/KK-0143-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0143-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Enthoranpithappane! Ee paapimel -\nEnthoranpithappane\n\n\nEndarkone! Nee ee chandaalha drohiyil\n\nKondoranpu parhayendunnathengane?\n-enthor…"
+    },
+    "1": {
+      "manglish": "1. Anpolum thamburaane! Ninte mahaa anpullhoru makane!\nInpam nirhanjullha - ninmadiyilninnu\nThumbam nirhanja paarinkalayachathum\n\n\n-enthor…"
+    },
+    "2": {
+      "manglish": "2. Kanhmanhiyaam ninmakan - poonkaavinkal veenhirnnathum\nPonnin thirumeni thannilninnu chora\nMannhil veenhathum ninkannhengane kandu?\n\n-enthor…"
+    },
+    "3": {
+      "manglish": "3. Karunhayatta yoodanmaar - ninmakante thirumeniyaake naadha!\nKoradaavu kondadichuzhitha nilamaakki\nKurishippathinaai-kkurisheduppikkunnu\n\n\n-enthor…"
+    },
+    "4": {
+      "manglish": "4. Daaham vishappu kondu thalharnnu kaikaalkalh kuzhanjidunnu\nDehamazhalunnu dehiyuzhalunnu\nSneham perukunnee paathakanodayyo\n\n\n-enthor…"
+    },
+    "5": {
+      "manglish": "5. Shathrukkal madhyekoode-pokunnitha-kuttamatta kunjaadu\nkashtam ! yerushalem - puthrikalh kandu maa-\nRathadichayyo vaa vittalarhidunnu\n\n\n-enthor…"
+    },
+    "6": {
+      "manglish": "6. Karunha niranjavan than - kaikaalkalhe kurishil virichidunnu\nKarunhayatta dushtarkroora kaikalhaale\nKurishodu cherthaanhi vecheedunnaiyyayyo\n\n-enthor…"
+    },
+    "7": {
+      "manglish": "7. Aakashambhoomi madhye - ninte makan ha ha thoongidunnayyo!\nKaalkarangalhude chorayozhukunnu\nVekunnu nin kopaththeeyinkal veenhavan\n\n-enthor…"
+    },
+    "8": {
+      "manglish": "8. Daivame! En daivame! Enthu kondu kaivedinjathennenee\nEvamithaa ninte eka makan thante\nVaa vittalarhunnu nee kelhkkunnillottum\n\n\n-enthor…"
+    },
+    "9": {
+      "manglish": "9. Chanku thurhannozhuki-yathaam rakthathinkalenne kazhuki\nPonkaram kondu nadathi puthushaale-\nMinkal cherkka yeshu-sankethame enne\n\n\n-enthor…"
+    },
+    "10": {
+      "manglish": "10. Ippuzhuvineyithra snehippathippane enthullhu njan?\nIppinhyathinnadiyaanenthu cheyendu?\nAbba! Pithaave! Mahathwam ninakkennum\n\n-enthor…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

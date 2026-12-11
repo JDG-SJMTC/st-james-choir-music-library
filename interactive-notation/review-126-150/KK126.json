@@ -1,0 +1,362 @@
+{
+  "song": "KK-0126",
+  "title": "Yeshu Innu Janichu",
+  "malTitle": "യേശു ഇന്നു ജനിച്ചു",
+  "source": "Tune: Here we suffer\n\n1. Yeshu innu janichchu Daivam avatharichchu\nNammé rakshichcheedaan\n\nDaivaththinu sthothram Sthothram, sthothram, Sthothram,\nDaivaththinu sthothram - Naamellaarum paadenham\n\n2. Daavidintey graamaththil Bethlehem nagaraththil\nYeshu bhoojaathanaai\n\n\n\n\n-Daivaththinu...\n\n3 Daiva doothanmaar vannu Lokarod ariyichchu\nEe suvisheshaththey\n\n\n\n\n-Daivaththinu...\n\n4. Daivththinu mahathwam Marthyaril prasaadavum\nSamboornhamaai vannu\n\n\n\n\n-Daivaththinu...\n\n5. Yudanmaarakhilavum Shesham sarva janavum\nAikyamaayi paadenham\n\n\n\n\n-Daivaththinu...",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-126-150/KK126-page-1-system-1.png",
+      "width": 910,
+      "height": 467.914847161572,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                25,
+                56
+              ]
+            ],
+            "2": [
+              [
+                199,
+                236
+              ]
+            ],
+            "3": [
+              [
+                292,
+                327
+              ]
+            ],
+            "4": [
+              [
+                380,
+                416
+              ]
+            ],
+            "5": [
+              [
+                471,
+                503
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ദാവീദിന്റെ ഗ്രാമത്തിൽ ബേത്‌ലഹേം ന"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദൈവദൂതന്മാർ വന്നു ലോകരോടറി"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദൈവത്തിനു മഹത്വം മർത്യരിൽ പ്ര"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "യൂദന്മാരഖിലവും ശേഷം സർവ്വ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-126-150/KK126-page-1-system-2.png",
+      "width": 910,
+      "height": 287.1069868995633,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                56,
+                89
+              ]
+            ],
+            "2": [
+              [
+                236,
+                267
+              ]
+            ],
+            "3": [
+              [
+                327,
+                354
+              ]
+            ],
+            "4": [
+              [
+                416,
+                445
+              ]
+            ],
+            "5": [
+              [
+                504,
+                532
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ഗരത്തിൽ യേശു ഭൂജാതനായ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "യിച്ചു ഈ സുവിശേഷത്തെ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "സാദവും സമ്പൂർണ്ണമായ് വന്നു"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ജനവും ഐക്യമായ് പാടണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-126-150/KK126-page-1-system-3.png",
+      "width": 910,
+      "height": 317.90393013100436,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                146
+              ]
+            ],
+            "2": [
+              [
+                91,
+                146
+              ]
+            ],
+            "3": [
+              [
+                91,
+                146
+              ]
+            ],
+            "4": [
+              [
+                91,
+                146
+              ]
+            ],
+            "5": [
+              [
+                91,
+                146
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-126-150/KK126-page-1-system-4.png",
+      "width": 910,
+      "height": 312.9366812227074,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                194
+              ]
+            ],
+            "2": [
+              [
+                147,
+                194
+              ]
+            ],
+            "3": [
+              [
+                147,
+                194
+              ]
+            ],
+            "4": [
+              [
+                147,
+                194
+              ]
+            ],
+            "5": [
+              [
+                147,
+                194
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The last two systems are the shared chorus. Check the verse word that carries into system 2."
+}

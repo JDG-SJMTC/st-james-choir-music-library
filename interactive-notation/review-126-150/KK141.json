@@ -1,0 +1,49 @@
+{
+  "song": "KK-0141",
+  "title": "Veenal Seeyon Kumari",
+  "malTitle": "വീണാൾ സീയോൻ കുമാരി",
+  "source": "Veenhaal seeyon kumaari thaanhaal azhalaazhiyil\nPraanha naadhantey thirumeni krushinmel kandu veenhaal\n\nKaanhunnithaarayyo en praanha naathano krushil\nAanhimel thoongunnithennaananda mo?\nNjaanini pokunnithengo? Idam ethum\nKaanhunnillenikkayyo kaanhunilley\nMaanuvelaney enney thaaney vittunee poyo?\nMaanasaththinkalidi veenhey ennangalari.\n\n1. Mannaa! Kripaakkadaley ennullha murukunney\nEnney anpodu nokkidunna thaaley\nEnnil premaththeeyayyo nannaai jwalippikkum thri\nkkannhenthayyo thirumun vannu ninnum\nOnnu polum nokkaathey nannayadachchirikku\nnnennangaval cholliyum kannheer chorinjum kondu\n\n-veenhal...\n\n2. Aruma yodenney muththum thiruvaayil ninnozhuki\nVarunna thènum paalumaam parama bhojyam\nParipurnnhamai paidaaham Viravodozhichchennullhil\nparamaanandam tharumey parama kaantha\nAruma kaanthayulhventhu Thirumunnithaa ninnu nin\nThiruvaayadanjathenthenn alariyalari kondu\n\n\n-veenhal...\n\n\n\n\n\n\n\n\n\n\n\n3. Ennil vachchittullhoru ninnullhiley priyaththaal\nKannhey! Priyé en praavé ennu cholli\nEnnirukannanghalil vannu chumbanam cheithu\nennullhellaam kavarum vannhamayyo\nEnneyththangiththazhuku m ponnin karangalhayyo\nPonney! Krushil virippaan vanno sangathi ennu\n\n\n-veenhal…\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1133.7541163556532,
+      "image": "../../choir/KK-0141-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0141-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Veenhaal seeyon kumaari thaanhaal azhalaazhiyil\nPraanha naadhantey thirumeni krushinmel kandu veenhaal\n\nKaanhunnithaarayyo en praanha naathano krushil\nAanhimel thoongunnithennaananda mo?\nNjaanini pokunnithengo? Idam ethum\nKaanhunnillenikkayyo kaanhunilley\nMaanuvelaney enney thaaney vittunee poyo?\nMaanasaththinkalidi veenhey ennangalari."
+    },
+    "1": {
+      "manglish": "1. Mannaa! Kripaakkadaley ennullha murukunney\nEnney anpodu nokkidunna thaaley\nEnnil premaththeeyayyo nannaai jwalippikkum thri\nkkannhenthayyo thirumun vannu ninnum\nOnnu polum nokkaathey nannayadachchirikku\nnnennangaval cholliyum kannheer chorinjum kondu\n\n-veenhal..."
+    },
+    "2": {
+      "manglish": "2. Aruma yodenney muththum thiruvaayil ninnozhuki\nVarunna thènum paalumaam parama bhojyam\nParipurnnhamai paidaaham Viravodozhichchennullhil\nparamaanandam tharumey parama kaantha\nAruma kaanthayulhventhu Thirumunnithaa ninnu nin\nThiruvaayadanjathenthenn alariyalari kondu\n\n\n-veenhal..."
+    },
+    "3": {
+      "manglish": "3. Ennil vachchittullhoru ninnullhiley priyaththaal\nKannhey! Priyé en praavé ennu cholli\nEnnirukannanghalil vannu chumbanam cheithu\nennullhellaam kavarum vannhamayyo\nEnneyththangiththazhuku m ponnin karangalhayyo\nPonney! Krushil virippaan vanno sangathi ennu\n\n\n-veenhal…\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

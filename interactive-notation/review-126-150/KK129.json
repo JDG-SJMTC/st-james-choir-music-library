@@ -1,0 +1,61 @@
+{
+  "song": "KK-0129",
+  "title": "Kelka Doothasalswaram",
+  "malTitle": "കേൾക്ക ദൂതസൽസ്വരം",
+  "source": "Hark the herald angels sing\n\n1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham\n\n2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…\n\n\n\n\n\n\n\n\n\n\n\n3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…\n\n4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1387.377049180328,
+      "image": "../../choir/KK-0129-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 491.3800657174151,
+      "image": "../../choir/KK-0129-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0129-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Hark the herald angels sing"
+    },
+    "1": {
+      "manglish": "1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham"
+    },
+    "2": {
+      "manglish": "2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…"
+    },
+    "3": {
+      "manglish": "3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…"
+    },
+    "4": {
+      "manglish": "4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…"
+    }
+  }
+}
