@@ -4,14 +4,18 @@
   "malTitle": "വരികസുരാധിപ പരമപരാ",
   "source": "Varika suraadhipa Parama Paraa! Nin\nKarunhaasanam vazhiyaay sabhayil (2)\n\nOru manassodey nin thirubhavaney\nParichodadiyaar varunnathukaanh\n\n-Varika...\n\n1. Bhakthiyodadiyar Nin Thrippaadaththil\n    Praarthana cheithu varam labhippaan\n    Nithyavum nin parishudhdhaathma\n    Shakthi thannarulhaan bhajichcheedumbol\n-Varika...\n\n2. Thirumanassiney kurichochoru manassaay\n    Iruvaro moovaro varunnidaththil\n    Karunhayodey ezhunnarulhumannu\n    Thiruvaachaa arulhiya paramasuthaa\n\n-Varika...\n\n3. Vannadiyaarudey kanhmashavum\n    Thinmayasheshavum durmanassum\n    Onnodasheshavum neekkidenham\n    Ennum mokshey adiyaar nilpaan\n\n-Varika...\n\n4. Dootharudey sthuthiyil vasikkum\n    Neethiswaroopanaam Yehovaaykkum\n    Bhoothala Rakshaka Mashihaaykkum\n    Parishudhdhathamavinum sthothram\n\n-Varika...\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,345 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK18-page-1-system-1.png",
       "width": 910,
-      "height": 748.0,
-      "image": "../../choir/KK-0018-notation-1.jpg",
-      "lanes": []
+      "height": 322.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                155,
+                192
+              ]
+            ],
+            "2": [
+              [
+                328,
+                366
+              ]
+            ],
+            "3": [
+              [
+                493,
+                521
+              ]
+            ],
+            "4": [
+              [
+                639,
+                670
+              ]
+            ],
+            "9": [
+              [
+                0,
+                35
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ഭക്തിയോടടിയാർ നിൻ തൃപ്പാദത്തിൽ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "തിരുമനസ്സിനെക്കുറിച്ചൊരു മനസ്സായ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "വന്നടിയാരുടെ കന്മഷവും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദൂതരുടെ സ്തുതിയിൽ വസിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK18-page-1-system-2.png",
+      "width": 910,
+      "height": 155.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                197,
+                232
+              ]
+            ],
+            "2": [
+              [
+                371,
+                402
+              ]
+            ],
+            "3": [
+              [
+                526,
+                555
+              ]
+            ],
+            "4": [
+              [
+                675,
+                706
+              ]
+            ],
+            "9": [
+              [
+                36,
+                68
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "പ്രാർത്ഥന ചെയ്തു വരം ലഭിപ്പാൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ഇരുവരോ മൂവരോ വരുന്നിടത്തിൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "തിന്മയശേഷവും ദുർമനസ്സും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നീതിസ്വരൂപനാം യഹോവായ്ക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK18-page-1-system-3.png",
+      "width": 910,
+      "height": 116.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                237,
+                268
+              ]
+            ],
+            "2": [
+              [
+                407,
+                437
+              ]
+            ],
+            "3": [
+              [
+                560,
+                588
+              ]
+            ],
+            "4": [
+              [
+                711,
+                743
+              ]
+            ],
+            "9": [
+              [
+                74,
+                106
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "നിത്യവും നിൻ പരിശുദ്ധാത്മാ-"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "കരുണയോടെ എഴുന്നരുളുമെന്നു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഒന്നോടശേഷവും നീക്കിടേണം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ഭൂതലരക്ഷക മശിഹായ്ക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK18-page-1-system-4.png",
+      "width": 910,
+      "height": 155.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                273,
+                312
+              ]
+            ],
+            "2": [
+              [
+                442,
+                476
+              ]
+            ],
+            "3": [
+              [
+                593,
+                622
+              ]
+            ],
+            "4": [
+              [
+                748,
+                780
+              ]
+            ],
+            "9": [
+              [
+                107,
+                138
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ശക്തി തന്നരുളാൻ ഭജിച്ചിടുമ്പോൾ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "തിരുവാചാ അരുളിയ പരമസുതാ!"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "എന്നും മോക്ഷേ അടിയാർ നിൽപ്പാൻ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പരിശുദ്ധാത്മാവിനും സ്തോത്രം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0018-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Varika suraadhipa Parama Paraa! Nin\nKarunhaasanam vazhiyaay sabhayil (2)\n\nOru manassodey nin thirubhavaney\nParichodadiyaar varunnathukaanh\n\n-Varika..."
-    },
-    "1": {
-      "manglish": "1. Bhakthiyodadiyar Nin Thrippaadaththil\n    Praarthana cheithu varam labhippaan\n    Nithyavum nin parishudhdhaathma\n    Shakthi thannarulhaan bhajichcheedumbol\n-Varika..."
-    },
-    "2": {
-      "manglish": "2. Thirumanassiney kurichochoru manassaay\n    Iruvaro moovaro varunnidaththil\n    Karunhayodey ezhunnarulhumannu\n    Thiruvaachaa arulhiya paramasuthaa\n\n-Varika..."
-    },
-    "3": {
-      "manglish": "3. Vannadiyaarudey kanhmashavum\n    Thinmayasheshavum durmanassum\n    Onnodasheshavum neekkidenham\n    Ennum mokshey adiyaar nilpaan\n\n-Varika..."
-    },
-    "4": {
-      "manglish": "4. Dootharudey sthuthiyil vasikkum\n    Neethiswaroopanaam Yehovaaykkum\n    Bhoothala Rakshaka Mashihaaykkum\n    Parishudhdhathamavinum sthothram\n\n-Varika...\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed refrain. After the verse, return to the opening and sing through Fine on system 2."
 }

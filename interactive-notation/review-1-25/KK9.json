@@ -4,7 +4,6 @@
   "malTitle": "എൻ ആത്മാവിൻ ആദിത്യനേ",
   "source": "‘Sun of my Soul’\n- John Keble\n1. En aathmaavin aadithyané\nEn priya rakshaakarané\nNee vasikkilen sameepé\nRaathri pakal polaakumé\n\n2. Bhoojaathamaam megham athaal\nMarappaan ninnil ninnenney\nIdayaakkaruthey raavil\nKaakkanhey sarvashakthaney\n\n3. Kanhmayangi njaan nidrayil\nKidakkumbolh ksheenhathayil\nEn rakshakaa nin madiyil\nVishramikkunnenorppikka\n\n4. Ninne koodaathey jeevippaan\nPaathramalley onninaalum\nSandhyayil koodey irippaan\nUshassolham nee vannaalum\n5. Illaathaakaan bhayam lesham\nRaavinn irulhathinaalum\nEn sameepey venham vaasam\nKaividalley orikkalum\n\n6. Thetti alanjeedunnorum\nMathsaripporum sarvarum\nPaapanidra cheitheedaaivaan\nKripaavèla thudarnnarulh.\n\n7. Dukhithannu kaaval neeyey\nAgathikku dhanam neeyey\nKarayunnavantey nidra\nShishuvin samamaakkuka\n\n8. Unharum samayam vannu\nVaazhththanham arikey ninnu\nRaajyam cherumvarey sneham\nThannil vazhi nadathenham",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -14,9 +13,7 @@
     7,
     8
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -24,46 +21,596 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK9-page-1-system-1.png",
       "width": 910,
-      "height": 936.9112814895948,
-      "image": "../../choir/KK-0009-notation-1.jpg",
-      "lanes": []
+      "height": 438.5542168674699,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              135,
+              689
+            ],
+            [
+              696,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                33,
+                57
+              ],
+              [
+                58,
+                66
+              ]
+            ],
+            "2": [
+              [
+                132,
+                160
+              ],
+              [
+                161,
+                170
+              ]
+            ],
+            "3": [
+              [
+                242,
+                268
+              ],
+              [
+                269,
+                277
+              ]
+            ],
+            "4": [
+              [
+                350,
+                377
+              ],
+              [
+                378,
+                387
+              ]
+            ],
+            "5": [
+              [
+                459,
+                486
+              ],
+              [
+                487,
+                498
+              ]
+            ],
+            "6": [
+              [
+                563,
+                585
+              ],
+              [
+                586,
+                595
+              ]
+            ],
+            "7": [
+              [
+                668,
+                693
+              ],
+              [
+                694,
+                703
+              ]
+            ],
+            "8": [
+              [
+                767,
+                788
+              ],
+              [
+                789,
+                803
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                135,
+                689,
+                "ഭൂജാതമാം മേഘം അതാൽ"
+              ],
+              [
+                696,
+                885,
+                "മറപ്പാൻ"
+              ]
+            ],
+            "3": [
+              [
+                135,
+                689,
+                "കൺമയങ്ങി ഞാൻ നിദ്രയിൽ"
+              ],
+              [
+                696,
+                885,
+                "കിടക്കും"
+              ]
+            ],
+            "4": [
+              [
+                135,
+                689,
+                "നിന്നെക്കൂടാതെ ജീവിപ്പാൻ"
+              ],
+              [
+                696,
+                885,
+                "പാത്രമ"
+              ]
+            ],
+            "5": [
+              [
+                135,
+                689,
+                "ഇല്ലാതാകാൻ ഭയം ലേശം"
+              ],
+              [
+                696,
+                885,
+                "രാവിന്നിരു"
+              ]
+            ],
+            "6": [
+              [
+                135,
+                689,
+                "തെറ്റി അലഞ്ഞിടുന്നോരും"
+              ],
+              [
+                696,
+                885,
+                "മത്സരിപ്പോ"
+              ]
+            ],
+            "7": [
+              [
+                135,
+                689,
+                "ദുഃഖിതന്നു കാവൽ നീയേ"
+              ],
+              [
+                696,
+                885,
+                "അഗതിക്കു"
+              ]
+            ],
+            "8": [
+              [
+                135,
+                689,
+                "ഉണരും സമയം വന്നു"
+              ],
+              [
+                696,
+                885,
+                "വാഴ്ത്തണം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK9-page-1-system-2.png",
+      "width": 910,
+      "height": 239.21139101861993,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              509
+            ],
+            [
+              517,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                67,
+                80
+              ],
+              [
+                81,
+                95
+              ]
+            ],
+            "2": [
+              [
+                171,
+                187
+              ],
+              [
+                188,
+                203
+              ]
+            ],
+            "3": [
+              [
+                277,
+                296
+              ],
+              [
+                297,
+                313
+              ]
+            ],
+            "4": [
+              [
+                387,
+                402
+              ],
+              [
+                403,
+                420
+              ]
+            ],
+            "5": [
+              [
+                498,
+                510
+              ],
+              [
+                511,
+                529
+              ]
+            ],
+            "6": [
+              [
+                595,
+                609
+              ],
+              [
+                610,
+                625
+              ]
+            ],
+            "7": [
+              [
+                704,
+                717
+              ],
+              [
+                718,
+                733
+              ]
+            ],
+            "8": [
+              [
+                804,
+                816
+              ],
+              [
+                817,
+                836
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                509,
+                "നിന്നിൽ നിന്നെന്നെ"
+              ],
+              [
+                517,
+                886,
+                "ഇടയാക്കരുതേ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                509,
+                "പോൾ ക്ഷീണതയിൽ"
+              ],
+              [
+                517,
+                886,
+                "എൻ രക്ഷകാ നിൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                509,
+                "ല്ലേ ഒന്നിനാലും"
+              ],
+              [
+                517,
+                886,
+                "സന്ധ്യയിൽ കൂടെ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                509,
+                "ളതിനാലും"
+              ],
+              [
+                517,
+                886,
+                "എൻ സമീപേ വേണം"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                509,
+                "രും സർവ്വരും"
+              ],
+              [
+                517,
+                886,
+                "പാപനിദ്ര ചെയ്"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                509,
+                "ധനം നീയേ"
+              ],
+              [
+                517,
+                886,
+                "കരയുന്നവന്റെ"
+              ]
+            ],
+            "8": [
+              [
+                110,
+                509,
+                "അരികെ നിന്നു"
+              ],
+              [
+                517,
+                886,
+                "രാജ്യം ചേരുംവരെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK9-page-1-system-3.png",
+      "width": 910,
+      "height": 259.1456736035049,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              287
+            ],
+            [
+              294,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                96,
+                103
+              ],
+              [
+                104,
+                127
+              ]
+            ],
+            "2": [
+              [
+                204,
+                210
+              ],
+              [
+                211,
+                237
+              ]
+            ],
+            "3": [
+              [
+                314,
+                321
+              ],
+              [
+                322,
+                345
+              ]
+            ],
+            "4": [
+              [
+                421,
+                429
+              ],
+              [
+                430,
+                455
+              ]
+            ],
+            "5": [
+              [
+                530,
+                536
+              ],
+              [
+                537,
+                558
+              ]
+            ],
+            "6": [
+              [
+                625,
+                637
+              ],
+              [
+                638,
+                663
+              ]
+            ],
+            "7": [
+              [
+                734,
+                739
+              ],
+              [
+                740,
+                762
+              ]
+            ],
+            "8": [
+              [
+                837,
+                843
+              ],
+              [
+                844,
+                869
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                287,
+                "രാവിൽ"
+              ],
+              [
+                294,
+                884,
+                "കാക്കണേ സർവ്വശക്തനേ!"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                287,
+                "മടിയിൽ"
+              ],
+              [
+                294,
+                884,
+                "വിശ്രമിക്കുന്നെന്നോർക്കുക"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                287,
+                "ഇരിപ്പാൻ"
+              ],
+              [
+                294,
+                884,
+                "ഉഷസ്സോളം നീ വന്നാലും"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                287,
+                "വാസം"
+              ],
+              [
+                294,
+                884,
+                "കൈവിടല്ലേ ഒരിക്കലും"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                287,
+                "തിടായ്‌വാൻ"
+              ],
+              [
+                294,
+                884,
+                "കൃപാവേല തുടർന്നരുൾ."
+              ]
+            ],
+            "7": [
+              [
+                110,
+                287,
+                "നിദ്ര"
+              ],
+              [
+                294,
+                884,
+                "ശിശുവിൻ സമമാക്കുക"
+              ]
+            ],
+            "8": [
+              [
+                110,
+                287,
+                "സ്നേഹം"
+              ],
+              [
+                294,
+                884,
+                "തന്നിൽ വഴി നടത്തേണം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0009-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "‘Sun of my Soul’\n- John Keble"
-    },
-    "1": {
-      "manglish": "1. En aathmaavin aadithyané\nEn priya rakshaakarané\nNee vasikkilen sameepé\nRaathri pakal polaakumé"
-    },
-    "2": {
-      "manglish": "2. Bhoojaathamaam megham athaal\nMarappaan ninnil ninnenney\nIdayaakkaruthey raavil\nKaakkanhey sarvashakthaney"
-    },
-    "3": {
-      "manglish": "3. Kanhmayangi njaan nidrayil\nKidakkumbolh ksheenhathayil\nEn rakshakaa nin madiyil\nVishramikkunnenorppikka"
-    },
-    "4": {
-      "manglish": "4. Ninne koodaathey jeevippaan\nPaathramalley onninaalum\nSandhyayil koodey irippaan\nUshassolham nee vannaalum"
-    },
-    "5": {
-      "manglish": "5. Illaathaakaan bhayam lesham\nRaavinn irulhathinaalum\nEn sameepey venham vaasam\nKaividalley orikkalum"
-    },
-    "6": {
-      "manglish": "6. Thetti alanjeedunnorum\nMathsaripporum sarvarum\nPaapanidra cheitheedaaivaan\nKripaavèla thudarnnarulh."
-    },
-    "7": {
-      "manglish": "7. Dukhithannu kaaval neeyey\nAgathikku dhanam neeyey\nKarayunnavantey nidra\nShishuvin samamaakkuka"
-    },
-    "8": {
-      "manglish": "8. Unharum samayam vannu\nVaazhththanham arikey ninnu\nRaajyam cherumvarey sneham\nThannil vazhi nadathenham"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the later-stanza word breaks at the start of systems 2 and 3."
 }
