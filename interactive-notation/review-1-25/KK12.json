@@ -20,40 +20,391 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK12-page-1-system-1.png",
       "width": 910,
-      "height": 777.2707182320441,
-      "image": "../../choir/KK-0012-notation-1.jpg",
-      "lanes": []
+      "height": 334.83977900552486,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              132,
+              462
+            ],
+            [
+              469,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                2,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "3": [
+              [
+                231,
+                252
+              ],
+              [
+                253,
+                284
+              ]
+            ],
+            "5": [
+              [
+                454,
+                472
+              ],
+              [
+                473,
+                503
+              ]
+            ],
+            "7": [
+              [
+                679,
+                702
+              ],
+              [
+                703,
+                735
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                132,
+                462,
+                "മന്നിടം തന്നിലിന്നും"
+              ],
+              [
+                469,
+                886,
+                "പലജനം ഖിന്നരായ് മേവിടുമ്പോൾ"
+              ]
+            ],
+            "5": [
+              [
+                132,
+                462,
+                "എൻ കരുണേശനുടെ"
+              ],
+              [
+                469,
+                886,
+                "ബലമെഴും തങ്കനാമമെനിക്കു"
+              ]
+            ],
+            "7": [
+              [
+                132,
+                462,
+                "ശാന്തതയോടു കർത്താ"
+              ],
+              [
+                469,
+                886,
+                "തിരുമുമ്പിൽ ചന്തമായിന്നുറങ്ങി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK12-page-1-system-2.png",
+      "width": 910,
+      "height": 143.79005524861878,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              89,
+              555
+            ],
+            [
+              563,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                56,
+                89
+              ],
+              [
+                90,
+                113
+              ]
+            ],
+            "3": [
+              [
+                285,
+                304
+              ],
+              [
+                305,
+                337
+              ]
+            ],
+            "5": [
+              [
+                504,
+                525
+              ],
+              [
+                526,
+                559
+              ]
+            ],
+            "7": [
+              [
+                736,
+                765
+              ],
+              [
+                766,
+                796
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                89,
+                555,
+                "നിന്നടിയാനു സുഖം"
+              ],
+              [
+                563,
+                885,
+                "തന്ന കൃപ വന്ദനീയം പരനേ"
+              ]
+            ],
+            "5": [
+              [
+                89,
+                555,
+                "സങ്കേതപട്ടണമാം"
+              ],
+              [
+                563,
+                885,
+                "അതിലഹം ശങ്കയെന്യേ വസിക്കും"
+              ]
+            ],
+            "7": [
+              [
+                89,
+                555,
+                "സന്തോഷമോടുണരേണം"
+              ],
+              [
+                563,
+                885,
+                "ഞാൻ തിരുകാന്തി കണ്ടുല്ലസിപ്പാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK12-page-1-system-3.png",
+      "width": 910,
+      "height": 143.79005524861878,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              435
+            ],
+            [
+              442,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                118,
+                138
+              ],
+              [
+                139,
+                171
+              ]
+            ],
+            "4": [
+              [
+                342,
+                363
+              ],
+              [
+                364,
+                397
+              ]
+            ],
+            "6": [
+              [
+                564,
+                589
+              ],
+              [
+                590,
+                621
+              ]
+            ]
+          },
+          "malayalam": {
+            "4": [
+              [
+                104,
+                435,
+                "തെറ്റുകുറ്റങ്ങളെന്നിൽ"
+              ],
+              [
+                442,
+                886,
+                "വന്നതളവറ്റ നിന്റെ കൃപയാൽ"
+              ]
+            ],
+            "6": [
+              [
+                104,
+                435,
+                "വല്ലഭൻ നീയുറങ്ങാതെ"
+              ],
+              [
+                442,
+                886,
+                "നിന്നെന്നെ നല്ലപോൽ കാത്തിടുമ്പോൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK12-page-1-system-4.png",
+      "width": 910,
+      "height": 154.85082872928177,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              90,
+              436
+            ],
+            [
+              444,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                172,
+                194
+              ],
+              [
+                195,
+                226
+              ]
+            ],
+            "4": [
+              [
+                398,
+                420
+              ],
+              [
+                421,
+                449
+              ]
+            ],
+            "6": [
+              [
+                622,
+                640
+              ],
+              [
+                641,
+                674
+              ]
+            ]
+          },
+          "malayalam": {
+            "4": [
+              [
+                90,
+                436,
+                "മുറ്റും ക്ഷമിക്കണമേ"
+              ],
+              [
+                444,
+                885,
+                "അടിയനെ ഉറ്റുസ്നേഹിപ്പവനേ"
+              ]
+            ],
+            "6": [
+              [
+                90,
+                436,
+                "ഇല്ല രിപുഗണങ്ങൾ-"
+              ],
+              [
+                444,
+                885,
+                "ക്കധികാരമല്ലൽപ്പെടുത്തിടുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0012-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1.Innu pakal muzhuvan\nKarunhayodenney sookshichchavaney\nNanniyode thirunaamaththinu sadaa\nVandanam cheitheedunnen"
-    },
-    "2": {
-      "manglish": "2. Anna vastraadikalhum\nSukham belamenneevakal samastham\nThannadiyaaney nithyam\nPottidunna unnathan nee paraney"
-    },
-    "3": {
-      "manglish": "3. Mannidam thannilinnum\nPalajanam khinnaraai mevidumbol\nNinnadiyaanu sukham\nThanna kripa vandaneeyam paraney"
-    },
-    "4": {
-      "manglish": "4. Thettukuttangalhennil\nVannathalhavatta nintey kripayaal\nMuttum kshemikkenhamey\nAdiyaaney uttu snehippavaney"
-    },
-    "5": {
-      "manglish": "5. En karunheshanudey\nBelamezhum thankanaamam enikku\nSanketha pattanhamaam\nAthilaaham shankayennyey vasikkum"
-    },
-    "6": {
-      "manglish": "6. Vallabhan neeyurangaathey\nNinnenney nallapol kaathidumbol\nIlla ripuganhangal\nkkadikaaramallal peduththeeduvaan"
-    },
-    "7": {
-      "manglish": "7. Shaanthathayodu karthaa\nThirumunbil chanthamaayinnurangi\nSanthoshamod unharenham njaan\nthiru kaanthi kandullassippaan\n\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The score prints stanza 1 across systems 1–2 and stanza 2 across systems 3–4. The beta follows that pattern for subsequent odd and even stanzas."
 }

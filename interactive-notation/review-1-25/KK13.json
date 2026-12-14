@@ -4,7 +4,6 @@
   "malTitle": "സന്ധ്യേ സൂര്യാസ്തമന മുൻ",
   "source": "At even ere the sun was set – Canon.H.Twells\n1. Sandhyay sooryaasthamana mun\nVyaadikkaar karththan chuttumaai\nEthra aadhiyil kidannor\nEthra modamodey poyi\n2. Veendumithaa sandhyayinkal\nKashtapedunnoramenghal\nKaanhaathenkilum nee chaarey\nUndennarinju varunney\n3. Karthaney thaapam theerkkanham\nNjangalhil rogadukhithar\nNinney snehikkaththaavarum\nMun sneham vittorumundey\n4. Aakulachinthayaal palar\nSamshaya bhaaraththaal chilar\nDehamohaththaalum chilar\nKhedikkunnu! Raksha nee thaan\n\n5. Lokam maayayaai kandittum\nLokaththey vidaanjor chilar\nMithrangal drohichchittum nin\nMithrathwam thèdaanjor chilar\n6. Paapa bandham vidaanjathaal\nSwaasthyamillaarkum naathane\nNin sevaikkettam thalparan\nHriththil thettetam kaanhunnu\n7. Karththaa nee marthyanaayallo\nKashtadukhangal orkkum nee\nNaanhaththaal moodum vranhavum\nKaanhunnu nin kanh spashtamaai\n\n8. Innu nin sparsham phalikkum\nOnnum pizheykkaa nin vaakkum\nSandhyayithil kelhyaachana\nSwaasthyam nalki njangalhkellaam\n(P.V. Thommi)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -14,9 +13,7 @@
     7,
     8
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -24,46 +21,596 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK13-page-1-system-1.png",
       "width": 910,
-      "height": 928.9168490153173,
-      "image": "../../choir/KK-0013-notation-1.jpg",
-      "lanes": []
+      "height": 428.1181619256017,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              160,
+              670
+            ],
+            [
+              676,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                76
+              ],
+              [
+                77,
+                88
+              ]
+            ],
+            "2": [
+              [
+                158,
+                184
+              ],
+              [
+                185,
+                195
+              ]
+            ],
+            "3": [
+              [
+                262,
+                292
+              ],
+              [
+                293,
+                303
+              ]
+            ],
+            "4": [
+              [
+                373,
+                396
+              ],
+              [
+                397,
+                405
+              ]
+            ],
+            "5": [
+              [
+                486,
+                511
+              ],
+              [
+                512,
+                522
+              ]
+            ],
+            "6": [
+              [
+                603,
+                630
+              ],
+              [
+                631,
+                645
+              ]
+            ],
+            "7": [
+              [
+                720,
+                749
+              ],
+              [
+                750,
+                765
+              ]
+            ],
+            "8": [
+              [
+                843,
+                870
+              ],
+              [
+                871,
+                887
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                160,
+                670,
+                "വീണ്ടുമിതാ സന്ധ്യയിങ്കൽ"
+              ],
+              [
+                676,
+                886,
+                "കഷ്ടപ്പെടു"
+              ]
+            ],
+            "3": [
+              [
+                160,
+                670,
+                "കർത്തനേ! താപം തീർക്കണം"
+              ],
+              [
+                676,
+                886,
+                "ഞങ്ങളിൽ"
+              ]
+            ],
+            "4": [
+              [
+                160,
+                670,
+                "ആകുലചിന്തയാൽ പലർ"
+              ],
+              [
+                676,
+                886,
+                "സംശയ"
+              ]
+            ],
+            "5": [
+              [
+                160,
+                670,
+                "ലോകം മായയായ് കണ്ടിട്ടും"
+              ],
+              [
+                676,
+                886,
+                "ലോകത്തെ"
+              ]
+            ],
+            "6": [
+              [
+                160,
+                670,
+                "പാപബന്ധം വിടാഞ്ഞതാൽ"
+              ],
+              [
+                676,
+                886,
+                "സ്വാസ്ഥ്യമില്ലാ"
+              ]
+            ],
+            "7": [
+              [
+                160,
+                670,
+                "കർത്താ നീ മർത്ത്യനായല്ലോ"
+              ],
+              [
+                676,
+                886,
+                "കഷ്ടദുഃഖങ്ങൾ"
+              ]
+            ],
+            "8": [
+              [
+                160,
+                670,
+                "ഇന്നു നിൻ സ്പർശം ഫലിക്കും"
+              ],
+              [
+                676,
+                886,
+                "ഒന്നും പിഴയ്ക്കാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK13-page-1-system-2.png",
+      "width": 910,
+      "height": 247.91028446389495,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              590
+            ],
+            [
+              598,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                89,
+                109
+              ],
+              [
+                110,
+                124
+              ]
+            ],
+            "2": [
+              [
+                195,
+                207
+              ],
+              [
+                208,
+                224
+              ]
+            ],
+            "3": [
+              [
+                304,
+                317
+              ],
+              [
+                318,
+                333
+              ]
+            ],
+            "4": [
+              [
+                406,
+                426
+              ],
+              [
+                427,
+                441
+              ]
+            ],
+            "5": [
+              [
+                523,
+                539
+              ],
+              [
+                540,
+                556
+              ]
+            ],
+            "6": [
+              [
+                645,
+                659
+              ],
+              [
+                660,
+                676
+              ]
+            ],
+            "7": [
+              [
+                766,
+                776
+              ],
+              [
+                777,
+                797
+              ]
+            ],
+            "8": [
+              [
+                888,
+                899
+              ],
+              [
+                900,
+                918
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                590,
+                "ന്നോരാമെങ്ങൾ"
+              ],
+              [
+                598,
+                886,
+                "കാണാതെങ്കിലും"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                590,
+                "രോഗദുഃഖിതർ"
+              ],
+              [
+                598,
+                886,
+                "നിന്നെ സ്നേഹിക്കാ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                590,
+                "ഭാരത്താൽ ചിലർ"
+              ],
+              [
+                598,
+                886,
+                "ദേഹമോഹത്താ"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                590,
+                "വിടാഞ്ഞോർ ചിലർ"
+              ],
+              [
+                598,
+                886,
+                "മിത്രങ്ങൾ ദ്രോഹി"
+              ]
+            ],
+            "6": [
+              [
+                115,
+                590,
+                "ർക്കും നാഥനേ!"
+              ],
+              [
+                598,
+                886,
+                "നിൻ സേവയ്ക്കേറ്റം"
+              ]
+            ],
+            "7": [
+              [
+                115,
+                590,
+                "ഓർക്കും നീ"
+              ],
+              [
+                598,
+                886,
+                "നാണത്താൽ മൂടും"
+              ]
+            ],
+            "8": [
+              [
+                115,
+                590,
+                "നിൻ വാക്കും"
+              ],
+              [
+                598,
+                886,
+                "സന്ധ്യയിതിൽ കേൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK13-page-1-system-3.png",
+      "width": 910,
+      "height": 252.88840262582056,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              321
+            ],
+            [
+              329,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                125,
+                133
+              ],
+              [
+                134,
+                154
+              ]
+            ],
+            "2": [
+              [
+                225,
+                236
+              ],
+              [
+                237,
+                258
+              ]
+            ],
+            "3": [
+              [
+                333,
+                344
+              ],
+              [
+                345,
+                369
+              ]
+            ],
+            "4": [
+              [
+                441,
+                451
+              ],
+              [
+                452,
+                481
+              ]
+            ],
+            "5": [
+              [
+                556,
+                569
+              ],
+              [
+                570,
+                599
+              ]
+            ],
+            "6": [
+              [
+                677,
+                686
+              ],
+              [
+                687,
+                716
+              ]
+            ],
+            "7": [
+              [
+                798,
+                807
+              ],
+              [
+                808,
+                838
+              ]
+            ],
+            "8": [
+              [
+                918,
+                926
+              ],
+              [
+                927,
+                959
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                321,
+                "നീ ചാരെ"
+              ],
+              [
+                329,
+                887,
+                "ഉണ്ടെന്നറിഞ്ഞു വരുന്നേ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                321,
+                "ത്തവരും"
+              ],
+              [
+                329,
+                887,
+                "മുൻ സ്നേഹം വിട്ടോരുമുണ്ടേ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                321,
+                "ലും ചിലർ"
+              ],
+              [
+                329,
+                887,
+                "ഖേദിക്കുന്നു രക്ഷ നീ താൻ"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                321,
+                "ച്ചിട്ടും നിൻ"
+              ],
+              [
+                329,
+                887,
+                "മിത്രത്വം തേടാഞ്ഞോർ ചിലർ"
+              ]
+            ],
+            "6": [
+              [
+                115,
+                321,
+                "തല്പരൻ"
+              ],
+              [
+                329,
+                887,
+                "ഹൃത്തിൽ തെറ്റേറ്റം കാണുന്നു"
+              ]
+            ],
+            "7": [
+              [
+                115,
+                321,
+                "വ്രണവും"
+              ],
+              [
+                329,
+                887,
+                "കാണുന്നു നിൻ കൺ സ്പഷ്ടമായ്"
+              ]
+            ],
+            "8": [
+              [
+                115,
+                321,
+                "യാചന"
+              ],
+              [
+                329,
+                887,
+                "സ്വാസ്ഥ്യം നൽകി ഞങ്ങൾക്കെല്ലാം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0013-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "At even ere the sun was set – Canon.H.Twells"
-    },
-    "1": {
-      "manglish": "1. Sandhyay sooryaasthamana mun\nVyaadikkaar karththan chuttumaai\nEthra aadhiyil kidannor\nEthra modamodey poyi"
-    },
-    "2": {
-      "manglish": "2. Veendumithaa sandhyayinkal\nKashtapedunnoramenghal\nKaanhaathenkilum nee chaarey\nUndennarinju varunney"
-    },
-    "3": {
-      "manglish": "3. Karthaney thaapam theerkkanham\nNjangalhil rogadukhithar\nNinney snehikkaththaavarum\nMun sneham vittorumundey"
-    },
-    "4": {
-      "manglish": "4. Aakulachinthayaal palar\nSamshaya bhaaraththaal chilar\nDehamohaththaalum chilar\nKhedikkunnu! Raksha nee thaan"
-    },
-    "5": {
-      "manglish": "5. Lokam maayayaai kandittum\nLokaththey vidaanjor chilar\nMithrangal drohichchittum nin\nMithrathwam thèdaanjor chilar"
-    },
-    "6": {
-      "manglish": "6. Paapa bandham vidaanjathaal\nSwaasthyamillaarkum naathane\nNin sevaikkettam thalparan\nHriththil thettetam kaanhunnu"
-    },
-    "7": {
-      "manglish": "7. Karththaa nee marthyanaayallo\nKashtadukhangal orkkum nee\nNaanhaththaal moodum vranhavum\nKaanhunnu nin kanh spashtamaai"
-    },
-    "8": {
-      "manglish": "8. Innu nin sparsham phalikkum\nOnnum pizheykkaa nin vaakkum\nSandhyayithil kelhyaachana\nSwaasthyam nalki njangalhkellaam\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the later-stanza carryovers across both system breaks."
 }

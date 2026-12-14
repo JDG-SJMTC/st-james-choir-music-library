@@ -4,15 +4,12 @@
   "malTitle": "ശുദ്ധാ ശുദ്ധാ ശുദ്ധാ",
   "source": "Holy Holy Holy\n- R. Heber\n1. Shudhdha! Shudhdha! Shudhdha! Sarva shaktha Devaa\nBhakthageetham kaaley Njangalh anguyarththumey\nPaapam shaapam pokum kaarunhya Yahovaa\nDeva Thriyèka, bhaagya Thrithwamey\n\n2. Shudhdha! Shudhdha! Shudhdha! Sarvadivyar vaazhthi\nAarththu ponkireedangalh Nin kaalkal veezhthunnu\nAasthayôdu dootha vrindavum pukazhthi\nAadyanthaheena, Ninney vaazhththunnu\n\n3. Shudhdha! Shudhdha! Shudhdha! Koorirulh anhanju\nBhakthiheenan ninprabhaavam kaanha enkilum\nShudhdhan Neeyey thulyan anyanilla engum\nAardratha sathyam shakthi onnilum\n\n4. Shudhdha! Shudhdha! Shudhdha! Sarvanaathaa Devaa\nSwargam bhoomi srishti sarvam ninne vaazhthunnu\nShaapadosham pokum kaarunhya Yehova\nDeva Thriyeka, bhaagya Thrithwamey",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,292 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK16-page-1-system-1.png",
       "width": 910,
-      "height": 1389.2600652883568,
-      "image": "../../choir/KK-0016-notation-1.jpg",
-      "lanes": []
+      "height": 463.41675734494015,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              164,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                29,
+                78
+              ]
+            ],
+            "2": [
+              [
+                204,
+                254
+              ]
+            ],
+            "3": [
+              [
+                383,
+                430
+              ]
+            ],
+            "4": [
+              [
+                553,
+                601
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                164,
+                884,
+                "ശുദ്ധാ! ശുദ്ധാ! ശുദ്ധാ! സർവ്വദിവ്യർ വാഴ്ത്തി"
+              ]
+            ],
+            "3": [
+              [
+                164,
+                884,
+                "ശുദ്ധാ! ശുദ്ധാ! ശുദ്ധാ! കൂരിരുൾ അണഞ്ഞു"
+              ]
+            ],
+            "4": [
+              [
+                164,
+                884,
+                "ശുദ്ധാ! ശുദ്ധാ! ശുദ്ധാ! സർവ്വനാഥാ! ദേവാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK16-page-1-system-2.png",
+      "width": 910,
+      "height": 275.27747551686616,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                79,
+                125
+              ]
+            ],
+            "2": [
+              [
+                255,
+                303
+              ]
+            ],
+            "3": [
+              [
+                431,
+                473
+              ]
+            ],
+            "4": [
+              [
+                602,
+                649
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                884,
+                "ആർത്തു പൊൻകിരീടങ്ങൾ നിൻ കാൽക്കൽ വീഴ്ത്തുന്നു."
+              ]
+            ],
+            "3": [
+              [
+                112,
+                884,
+                "ഭക്തിഹീനൻ നിൻപ്രഭാവം കാണാ എങ്കിലും"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                884,
+                "സ്വർഗ്ഗം ഭൂമി സൃഷ്ടി സർവ്വം നിന്നെ വാഴ്ത്തുന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK16-page-1-system-3.png",
+      "width": 910,
+      "height": 285.17954298150164,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                126,
+                164
+              ]
+            ],
+            "2": [
+              [
+                304,
+                341
+              ]
+            ],
+            "3": [
+              [
+                474,
+                514
+              ]
+            ],
+            "4": [
+              [
+                650,
+                685
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                884,
+                "ആസ്ഥയോടു ദൂതവൃന്ദവും പുകഴ്ത്തി"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                884,
+                "വിശുദ്ധൻ നീ മാത്രം തുല്യനില്ല എങ്ങും"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                884,
+                "ശാപദോഷം പോക്കും കാരുണ്യ യഹോവ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK16-page-1-system-4.png",
+      "width": 910,
+      "height": 365.386289445049,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                165,
+                199
+              ]
+            ],
+            "2": [
+              [
+                342,
+                378
+              ]
+            ],
+            "3": [
+              [
+                515,
+                548
+              ]
+            ],
+            "4": [
+              [
+                686,
+                720
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                884,
+                "ആദ്യന്തഹീനാ! നിന്നെ വാഴ്ത്തുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                884,
+                "ആർദ്രത സത്യം ശക്തി ഒന്നിലും"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                884,
+                "ദേവാ, ത്രിയേകാ! ഭാഗ്യ ത്രിത്വമേ!"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0016-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Holy Holy Holy\n- R. Heber"
-    },
-    "1": {
-      "manglish": "1. Shudhdha! Shudhdha! Shudhdha! Sarva shaktha Devaa\nBhakthageetham kaaley Njangalh anguyarththumey\nPaapam shaapam pokum kaarunhya Yahovaa\nDeva Thriyèka, bhaagya Thrithwamey"
-    },
-    "2": {
-      "manglish": "2. Shudhdha! Shudhdha! Shudhdha! Sarvadivyar vaazhthi\nAarththu ponkireedangalh Nin kaalkal veezhthunnu\nAasthayôdu dootha vrindavum pukazhthi\nAadyanthaheena, Ninney vaazhththunnu"
-    },
-    "3": {
-      "manglish": "3. Shudhdha! Shudhdha! Shudhdha! Koorirulh anhanju\nBhakthiheenan ninprabhaavam kaanha enkilum\nShudhdhan Neeyey thulyan anyanilla engum\nAardratha sathyam shakthi onnilum"
-    },
-    "4": {
-      "manglish": "4. Shudhdha! Shudhdha! Shudhdha! Sarvanaathaa Devaa\nSwargam bhoomi srishti sarvam ninne vaazhthunnu\nShaapadosham pokum kaarunhya Yehova\nDeva Thriyeka, bhaagya Thrithwamey"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each harmony system carries one printed lyric line."
 }
