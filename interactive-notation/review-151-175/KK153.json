@@ -4,7 +4,6 @@
   "malTitle": "ജയം ജയം യേശുവിനു",
   "source": "Tune: Hallelujah, He is Risen\n\n1. Jayam jayam Yeshuvinu Divya rakshakan ithaa!\nChaavin kallarayil ninnu uyirththu halleluyyah\n\nJayam jayam halleluyyah! Vaazhka jeeva daayakaa!\n\nJayam jayam halleluyyah! Vaazhka jeeva naayakaa!\n\n2. Chaththa karmangalhil ninnum Yeshu nammey rakshichchu\nNammil jeevikkunnathinu Thanney Thaan prathishtichchu\n-jayam...\n\n3. Mruthyuvin bhayankarathwam neengi Than uyirppinaal\nNithya jeevantey imbangalh vannu suvisheshaththaal\n\n-jayam...\n\n4. Manhmayamaam ee shareeram aathma mayamaakuvaan\nKaahalham dhwanikkunnéram kalppichcheedum Rakshakan\n-jayam...\n\n5. Neduveerppum kannhu neerum Dukhavum vilaapavum\nNodi nèramkondu theerum Pinneyilla shaapavum\n\n-jayam...\n\n6. Jeevanullha Rakshithaavin  Koodey naamum jeevikkum\nEnnennekum Than Pithaavin Raajyaththil aanandikkum\n\n-jayam...\n\n\n\n\n\n\n\n\n\n\n\n\n(V. Nagal)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -23,49 +20,1202 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK153-page-1-system-1.png",
       "width": 910,
-      "height": 770.0774336283185,
-      "image": "../../choir/KK-0153-notation-1.jpg",
-      "lanes": []
+      "height": 324.1371681415929,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              494
+            ],
+            [
+              505,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                55
+              ],
+              [
+                56,
+                78
+              ]
+            ],
+            "2": [
+              [
+                230,
+                258
+              ],
+              [
+                259,
+                283
+              ]
+            ],
+            "3": [
+              [
+                352,
+                378
+              ],
+              [
+                379,
+                402
+              ]
+            ],
+            "4": [
+              [
+                469,
+                494
+              ],
+              [
+                495,
+                515
+              ]
+            ],
+            "5": [
+              [
+                582,
+                608
+              ],
+              [
+                609,
+                628
+              ]
+            ],
+            "6": [
+              [
+                689,
+                714
+              ],
+              [
+                716,
+                739
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                494,
+                "ചത്തകർമ്മങ്ങളിൽ നിന്നും"
+              ],
+              [
+                505,
+                877,
+                "യേശു നമ്മെ രക്ഷിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                494,
+                "മൃത്യുവിൻ ഭയങ്കരത്വം"
+              ],
+              [
+                505,
+                877,
+                "നീങ്ങി തൻ ഉയിർപ്പിനാൽ"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                494,
+                "മൺമയമാം ഈ ശരീരം"
+              ],
+              [
+                505,
+                877,
+                "ആത്മമയമാകുവാൻ"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                494,
+                "നെടുവീർപ്പും കണ്ണുനീരും"
+              ],
+              [
+                505,
+                877,
+                "ദുഃഖവും വിലാപവും"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                494,
+                "ജീവനുള്ള രക്ഷിതാവിൻ"
+              ],
+              [
+                505,
+                877,
+                "കൂടെ നാമും ജീവിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
-      "page": 3,
-      "tune": 2,
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK153-page-1-system-2.png",
       "width": 910,
-      "height": 1403.8293216630198,
-      "image": "../../choir/KK-0153-notation-2.jpg",
-      "lanes": []
+      "height": 145.96238938053096,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              479
+            ],
+            [
+              488,
+              870
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                79,
+                103
+              ],
+              [
+                104,
+                125
+              ]
+            ],
+            "2": [
+              [
+                284,
+                307
+              ],
+              [
+                308,
+                337
+              ]
+            ],
+            "3": [
+              [
+                403,
+                429
+              ],
+              [
+                430,
+                453
+              ]
+            ],
+            "4": [
+              [
+                516,
+                541
+              ],
+              [
+                542,
+                567
+              ]
+            ],
+            "5": [
+              [
+                629,
+                652
+              ],
+              [
+                653,
+                673
+              ]
+            ],
+            "6": [
+              [
+                740,
+                765
+              ],
+              [
+                766,
+                790
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                104,
+                479,
+                "നമ്മിൽ ജീവിക്കുന്നതിനു"
+              ],
+              [
+                488,
+                870,
+                "തന്നെത്താൻ പ്രതിഷ്ഠിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                104,
+                479,
+                "നിത്യജീവന്റെ ഇമ്പങ്ങൾ"
+              ],
+              [
+                488,
+                870,
+                "വന്നു സുവിശേഷത്താൽ"
+              ]
+            ],
+            "4": [
+              [
+                104,
+                479,
+                "കാഹളം ധ്വനിക്കുന്നേരം"
+              ],
+              [
+                488,
+                870,
+                "കല്പിച്ചീടും രക്ഷകൻ"
+              ]
+            ],
+            "5": [
+              [
+                104,
+                479,
+                "ഞൊടിനേരംകൊണ്ടു തീരും"
+              ],
+              [
+                488,
+                870,
+                "പിന്നെയില്ല ശാപവും"
+              ]
+            ],
+            "6": [
+              [
+                104,
+                479,
+                "എന്നെന്നേക്കും തൻ പിതാവിൻ"
+              ],
+              [
+                488,
+                870,
+                "രാജ്യത്തിൽ ആനന്ദിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK153-page-1-system-3.png",
+      "width": 910,
+      "height": 139.92256637168143,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              479
+            ],
+            [
+              487,
+              873
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "2": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "3": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "4": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "5": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "6": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                873,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                873,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                873,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                873,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                873,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK153-page-1-system-4.png",
+      "width": 910,
+      "height": 160.0553097345133,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              479
+            ],
+            [
+              487,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "2": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "3": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "4": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "5": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "6": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                874,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                874,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                874,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                874,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                108,
+                479,
+                ""
+              ],
+              [
+                487,
+                874,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 5,
+      "image": "../review-151-175/KK153-page-2-system-1.png",
+      "width": 910,
+      "height": 452.01312910284463,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              485
+            ],
+            [
+              496,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                55
+              ],
+              [
+                56,
+                78
+              ]
+            ],
+            "2": [
+              [
+                230,
+                258
+              ],
+              [
+                259,
+                283
+              ]
+            ],
+            "3": [
+              [
+                352,
+                378
+              ],
+              [
+                379,
+                402
+              ]
+            ],
+            "4": [
+              [
+                469,
+                494
+              ],
+              [
+                495,
+                515
+              ]
+            ],
+            "5": [
+              [
+                582,
+                608
+              ],
+              [
+                609,
+                628
+              ]
+            ],
+            "6": [
+              [
+                689,
+                714
+              ],
+              [
+                716,
+                739
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                485,
+                "ചത്തകർമ്മങ്ങളിൽ നിന്നും"
+              ],
+              [
+                496,
+                877,
+                "യേശു നമ്മെ രക്ഷിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                149,
+                485,
+                "മൃത്യുവിൻ ഭയങ്കരത്വം"
+              ],
+              [
+                496,
+                877,
+                "നീങ്ങി തൻ ഉയിർപ്പിനാൽ"
+              ]
+            ],
+            "4": [
+              [
+                149,
+                485,
+                "മൺമയമാം ഈ ശരീരം"
+              ],
+              [
+                496,
+                877,
+                "ആത്മമയമാകുവാൻ"
+              ]
+            ],
+            "5": [
+              [
+                149,
+                485,
+                "നെടുവീർപ്പും കണ്ണുനീരും"
+              ],
+              [
+                496,
+                877,
+                "ദുഃഖവും വിലാപവും"
+              ]
+            ],
+            "6": [
+              [
+                149,
+                485,
+                "ജീവനുള്ള രക്ഷിതാവിൻ"
+              ],
+              [
+                496,
+                877,
+                "കൂടെ നാമും ജീവിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-151-175/KK153-page-2-system-2.png",
+      "width": 910,
+      "height": 302.6695842450766,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              478
+            ],
+            [
+              487,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                79,
+                103
+              ],
+              [
+                104,
+                125
+              ]
+            ],
+            "2": [
+              [
+                284,
+                307
+              ],
+              [
+                308,
+                337
+              ]
+            ],
+            "3": [
+              [
+                403,
+                429
+              ],
+              [
+                430,
+                453
+              ]
+            ],
+            "4": [
+              [
+                516,
+                541
+              ],
+              [
+                542,
+                567
+              ]
+            ],
+            "5": [
+              [
+                629,
+                652
+              ],
+              [
+                653,
+                673
+              ]
+            ],
+            "6": [
+              [
+                740,
+                765
+              ],
+              [
+                766,
+                790
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                478,
+                "നമ്മിൽ ജീവിക്കുന്നതിനു"
+              ],
+              [
+                487,
+                880,
+                "തന്നെത്താൻ പ്രതിഷ്ഠിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                478,
+                "നിത്യജീവന്റെ ഇമ്പങ്ങൾ"
+              ],
+              [
+                487,
+                880,
+                "വന്നു സുവിശേഷത്താൽ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                478,
+                "കാഹളം ധ്വനിക്കുന്നേരം"
+              ],
+              [
+                487,
+                880,
+                "കല്പിച്ചീടും രക്ഷകൻ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                478,
+                "ഞൊടിനേരംകൊണ്ടു തീരും"
+              ],
+              [
+                487,
+                880,
+                "പിന്നെയില്ല ശാപവും"
+              ]
+            ],
+            "6": [
+              [
+                117,
+                478,
+                "എന്നെന്നേക്കും തൻ പിതാവിൻ"
+              ],
+              [
+                487,
+                880,
+                "രാജ്യത്തിൽ ആനന്ദിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-151-175/KK153-page-2-system-3.png",
+      "width": 910,
+      "height": 294.70459518599563,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              485
+            ],
+            [
+              494,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "2": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "3": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "4": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "5": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ],
+            "6": [
+              [
+                127,
+                151
+              ],
+              [
+                152,
+                175
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                485,
+                ""
+              ],
+              [
+                494,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                485,
+                ""
+              ],
+              [
+                494,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                485,
+                ""
+              ],
+              [
+                494,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                485,
+                ""
+              ],
+              [
+                494,
+                880,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                485,
+                ""
+              ],
+              [
+                494,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-151-175/KK153-page-2-system-4.png",
+      "width": 910,
+      "height": 354.44201312910286,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              483
+            ],
+            [
+              493,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "2": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "3": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "4": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "5": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ],
+            "6": [
+              [
+                127,
+                151
+              ],
+              [
+                202,
+                225
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                483,
+                ""
+              ],
+              [
+                493,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                483,
+                ""
+              ],
+              [
+                493,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                483,
+                ""
+              ],
+              [
+                493,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                483,
+                ""
+              ],
+              [
+                493,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                483,
+                ""
+              ],
+              [
+                493,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0153-malayalam-1.jpg",
-    "../../choir/KK-0153-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Tune: Hallelujah, He is Risen"
-    },
-    "1": {
-      "manglish": "1. Jayam jayam Yeshuvinu Divya rakshakan ithaa!\nChaavin kallarayil ninnu uyirththu halleluyyah\n\nJayam jayam halleluyyah! Vaazhka jeeva daayakaa!\n\nJayam jayam halleluyyah! Vaazhka jeeva naayakaa!"
-    },
-    "2": {
-      "manglish": "2. Chaththa karmangalhil ninnum Yeshu nammey rakshichchu\nNammil jeevikkunnathinu Thanney Thaan prathishtichchu\n-jayam..."
-    },
-    "3": {
-      "manglish": "3. Mruthyuvin bhayankarathwam neengi Than uyirppinaal\nNithya jeevantey imbangalh vannu suvisheshaththaal\n\n-jayam..."
-    },
-    "4": {
-      "manglish": "4. Manhmayamaam ee shareeram aathma mayamaakuvaan\nKaahalham dhwanikkunnéram kalppichcheedum Rakshakan\n-jayam..."
-    },
-    "5": {
-      "manglish": "5. Neduveerppum kannhu neerum Dukhavum vilaapavum\nNodi nèramkondu theerum Pinneyilla shaapavum\n\n-jayam..."
-    },
-    "6": {
-      "manglish": "6. Jeevanullha Rakshithaavin  Koodey naamum jeevikkum\nEnnennekum Than Pithaavin Raajyaththil aanandikkum\n\n-jayam...\n\n\n\n\n\n\n\n\n\n\n\n\n(V. Nagal)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Both tunes sing the verse across the first two systems and the chorus across the last two. In Tune 2 the final printed Malayalam differs from the production Manglish."
 }

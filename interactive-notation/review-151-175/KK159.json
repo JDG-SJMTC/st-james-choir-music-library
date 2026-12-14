@@ -5,6 +5,7 @@
   "source": "1. Mahimaapathi mashiha-megha vaahanamathinmel\nJayaprabhaavathodaho! Swarga lokaththilezhunnaan\n\nBahudootha sainyangalh jayageetham paadunnu\n\n-mahi…\n\n2 .mahassuranabhothalangalh - megha vaahaanam kadannu\nBahunira doothaganhangalh punhya paadam kumbidunnu\nMahathwathin raajanu thurhannu swardwaarangal\n\n-mahi…\n\n3. Ethirettu doothasanghom modiyerum vinhpathiye\nAthighosha-seva cheythu keerthichaarthu paadi ninnu\nparamandalangalhil , palaraagam kelhkkunnu\n\n\n-mahi…\n\n4. Naraloka rakshakanai - deham naadhan poondirunnu\nKurishil thanne baliyaayi nalki ghoshathoduyarthu\nMaranhathe paapathe saathaneyum vennu\n\n\n-mahi…\n\n5. Iha lokathil parathil engum ekadhaa niranjum\nMahimaasanathilangu - vinnhil vaazhunneshu raajam\nGrahippanathyathbhutham jadam poonda daivathvam\n\n-mahi…\n\n6. Jayikkunnu rakshakarthan - paaril jaathikalhakhilam\nMayakkangalh vittu thanne - vaazhthi vannicheeduvolalham\nVijayathin melengum vilhangunnu naayakan\n\n\n-mahi…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
     1,
+    2,
     3,
     4,
     5,
@@ -18,34 +19,504 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK159-page-1-system-1.png",
       "width": 910,
-      "height": 753.3112582781457,
-      "image": "../../choir/KK-0159-notation-1.jpg",
-      "lanes": []
+      "height": 321.4128035320088,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              891
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                42
+              ]
+            ],
+            "2": [
+              [
+                153,
+                201
+              ]
+            ],
+            "3": [
+              [
+                313,
+                356
+              ]
+            ],
+            "4": [
+              [
+                467,
+                513
+              ]
+            ],
+            "5": [
+              [
+                617,
+                658
+              ]
+            ],
+            "6": [
+              [
+                772,
+                820
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                891,
+                "മഹസ്സുരനഭോതലങ്ങൾ മേഘവാഹനം കട"
+              ]
+            ],
+            "3": [
+              [
+                141,
+                891,
+                "എതിരേറ്റു ദൂതസംഘം മോടിയേറും വിണ്പതി"
+              ]
+            ],
+            "4": [
+              [
+                141,
+                891,
+                "നരലോക രക്ഷകനായ് ദേഹം നാഥൻ പൂണ്ടിരു"
+              ]
+            ],
+            "5": [
+              [
+                141,
+                891,
+                "ഇഹലോകത്തിൽ പരത്തിൽ എങ്ങും ഏകധാ നിറ"
+              ]
+            ],
+            "6": [
+              [
+                141,
+                891,
+                "ജയിക്കുന്നു രക്ഷാകർത്തൻ പാരിൽ ജാതികളഖി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK159-page-1-system-2.png",
+      "width": 910,
+      "height": 133.58719646799116,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              101,
+              238
+            ],
+            [
+              245,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                46
+              ],
+              [
+                47,
+                80
+              ]
+            ],
+            "2": [
+              [
+                201,
+                203
+              ],
+              [
+                204,
+                236
+              ]
+            ],
+            "3": [
+              [
+                341,
+                343
+              ],
+              [
+                359,
+                398
+              ]
+            ],
+            "4": [
+              [
+                513,
+                515
+              ],
+              [
+                516,
+                557
+              ]
+            ],
+            "5": [
+              [
+                658,
+                661
+              ],
+              [
+                662,
+                701
+              ]
+            ],
+            "6": [
+              [
+                820,
+                823
+              ],
+              [
+                824,
+                872
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                101,
+                238,
+                "ന്നു"
+              ],
+              [
+                245,
+                884,
+                "ബഹുനിര ദൂതഗണങ്ങൾ പുണ്യ"
+              ]
+            ],
+            "3": [
+              [
+                101,
+                238,
+                "യെ"
+              ],
+              [
+                245,
+                884,
+                "അതിഘോഷസേവചെയ്തു കീർത്തിച്ചാർത്തു"
+              ]
+            ],
+            "4": [
+              [
+                101,
+                238,
+                "ന്നു"
+              ],
+              [
+                245,
+                884,
+                "കുരിശിൽ തന്നെ ബലിയായ് നൽകി ഘോഷത്തോ"
+              ]
+            ],
+            "5": [
+              [
+                101,
+                238,
+                "ഞ്ഞും"
+              ],
+              [
+                245,
+                884,
+                "മഹിമാസനത്തിലങ്ങു വിണ്ണിൽ വാഴുന്നേ"
+              ]
+            ],
+            "6": [
+              [
+                101,
+                238,
+                "ലം"
+              ],
+              [
+                245,
+                884,
+                "മയക്കങ്ങൾ വിട്ടു തന്നെ വാഴ്ത്തി വന്ദിച്ചീടു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK159-page-1-system-3.png",
+      "width": 910,
+      "height": 139.61368653421633,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              415
+            ],
+            [
+              422,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                80,
+                95
+              ],
+              [
+                97,
+                115
+              ]
+            ],
+            "2": [
+              [
+                237,
+                254
+              ],
+              [
+                255,
+                275
+              ]
+            ],
+            "3": [
+              [
+                399,
+                410
+              ],
+              [
+                411,
+                431
+              ]
+            ],
+            "4": [
+              [
+                557,
+                565
+              ],
+              [
+                566,
+                585
+              ]
+            ],
+            "5": [
+              [
+                701,
+                711
+              ],
+              [
+                712,
+                735
+              ]
+            ],
+            "6": [
+              [
+                872,
+                880
+              ],
+              [
+                881,
+                900
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                415,
+                "പാദം കുമ്പിടുന്നു"
+              ],
+              [
+                422,
+                883,
+                "മഹത്വത്തിൻ രാജനു"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                415,
+                "പാടി നിന്നു"
+              ],
+              [
+                422,
+                883,
+                "പരമണ്ഡലങ്ങളിൽ,"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                415,
+                "ടുയിർത്തു"
+              ],
+              [
+                422,
+                883,
+                "മരണത്തെ പാപത്തെ"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                415,
+                "ശുരാജൻ"
+              ],
+              [
+                422,
+                883,
+                "ഗ്രഹിപ്പാനത്യത്ഭുതം"
+              ]
+            ],
+            "6": [
+              [
+                112,
+                415,
+                "വോളം"
+              ],
+              [
+                422,
+                883,
+                "വിജയത്തിൻ മേലെങ്ങും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK159-page-1-system-4.png",
+      "width": 910,
+      "height": 158.69757174392936,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                115,
+                140
+              ]
+            ],
+            "2": [
+              [
+                276,
+                300
+              ]
+            ],
+            "3": [
+              [
+                432,
+                453
+              ]
+            ],
+            "4": [
+              [
+                586,
+                603
+              ]
+            ],
+            "5": [
+              [
+                736,
+                759
+              ]
+            ],
+            "6": [
+              [
+                901,
+                921
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                884,
+                "തുറന്നു സ്വർദ്വാരങ്ങൾ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                884,
+                "പലരാഗം കേൾക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                884,
+                "സാത്താനെയും വെന്നു"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                884,
+                "ജഡം പൂണ്ട ദൈവത്വം"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                884,
+                "വിളങ്ങുന്നു നായകൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0159-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Mahimaapathi mashiha-megha vaahanamathinmel\nJayaprabhaavathodaho! Swarga lokaththilezhunnaan\n\nBahudootha sainyangalh jayageetham paadunnu\n\n-mahi…\n\n2 .mahassuranabhothalangalh - megha vaahaanam kadannu\nBahunira doothaganhangalh punhya paadam kumbidunnu\nMahathwathin raajanu thurhannu swardwaarangal\n\n-mahi…"
-    },
-    "3": {
-      "manglish": "3. Ethirettu doothasanghom modiyerum vinhpathiye\nAthighosha-seva cheythu keerthichaarthu paadi ninnu\nparamandalangalhil , palaraagam kelhkkunnu\n\n\n-mahi…"
-    },
-    "4": {
-      "manglish": "4. Naraloka rakshakanai - deham naadhan poondirunnu\nKurishil thanne baliyaayi nalki ghoshathoduyarthu\nMaranhathe paapathe saathaneyum vennu\n\n\n-mahi…"
-    },
-    "5": {
-      "manglish": "5. Iha lokathil parathil engum ekadhaa niranjum\nMahimaasanathilangu - vinnhil vaazhunneshu raajam\nGrahippanathyathbhutham jadam poonda daivathvam\n\n-mahi…"
-    },
-    "6": {
-      "manglish": "6. Jayikkunnu rakshakarthan - paaril jaathikalhakhilam\nMayakkangalh vittu thanne - vaazhthi vannicheeduvolalham\nVijayathin melengum vilhangunnu naayakan\n\n\n-mahi…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "After the verse, return to the printed opening and sing through Fine on system 3. Check the later-stanza word breaks at the starts of systems 2 and 3."
 }

@@ -4,15 +4,12 @@
   "malTitle": "വാനലോകത്തെഴുന്നള്ളിനാൻ",
   "source": "Vaanalokathezhunnellhinaan shreeyeshu naadhan\n\n\nVaanalokathiezhunnellhinaan\nVaanalokathezhunnellhinaanolivu malayil ninnananamuyarthi\nShishyar vaanil nokki ninnidave\n\n\n\n\n-vaana…\n\n1. Vinnhulakaththil ninnirhangi - manujanaayi Vannu malguruvay vilhanghi\nChonnu shishyarodupadesham - nanma cheythu nadannariyichu suvishesham\nMannidathullhorkku chora chinni marichu maranham\nVennuyirhthu naalpathaam naalhinnilam vittu jayamai\n\n-vaana…\n\n2. Melkisedekkinte kramathil - purohithavelakku thante swantha rakthathe\nThrikarathankaththalhikayil - enthiya thinkal mukkiya viralullhavanaai\nIkkula paapamokkaykkum thakka parihaaram cheyvaan\nSwargamaam vishudhasthalam nokki mahaa purohithan\n\n-vaana…\n\n3. Thannil vishwasikkunnorkkayi-ttazhivillatha mandiramorukkuvaanayi\nEnnumavarodiripponai sathyaathmave pakarnnaverkku koduppanaayi\nUnnathan valabhaagathirunnu pakshavaadam cheythu\nThannudayorkku mochanam thannu rakshippathinayi\n\n-vaana…\n\n4. Senayin karthan parishudhan - ennu swargeeya senakalh sthuthichu paadave\nVaanamaarnna shishyar mukhathil - thirukadaksham veenhu vilhangave\nVaanavar saakshi nilkave - maanavar paapam neengave\nKaanhikalh kaazhchayil ninnu vaanameghathil marhanju\n\n-vaana…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,781 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK160-page-1-system-1.png",
       "width": 910,
-      "height": 1250.0,
-      "image": "../../choir/KK-0160-notation-1.jpg",
-      "lanes": []
+      "height": 323.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              170,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                45
+              ]
+            ],
+            "2": [
+              [
+                0,
+                45
+              ]
+            ],
+            "3": [
+              [
+                0,
+                45
+              ]
+            ],
+            "4": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                170,
+                879,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                170,
+                879,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                170,
+                879,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK160-page-1-system-2.png",
+      "width": 910,
+      "height": 140.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              556
+            ],
+            [
+              568,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                75
+              ],
+              [
+                0,
+                22
+              ]
+            ],
+            "2": [
+              [
+                48,
+                75
+              ],
+              [
+                0,
+                22
+              ]
+            ],
+            "3": [
+              [
+                48,
+                75
+              ],
+              [
+                0,
+                22
+              ]
+            ],
+            "4": [
+              [
+                48,
+                75
+              ],
+              [
+                0,
+                22
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                556,
+                ""
+              ],
+              [
+                568,
+                886,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                556,
+                ""
+              ],
+              [
+                568,
+                886,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                556,
+                ""
+              ],
+              [
+                568,
+                886,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK160-page-1-system-3.png",
+      "width": 910,
+      "height": 156.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                98,
+                142
+              ]
+            ],
+            "2": [
+              [
+                98,
+                142
+              ]
+            ],
+            "3": [
+              [
+                98,
+                142
+              ]
+            ],
+            "4": [
+              [
+                98,
+                142
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                874,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                874,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                874,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK160-page-1-system-4.png",
+      "width": 910,
+      "height": 150.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              457
+            ],
+            [
+              474,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                165
+              ],
+              [
+                182,
+                207
+              ]
+            ],
+            "2": [
+              [
+                143,
+                165
+              ],
+              [
+                436,
+                461
+              ]
+            ],
+            "3": [
+              [
+                143,
+                165
+              ],
+              [
+                690,
+                719
+              ]
+            ],
+            "4": [
+              [
+                143,
+                165
+              ],
+              [
+                929,
+                958
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                457,
+                ""
+              ],
+              [
+                474,
+                876,
+                "മെൽക്കിസദേക്കിന്റെ ക്രമത്തിൽ"
+              ]
+            ],
+            "3": [
+              [
+                141,
+                457,
+                ""
+              ],
+              [
+                474,
+                876,
+                "തന്നിൽ വിശ്വസിക്കുന്നോർക്കായ്"
+              ]
+            ],
+            "4": [
+              [
+                141,
+                457,
+                ""
+              ],
+              [
+                474,
+                876,
+                "സേനയിൽ കർത്തൻ പരിശുദ്ധൻ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              474,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                252,
+                274
+              ]
+            ],
+            "2": [
+              [
+                506,
+                533
+              ]
+            ],
+            "3": [
+              [
+                756,
+                776
+              ]
+            ],
+            "4": [
+              [
+                1002,
+                1035
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                474,
+                876,
+                "തൃക്കരത്തങ്കത്തളികയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                474,
+                876,
+                "എന്നുമവരോടിരിപ്പാനായ്"
+              ]
+            ],
+            "4": [
+              [
+                474,
+                876,
+                "വാനമാർന്ന ശിഷ്യർ മുഖത്തേൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK160-page-1-system-5.png",
+      "width": 910,
+      "height": 165.0,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                207,
+                247
+              ]
+            ],
+            "2": [
+              [
+                464,
+                502
+              ]
+            ],
+            "3": [
+              [
+                719,
+                751
+              ]
+            ],
+            "4": [
+              [
+                959,
+                997
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                876,
+                "പുരോഹിതവേലയ്ക്കു തന്റെ സ്വന്തരക്ത"
+              ]
+            ],
+            "3": [
+              [
+                141,
+                876,
+                "ട്ടഴിവില്ലാത്ത മന്ദിരമൊരുക്കുവാ"
+              ]
+            ],
+            "4": [
+              [
+                141,
+                876,
+                "എന്നു സ്വർഗ്ഗീയ സേനകൾ സ്തുതിച്ചു പാ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              141,
+              876
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                274,
+                317
+              ]
+            ],
+            "2": [
+              [
+                536,
+                572
+              ]
+            ],
+            "3": [
+              [
+                777,
+                813
+              ]
+            ],
+            "4": [
+              [
+                1036,
+                1066
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                876,
+                "ഏന്തിയതിങ്കൽ മുക്കിയ വിരലുള്ളവ"
+              ]
+            ],
+            "3": [
+              [
+                141,
+                876,
+                "സത്യാത്മാവെ പകർന്നവർക്കു കൊടുപ്പാ"
+              ]
+            ],
+            "4": [
+              [
+                141,
+                876,
+                "തിരുകടാക്ഷം വീണുവിടർന്നു വിളങ്ങ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-151-175/KK160-page-1-system-6.png",
+      "width": 910,
+      "height": 156.0,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              244
+            ],
+            [
+              256,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                247,
+                251
+              ],
+              [
+                322,
+                370
+              ]
+            ],
+            "2": [
+              [
+                502,
+                505
+              ],
+              [
+                577,
+                626
+              ]
+            ],
+            "3": [
+              [
+                751,
+                755
+              ],
+              [
+                819,
+                867
+              ]
+            ],
+            "4": [
+              [
+                997,
+                1001
+              ],
+              [
+                1069,
+                1120
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                244,
+                "ത്തെ"
+              ],
+              [
+                256,
+                880,
+                "ഇക്കുലപാപമൊക്കയ്ക്കും തക്കപരിഹാരം ചെയ്‌വാൻ"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                244,
+                "നായി"
+              ],
+              [
+                256,
+                880,
+                "ഉന്നതൻ വലഭാഗത്തിരുന്നു പക്ഷവാദം ചെയ്തു"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                244,
+                "ടവേ"
+              ],
+              [
+                256,
+                880,
+                "വാനവർ സാക്ഷി നൽകവേ മാനവർ പാപം നീങ്ങവേ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              140,
+              244
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                274,
+                278
+              ]
+            ],
+            "2": [
+              [
+                572,
+                576
+              ]
+            ],
+            "3": [
+              [
+                813,
+                818
+              ]
+            ],
+            "4": [
+              [
+                999,
+                1001
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                244,
+                "നായ്"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                244,
+                "നായി"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                244,
+                "വേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-151-175/KK160-page-1-system-7.png",
+      "width": 910,
+      "height": 160.0,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                371,
+                422
+              ]
+            ],
+            "2": [
+              [
+                627,
+                676
+              ]
+            ],
+            "3": [
+              [
+                868,
+                915
+              ]
+            ],
+            "4": [
+              [
+                1121,
+                1173
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                877,
+                "സ്വർഗ്ഗമാം വിശുദ്ധസ്ഥലം നോക്കി മഹാപുരോഹിതൻ"
+              ]
+            ],
+            "3": [
+              [
+                141,
+                877,
+                "തന്നുടയോർക്കു മോചനം തന്നു രക്ഷിപ്പതിനായി"
+              ]
+            ],
+            "4": [
+              [
+                141,
+                877,
+                "കാണികൾ കാഴ്ചയിൽനിന്നു വാനമേഘത്തിൽ മറഞ്ഞു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0160-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vaanalokathezhunnellhinaan shreeyeshu naadhan\n\n\nVaanalokathiezhunnellhinaan\nVaanalokathezhunnellhinaanolivu malayil ninnananamuyarthi\nShishyar vaanil nokki ninnidave\n\n\n\n\n-vaana…"
-    },
-    "1": {
-      "manglish": "1. Vinnhulakaththil ninnirhangi - manujanaayi Vannu malguruvay vilhanghi\nChonnu shishyarodupadesham - nanma cheythu nadannariyichu suvishesham\nMannidathullhorkku chora chinni marichu maranham\nVennuyirhthu naalpathaam naalhinnilam vittu jayamai\n\n-vaana…"
-    },
-    "2": {
-      "manglish": "2. Melkisedekkinte kramathil - purohithavelakku thante swantha rakthathe\nThrikarathankaththalhikayil - enthiya thinkal mukkiya viralullhavanaai\nIkkula paapamokkaykkum thakka parihaaram cheyvaan\nSwargamaam vishudhasthalam nokki mahaa purohithan\n\n-vaana…"
-    },
-    "3": {
-      "manglish": "3. Thannil vishwasikkunnorkkayi-ttazhivillatha mandiramorukkuvaanayi\nEnnumavarodiripponai sathyaathmave pakarnnaverkku koduppanaayi\nUnnathan valabhaagathirunnu pakshavaadam cheythu\nThannudayorkku mochanam thannu rakshippathinayi\n\n-vaana…"
-    },
-    "4": {
-      "manglish": "4. Senayin karthan parishudhan - ennu swargeeya senakalh sthuthichu paadave\nVaanamaarnna shishyar mukhathil - thirukadaksham veenhu vilhangave\nVaanavar saakshi nilkave - maanavar paapam neengave\nKaanhikalh kaazhchayil ninnu vaanameghathil marhanju\n\n-vaana…\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "At the repeat, sing the upper verse rows first and the lower rows on the second pass. Then continue from the repeat bar on system 6."
 }

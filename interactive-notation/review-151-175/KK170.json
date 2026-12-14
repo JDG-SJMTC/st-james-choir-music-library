@@ -4,16 +4,13 @@
   "malTitle": "ഞാൻ ചെയ്ത പാതകം",
   "source": "Tune: There’s a glorious kingdom\n\n\n1. Njaan cheitha paathakam enganey pom paapa-\nNaashakan evideyundey?\nShreeyeshu rakshakan paapikalhkaayi krooshil\nPraanhaney vittillayyo\n\n\nKodum paapiyenney rakshippaan rakshippaan\nKodum paapiyenney rakshippaan rakshippaan\n\nThiru thalayil Avan mulhmudi dharichchaan\n\nKodum paapiyenney rakshikkaan\n\n2. Lokaththin paapikalh moksham chèraan Avan\nKannhuneerozhukki yallo\nDaahikkunna narar jeevayaattil daaham\nTheerppathinaai varattey\n\n\n\n-kodum...\n\n3. Paapiyaa mennude paapamorthu mana-\nsthaapaththodey vannappolh\nKallullham neekki Than aathmaavinaal en\nUllham thrippaadey cherththaan\n\n\n-kodum...\n\n4. Ethu paapikalhkkum raksha nalkaan Avan\nPraapthanaam Karthanallo\nPaapathey veruththu  Karththanil nee nambu\nMoksham chèraam ninakku\n\n\n-kodum...\n\n5. Ithrabhaagyam thanna Yeshuvinu prathi\nNjaanenthu kodukendu-entey\nPoornha shakthiyodey Thannaamaththey ennum\nvaazhthipukazhththeedumey\n\n\n-kodum...\n\n\n\n\n\n\n\n\n\n          (John Easow: Malabar)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,45 +18,647 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK170-page-1-system-1.png",
       "width": 910,
-      "height": 1381.8886462882097,
-      "image": "../../choir/KK-0170-notation-1.jpg",
-      "lanes": []
+      "height": 541.4301310043668,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                38,
+                98
+              ]
+            ],
+            "2": [
+              [
+                336,
+                398
+              ]
+            ],
+            "3": [
+              [
+                482,
+                538
+              ]
+            ],
+            "4": [
+              [
+                631,
+                691
+              ]
+            ],
+            "5": [
+              [
+                778,
+                839
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                886,
+                "ലോകത്തിൽ പാപികൾ മോക്ഷം ചേരാൻ അവൻ കണ്ണുനീരൊഴുക്കിയ"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                886,
+                "പാപിയാമെന്നുടെ പാപമോർത്തു മന-സ്താപത്തോടെ വന്ന"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                886,
+                "ഏതു പാപികൾക്കും രക്ഷ നൽകാൻ അവൻ പ്രാപ്തനാം കർത്തന"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                886,
+                "ഇത്ര ഭാഗ്യം തന്ന യേശുവിനു പ്രതി ഞാനെന്തു കൊടുക്കേണ്ടു എ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK170-page-1-system-2.png",
+      "width": 910,
+      "height": 361.6157205240175,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              224
+            ],
+            [
+              229,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                98,
+                103
+              ],
+              [
+                104,
+                148
+              ]
+            ],
+            "2": [
+              [
+                398,
+                401
+              ],
+              [
+                402,
+                439
+              ]
+            ],
+            "3": [
+              [
+                538,
+                543
+              ],
+              [
+                544,
+                583
+              ]
+            ],
+            "4": [
+              [
+                691,
+                694
+              ],
+              [
+                695,
+                737
+              ]
+            ],
+            "5": [
+              [
+                839,
+                842
+              ],
+              [
+                843,
+                885
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                224,
+                "ല്ലോ"
+              ],
+              [
+                229,
+                886,
+                "ദാഹിക്കുന്ന നരർ ജീവയാറ്റിൽ ദാഹം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                224,
+                "പ്പോൾ"
+              ],
+              [
+                229,
+                886,
+                "കള്ളുള്ളം നീക്കിത്തൻ ആത്മാവിനാൽ എൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                224,
+                "ല്ലോ"
+              ],
+              [
+                229,
+                886,
+                "പാപത്തെ വെറുത്തു കർത്തനിൽ നീ നമ്പു!"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                224,
+                "ന്റെ"
+              ],
+              [
+                229,
+                886,
+                "പൂർണ്ണശക്തിയോടെ തൻ നാമത്തെ എന്നും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK170-page-1-system-3.png",
+      "width": 910,
+      "height": 478.8427947598253,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              446
+            ],
+            [
+              463,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                171
+              ],
+              [
+                174,
+                198
+              ]
+            ],
+            "2": [
+              [
+                440,
+                464
+              ],
+              [
+                174,
+                198
+              ]
+            ],
+            "3": [
+              [
+                584,
+                614
+              ],
+              [
+                174,
+                198
+              ]
+            ],
+            "4": [
+              [
+                738,
+                761
+              ],
+              [
+                174,
+                198
+              ]
+            ],
+            "5": [
+              [
+                886,
+                911
+              ],
+              [
+                174,
+                198
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                446,
+                "തീർപ്പതിനായ് വരട്ടെ"
+              ],
+              [
+                463,
+                890,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                138,
+                446,
+                "ഉള്ളം തൃപ്പാദേ ചേർത്താൻ"
+              ],
+              [
+                463,
+                890,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                138,
+                446,
+                "മോക്ഷം ചേരാം നിനക്കു"
+              ],
+              [
+                463,
+                890,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                138,
+                446,
+                "വാഴ്ത്തിപ്പുകഴ്ത്തീടുമേ"
+              ],
+              [
+                463,
+                890,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK170-page-2-system-1.png",
       "width": 910,
-      "height": 928.9375684556408,
-      "image": "../../choir/KK-0170-notation-2.jpg",
-      "lanes": []
+      "height": 400.6790799561884,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              119,
+              246
+            ],
+            [
+              260,
+              605
+            ],
+            [
+              807,
+              891
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                198,
+                203
+              ],
+              [
+                174,
+                203
+              ],
+              [
+                259,
+                264
+              ]
+            ],
+            "2": [
+              [
+                198,
+                203
+              ],
+              [
+                174,
+                203
+              ],
+              [
+                259,
+                264
+              ]
+            ],
+            "3": [
+              [
+                198,
+                203
+              ],
+              [
+                174,
+                203
+              ],
+              [
+                259,
+                264
+              ]
+            ],
+            "4": [
+              [
+                198,
+                203
+              ],
+              [
+                174,
+                203
+              ],
+              [
+                259,
+                264
+              ]
+            ],
+            "5": [
+              [
+                198,
+                203
+              ],
+              [
+                174,
+                203
+              ],
+              [
+                259,
+                264
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                119,
+                246,
+                ""
+              ],
+              [
+                260,
+                605,
+                ""
+              ],
+              [
+                807,
+                891,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                119,
+                246,
+                ""
+              ],
+              [
+                260,
+                605,
+                ""
+              ],
+              [
+                807,
+                891,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                119,
+                246,
+                ""
+              ],
+              [
+                260,
+                605,
+                ""
+              ],
+              [
+                807,
+                891,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                119,
+                246,
+                ""
+              ],
+              [
+                260,
+                605,
+                ""
+              ],
+              [
+                807,
+                891,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK170-page-2-system-2.png",
+      "width": 910,
+      "height": 379.7480832420591,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              114,
+              506
+            ],
+            [
+              515,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                265,
+                300
+              ],
+              [
+                302,
+                331
+              ]
+            ],
+            "2": [
+              [
+                265,
+                300
+              ],
+              [
+                302,
+                331
+              ]
+            ],
+            "3": [
+              [
+                265,
+                300
+              ],
+              [
+                302,
+                331
+              ]
+            ],
+            "4": [
+              [
+                265,
+                300
+              ],
+              [
+                302,
+                331
+              ]
+            ],
+            "5": [
+              [
+                265,
+                300
+              ],
+              [
+                302,
+                331
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                114,
+                506,
+                ""
+              ],
+              [
+                515,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                114,
+                506,
+                ""
+              ],
+              [
+                515,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                114,
+                506,
+                ""
+              ],
+              [
+                515,
+                885,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                114,
+                506,
+                ""
+              ],
+              [
+                515,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0170-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Tune: There’s a glorious kingdom"
-    },
-    "1": {
-      "manglish": "1. Njaan cheitha paathakam enganey pom paapa-\nNaashakan evideyundey?\nShreeyeshu rakshakan paapikalhkaayi krooshil\nPraanhaney vittillayyo\n\n\nKodum paapiyenney rakshippaan rakshippaan\nKodum paapiyenney rakshippaan rakshippaan\n\nThiru thalayil Avan mulhmudi dharichchaan\n\nKodum paapiyenney rakshikkaan"
-    },
-    "2": {
-      "manglish": "2. Lokaththin paapikalh moksham chèraan Avan\nKannhuneerozhukki yallo\nDaahikkunna narar jeevayaattil daaham\nTheerppathinaai varattey\n\n\n\n-kodum..."
-    },
-    "3": {
-      "manglish": "3. Paapiyaa mennude paapamorthu mana-\nsthaapaththodey vannappolh\nKallullham neekki Than aathmaavinaal en\nUllham thrippaadey cherththaan\n\n\n-kodum..."
-    },
-    "4": {
-      "manglish": "4. Ethu paapikalhkkum raksha nalkaan Avan\nPraapthanaam Karthanallo\nPaapathey veruththu  Karththanil nee nambu\nMoksham chèraam ninakku\n\n\n-kodum..."
-    },
-    "5": {
-      "manglish": "5. Ithrabhaagyam thanna Yeshuvinu prathi\nNjaanenthu kodukendu-entey\nPoornha shakthiyodey Thannaamaththey ennum\nvaazhthipukazhththeedumey\n\n\n-kodum...\n\n\n\n\n\n\n\n\n\n          (John Easow: Malabar)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The shared chorus starts on system 3 and continues across the page break. Check the later-stanza carryover into system 2."
 }
