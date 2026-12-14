@@ -1,0 +1,374 @@
+{
+  "song": "KK-0196",
+  "title": "Penthikkosthin Shakthiye",
+  "malTitle": "പെന്തിക്കോസ്തിൻ ശക്തിയെ",
+  "source": "1. Penthicosthin shakthiye ayaykka daivame - nin\nSwantha daasarkettam - jeevan labhyamaakuvan\n\n2. Lokam than vashatthillaakki nin janagnalhe - aathma -\nDaahamullha daivamakkalhethra durlabham\n\n3. Naama maathramaai janam thirinju haa vibho - bahu-\nKemamaayittundu baahyamaaya karmangalh\n\n4. Kedupatti nin sabhakkithaake naadhane - divya\nChoodu leshamillayennathathre sankadam\n\n5. Praanha naadhane! Ayaykka ninte aaviye - theere\nPraanhanatta nin sabhayunharnnu jeevippaan\n\n6. Neekkuka bhayam sakala samshayangalhum - nin\nBhaagya vaasathaale ullham swargamakkuka\n\n\nDaivavachanam",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK196-page-1-system-1.png",
+      "width": 910,
+      "height": 333.19690265486724,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                48
+              ]
+            ],
+            "2": [
+              [
+                98,
+                151
+              ]
+            ],
+            "3": [
+              [
+                196,
+                246
+              ]
+            ],
+            "4": [
+              [
+                290,
+                335
+              ]
+            ],
+            "5": [
+              [
+                379,
+                426
+              ]
+            ],
+            "6": [
+              [
+                474,
+                518
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                889,
+                "ലോകം തൻ വശത്തിലാക്കി നിൻ ജനങ്ങളെ ആത്മ-"
+              ]
+            ],
+            "3": [
+              [
+                139,
+                889,
+                "നാമമാത്രമായ് ജനം തിരിഞ്ഞു ഹാ വിഭോ ബഹു-"
+              ]
+            ],
+            "4": [
+              [
+                139,
+                889,
+                "കേടുപറ്റി നിൻ സഭയ്ക്കിതാകെ നാഥനേ ദിവ്യ-"
+              ]
+            ],
+            "5": [
+              [
+                139,
+                889,
+                "പ്രാണനാഥനേ അയയ്ക്ക നിന്റെ ആവിയെ തീരെ"
+              ]
+            ],
+            "6": [
+              [
+                139,
+                889,
+                "നീക്കുക ഭയം സകല സംശയങ്ങളും നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK196-page-1-system-2.png",
+      "width": 910,
+      "height": 149.98893805309734,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              740
+            ],
+            [
+              747,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                49,
+                93
+              ],
+              [
+                45,
+                48
+              ]
+            ],
+            "2": [
+              [
+                152,
+                191
+              ],
+              [
+                143,
+                151
+              ]
+            ],
+            "3": [
+              [
+                247,
+                285
+              ],
+              [
+                241,
+                246
+              ]
+            ],
+            "4": [
+              [
+                336,
+                374
+              ],
+              [
+                330,
+                335
+              ]
+            ],
+            "5": [
+              [
+                427,
+                469
+              ],
+              [
+                420,
+                426
+              ]
+            ],
+            "6": [
+              [
+                519,
+                559
+              ],
+              [
+                515,
+                518
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                740,
+                "ദാഹമുള്ള ദൈവമക്കളെത്ര ദുർല്ലഭം"
+              ],
+              [
+                747,
+                883,
+                "ആത്മ-"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                740,
+                "കേമമായിട്ടുണ്ടു ബാഹ്യമായ കർമ്മങ്ങൾ"
+              ],
+              [
+                747,
+                883,
+                "ബഹു-"
+              ]
+            ],
+            "4": [
+              [
+                105,
+                740,
+                "ചൂടു ലേശമില്ലെന്നതെത്ര സങ്കടം"
+              ],
+              [
+                747,
+                883,
+                "ദിവ്യ-"
+              ]
+            ],
+            "5": [
+              [
+                105,
+                740,
+                "പ്രാണനറ്റ നിൻ സഭയുണർന്നു ജീവിപ്പാൻ"
+              ],
+              [
+                747,
+                883,
+                "തീരെ"
+              ]
+            ],
+            "6": [
+              [
+                105,
+                740,
+                "ഭാഗ്യവാസത്താലെ ഉള്ളം സ്വർഗ്ഗമാക്കുക"
+              ],
+              [
+                747,
+                883,
+                "നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK196-page-1-system-3.png",
+      "width": 910,
+      "height": 167.10176991150442,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                49,
+                93
+              ]
+            ],
+            "2": [
+              [
+                152,
+                191
+              ]
+            ],
+            "3": [
+              [
+                247,
+                285
+              ]
+            ],
+            "4": [
+              [
+                336,
+                374
+              ]
+            ],
+            "5": [
+              [
+                427,
+                469
+              ]
+            ],
+            "6": [
+              [
+                519,
+                559
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                882,
+                "ദാഹമുള്ള ദൈവമക്കളെത്ര ദുർല്ലഭം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                882,
+                "കേമമായിട്ടുണ്ടു ബാഹ്യമായ കർമ്മങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                882,
+                "ചൂടു ലേശമില്ലെന്നതെത്ര സങ്കടം"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                882,
+                "പ്രാണനറ്റ നിൻ സഭയുണർന്നു ജീവിപ്പാൻ"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                882,
+                "ഭാഗ്യവാസത്താലെ ഉള്ളം സ്വർഗ്ഗമാക്കുക"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The last word of system 1 returns as a pickup at the end of system 2. System 3 repeats the second lyric line."
+}

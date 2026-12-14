@@ -1,0 +1,65 @@
+{
+  "song": "KK-0185",
+  "title": "Ayyo Paapi Nee En Paadu Kaanuka",
+  "malTitle": "അയ്യോ പാപി നീ എൻ പാടു കാണുക",
+  "source": "Ayyo paapi! Nee en - paadu kaanhuka!\nPaathakam nee cheythaal nee - paadu njan petten!\n-ayyo…\n1. Paramaanandam njaan - vittu ninmoolam\nPerum kaattinnulh njan - vannu ninmoolam\nKeerhiya vasthram puthchen - paarinnudayon\n\n\n\n\n\n-ayyo…\n\n2. Naramaathavin chol-keezhadangi njan\nOru yaachakan pol jeevanam cheythen\nAere vishappum daahavum - aettu ninmoolam\n\n\n\n\n\n-ayyo…\n\n3. Idikondente mei - ninte paapathaal\nAdi kondere njan ninte doshathaal\nKettukhalh thozhikalhkkumo - attamillalo!\n\n\n\n\n\n-ayyo…\n\n4. Irumbaanhiyaal en - kaikalh novunne!\nIrupaadanhalho-raanhimelaaye\nKaralhilum kuntham kadannu - choriyunne raktham\n\n\n\n\n\n-ayyo…\n\n5. Ninte paapathaal njan - novunneevannham\nNinte perkkallo njan thoongunneevannham\nNinte paapathinu vendi - njan adikonden\n\n\n\n\n\n\n-ayyo…\n\n6. Paarhakalh polumen paadu kaanhunne\nPaaram njettunne - kanh - neerozhukunne\nDheeranaai nee enne nokki thala kulukkaathe!\n\n\n\n\n\n-ayyo…\n\n7. Kunnanpeyode nee - chernnu nilkaathe\nEnne krooshinmel nee veendum thookkathe\nNinnude perkkullha shiksha ennilaayithaa!\n\n\n\n\n\n-ayyo…\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 783.0232558139535,
+      "image": "../../choir/KK-0185-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0185-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Ayyo paapi! Nee en - paadu kaanhuka!\nPaathakam nee cheythaal nee - paadu njan petten!\n-ayyo…"
+    },
+    "1": {
+      "manglish": "1. Paramaanandam njaan - vittu ninmoolam\nPerum kaattinnulh njan - vannu ninmoolam\nKeerhiya vasthram puthchen - paarinnudayon\n\n\n\n\n\n-ayyo…"
+    },
+    "2": {
+      "manglish": "2. Naramaathavin chol-keezhadangi njan\nOru yaachakan pol jeevanam cheythen\nAere vishappum daahavum - aettu ninmoolam\n\n\n\n\n\n-ayyo…"
+    },
+    "3": {
+      "manglish": "3. Idikondente mei - ninte paapathaal\nAdi kondere njan ninte doshathaal\nKettukhalh thozhikalhkkumo - attamillalo!\n\n\n\n\n\n-ayyo…"
+    },
+    "4": {
+      "manglish": "4. Irumbaanhiyaal en - kaikalh novunne!\nIrupaadanhalho-raanhimelaaye\nKaralhilum kuntham kadannu - choriyunne raktham\n\n\n\n\n\n-ayyo…"
+    },
+    "5": {
+      "manglish": "5. Ninte paapathaal njan - novunneevannham\nNinte perkkallo njan thoongunneevannham\nNinte paapathinu vendi - njan adikonden\n\n\n\n\n\n\n-ayyo…"
+    },
+    "6": {
+      "manglish": "6. Paarhakalh polumen paadu kaanhunne\nPaaram njettunne - kanh - neerozhukunne\nDheeranaai nee enne nokki thala kulukkaathe!\n\n\n\n\n\n-ayyo…"
+    },
+    "7": {
+      "manglish": "7. Kunnanpeyode nee - chernnu nilkaathe\nEnne krooshinmel nee veendum thookkathe\nNinnude perkkullha shiksha ennilaayithaa!\n\n\n\n\n\n-ayyo…\n\n\n(Moshavatsalam)"
+    }
+  }
+}

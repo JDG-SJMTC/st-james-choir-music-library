@@ -1,0 +1,61 @@
+{
+  "song": "KK-0193",
+  "title": "Shuddhaa Shuddhaa Karthaa Devaa",
+  "malTitle": "ശുദ്ധാ ശുദ്ധാ കർത്താ ദേവാ",
+  "source": "1. Shuddha shuddha Karthaa! Dèva! Jeeva daayakaney\nChiththa shuddhi nalki Enney rakshikkinneramey\n\n2. Vaasam cheikennulhil Dèvaa! paapa bôdham nalka\nNaashamaai ppokaaivaanenney paalichchidenhamey\n\n3. Sathyaathmaavey! Vaayennullhil nithyavum nee paarkka\nKristheshuvin mudra ennil pathikka nee ippolh\n\n4. Snehaadi phalangalh ennil aavaa nadikamaai\nSnehavaaney! Thunhaikkenham heena paapiyenmel\n\n5. Thaatha sutha shuddhaathmaavey! Naatha! Threeyekaney!\nThaa nin kripaa varangalhey nin seva cheitheedaan.\n\n\n          (T.K. Youseph)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 939.8034934497816,
+      "image": "../../choir/KK-0193-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 1068.9519650655022,
+      "image": "../../choir/KK-0193-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0193-malayalam-1.jpg",
+    "../../choir/KK-0193-malayalam-2.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Shuddha shuddha Karthaa! Dèva! Jeeva daayakaney\nChiththa shuddhi nalki Enney rakshikkinneramey"
+    },
+    "2": {
+      "manglish": "2. Vaasam cheikennulhil Dèvaa! paapa bôdham nalka\nNaashamaai ppokaaivaanenney paalichchidenhamey"
+    },
+    "3": {
+      "manglish": "3. Sathyaathmaavey! Vaayennullhil nithyavum nee paarkka\nKristheshuvin mudra ennil pathikka nee ippolh"
+    },
+    "4": {
+      "manglish": "4. Snehaadi phalangalh ennil aavaa nadikamaai\nSnehavaaney! Thunhaikkenham heena paapiyenmel"
+    },
+    "5": {
+      "manglish": "5. Thaatha sutha shuddhaathmaavey! Naatha! Threeyekaney!\nThaa nin kripaa varangalhey nin seva cheitheedaan.\n\n\n          (T.K. Youseph)"
+    }
+  }
+}

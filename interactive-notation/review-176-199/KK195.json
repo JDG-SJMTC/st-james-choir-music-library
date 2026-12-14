@@ -1,0 +1,49 @@
+{
+  "song": "KK-0195",
+  "title": "Paavanaathmadaanam Pakarnnidenam",
+  "malTitle": "പാവനാത്മദാനം പകർന്നിടേണം",
+  "source": "Paavanaathma daanam parkarnneedènham Dèva\nDaasaril nanney niravôdeedinamathil\nAathma daanam divya vaagdaththadaanam\nArulhuka kripayôdey paraaparaney\n\n1. Saakshikalhaayi rakshakan naamam\nPakshamôdennum kondaadeeduvaan\n\n-paavana...\n\n2. Peedakalh vannaal aadalkoodaathey\nMôdiyodèshuvey paadiduvaan\n\n\n-paavana...\n\n3. Pattinhi, daaham, nagnatha, ninda\nÈthinum shaktharaai mèviduvaan\n\n\n-paavana...\n\n\n\n\n\n\n\n\n\n(K.C. Elias)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 796.1240310077519,
+      "image": "../../choir/KK-0195-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0195-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paavanaathma daanam parkarnneedènham Dèva\nDaasaril nanney niravôdeedinamathil\nAathma daanam divya vaagdaththadaanam\nArulhuka kripayôdey paraaparaney"
+    },
+    "1": {
+      "manglish": "1. Saakshikalhaayi rakshakan naamam\nPakshamôdennum kondaadeeduvaan\n\n-paavana..."
+    },
+    "2": {
+      "manglish": "2. Peedakalh vannaal aadalkoodaathey\nMôdiyodèshuvey paadiduvaan\n\n\n-paavana..."
+    },
+    "3": {
+      "manglish": "3. Pattinhi, daaham, nagnatha, ninda\nÈthinum shaktharaai mèviduvaan\n\n\n-paavana...\n\n\n\n\n\n\n\n\n\n(K.C. Elias)"
+    }
+  }
+}

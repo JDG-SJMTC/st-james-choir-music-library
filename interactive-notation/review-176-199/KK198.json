@@ -1,0 +1,57 @@
+{
+  "song": "KK-0198",
+  "title": "Ninthiruvachanathil",
+  "malTitle": "നിൻതിരുവചനത്തിൽ",
+  "source": "1. Nin Thiru vachanaththil ni-\nnnathbhutha kaaryangalh\nChanthamaai grahippathinnu\nNinthunha nalkeeshô!\n\n2. Andhakaara raajanentey\nChintha kalakkaathey\nKaanthaa nin chinthayenniltha-\nnnaadyantham paalikka\n\n3. Sathya vachanaththil ninnu\nNithya jeeva vaakyam\nChiththey pathippichcheeduka\nShudhdhaathma Naayaka\n\n4. Vishwaasaththodennullhil nin\nNishwaasa mozhikalh\nNishchayamaai kalarnney ni-\nkkaashwaasa mundaavaan\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 886.1050328227572,
+      "image": "../../choir/KK-0198-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 997.6148796498906,
+      "image": "../../choir/KK-0198-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0198-malayalam-1.jpg",
+    "../../choir/KK-0198-malayalam-2.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Nin Thiru vachanaththil ni-\nnnathbhutha kaaryangalh\nChanthamaai grahippathinnu\nNinthunha nalkeeshô!"
+    },
+    "2": {
+      "manglish": "2. Andhakaara raajanentey\nChintha kalakkaathey\nKaanthaa nin chinthayenniltha-\nnnaadyantham paalikka"
+    },
+    "3": {
+      "manglish": "3. Sathya vachanaththil ninnu\nNithya jeeva vaakyam\nChiththey pathippichcheeduka\nShudhdhaathma Naayaka"
+    },
+    "4": {
+      "manglish": "4. Vishwaasaththodennullhil nin\nNishwaasa mozhikalh\nNishchayamaai kalarnney ni-\nkkaashwaasa mundaavaan\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "song": "KK-0189",
+  "title": "Aathmaave Vanniduka",
+  "malTitle": "ആത്മാവേ വന്നിടുക",
+  "source": "Aathmaave! - vanneeduka………. Vishu-\n\n\n\nDhaathmaave! Vanneeduka…..\n\n1. Aathmaave! Vegam vannennathipaapanga-lhaake neeyorppikkuka - njan\nAayavayorththu alarhi kkaravathinnayi thunhacheeduka\n\n\n-aathma…\n\n2. Kephaavin kannhuneereppolhozhukumen Kannhil ninnum daivame! -nin\nThrippadathinkal veenhi-ppolhapekshikkunnippaapiye veedolla\n\n-aathma…\n\n3. Kallaam manassine thallithakarkka nin Chollale vegamayyo dinam\nVellhakkuzhiyaakkikkollhuka ennirukannhukalhe vegam nee\n\n-aathma…\n\n4. Yeshu kurishil maricha swaroopamen Maanasam thanil dinam\nrakaashippathinu thunhakka daivame! Leshavum thaamassiyaa\n\n-aathma…\n\n5. Ninne ethra thavanha dukhippichiri-kkunnu mahaa paapi njan - ninte\nPonnamupadesham thallhikalhanju njan thannishtanai nadannen\n-aathma…\n\n6. Nigalham durmoham avishwaasam vanchana pakayenniva ozhichu - en\nAkame vishwaasam prathyaasha snehangalhe vegam thanniduka nee\n-aathma…\n\n7. Appostholarilirhangiya vannham-ippolhaakasham pillharnnu - nee\nEppaapimelirangi hridayam thannil eppozhum vaanheeduka\n\n-aathma…\n\n8. Jeevajalame! Kaninjanpodennil nee Mevaathirikkumenkil - nithya\nChaavinnirayaayidum mahaa paapi njan daivame! Kaividolla\n\n-aathma…\n\n9. Chollikkoodaatha njarakkangaodathi Vallabhan munpillayyo - ee\nChellhaamenikkayapekshippathinu nee thellum thaamasikkola\n\n-aathma…\n\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1099.8344370860927,
+      "image": "../../choir/KK-0189-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0189-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Aathmaave! - vanneeduka………. Vishu-\n\n\n\nDhaathmaave! Vanneeduka….."
+    },
+    "1": {
+      "manglish": "1. Aathmaave! Vegam vannennathipaapanga-lhaake neeyorppikkuka - njan\nAayavayorththu alarhi kkaravathinnayi thunhacheeduka\n\n\n-aathma…"
+    },
+    "2": {
+      "manglish": "2. Kephaavin kannhuneereppolhozhukumen Kannhil ninnum daivame! -nin\nThrippadathinkal veenhi-ppolhapekshikkunnippaapiye veedolla\n\n-aathma…"
+    },
+    "3": {
+      "manglish": "3. Kallaam manassine thallithakarkka nin Chollale vegamayyo dinam\nVellhakkuzhiyaakkikkollhuka ennirukannhukalhe vegam nee\n\n-aathma…"
+    },
+    "4": {
+      "manglish": "4. Yeshu kurishil maricha swaroopamen Maanasam thanil dinam\nrakaashippathinu thunhakka daivame! Leshavum thaamassiyaa\n\n-aathma…"
+    },
+    "5": {
+      "manglish": "5. Ninne ethra thavanha dukhippichiri-kkunnu mahaa paapi njan - ninte\nPonnamupadesham thallhikalhanju njan thannishtanai nadannen\n-aathma…"
+    },
+    "6": {
+      "manglish": "6. Nigalham durmoham avishwaasam vanchana pakayenniva ozhichu - en\nAkame vishwaasam prathyaasha snehangalhe vegam thanniduka nee\n-aathma…"
+    },
+    "7": {
+      "manglish": "7. Appostholarilirhangiya vannham-ippolhaakasham pillharnnu - nee\nEppaapimelirangi hridayam thannil eppozhum vaanheeduka\n\n-aathma…"
+    },
+    "8": {
+      "manglish": "8. Jeevajalame! Kaninjanpodennil nee Mevaathirikkumenkil - nithya\nChaavinnirayaayidum mahaa paapi njan daivame! Kaividolla\n\n-aathma…"
+    },
+    "9": {
+      "manglish": "9. Chollikkoodaatha njarakkangaodathi Vallabhan munpillayyo - ee\nChellhaamenikkayapekshippathinu nee thellum thaamasikkola\n\n-aathma…\n\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "song": "KK-0182",
+  "title": "Jeevithayaathrakkaaraa",
+  "malTitle": "ജീവിതയാത്രക്കാരാ",
+  "source": "Jeevitha yaathrakkaara Kaaladikalh engottu\n\nNaashaththin paathayo Jeevantey maargamo\n\nLakshyam nin munpil enthu?\n\n1. Anpin roopi Yeshu Naathan ninney vilhikkunnilley\nPôkalley nee andhanaayi loka soubhaagyam thèdi\nPonnin chiraku ninakku meethey\nKarththan virichathu kaanhunnilley\nSooryanin thaapamo ghôramaam maariyo\nNinney alattaa en ponmakaney\n\n\n\n-jeevitha….\n\n2. Vaishamyamaam mèdukalhil enganey nee kadakkum\nEnganey nee Yôrdaanintey akkarey chennu chèrum\nNin thônhiyil Karthan Yeshuvundo\nNin naavil prarthanaa gaanamundo\nPuththan gaanaalaapam paadi sthuthikkuvaan\nHriththidey swargeeya shaanthiyundo\n\n\n-jeevitha….\n\n3. Vishwaasaththin thônhi thannil pôkunna yaathrakkaaraa\nPaaraakkettil thattaathey nee akkarey chenneedumo\nOlhangalh erunna saagaraththil\nJeevitha thônhi alanjaadumbolh\nAarundu kaithaangaai aaru sahaayikkum\nKappiththaan Yeshu allaathey ninney\n\n\n-jeevitha….\n\n\n\n\n\n\n\n\n\n\n\n(O.C. Alexander)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 892.924944812362,
+      "image": "../../choir/KK-0182-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0182-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Jeevitha yaathrakkaara Kaaladikalh engottu\n\nNaashaththin paathayo Jeevantey maargamo\n\nLakshyam nin munpil enthu?"
+    },
+    "1": {
+      "manglish": "1. Anpin roopi Yeshu Naathan ninney vilhikkunnilley\nPôkalley nee andhanaayi loka soubhaagyam thèdi\nPonnin chiraku ninakku meethey\nKarththan virichathu kaanhunnilley\nSooryanin thaapamo ghôramaam maariyo\nNinney alattaa en ponmakaney\n\n\n\n-jeevitha…."
+    },
+    "2": {
+      "manglish": "2. Vaishamyamaam mèdukalhil enganey nee kadakkum\nEnganey nee Yôrdaanintey akkarey chennu chèrum\nNin thônhiyil Karthan Yeshuvundo\nNin naavil prarthanaa gaanamundo\nPuththan gaanaalaapam paadi sthuthikkuvaan\nHriththidey swargeeya shaanthiyundo\n\n\n-jeevitha…."
+    },
+    "3": {
+      "manglish": "3. Vishwaasaththin thônhi thannil pôkunna yaathrakkaaraa\nPaaraakkettil thattaathey nee akkarey chenneedumo\nOlhangalh erunna saagaraththil\nJeevitha thônhi alanjaadumbolh\nAarundu kaithaangaai aaru sahaayikkum\nKappiththaan Yeshu allaathey ninney\n\n\n-jeevitha….\n\n\n\n\n\n\n\n\n\n\n\n(O.C. Alexander)"
+    }
+  }
+}

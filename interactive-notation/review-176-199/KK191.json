@@ -1,0 +1,61 @@
+{
+  "song": "KK-0191",
+  "title": "Maa Parishuddhaathmane",
+  "malTitle": "മാ പരിശുദ്ധാത്മനെ",
+  "source": "Maa parishudhaathmane! Shakthiyerhum daivame!\n\n\nVannu rakshikkenhame vegame\n\n1. Paapiyaamennil nyaangalh paalichunhartheeduka en\nPaapavazhikalh kaanhikkuka - vegame - paapavazhukalh…\n-maa…\n\n2. Paapabodham nalkuka nee neethinyaaya theerppineyum\nPakshamodingorma nalkuka - vegame - pakshamoding…\n-maa…\n\n3. Yeshuvodu cheruvaanum sathyam grahicheeduvaanum\nEnne aakarshichaduppikka - vegame - enne aakarshi…\n\n-maa…\n\n4. Nalla jeevashwasavum moksha bhaagya mudrayathum…\nNalkuka veendum jananavum - vegame - nalkuka veendum…\n-maa…\n\n5. Parishudhanaakkukenne - padippikka daivahitham\nParane! Vazhi nadathenne vegame - parane! Vazhi....\n\n-maa…\n\n6. Balaheenatha varumbolh thunhachaashwassippikkenne\nParalokaanandam kaattuka - vegame - paralokaanandam…\n-maa…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 855.641592920354,
+      "image": "../../choir/KK-0191-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0191-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Maa parishudhaathmane! Shakthiyerhum daivame!\n\n\nVannu rakshikkenhame vegame"
+    },
+    "1": {
+      "manglish": "1. Paapiyaamennil nyaangalh paalichunhartheeduka en\nPaapavazhikalh kaanhikkuka - vegame - paapavazhukalh…\n-maa…"
+    },
+    "2": {
+      "manglish": "2. Paapabodham nalkuka nee neethinyaaya theerppineyum\nPakshamodingorma nalkuka - vegame - pakshamoding…\n-maa…"
+    },
+    "3": {
+      "manglish": "3. Yeshuvodu cheruvaanum sathyam grahicheeduvaanum\nEnne aakarshichaduppikka - vegame - enne aakarshi…\n\n-maa…"
+    },
+    "4": {
+      "manglish": "4. Nalla jeevashwasavum moksha bhaagya mudrayathum…\nNalkuka veendum jananavum - vegame - nalkuka veendum…\n-maa…"
+    },
+    "5": {
+      "manglish": "5. Parishudhanaakkukenne - padippikka daivahitham\nParane! Vazhi nadathenne vegame - parane! Vazhi....\n\n-maa…"
+    },
+    "6": {
+      "manglish": "6. Balaheenatha varumbolh thunhachaashwassippikkenne\nParalokaanandam kaattuka - vegame - paralokaanandam…\n-maa…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
+    }
+  }
+}

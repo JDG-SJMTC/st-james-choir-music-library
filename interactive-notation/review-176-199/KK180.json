@@ -1,0 +1,57 @@
+{
+  "song": "KK-0180",
+  "title": "Jeevanundam Eka Nottathaal",
+  "malTitle": "ജീവനുണ്ടാം ഏക നോട്ടത്താൽ",
+  "source": "There is life for a look\n\n-A.M. Hull\n\n\n1. Jeevanundaam èka nottaththaal krushinkal\nJeevanundaam ippolh ninakku\nPaapi nokki nee raksha praapikkuka\nJeevaney thannoru Yeshuvil\n\nNô-kki-jeevikka\nJeevanundaam èka nôttaththaal krushinkal\n\nJeevanundaam ippolh ninakku\n\n2. Yeshuthaan nin paapam vahichchittillaaikil\nEnthinupaapavaahakanaai\nThan mrithyu nin kadam veettaikilenthinu\nPaapanaasha rakthamozhukki\n\n\n-nokki...\n\n3. Prarthana kannheerum aathmaavey rakshikkaa\nRaktham thaan rakshikkum aathmaavey\nRakthaththey chinthiyoreshuvil nin paapam\nSaadaram vekkuka neemudaa\n\n\n-nokki...\n\n4. Cheyyendathaayini onnumillenneeshan\nChonnathaal samshayam neekkuka\nKaalaththikavinkal prathyakshanaayavan\nVèlaye poornhamaai thikachchu\n\n\n-nokki...\n\n5. Yeshuthaan nalkunna nithyamaam jeevaney\nAashu nee saamôdam vaanguka\nNinnudey neethiyaam Yeshu jeevikkayaal\nVannidaa mrithyu ennarika\n\n\n-nokki…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1445.235487404162,
+      "image": "../../choir/KK-0180-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0180-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "There is life for a look\n\n-A.M. Hull"
+    },
+    "1": {
+      "manglish": "1. Jeevanundaam èka nottaththaal krushinkal\nJeevanundaam ippolh ninakku\nPaapi nokki nee raksha praapikkuka\nJeevaney thannoru Yeshuvil\n\nNô-kki-jeevikka\nJeevanundaam èka nôttaththaal krushinkal\n\nJeevanundaam ippolh ninakku"
+    },
+    "2": {
+      "manglish": "2. Yeshuthaan nin paapam vahichchittillaaikil\nEnthinupaapavaahakanaai\nThan mrithyu nin kadam veettaikilenthinu\nPaapanaasha rakthamozhukki\n\n\n-nokki..."
+    },
+    "3": {
+      "manglish": "3. Prarthana kannheerum aathmaavey rakshikkaa\nRaktham thaan rakshikkum aathmaavey\nRakthaththey chinthiyoreshuvil nin paapam\nSaadaram vekkuka neemudaa\n\n\n-nokki..."
+    },
+    "4": {
+      "manglish": "4. Cheyyendathaayini onnumillenneeshan\nChonnathaal samshayam neekkuka\nKaalaththikavinkal prathyakshanaayavan\nVèlaye poornhamaai thikachchu\n\n\n-nokki..."
+    },
+    "5": {
+      "manglish": "5. Yeshuthaan nalkunna nithyamaam jeevaney\nAashu nee saamôdam vaanguka\nNinnudey neethiyaam Yeshu jeevikkayaal\nVannidaa mrithyu ennarika\n\n\n-nokki…"
+    }
+  }
+}

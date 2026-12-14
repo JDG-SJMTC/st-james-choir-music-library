@@ -1,0 +1,43 @@
+{
+  "song": "KK-0183",
+  "title": "Jeevithapaatha Engottennorkka",
+  "malTitle": "ജീവിതപാത എങ്ങോട്ടെന്നോർക്ക",
+  "source": "1. Jeevithapaatha engottennorkka\nJeevante naayakan nin koode undallo\nAlanju pokuvaan anuvadikkayilla\nNallidayan aalayil cherthidum\n\n\nNin vazhikalh nee bharamelpichidu\n\n\nPokendum paatha kaanhikkum sarvadaa\n\n\nSathyavum jeevanum maargavumonne\n\n\nIdarhaathe poka vishwaasa paathayil\n\n2. Vishaala vaathil naashathin paatha\nJeevante maargam njerukkamullhathu\nKadannu poyidaam naayakan pinpe\nEthidume vaagdatha naadathil\n\n\n-nin…\n\n3. Neethiyin paathayil gamanam cheytheedil\nNyaayathin vaakkukalh nin naavil vanneedum\nUcharicheeduvaan dairyam pakarneedum\nUdharikka snehathin aathmaaval\n\n\n-nin…\n\nRakshithaavinte Vilhi",
+  "stanzas": [
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1027.3869900771774,
+      "image": "../../choir/KK-0183-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0183-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Jeevithapaatha engottennorkka\nJeevante naayakan nin koode undallo\nAlanju pokuvaan anuvadikkayilla\nNallidayan aalayil cherthidum\n\n\nNin vazhikalh nee bharamelpichidu\n\n\nPokendum paatha kaanhikkum sarvadaa\n\n\nSathyavum jeevanum maargavumonne\n\n\nIdarhaathe poka vishwaasa paathayil"
+    },
+    "2": {
+      "manglish": "2. Vishaala vaathil naashathin paatha\nJeevante maargam njerukkamullhathu\nKadannu poyidaam naayakan pinpe\nEthidume vaagdatha naadathil\n\n\n-nin…"
+    },
+    "3": {
+      "manglish": "3. Neethiyin paathayil gamanam cheytheedil\nNyaayathin vaakkukalh nin naavil vanneedum\nUcharicheeduvaan dairyam pakarneedum\nUdharikka snehathin aathmaaval\n\n\n-nin…\n\nRakshithaavinte Vilhi"
+    }
+  }
+}

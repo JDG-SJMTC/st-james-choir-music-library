@@ -1,0 +1,61 @@
+{
+  "song": "KK-0179",
+  "title": "Lokashokasaagare Nee",
+  "malTitle": "ലോകശോകസാഗരേ നീ",
+  "source": "When upon life’s billows\n- J. Oatman Jr.\n\n\n1. Loka shoka saagarey nee mungumbolh\nAakula paathravaanaai nee theerumbolh\nKarthan varshippikkum anugrahangalh\nEthra ennu chinthichettam modikka\n\nÈthra modamundinnèrathil\n\nDaivaththin karunhayorkumbolh\n\nUllasikka bhaaravaahiye\n\nEeshan èttam karuthunnu ninakkaai\n\n2. Praapanchika chinthayaal valayunno\nKrooshuvahippaanèttam prayaasamo\nSandeham vènda nee kaanhum aashwaasam\nInnèram rakshakan paadam chèrneedil\n-ethra…\n\n3. Nashwaramaam dhanaththey nee\nkaanhumbolh\nLèsham vishaadam asooyayum vènda\nShaashwatham nin swargaththiley nikshepam\nYeshu vaagdaththam cheithallo ninakkaai\n-ethra…\n\n4. Kallolathulyamaam allal vanneedil\nThellum bheethivèndallo manathaaril\nKarthan nalkum aashissukalh ôrththèvam\nSwargam chèrum nèram varey modikka\n-ethra…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1327.331154684096,
+      "image": "../../choir/KK-0179-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 399.68236582694414,
+      "image": "../../choir/KK-0179-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0179-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "When upon life’s billows\n- J. Oatman Jr."
+    },
+    "1": {
+      "manglish": "1. Loka shoka saagarey nee mungumbolh\nAakula paathravaanaai nee theerumbolh\nKarthan varshippikkum anugrahangalh\nEthra ennu chinthichettam modikka\n\nÈthra modamundinnèrathil\n\nDaivaththin karunhayorkumbolh\n\nUllasikka bhaaravaahiye\n\nEeshan èttam karuthunnu ninakkaai"
+    },
+    "2": {
+      "manglish": "2. Praapanchika chinthayaal valayunno\nKrooshuvahippaanèttam prayaasamo\nSandeham vènda nee kaanhum aashwaasam\nInnèram rakshakan paadam chèrneedil\n-ethra…"
+    },
+    "3": {
+      "manglish": "3. Nashwaramaam dhanaththey nee\nkaanhumbolh\nLèsham vishaadam asooyayum vènda\nShaashwatham nin swargaththiley nikshepam\nYeshu vaagdaththam cheithallo ninakkaai\n-ethra…"
+    },
+    "4": {
+      "manglish": "4. Kallolathulyamaam allal vanneedil\nThellum bheethivèndallo manathaaril\nKarthan nalkum aashissukalh ôrththèvam\nSwargam chèrum nèram varey modikka\n-ethra…"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "song": "KK-0177",
+  "title": "Pinnaale Varika",
+  "malTitle": "പിന്നാലെ വരിക",
+  "source": "Pinnaale varika kurisheduththen\n\n\nPinnaale nee varika ninne verhuththen\n\n\nPinnaale nee varika!\nPinnaale nee varika peyaadum chinthavittu\n\nInneram maayalaabham ellaam upekshichu nee\n\n-pinnaale…\n\n1. Ennil aashrayikka ennil anpu vekka\nEnnude aathmasahaayam kettu kolhka\nMannil guruvai vannen mahathwa karthaavu njaane!\nOnnum vidaathe thadam oronnum nokkikkonden\n\n\n-pinnaale…\n\n2. Paapa pareeksha bhayamenye jayikka\nThaapam ninnna himsakalh sarvavum sahikka\nRaappakal paranodu ramichu japichu kolhka!\nKopam vedinjellaarkkum - gunham cheykathu neevaayi\n\n-pinnaale…\n\n3. Chintha neeyenudetheu chethassi darikka\nSwantha jadechchakalh jayichozhicheeduka\nAntham chinthichu ninne - akhilam verhuththirikka\nSanthatham thudarnnu vaa - sakala thalangalhilum\n\n-pinnaale…\n\n4. Sukhamillathidathum - durkhada sthalathum\nAkathu khedippaan ekanaai nee ninneedilum\nPakalullha velhichathum bhramamekum iruttilum\nThukayoden thadam kandu sookshichu nadannente\n\n-pinnaale…\n\n5. Dheeranaai varika chernnu pinvarika\nPaaram santhushtanai parasyamai varika\nVerhe kaanhunnavare vilhichukooti varika\nVerhe kootarodellaam sneham kaanhichu konden\n\n-pinnaale…\n\n6. Paapiyaayaalum pakachonaayalum\nThaapiyaakathe nee vaa dayayodu vilhichen\nPaapikalhe rakshippaan parama kanaanil cherppaan\nShaapam chumannu theerthen samayam poyidum mun\n\n-pinnaale…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1260.3097345132744,
+      "image": "../../choir/KK-0177-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0177-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Pinnaale varika kurisheduththen\n\n\nPinnaale nee varika ninne verhuththen\n\n\nPinnaale nee varika!\nPinnaale nee varika peyaadum chinthavittu\n\nInneram maayalaabham ellaam upekshichu nee\n\n-pinnaale…"
+    },
+    "1": {
+      "manglish": "1. Ennil aashrayikka ennil anpu vekka\nEnnude aathmasahaayam kettu kolhka\nMannil guruvai vannen mahathwa karthaavu njaane!\nOnnum vidaathe thadam oronnum nokkikkonden\n\n\n-pinnaale…"
+    },
+    "2": {
+      "manglish": "2. Paapa pareeksha bhayamenye jayikka\nThaapam ninnna himsakalh sarvavum sahikka\nRaappakal paranodu ramichu japichu kolhka!\nKopam vedinjellaarkkum - gunham cheykathu neevaayi\n\n-pinnaale…"
+    },
+    "3": {
+      "manglish": "3. Chintha neeyenudetheu chethassi darikka\nSwantha jadechchakalh jayichozhicheeduka\nAntham chinthichu ninne - akhilam verhuththirikka\nSanthatham thudarnnu vaa - sakala thalangalhilum\n\n-pinnaale…"
+    },
+    "4": {
+      "manglish": "4. Sukhamillathidathum - durkhada sthalathum\nAkathu khedippaan ekanaai nee ninneedilum\nPakalullha velhichathum bhramamekum iruttilum\nThukayoden thadam kandu sookshichu nadannente\n\n-pinnaale…"
+    },
+    "5": {
+      "manglish": "5. Dheeranaai varika chernnu pinvarika\nPaaram santhushtanai parasyamai varika\nVerhe kaanhunnavare vilhichukooti varika\nVerhe kootarodellaam sneham kaanhichu konden\n\n-pinnaale…"
+    },
+    "6": {
+      "manglish": "6. Paapiyaayaalum pakachonaayalum\nThaapiyaakathe nee vaa dayayodu vilhichen\nPaapikalhe rakshippaan parama kanaanil cherppaan\nShaapam chumannu theerthen samayam poyidum mun\n\n-pinnaale…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
+    }
+  }
+}

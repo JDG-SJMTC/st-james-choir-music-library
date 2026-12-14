@@ -1,0 +1,53 @@
+{
+  "song": "KK-0181",
+  "title": "Vanniduvin Yeshupaadam Chernniduvin",
+  "malTitle": "വന്നിടുവിൻ യേശുപാദം ചേർന്നിടുവിൻ",
+  "source": "Vanneeduveen yeshupaadam cherneeduvin\n\n\nPaapathe vittodeeduvin\n\nVaruvinnareyum orunaalhum njaan\n\nThallhukayillennurachu yeshu\n-vanneedu…\n\n1. Paapathin shambalham maranhame\nAthu ninne nashippikkume\nDaivakripayo kristhuvil nithya-\nJeevanaanhennu vishwasichittu\n-vanneedu…\n\n2. Innu nee marichaalengu pom?\nDaivakopoam neengiyo?\nNinakkai yeshu kurishil mari-\nchchuyirthezhunnallhi mahimayil\n\n\n\n\n\n-vanneedu…\n\n3. Maranhame ninayaa nerame-\nAthu ninne sandhikkume\nMarichor daivaputhrante shabdam\nKettu jeevikkum neramaayallo\n\n\n\n\n\n-vanneedu…\n\n4. Ithaa njan vegam varunnuvennu\nYeshuraajan arulhiyallo\nYeshuve! Vegam meghathil vannu\nNithya raajyathil cherkka njangalhe\n\n\n\n\n-vanneedu…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 506.33849557522126,
+      "image": "../../choir/KK-0181-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0181-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vanneeduveen yeshupaadam cherneeduvin\n\n\nPaapathe vittodeeduvin\n\nVaruvinnareyum orunaalhum njaan\n\nThallhukayillennurachu yeshu\n-vanneedu…"
+    },
+    "1": {
+      "manglish": "1. Paapathin shambalham maranhame\nAthu ninne nashippikkume\nDaivakripayo kristhuvil nithya-\nJeevanaanhennu vishwasichittu\n-vanneedu…"
+    },
+    "2": {
+      "manglish": "2. Innu nee marichaalengu pom?\nDaivakopoam neengiyo?\nNinakkai yeshu kurishil mari-\nchchuyirthezhunnallhi mahimayil\n\n\n\n\n\n-vanneedu…"
+    },
+    "3": {
+      "manglish": "3. Maranhame ninayaa nerame-\nAthu ninne sandhikkume\nMarichor daivaputhrante shabdam\nKettu jeevikkum neramaayallo\n\n\n\n\n\n-vanneedu…"
+    },
+    "4": {
+      "manglish": "4. Ithaa njan vegam varunnuvennu\nYeshuraajan arulhiyallo\nYeshuve! Vegam meghathil vannu\nNithya raajyathil cherkka njangalhe\n\n\n\n\n-vanneedu…"
+    }
+  }
+}

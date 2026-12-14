@@ -1,0 +1,61 @@
+{
+  "song": "KK-0176",
+  "title": "Shudhikkayi Nee Yeshu Sameepe Poyo",
+  "malTitle": "ശുദ്ധിക്കായി നീ യേശു സമീപെ പോയോ",
+  "source": "Have you been to Jesus\n\n- E.A. Hoffman\n\n1. Shuddhikaai nee Yeshu sameepay poyo?\nKulhicho kunjaattin rakthathil?\nPoornhaashrayam ee nimisham than kripa\nthannil vachcho shudhdhiyaayo nee?\nKulhicho kunjaattin\n\nAathmashudhdhi nalkum rakthathil?\n\nHimam pol nishkalankamo nin anki?\n\nKulhicho kunjaattin rakthathil?\n\n2. Anudinam rakshakan pakshaththo nee\nShudhdhiyaay nadannidunnathu?\nKrusheriya Karthanil ninakkundo?\nVishramam naazhika thorumey   -kulhicho...\n\n3. Karthan varavil nin anki shudhdhamo\nEttavum venhmayaay kaanhumo\nSwarpuraththil vaasam cheitheedaan yogya\nPaathramaay theerumo annalhil  -kulhicho...\n\n4. Paapakkara etti anki nee neekki\nKunjaattin rakthathil kulhikka\nJeevaneer ozhukunnu ashudhdharkaay\nKulhichu shudhiyaayiduka\n -kulhicho...\n\n  (Translation: Rev. T. Koshy)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1404.1984732824428,
+      "image": "../../choir/KK-0176-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 368.7842278203724,
+      "image": "../../choir/KK-0176-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0176-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Have you been to Jesus\n\n- E.A. Hoffman"
+    },
+    "1": {
+      "manglish": "1. Shuddhikaai nee Yeshu sameepay poyo?\nKulhicho kunjaattin rakthathil?\nPoornhaashrayam ee nimisham than kripa\nthannil vachcho shudhdhiyaayo nee?\nKulhicho kunjaattin\n\nAathmashudhdhi nalkum rakthathil?\n\nHimam pol nishkalankamo nin anki?\n\nKulhicho kunjaattin rakthathil?"
+    },
+    "2": {
+      "manglish": "2. Anudinam rakshakan pakshaththo nee\nShudhdhiyaay nadannidunnathu?\nKrusheriya Karthanil ninakkundo?\nVishramam naazhika thorumey   -kulhicho..."
+    },
+    "3": {
+      "manglish": "3. Karthan varavil nin anki shudhdhamo\nEttavum venhmayaay kaanhumo\nSwarpuraththil vaasam cheitheedaan yogya\nPaathramaay theerumo annalhil  -kulhicho..."
+    },
+    "4": {
+      "manglish": "4. Paapakkara etti anki nee neekki\nKunjaattin rakthathil kulhikka\nJeevaneer ozhukunnu ashudhdharkaay\nKulhichu shudhiyaayiduka\n -kulhicho...\n\n  (Translation: Rev. T. Koshy)"
+    }
+  }
+}

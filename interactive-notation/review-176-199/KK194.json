@@ -1,0 +1,63 @@
+{
+  "song": "KK-0194",
+  "title": "Ennullilennum Vasichiduvaan",
+  "malTitle": "എന്നുള്ളിലെന്നും വസിച്ചിടുവാൻ",
+  "source": "1. Ennullhilennum vasichcheeduvaan swarga\nMandapam vittirangi – vanna\nUnnathanaam thankapraavey neevannennil\nennumadhivasikka\n\n2. Thankachirakadi ethranaalh kettittum\nShanka koodaathey Ninney – thallhi\nSanketham njaan koduththanyarkkennorthitha\nsankadappetteedunnu\n\n3. Karththaney ethra anugrahangalh ayyo\nNasthamaakki ee vidham - innum\nKashtatha thannil valayunnu njaanithaa\nthattiyunharththanhamey\n\n4. Shoonyavum paazhumaaithallhiyathaamee nin\nMandiram thannilinnu - Deva\nVannu paarthu shudhdhi cheithu nin veetttintey\nnindayakattenhamey\n\n5. Jeevithaminnum shariyaayittillayyo\nJeevippikkum Karththaney - vannu\nJeevanum shakthiyum snehavum thannenney\njeevippichcheedenhamey\n\n6. Shakthiyin simhaasanamathileri\nVasikkunna Yeshuraajan - ennil\nShakthiyodevannu vaanhidum nèraththil\nShakthanaai jeevikkum njaan\n\n7. Ennalankaara vasthram dharichcheedum\nnjaan\nInnu muthal Daivamey - melaal\nEnnilashudhdhanum chèlayillaaththonum\nchernnuvarikayilla\n\n8. Ee vidhaththil paripaalikkappettidaan\nDaivaathmaavey vannennil – ennum\nAavasichchu Thava thèjassaalennudey\nJeevan prashobhippikkaa\n(Rev. T. Koshy)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 634.4861878453039,
+      "image": "../../choir/KK-0194-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0194-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Ennullhilennum vasichcheeduvaan swarga\nMandapam vittirangi – vanna\nUnnathanaam thankapraavey neevannennil\nennumadhivasikka"
+    },
+    "2": {
+      "manglish": "2. Thankachirakadi ethranaalh kettittum\nShanka koodaathey Ninney – thallhi\nSanketham njaan koduththanyarkkennorthitha\nsankadappetteedunnu"
+    },
+    "3": {
+      "manglish": "3. Karththaney ethra anugrahangalh ayyo\nNasthamaakki ee vidham - innum\nKashtatha thannil valayunnu njaanithaa\nthattiyunharththanhamey"
+    },
+    "4": {
+      "manglish": "4. Shoonyavum paazhumaaithallhiyathaamee nin\nMandiram thannilinnu - Deva\nVannu paarthu shudhdhi cheithu nin veetttintey\nnindayakattenhamey"
+    },
+    "5": {
+      "manglish": "5. Jeevithaminnum shariyaayittillayyo\nJeevippikkum Karththaney - vannu\nJeevanum shakthiyum snehavum thannenney\njeevippichcheedenhamey"
+    },
+    "6": {
+      "manglish": "6. Shakthiyin simhaasanamathileri\nVasikkunna Yeshuraajan - ennil\nShakthiyodevannu vaanhidum nèraththil\nShakthanaai jeevikkum njaan"
+    },
+    "7": {
+      "manglish": "7. Ennalankaara vasthram dharichcheedum\nnjaan\nInnu muthal Daivamey - melaal\nEnnilashudhdhanum chèlayillaaththonum\nchernnuvarikayilla"
+    },
+    "8": {
+      "manglish": "8. Ee vidhaththil paripaalikkappettidaan\nDaivaathmaavey vannennil – ennum\nAavasichchu Thava thèjassaalennudey\nJeevan prashobhippikkaa\n(Rev. T. Koshy)"
+    }
+  }
+}

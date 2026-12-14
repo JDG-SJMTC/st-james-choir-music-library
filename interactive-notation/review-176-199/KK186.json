@@ -1,0 +1,61 @@
+{
+  "song": "KK-0186",
+  "title": "En Jeevan Njaan Thannu",
+  "malTitle": "എൻ ജീവൻ ഞാൻ തന്നു",
+  "source": "I gave my life for thee\n\n- F. R. Havergal\n\n1. En jeevan Njaan thannu\nEn raktham chorinju\nNinney veededuppaan\nNee ennum jeevippaan\nEn jeevan Njaan thannu\nEnthu thannenikku?\n\n2. Deergha kaalam pôki\nDukham kashtangalhil\nAanandamôkshaththin\nArhanaai theeraan nee\nEthra shramichu Njaan\nEnthu cheithenikkaai?\n\n3. Vitten Pithrugruham\nThèjassoththaasanam\nDhaathriyil alanju\nDukhichchum thanichum\nEllaam nin pèrkkallo\nEnthu cheithenikkaai?\n\n4. Paadenthu Njaan pettu\nPaathakar kayyaaley\nNaavaal avarnhyamaam\nNaasham ozhinjithey\nPaadèrey Njaan pettu\nPaapi enthèttu nee?\n\n5. Swargaththil ninnu Njaan\nSoujanya rakshayum\nSneham mochanavum\nSarva varangalhum\nKondu vannillayo\nKondu vannenthu nee?\n\n6. Ninnaayusenikkaai\nNee prathishtikkinney\nLokavum verukka\nModikka thaapaththil\nSarvavum veruththu\nRakshakan koodey vaa.\n\n\n(Translation: Rev. T. Koshy)\n\n\n\n\n\n\n\n\n\n\nParishudhdhaathmaavu",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 919.9020674646355,
+      "image": "../../choir/KK-0186-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0186-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "I gave my life for thee\n\n- F. R. Havergal"
+    },
+    "1": {
+      "manglish": "1. En jeevan Njaan thannu\nEn raktham chorinju\nNinney veededuppaan\nNee ennum jeevippaan\nEn jeevan Njaan thannu\nEnthu thannenikku?"
+    },
+    "2": {
+      "manglish": "2. Deergha kaalam pôki\nDukham kashtangalhil\nAanandamôkshaththin\nArhanaai theeraan nee\nEthra shramichu Njaan\nEnthu cheithenikkaai?"
+    },
+    "3": {
+      "manglish": "3. Vitten Pithrugruham\nThèjassoththaasanam\nDhaathriyil alanju\nDukhichchum thanichum\nEllaam nin pèrkkallo\nEnthu cheithenikkaai?"
+    },
+    "4": {
+      "manglish": "4. Paadenthu Njaan pettu\nPaathakar kayyaaley\nNaavaal avarnhyamaam\nNaasham ozhinjithey\nPaadèrey Njaan pettu\nPaapi enthèttu nee?"
+    },
+    "5": {
+      "manglish": "5. Swargaththil ninnu Njaan\nSoujanya rakshayum\nSneham mochanavum\nSarva varangalhum\nKondu vannillayo\nKondu vannenthu nee?"
+    },
+    "6": {
+      "manglish": "6. Ninnaayusenikkaai\nNee prathishtikkinney\nLokavum verukka\nModikka thaapaththil\nSarvavum veruththu\nRakshakan koodey vaa.\n\n\n(Translation: Rev. T. Koshy)\n\n\n\n\n\n\n\n\n\n\nParishudhdhaathmaavu"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "song": "KK-0184",
+  "title": "Thanayaa Ninnude Perkkaayi",
+  "malTitle": "തനയാ നിന്നുടെ പേർക്കായി",
+  "source": "Thanayaa! Ninnude perkkayi-ttenude chora\n\n\nBali cheythaayathine orkka!\n\nVinayathaal nee narakatheekanalil veezhuvaarhaayi\n\nManassode jeevan - ninakkai thannu veendille?\n\n-thana…\n\n1. Ithine karutheedaathe maayaamohathaal\nMathikedaai nadaneedaathe\nChathiyanaam pishaachine - athi dooreyakattaanjaal\nPathiyum nee narakathil athinillethume maatam\n\n\n-thana…\n\n2. Ithinu thulyamaayentho nee thanneedum paapee!\nKuthukamodithu chinthikka\nAthirattullhoru modam akame thannathinaayi\nPathiyaamennude paade varika nee madiyaathe\n\n\n-thana…\n\n3. Duritham njan palathumettu nin durithangalh\nShirassil njan chumannu theerthu\nKaruthukinnithine nee - aruthu samshayamethum\nViruthu vaanguvaanai nee - kurishum kondu sheekfram vaa\n-thana…\n\n4. Varumoro njerukkam bhoomou nee athinaale\nParithapichirunnidaathe\nMaranha naazhikayolham - irikka vishwasthanaayi\nTharuven jeevakireedam - athinu samshayikkenda\n\n-thana…\n\n5. Dinavum nee maricheedanham - ennil jeevippaan\nVinayam nee dharichidenham\nAkame njan valharenham - purhame nee nashikkenham\nKrhaye njan kalhayumbolh bhramicheedenda neeyethum\n-thana…\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 879.9007717750827,
+      "image": "../../choir/KK-0184-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0184-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Thanayaa! Ninnude perkkayi-ttenude chora\n\n\nBali cheythaayathine orkka!\n\nVinayathaal nee narakatheekanalil veezhuvaarhaayi\n\nManassode jeevan - ninakkai thannu veendille?\n\n-thana…"
+    },
+    "1": {
+      "manglish": "1. Ithine karutheedaathe maayaamohathaal\nMathikedaai nadaneedaathe\nChathiyanaam pishaachine - athi dooreyakattaanjaal\nPathiyum nee narakathil athinillethume maatam\n\n\n-thana…"
+    },
+    "2": {
+      "manglish": "2. Ithinu thulyamaayentho nee thanneedum paapee!\nKuthukamodithu chinthikka\nAthirattullhoru modam akame thannathinaayi\nPathiyaamennude paade varika nee madiyaathe\n\n\n-thana…"
+    },
+    "3": {
+      "manglish": "3. Duritham njan palathumettu nin durithangalh\nShirassil njan chumannu theerthu\nKaruthukinnithine nee - aruthu samshayamethum\nViruthu vaanguvaanai nee - kurishum kondu sheekfram vaa\n-thana…"
+    },
+    "4": {
+      "manglish": "4. Varumoro njerukkam bhoomou nee athinaale\nParithapichirunnidaathe\nMaranha naazhikayolham - irikka vishwasthanaayi\nTharuven jeevakireedam - athinu samshayikkenda\n\n-thana…"
+    },
+    "5": {
+      "manglish": "5. Dinavum nee maricheedanham - ennil jeevippaan\nVinayam nee dharichidenham\nAkame njan valharenham - purhame nee nashikkenham\nKrhaye njan kalhayumbolh bhramicheedenda neeyethum\n-thana…\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

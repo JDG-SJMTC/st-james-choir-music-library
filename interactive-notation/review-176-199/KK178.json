@@ -1,0 +1,53 @@
+{
+  "song": "KK-0178",
+  "title": "Vilayeriya Kaalam Azhikkeruthe",
+  "malTitle": "വിലയേറിയ കാലം അഴിക്കരുതേ",
+  "source": "Vilayèriya kaalam azhikkaruthey Vilayèriya kaalam (2)\n1. Valiya dhanaththeykkaalhumMahima keerthiyékkaalhum\nPalabhaagyangalheykkaalhum Paaril ellaatteykkaalhum\n\n\n-vila...\n\n2. Vinhkripa nèduvaanum Vinayam sambaathippaanum\nVinhprasaadam labhichchu Vilhangi shobhichchidaanum\n\n\n-vila...\n\n3. Mochanam neethi mana Swasthatha vishudhdhiyum\nNeechappaapi labhichu Nirantham prakaashippanum\n\n\n-vila...\n\n4. Ullham puravum maari Unnatha divya shôbha\nThellum sandèhamenye Thelhinju vilhanguvaanum\n\n\n-vila…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 628.6184210526316,
+      "image": "../../choir/KK-0178-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0178-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vilayèriya kaalam azhikkaruthey Vilayèriya kaalam (2)"
+    },
+    "1": {
+      "manglish": "1. Valiya dhanaththeykkaalhumMahima keerthiyékkaalhum\nPalabhaagyangalheykkaalhum Paaril ellaatteykkaalhum\n\n\n-vila..."
+    },
+    "2": {
+      "manglish": "2. Vinhkripa nèduvaanum Vinayam sambaathippaanum\nVinhprasaadam labhichchu Vilhangi shobhichchidaanum\n\n\n-vila..."
+    },
+    "3": {
+      "manglish": "3. Mochanam neethi mana Swasthatha vishudhdhiyum\nNeechappaapi labhichu Nirantham prakaashippanum\n\n\n-vila..."
+    },
+    "4": {
+      "manglish": "4. Ullham puravum maari Unnatha divya shôbha\nThellum sandèhamenye Thelhinju vilhanguvaanum\n\n\n-vila…"
+    }
+  }
+}

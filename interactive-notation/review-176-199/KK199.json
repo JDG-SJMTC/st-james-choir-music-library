@@ -1,0 +1,254 @@
+{
+  "song": "KK-0199",
+  "title": "Nalladevane Njangal Ellavareyum",
+  "malTitle": "നല്ലദേവനെ ഞങ്ങൾ എല്ലാവരെയും",
+  "source": "1. Nalladevane! Njangalh ellavareyum\nNallathaakki nin ishtathe cholleedenhame\n\n2. Pachamechilil njangalh maenjiduvaanaai\nMechamaam aaharathe nee nalkeedenhame\n\n3. Andhakaaramaam ee lokayaathrayil\nBandhuvaayirunnu vazhi kaatteedenhame\n\n4. Imbamerhiya nin anpullha swaram\nMumbe nadannu sadaa kelhpikkenhame\n\n5. Vedavaakyangalh njangalhkkaadayamaavaan\nVedanaadhane! Ninte gnaanam nalkuke\n\n6. Santhosham sadaa njangalh chinthayil vaazhaan\nSanthoshathe njangalkkinnu daanam cheyyuke\n\n7. Thaathanaathmanum priya nithyaputhranym\nSaadaram sthuthi sthothram ennum chollunnen – amen\n\n(Mullasseril John Easow)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK199-page-1-system-1.png",
+      "width": 910,
+      "height": 334.20353982300884,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                36
+              ]
+            ],
+            "2": [
+              [
+                82,
+                120
+              ]
+            ],
+            "3": [
+              [
+                163,
+                195
+              ]
+            ],
+            "4": [
+              [
+                238,
+                269
+              ]
+            ],
+            "5": [
+              [
+                309,
+                348
+              ]
+            ],
+            "6": [
+              [
+                389,
+                434
+              ]
+            ],
+            "7": [
+              [
+                482,
+                521
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പച്ചമേച്ചിലിൽ ഞങ്ങൾ മേഞ്ഞിടുവാനായ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "അന്ധകാരമാം ഈ ലോകയാത്രയിൽ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ഇമ്പമേറിയ നിൻ അൻപുള്ള സ്വരം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "വേദവാക്യങ്ങൾ ഞങ്ങൾക്കാദായമാവാൻ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "സന്തോഷം സദാ ഞങ്ങൾ ചിന്തയിൽ വാഴാൻ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "താതനാത്മനും പ്രിയ നിത്യപുത്രനും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK199-page-1-system-2.png",
+      "width": 910,
+      "height": 150.99557522123894,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                37,
+                77
+              ]
+            ],
+            "2": [
+              [
+                121,
+                158
+              ]
+            ],
+            "3": [
+              [
+                196,
+                233
+              ]
+            ],
+            "4": [
+              [
+                270,
+                304
+              ]
+            ],
+            "5": [
+              [
+                349,
+                384
+              ]
+            ],
+            "6": [
+              [
+                435,
+                477
+              ]
+            ],
+            "7": [
+              [
+                522,
+                572
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "മെച്ചമാം ആഹാരത്തെ നീ നൽകീടേണമേ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ബന്ധുവായിരുന്നു വഴി കാട്ടീടേണമേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മുമ്പേ നടന്നു സദാ കേൾപ്പിക്കേണമേ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "വേദനാഥനേ നിന്റെ ജ്ഞാനം നൽകുക"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "സന്തോഷത്തെ ഞങ്ങൾക്കിന്നു ദാനം ചെയ്യുക"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "സാദരം സ്തുതി സ്തോത്രം എന്നും ചൊല്ലുന്നേൻ ആമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each of the two systems carries one printed verse line."
+}

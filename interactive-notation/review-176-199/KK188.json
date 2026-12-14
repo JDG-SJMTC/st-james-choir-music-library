@@ -1,0 +1,61 @@
+{
+  "song": "KK-0188",
+  "title": "Vannaavasikka Devaathmaave",
+  "malTitle": "വന്നാവസിക്ക ദേവാത്മാവേ",
+  "source": "Vannaa-va-si-kka! - devaathmaave! Nee\n\n\n\nVannaa-va-si-kka! -\n\nVannaavasikka vegam - ninnude maa kripayaal\n\nInneeyadiyaatinme-lunnathathinkal ninnu\n\n\n-vannaa...\n\n1. Karthaavin bhrithyarh penthi-kosthu perunnaalhinkal\nOthangorumayode - praarthichirikkunneram\nAettavum shakthiyullha - kaattottam polavarh mel\nEthi aavasicha po-lee daasariluminnu\n\n\n-vannaa…\n\n2. Karthaavarulhi cheytha-vaarthakalhellaamavarh\nUlhkkaambinkalormma va-ruththikkoduthu nalla\nShakthiyodeshuve pra-sidhapeduthippaanai\nAgninaavaalavrme-lannu vannapolinnu\n\n\n-vannaa…\n\n3. Annalhil moovaayiram aathmaakkalhinmel shakthi\nNannai jwalippicheshu-than naamathinkal cherthu\nPinneyangayyayira-thinmeloumoru naalhil\nNannai prakaashicha po-linneeyadiyaar melum\n\n-vannaa…\n\n4. Akkaalam thottu divya-shakthiyaal thirusabha\nUlhkaambil bhakthiyaai paa-likkapedunnathu pol\nIkkalathilum ninte prethyeka deepthimoolam\nIkkoottatheyum paalichiduvaanaikkondippolh\n\n-vannaa…\n\n\n\n\n\n\n\n\n\n\n         (Rev. T. Koshy)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1324.9118942731277,
+      "image": "../../choir/KK-0188-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 319.4573643410853,
+      "image": "../../choir/KK-0188-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0188-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vannaa-va-si-kka! - devaathmaave! Nee\n\n\n\nVannaa-va-si-kka! -\n\nVannaavasikka vegam - ninnude maa kripayaal\n\nInneeyadiyaatinme-lunnathathinkal ninnu\n\n\n-vannaa..."
+    },
+    "1": {
+      "manglish": "1. Karthaavin bhrithyarh penthi-kosthu perunnaalhinkal\nOthangorumayode - praarthichirikkunneram\nAettavum shakthiyullha - kaattottam polavarh mel\nEthi aavasicha po-lee daasariluminnu\n\n\n-vannaa…"
+    },
+    "2": {
+      "manglish": "2. Karthaavarulhi cheytha-vaarthakalhellaamavarh\nUlhkkaambinkalormma va-ruththikkoduthu nalla\nShakthiyodeshuve pra-sidhapeduthippaanai\nAgninaavaalavrme-lannu vannapolinnu\n\n\n-vannaa…"
+    },
+    "3": {
+      "manglish": "3. Annalhil moovaayiram aathmaakkalhinmel shakthi\nNannai jwalippicheshu-than naamathinkal cherthu\nPinneyangayyayira-thinmeloumoru naalhil\nNannai prakaashicha po-linneeyadiyaar melum\n\n-vannaa…"
+    },
+    "4": {
+      "manglish": "4. Akkaalam thottu divya-shakthiyaal thirusabha\nUlhkaambil bhakthiyaai paa-likkapedunnathu pol\nIkkalathilum ninte prethyeka deepthimoolam\nIkkoottatheyum paalichiduvaanaikkondippolh\n\n-vannaa…\n\n\n\n\n\n\n\n\n\n\n         (Rev. T. Koshy)"
+    }
+  }
+}

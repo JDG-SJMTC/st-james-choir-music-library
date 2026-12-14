@@ -1,0 +1,53 @@
+{
+  "song": "KK-0192",
+  "title": "Penthikkosthin Vallabhane",
+  "malTitle": "പെന്തിക്കോസ്തിൻ വല്ലഭനെ",
+  "source": "Penthikosthin Vallabhaney Ezhunnarulhka\n\nNin daanam yaachikkunna Nin daasarinnullhaththil\n\n\nChinthum theejwaalayoththa Thiru prasannathayôdey\n-penthikosthin…\n\n1. Vishwaasam sneham aashayum agathikalhkku\nMèlil ninnayakkenhamey\nNin shwaasam illa enkil nirjeeva roopam njangalh\nNee thaamasichcheedalley shakthi pakarnneeduvaan\n-penthikosthin...\n\n2. Pèrallaathonnumillayyo! Nilakalhellaam\nPizhachcha pamaanamaayayyo\nOro manassukalhum oro nilathirinju\nOru mana menna shakthi ozhinjupôyallo Swamee!\n-penthikosthin...\n\n3. Kallaaya nenchukalhellaamurukki mana\nkkaadellaam vettikalhaka\nEllaa vanchanakalhum illaathey aakkenhamey\nÈvarkkum anuthaapam anugrahaththôdarulhka\n\n-penthikosthin...\n\n4. Paapaththinnuravakalhey adachchennullham\nPaavanamaakkeedenhamey\nThaathpparyaththodey njangalh Yeshuvey pinthudaraan\nSathya kristhavaraayi kaakkanham adiyaarey\n\n-penthikosthin…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 777.5633958103639,
+      "image": "../../choir/KK-0192-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0192-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Penthikosthin Vallabhaney Ezhunnarulhka\n\nNin daanam yaachikkunna Nin daasarinnullhaththil\n\n\nChinthum theejwaalayoththa Thiru prasannathayôdey\n-penthikosthin…"
+    },
+    "1": {
+      "manglish": "1. Vishwaasam sneham aashayum agathikalhkku\nMèlil ninnayakkenhamey\nNin shwaasam illa enkil nirjeeva roopam njangalh\nNee thaamasichcheedalley shakthi pakarnneeduvaan\n-penthikosthin..."
+    },
+    "2": {
+      "manglish": "2. Pèrallaathonnumillayyo! Nilakalhellaam\nPizhachcha pamaanamaayayyo\nOro manassukalhum oro nilathirinju\nOru mana menna shakthi ozhinjupôyallo Swamee!\n-penthikosthin..."
+    },
+    "3": {
+      "manglish": "3. Kallaaya nenchukalhellaamurukki mana\nkkaadellaam vettikalhaka\nEllaa vanchanakalhum illaathey aakkenhamey\nÈvarkkum anuthaapam anugrahaththôdarulhka\n\n-penthikosthin..."
+    },
+    "4": {
+      "manglish": "4. Paapaththinnuravakalhey adachchennullham\nPaavanamaakkeedenhamey\nThaathpparyaththodey njangalh Yeshuvey pinthudaraan\nSathya kristhavaraayi kaakkanham adiyaarey\n\n-penthikosthin…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
+    }
+  }
+}
