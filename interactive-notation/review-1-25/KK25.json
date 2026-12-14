@@ -4,7 +4,6 @@
   "malTitle": "നിൻ തിരുമുഖശോഭയെ",
   "source": "Nin Thiru mukha shobhayé dinam thorumey kaanhenhamey – Nin…\n\n1. Yeshuvey! Nin thanka-mukham Aashaadaasaneykumey - Dinam thorumey kaanhenhame\n  -Nin...\n2. Kandidumbôlh undenikku vènduvôlhamaashrayam - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n3. Ennilunharvundaho Nin kannhilnokkunnudaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n4. Yeshu jeevi-kkunnathaalee Daasan jeevichcheedumey - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n5. Shakthi ennil perukunnu nin shakthiyerumaaviyaal - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n6. Ullhamennil jwalichcheedum nin ullhin snehamorthangu - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n7. Paapasneham parithyajippaan paapahaari naathaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n8. Daivasneham perukeeduvaan divya daanamèkuka - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n9. Thèjomayanaam nin shobha thèjassodarulh Devaa - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -15,9 +14,7 @@
     8,
     9
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -25,49 +22,583 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK25-page-1-system-1.png",
       "width": 910,
-      "height": 629.4585635359116,
-      "image": "../../choir/KK-0025-notation-1.jpg",
-      "lanes": []
+      "height": 332.82872928176795,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                43
+              ]
+            ],
+            "2": [
+              [
+                0,
+                43
+              ]
+            ],
+            "3": [
+              [
+                0,
+                43
+              ]
+            ],
+            "4": [
+              [
+                0,
+                43
+              ]
+            ],
+            "5": [
+              [
+                0,
+                43
+              ]
+            ],
+            "6": [
+              [
+                0,
+                43
+              ]
+            ],
+            "7": [
+              [
+                0,
+                43
+              ]
+            ],
+            "8": [
+              [
+                0,
+                43
+              ]
+            ],
+            "9": [
+              [
+                0,
+                43
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                144,
+                888,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK25-page-1-system-2.png",
+      "width": 910,
+      "height": 141.77900552486187,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              271
+            ],
+            [
+              279,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                43,
+                52
+              ],
+              [
+                64,
+                103
+              ]
+            ],
+            "2": [
+              [
+                43,
+                52
+              ],
+              [
+                154,
+                190
+              ]
+            ],
+            "3": [
+              [
+                43,
+                52
+              ],
+              [
+                253,
+                288
+              ]
+            ],
+            "4": [
+              [
+                43,
+                52
+              ],
+              [
+                352,
+                396
+              ]
+            ],
+            "5": [
+              [
+                43,
+                52
+              ],
+              [
+                457,
+                496
+              ]
+            ],
+            "6": [
+              [
+                43,
+                52
+              ],
+              [
+                561,
+                604
+              ]
+            ],
+            "7": [
+              [
+                43,
+                52
+              ],
+              [
+                669,
+                707
+              ]
+            ],
+            "8": [
+              [
+                43,
+                52
+              ],
+              [
+                773,
+                808
+              ]
+            ],
+            "9": [
+              [
+                43,
+                52
+              ],
+              [
+                872,
+                911
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "കണ്ടിടുമ്പോഴുണ്ടെനിക്കു വേണ്ടുവോളമാ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "എന്നിലുണർവുണ്ടഹോ നിൻ കണ്ണിൽ നോക്കുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "യേശു ജീവിക്കുന്നതാലീ ദാസൻ ജീവിച്ചീ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "ശക്തി എന്നിൽ പെരുകുന്നു നിൻ ശക്തിയേറു"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "ഉള്ളമെന്നിൽ ജ്വലിച്ചിടും നിൻ ഉള്ളിൻ സ്നേഹ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "പാപസ്നേഹം പരിത്യജിപ്പാൻ പാപഹാരി"
+              ]
+            ],
+            "8": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "ദൈവസ്നേഹം പെരുകിടുവാൻ ദിവ്യദാ"
+              ]
+            ],
+            "9": [
+              [
+                108,
+                271,
+                ""
+              ],
+              [
+                279,
+                885,
+                "തേജോമയനാം നിൻ ശോഭ തേജസ്സോടരുൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK25-page-1-system-3.png",
+      "width": 910,
+      "height": 154.85082872928177,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              366
+            ],
+            [
+              374,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                103,
+                111
+              ],
+              [
+                114,
+                140
+              ]
+            ],
+            "2": [
+              [
+                190,
+                197
+              ],
+              [
+                200,
+                227
+              ]
+            ],
+            "3": [
+              [
+                288,
+                295
+              ],
+              [
+                298,
+                325
+              ]
+            ],
+            "4": [
+              [
+                396,
+                401
+              ],
+              [
+                404,
+                431
+              ]
+            ],
+            "5": [
+              [
+                496,
+                505
+              ],
+              [
+                508,
+                535
+              ]
+            ],
+            "6": [
+              [
+                604,
+                613
+              ],
+              [
+                616,
+                643
+              ]
+            ],
+            "7": [
+              [
+                708,
+                717
+              ],
+              [
+                720,
+                747
+              ]
+            ],
+            "8": [
+              [
+                808,
+                816
+              ],
+              [
+                819,
+                846
+              ]
+            ],
+            "9": [
+              [
+                912,
+                917
+              ],
+              [
+                920,
+                947
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                366,
+                "ശ്രയം"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                366,
+                "ടനെ"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                366,
+                "ടുമേ"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                108,
+                366,
+                "മാവിയാൽ"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                108,
+                366,
+                "മോർത്തങ്ങു"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                108,
+                366,
+                "നാഥനേ"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                108,
+                366,
+                "നമേകുക"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                108,
+                366,
+                "ദേവാ"
+              ],
+              [
+                374,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0025-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Nin Thiru mukha shobhayé dinam thorumey kaanhenhamey – Nin…"
-    },
-    "1": {
-      "manglish": "1. Yeshuvey! Nin thanka-mukham Aashaadaasaneykumey - Dinam thorumey kaanhenhame\n  -Nin..."
-    },
-    "2": {
-      "manglish": "2. Kandidumbôlh undenikku vènduvôlhamaashrayam - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "3": {
-      "manglish": "3. Ennilunharvundaho Nin kannhilnokkunnudaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "4": {
-      "manglish": "4. Yeshu jeevi-kkunnathaalee Daasan jeevichcheedumey - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "5": {
-      "manglish": "5. Shakthi ennil perukunnu nin shakthiyerumaaviyaal - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "6": {
-      "manglish": "6. Ullhamennil jwalichcheedum nin ullhin snehamorthangu - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "7": {
-      "manglish": "7. Paapasneham parithyajippaan paapahaari naathaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "8": {
-      "manglish": "8. Daivasneham perukeeduvaan divya daanamèkuka - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    },
-    "9": {
-      "manglish": "9. Thèjomayanaam nin shobha thèjassodarulh Devaa - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The selected verse starts during system 2 and carries into system 3. The closing phrase on system 3 is shared."
 }

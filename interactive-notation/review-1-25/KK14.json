@@ -4,7 +4,6 @@
   "malTitle": "തീർന്നു പകൽക്കാലം",
   "source": "‘Now the day is over’\n- Rev. S. Baring Gould\n1. Theernu pakalkaalam raavanhayunnu\nKoorirulhin chchaaya vaanam moodunnu\n\n2. Thaaraka ganhangal minnunnoronnaay\nSrishtiganhamaakey urakkaththilaay\n\n3. Ksheenhichchonu Yeshu! Swastham nalkuka\nNidrayaalen kanhkalhvegam mooduka\n\n4. Raamuzhuvanum nindoothar kaakattey\nChirakavarenmèl virichcheedattey\n\n5. Sooryodayaththodey njaan unharattey\nNinteydrishtiyil njaan shudhdhanaakattey\n\n6. Thaathanu mahathwam Suthanum-ennum\nAathmanum avannham undaakattennum",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,208 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK14-page-1-system-1.png",
       "width": 910,
-      "height": 893.0928961748634,
-      "image": "../../choir/KK-0014-notation-1.jpg",
-      "lanes": []
+      "height": 447.5409836065574,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                81
+              ]
+            ],
+            "2": [
+              [
+                123,
+                157
+              ]
+            ],
+            "3": [
+              [
+                197,
+                236
+              ]
+            ],
+            "4": [
+              [
+                275,
+                309
+              ]
+            ],
+            "5": [
+              [
+                347,
+                382
+              ]
+            ],
+            "6": [
+              [
+                428,
+                462
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                884,
+                "താരകഗണങ്ങൾ മിന്നുന്നോരോന്നായ്"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                884,
+                "ക്ഷീണിച്ചോനു യേശു! സ്വസ്ഥം നൽകുക"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                884,
+                "രാ മുഴുവനും നിൻ ദൂതർ കാക്കട്ടെ"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                884,
+                "സൂര്യോദയത്തോടെ ഞാൻ ഉണരട്ടെ"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                884,
+                "താതനു മഹത്വം സുതനുമെന്നും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK14-page-1-system-2.png",
+      "width": 910,
+      "height": 314.27322404371586,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                82,
+                118
+              ]
+            ],
+            "2": [
+              [
+                158,
+                192
+              ]
+            ],
+            "3": [
+              [
+                237,
+                270
+              ]
+            ],
+            "4": [
+              [
+                310,
+                342
+              ]
+            ],
+            "5": [
+              [
+                383,
+                423
+              ]
+            ],
+            "6": [
+              [
+                463,
+                496
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                880,
+                "സൃഷ്ടിഗണമാകെ ഉറക്കത്തിലായ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                880,
+                "നിദ്രയാലെൻ കൺകൾ വേഗം മൂടുക"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                880,
+                "ചിറകവരെന്മേൽ വിരിച്ചീടട്ടെ."
+              ]
+            ],
+            "5": [
+              [
+                113,
+                880,
+                "നിന്റെ ദൃഷ്ടിയിൽ ഞാൻ ശുദ്ധനാകട്ടെ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                880,
+                "ആത്മനും അവണ്ണം ഉണ്ടാകട്ടെന്നും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0014-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "‘Now the day is over’\n- Rev. S. Baring Gould"
-    },
-    "1": {
-      "manglish": "1. Theernu pakalkaalam raavanhayunnu\nKoorirulhin chchaaya vaanam moodunnu"
-    },
-    "2": {
-      "manglish": "2. Thaaraka ganhangal minnunnoronnaay\nSrishtiganhamaakey urakkaththilaay"
-    },
-    "3": {
-      "manglish": "3. Ksheenhichchonu Yeshu! Swastham nalkuka\nNidrayaalen kanhkalhvegam mooduka"
-    },
-    "4": {
-      "manglish": "4. Raamuzhuvanum nindoothar kaakattey\nChirakavarenmèl virichcheedattey"
-    },
-    "5": {
-      "manglish": "5. Sooryodayaththodey njaan unharattey\nNinteydrishtiyil njaan shudhdhanaakattey"
-    },
-    "6": {
-      "manglish": "6. Thaathanu mahathwam Suthanum-ennum\nAathmanum avannham undaakattennum"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each harmony system carries one printed lyric line."
 }
