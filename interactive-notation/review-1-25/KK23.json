@@ -4,15 +4,12 @@
   "malTitle": "വരുവിൻ നാം യഹോവയ്ക്കു പാടുക",
   "source": "Psalms 95\nVaruvin naam Yehovakku paaduka – raksha\nTharunna jeevapaaraykaarthiduka\n\nThirumunbil sthuthiyodaadaravaay chennu naamellaa-\nVarum sankeerthanangalhodorumichchaarthu ghoshikka\n\n-varuvin...\n\n1. Yahovayaayavan mahaa Daivam - avan\nSakala devakalhkum mèl raajan\nMahiyin thaanhidangalhavantey kaiyyil\nMahidaronnathangalhum thantey\nMahodadhi yumavantey vakayaakunnu, thaanathu\nPadachchithu karayeyum - mahaan kaikalh mananjithu\n\n-varuvin...\n\n2. Varuvin naam thozhuthu vannikkuka Dèva\nThirumun chennu naam muttukutthuka\nParan nammey padachchavanaakayaal thanney\nParan nammudey Dèvan aakunnu\nKaruththan mèchilin janam karaththinnaadukalh naam than\nSwaraththey ningalhinganu swarathodinnu kelhkuvin\n\n-varuvin...\n\n3. Porulh vivaadamaam meribaayilum artham\nPareekshayaakunna massaanaalhiley\nMarubhoovinkalumenna polavey - ningalh\nKadinamaakkaruth ullhamennentey\nKaraththin vanpravarthikalh marichcha ningalhinnachar\nDarshichaareyumenne parikshichangu shodhichu\n\n-varuvin...\n\n4. Enikku naalpathaandaa vamshaththodu – rasam\nJanichchillaayvarullhil thettunna\nJanavumen vazhiyariyaaththoru -mennu\nMozhinjnen swasthathayinkalaayavar\nAnhanjhulh pookayillennu chinaththodaanhayittu njaan\nDinamennum Thriyekaney vanhangivaazhtthidaama ammen\n-varuvin...\n\n\n\n\n\n\n\n\n\n\n            (Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -21,43 +18,1356 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK23-page-1-system-1.png",
       "width": 910,
-      "height": 1339.944933920705,
-      "image": "../../choir/KK-0023-notation-1.jpg",
-      "lanes": []
+      "height": 331.72907488986783,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                10,
+                49
+              ]
+            ],
+            "2": [
+              [
+                10,
+                49
+              ]
+            ],
+            "3": [
+              [
+                10,
+                49
+              ]
+            ],
+            "4": [
+              [
+                10,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
-      "page": 3,
-      "tune": 2,
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK23-page-1-system-2.png",
       "width": 910,
-      "height": 1320.9030837004404,
-      "image": "../../choir/KK-0023-notation-2.jpg",
-      "lanes": []
+      "height": 142.31277533039648,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                81
+              ]
+            ],
+            "2": [
+              [
+                50,
+                81
+              ]
+            ],
+            "3": [
+              [
+                50,
+                81
+              ]
+            ],
+            "4": [
+              [
+                50,
+                81
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK23-page-1-system-3.png",
+      "width": 910,
+      "height": 133.29295154185021,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                83,
+                133
+              ]
+            ],
+            "2": [
+              [
+                83,
+                133
+              ]
+            ],
+            "3": [
+              [
+                83,
+                133
+              ]
+            ],
+            "4": [
+              [
+                83,
+                133
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK23-page-1-system-4.png",
+      "width": 910,
+      "height": 142.31277533039648,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                184
+              ]
+            ],
+            "2": [
+              [
+                134,
+                184
+              ]
+            ],
+            "3": [
+              [
+                134,
+                184
+              ]
+            ],
+            "4": [
+              [
+                134,
+                184
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-1-25/KK23-page-1-system-5.png",
+      "width": 910,
+      "height": 151.33259911894274,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                202,
+                236
+              ]
+            ],
+            "2": [
+              [
+                448,
+                486
+              ]
+            ],
+            "3": [
+              [
+                716,
+                754
+              ]
+            ],
+            "4": [
+              [
+                976,
+                1019
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "വരുവിൻ നാം തൊഴുതു വന്ദിക്കുക ദേവ-"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പൊരുൾ വിവാദമാം മെരീബായിലും അർത്ഥം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "എനിക്കു നാല്പതാവംശത്തോടു രസം"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                267,
+                304
+              ]
+            ],
+            "2": [
+              [
+                522,
+                563
+              ]
+            ],
+            "3": [
+              [
+                789,
+                827
+              ]
+            ],
+            "4": [
+              [
+                1054,
+                1090
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പരൻ നമ്മെ പടച്ചവനാകയാൽ തന്നെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മരുഭൂവിങ്കലുമെന്നപോലവേ നിങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ജനവുമെൻ വഴിയറിയാത്തോരുമെന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-1-25/KK23-page-1-system-6.png",
+      "width": 910,
+      "height": 149.3281938325991,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                237,
+                266
+              ]
+            ],
+            "2": [
+              [
+                487,
+                521
+              ]
+            ],
+            "3": [
+              [
+                755,
+                788
+              ]
+            ],
+            "4": [
+              [
+                1020,
+                1053
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "തിരുമുൻ ചെന്നു നാം മുട്ടുകുത്തുക!"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പരീക്ഷയാകുന്ന മസ്സാനാളിലേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ജനിച്ചില്ലായവരുള്ളിൽ തെറ്റുന്ന"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                305,
+                334
+              ]
+            ],
+            "2": [
+              [
+                564,
+                592
+              ]
+            ],
+            "3": [
+              [
+                828,
+                859
+              ]
+            ],
+            "4": [
+              [
+                1091,
+                1125
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പരൻ നമ്മുടെ ദേവനാകുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കഠിനമാക്കരുതുള്ളമെന്നെന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മൊഴിഞ്ഞേൻ സ്വസ്ഥതയിങ്കലായവർ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-1-25/KK23-page-1-system-7.png",
+      "width": 910,
+      "height": 126.27753303964758,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                335,
+                379
+              ]
+            ],
+            "2": [
+              [
+                593,
+                648
+              ]
+            ],
+            "3": [
+              [
+                860,
+                913
+              ]
+            ],
+            "4": [
+              [
+                1126,
+                1178
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കരുത്തൻ മേച്ചിലിൻ ജനം കരത്തിന്നാടുകൾ നാം തൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കരത്തിൻ വൻപ്രവൃത്തികൾ മറിച്ച നിങ്ങളിന്നച്ചർ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "അണഞ്ഞുൾപുകയില്ലെന്നു ചിനത്തോടാണയിട്ടു ഞാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 8,
+      "image": "../review-1-25/KK23-page-1-system-8.png",
+      "width": 910,
+      "height": 163.3590308370044,
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                380,
+                430
+              ]
+            ],
+            "2": [
+              [
+                649,
+                698
+              ]
+            ],
+            "3": [
+              [
+                914,
+                958
+              ]
+            ],
+            "4": [
+              [
+                1179,
+                1230
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "സ്വരത്തെ നിങ്ങളിങ്ങനു സ്വരത്തോടിന്നു കേൾക്കുവിൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദർശിച്ചാറെയുമെന്നെ പരീക്ഷിച്ചങ്ങു ശോധിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദിനമെന്നും ത്രിയേകനെ വണങ്ങി വാഴ്ത്തിടാമാമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 9,
+      "image": "../review-1-25/KK23-page-2-system-1.png",
+      "width": 910,
+      "height": 328.72246696035245,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                10,
+                49
+              ]
+            ],
+            "2": [
+              [
+                10,
+                49
+              ]
+            ],
+            "3": [
+              [
+                10,
+                49
+              ]
+            ],
+            "4": [
+              [
+                10,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 10,
+      "image": "../review-1-25/KK23-page-2-system-2.png",
+      "width": 910,
+      "height": 133.29295154185021,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                81
+              ]
+            ],
+            "2": [
+              [
+                50,
+                81
+              ]
+            ],
+            "3": [
+              [
+                50,
+                81
+              ]
+            ],
+            "4": [
+              [
+                50,
+                81
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 11,
+      "image": "../review-1-25/KK23-page-2-system-3.png",
+      "width": 910,
+      "height": 136.29955947136563,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                83,
+                133
+              ]
+            ],
+            "2": [
+              [
+                83,
+                133
+              ]
+            ],
+            "3": [
+              [
+                83,
+                133
+              ]
+            ],
+            "4": [
+              [
+                83,
+                133
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 12,
+      "image": "../review-1-25/KK23-page-2-system-4.png",
+      "width": 910,
+      "height": 141.31057268722466,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                184
+              ]
+            ],
+            "2": [
+              [
+                134,
+                184
+              ]
+            ],
+            "3": [
+              [
+                134,
+                184
+              ]
+            ],
+            "4": [
+              [
+                134,
+                184
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 13,
+      "image": "../review-1-25/KK23-page-2-system-5.png",
+      "width": 910,
+      "height": 148.3259911894273,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                202,
+                236
+              ]
+            ],
+            "2": [
+              [
+                448,
+                486
+              ]
+            ],
+            "3": [
+              [
+                716,
+                754
+              ]
+            ],
+            "4": [
+              [
+                976,
+                1019
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "വരുവിൻ നാം തൊഴുതു വന്ദിക്കുക ദേവ-"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പൊരുൾ വിവാദമാം മെരീബായിലും അർത്ഥം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "എനിക്കു നാല്പതാവംശത്തോടു രസം"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                267,
+                304
+              ]
+            ],
+            "2": [
+              [
+                522,
+                563
+              ]
+            ],
+            "3": [
+              [
+                789,
+                827
+              ]
+            ],
+            "4": [
+              [
+                1054,
+                1090
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പരൻ നമ്മെ പടച്ചവനാകയാൽ തന്നെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "മരുഭൂവിങ്കലുമെന്നപോലവേ നിങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ജനവുമെൻ വഴിയറിയാത്തോരുമെന്നു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 14,
+      "image": "../review-1-25/KK23-page-2-system-6.png",
+      "width": 910,
+      "height": 137.30176211453744,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                237,
+                266
+              ]
+            ],
+            "2": [
+              [
+                487,
+                521
+              ]
+            ],
+            "3": [
+              [
+                755,
+                788
+              ]
+            ],
+            "4": [
+              [
+                1020,
+                1053
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "തിരുമുൻ ചെന്നു നാം മുട്ടുകുത്തുക!"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പരീക്ഷയാകുന്ന മസ്സാനാളിലേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ജനിച്ചില്ലായവരുള്ളിൽ തെറ്റുന്ന"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                305,
+                334
+              ]
+            ],
+            "2": [
+              [
+                564,
+                592
+              ]
+            ],
+            "3": [
+              [
+                828,
+                859
+              ]
+            ],
+            "4": [
+              [
+                1091,
+                1125
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പരൻ നമ്മുടെ ദേവനാകുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കഠിനമാക്കരുതുള്ളമെന്നെന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മൊഴിഞ്ഞേൻ സ്വസ്ഥതയിങ്കലായവർ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 15,
+      "image": "../review-1-25/KK23-page-2-system-7.png",
+      "width": 910,
+      "height": 143.3149779735683,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                335,
+                379
+              ]
+            ],
+            "2": [
+              [
+                593,
+                648
+              ]
+            ],
+            "3": [
+              [
+                860,
+                913
+              ]
+            ],
+            "4": [
+              [
+                1126,
+                1178
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കരുത്തൻ മേച്ചിലിൻ ജനം കരത്തിന്നാടുകൾ നാം തൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കരത്തിൻ വൻപ്രവൃത്തികൾ മറിച്ച നിങ്ങളിന്നച്ചർ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "അണഞ്ഞുൾപുകയില്ലെന്നു ചിനത്തോടാണയിട്ടു ഞാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 16,
+      "image": "../review-1-25/KK23-page-2-system-8.png",
+      "width": 910,
+      "height": 152.33480176211455,
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                380,
+                430
+              ]
+            ],
+            "2": [
+              [
+                649,
+                698
+              ]
+            ],
+            "3": [
+              [
+                914,
+                958
+              ]
+            ],
+            "4": [
+              [
+                1179,
+                1230
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "സ്വരത്തെ നിങ്ങളിങ്ങനു സ്വരത്തോടിന്നു കേൾക്കുവിൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദർശിച്ചാറെയുമെന്നെ പരീക്ഷിച്ചങ്ങു ശോധിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ദിനമെന്നും ത്രിയേകനെ വണങ്ങി വാഴ്ത്തിടാമാമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0023-malayalam-1.jpg",
-    "../../choir/KK-0023-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Psalms 95\nVaruvin naam Yehovakku paaduka – raksha\nTharunna jeevapaaraykaarthiduka\n\nThirumunbil sthuthiyodaadaravaay chennu naamellaa-\nVarum sankeerthanangalhodorumichchaarthu ghoshikka\n\n-varuvin..."
-    },
-    "1": {
-      "manglish": "1. Yahovayaayavan mahaa Daivam - avan\nSakala devakalhkum mèl raajan\nMahiyin thaanhidangalhavantey kaiyyil\nMahidaronnathangalhum thantey\nMahodadhi yumavantey vakayaakunnu, thaanathu\nPadachchithu karayeyum - mahaan kaikalh mananjithu\n\n-varuvin..."
-    },
-    "2": {
-      "manglish": "2. Varuvin naam thozhuthu vannikkuka Dèva\nThirumun chennu naam muttukutthuka\nParan nammey padachchavanaakayaal thanney\nParan nammudey Dèvan aakunnu\nKaruththan mèchilin janam karaththinnaadukalh naam than\nSwaraththey ningalhinganu swarathodinnu kelhkuvin\n\n-varuvin..."
-    },
-    "3": {
-      "manglish": "3. Porulh vivaadamaam meribaayilum artham\nPareekshayaakunna massaanaalhiley\nMarubhoovinkalumenna polavey - ningalh\nKadinamaakkaruth ullhamennentey\nKaraththin vanpravarthikalh marichcha ningalhinnachar\nDarshichaareyumenne parikshichangu shodhichu\n\n-varuvin..."
-    },
-    "4": {
-      "manglish": "4. Enikku naalpathaandaa vamshaththodu – rasam\nJanichchillaayvarullhil thettunna\nJanavumen vazhiyariyaaththoru -mennu\nMozhinjnen swasthathayinkalaayavar\nAnhanjhulh pookayillennu chinaththodaanhayittu njaan\nDinamennum Thriyekaney vanhangivaazhtthidaama ammen\n-varuvin...\n\n\n\n\n\n\n\n\n\n\n            (Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "In either tune, sing the upper lyric row across systems 5 and 6 first, then the lower row on the repeat. Continue with systems 7 and 8."
 }

@@ -4,7 +4,6 @@
   "malTitle": "ആദിയുമന്തവുമില്ലാത്തോരാദിപിതാവേ",
   "source": "I\n1. Aadiyumanthavumillaaththo-raadipithaave! Karunhakalh nee,\nEe dinam ennodu cheythathinaai modamode sthuthicheyyunnen\n\n2. Dinamathinantham vannathupol thanuvinumantham varumennum\nDinakaranaadiyum maarhumennum – anudinamorppikkenhame nee\n\n3. Swapnamenikku vaarum munpe – shamanam manassil varuththanhame\nAnaghamurhakkaththilum-ente – mananam ninmel-aakenhame,\n\n4. Nirupama gunhanum neethikripa-kiranhanumaayullhavane nin\nKarunhayude chirhakin nizhalil kanivodenne kaakkenhame,\n\n5. ninthirusuthane prathiyente – vanthara veezhcha porhukkanhame\nAnthiyilum sukhamathupolen anthythinkalumekanhame\n\n6. Maranham shikshavidhi, chodyam – ariyum narakaththeekkuzhiyum\nUrukum yaathana vedanayum – karuthaan neeyarulheedenhame\n\n7. Jeevanuyirppim nithyathayum – jeevanumochana rakshakalhum\nBhaaviyil sukhameeyaashakalhen jeevaadhaaramathaakanhame\n\n8. Aathmavalippavumeedehe sathmaththinte-yarishtathayum\nAlpaayussum mama chiththe eppozhumorppikkanhame nee\n\n9. Nithyaanithyangalheyum nin – sathyaa sathyangalheyum njan\nKrithyaa krithyavumarhivaan en – chiththe velhivundakanhame\n\n10. Kuttam njan cheythavayellaam – aettayyo parhayunnadiyaan\nChuttumithaa vanmalapole – muttunnennude paapangalh\n\n\n\n\n\n\n\n\n\n\n\n\n11. Vazhithetti valanjaadathupol – pizhakalh peruththoru van kaattil\nUzhalunnathinaalazhalerhi kuzhayunnen njan karthave\n\n12. Durvriththikalhelaam cheythen – durvvahamaam duschinthakalhum\nGarvvamodadiyan chinthichen – sarvajnja! Ninthirumumbil\n\n13. Thirukalpanakalhashesham njan – parilanghichathinaal nine\nParihaasam cheythathi dukhe – parninhaamaththilakappetten\n\n14. Daivapithaave ninakkum nin – aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyunkanhamennekkum\n\nII\n1. Aadiyum anthavumillaaththo-raadi pithaave! Karunhakalh nee\nEe dinamennodu cheythathinaai – modamode sthuthi cheyyunnen\n\n2. Maranhaththinude dukhamathum – narakaththinude vedanayum\nArikaththaayi valhanjayyo duritham nee pokkeedenhame\n\n3. Sharanham neeyallathilla – paramilladiyanoraashrayavum\nPerukunnaadhikalhennhiyivan – karayunnathu nee kelhkkenhame\n\n4. Maa paapikalhe rakshippaan – vaanavan avaneecharanaayi\nVan paadukalhettathumeesho – nin kaarunhyam kondallo\n\n5. Naraveshaththe kaikondu – naradurithaththe kayyettu\nKrooshil thoongi marichathumen – durithaththe prathiyallo nee\n\n6. Maranhaththeyum vennu pithaa-varikaththangu gamichathu nin\nSharanhappettavare moksha-varanham cheyvathinaayallo\n\n7. Aghamakalunnathinaayente – akamathine puthuthaakkenhame\nAkavelhivinnaathmavine nee – akame nivasippikkenhame\n\n8. Vilamathiyaarakthathaalen – manamkhilam nee kazhukenhame\nValuthaayoru divasaththil njan – nilakolhvaan balamekanhame\n\n9. Randaamaththe varavil nee – randaayulaku pirikkumbolh\nAandavane nin valabhaage – kondeedanhame neeyenne\n\n10. Nithyam neeyadhipathiyennum – sathyam sakaleshwaranennum\nShudhdhar nee shubhakaran-ennum – marthyannavalambanamennum\n\n11. mahimakalhude mahaathmaave – mahimanirhanjoru ninnaamam\nMahiyathil njangalhkkeppozhum mahithathayode vilhangenhame\n\n12. Daivapithaave! Ninakkum nin aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyundaakanhamennekkum\n\n(Chekkottashan)\n\n\n\n\n\n\n\n\n\n\n\n\nShushrooshaarambham",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -18,10 +17,47 @@
     11,
     12,
     13,
-    14
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "1": "Part I · Stanza 1",
+    "2": "Part I · Stanza 2",
+    "3": "Part I · Stanza 3",
+    "4": "Part I · Stanza 4",
+    "5": "Part I · Stanza 5",
+    "6": "Part I · Stanza 6",
+    "7": "Part I · Stanza 7",
+    "8": "Part I · Stanza 8",
+    "9": "Part I · Stanza 9",
+    "10": "Part I · Stanza 10",
+    "11": "Part I · Stanza 11",
+    "12": "Part I · Stanza 12",
+    "13": "Part I · Stanza 13",
+    "14": "Part I · Stanza 14",
+    "15": "Part II · Stanza 1",
+    "16": "Part II · Stanza 2",
+    "17": "Part II · Stanza 3",
+    "18": "Part II · Stanza 4",
+    "19": "Part II · Stanza 5",
+    "20": "Part II · Stanza 6",
+    "21": "Part II · Stanza 7",
+    "22": "Part II · Stanza 8",
+    "23": "Part II · Stanza 9",
+    "24": "Part II · Stanza 10",
+    "25": "Part II · Stanza 11",
+    "26": "Part II · Stanza 12"
   },
   "tunes": [
     1
@@ -30,65 +66,1336 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK15-page-1-system-1.png",
       "width": 910,
-      "height": 617.0685840707964,
-      "image": "../../choir/KK-0015-notation-1.jpg",
-      "lanes": []
+      "height": 331.18362831858406,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                5,
+                31
+              ]
+            ],
+            "2": [
+              [
+                125,
+                153
+              ]
+            ],
+            "3": [
+              [
+                244,
+                270
+              ]
+            ],
+            "4": [
+              [
+                366,
+                396
+              ]
+            ],
+            "5": [
+              [
+                483,
+                510
+              ]
+            ],
+            "6": [
+              [
+                599,
+                629
+              ]
+            ],
+            "7": [
+              [
+                722,
+                749
+              ]
+            ],
+            "8": [
+              [
+                841,
+                863
+              ]
+            ],
+            "9": [
+              [
+                950,
+                976
+              ]
+            ],
+            "10": [
+              [
+                1073,
+                1101
+              ]
+            ],
+            "11": [
+              [
+                1198,
+                1226
+              ]
+            ],
+            "12": [
+              [
+                1320,
+                1349
+              ]
+            ],
+            "13": [
+              [
+                1443,
+                1472
+              ]
+            ],
+            "14": [
+              [
+                1564,
+                1590
+              ]
+            ],
+            "15": [
+              [
+                1673,
+                1700
+              ]
+            ],
+            "16": [
+              [
+                1796,
+                1824
+              ]
+            ],
+            "17": [
+              [
+                1910,
+                1934
+              ]
+            ],
+            "18": [
+              [
+                2029,
+                2055
+              ]
+            ],
+            "19": [
+              [
+                2141,
+                2164
+              ]
+            ],
+            "20": [
+              [
+                2259,
+                2288
+              ]
+            ],
+            "21": [
+              [
+                2375,
+                2399
+              ]
+            ],
+            "22": [
+              [
+                2488,
+                2513
+              ]
+            ],
+            "23": [
+              [
+                2609,
+                2634
+              ]
+            ],
+            "24": [
+              [
+                2718,
+                2745
+              ]
+            ],
+            "25": [
+              [
+                2840,
+                2866
+              ]
+            ],
+            "26": [
+              [
+                2960,
+                2987
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                886,
+                "ദിനമതിനന്തം വന്നതുപോൽ"
+              ]
+            ],
+            "3": [
+              [
+                149,
+                886,
+                "സ്വപ്നമെനിക്കു വരും മുമ്പേ"
+              ]
+            ],
+            "4": [
+              [
+                149,
+                886,
+                "നിരുപമഗുണനും നീതികൃപാ"
+              ]
+            ],
+            "5": [
+              [
+                149,
+                886,
+                "നിൻതിരു സുതനെ പ്രതിയെന്റെ"
+              ]
+            ],
+            "6": [
+              [
+                149,
+                886,
+                "മരണം ശിക്ഷാവിധി ചോദ്യം"
+              ]
+            ],
+            "7": [
+              [
+                149,
+                886,
+                "ജീവനുയിർപ്പും നിത്യതയും"
+              ]
+            ],
+            "8": [
+              [
+                149,
+                886,
+                "ആത്മവലിപ്പവുമീദേഹ"
+              ]
+            ],
+            "9": [
+              [
+                149,
+                886,
+                "നിത്യാനിത്യങ്ങളെയും നിൻ"
+              ]
+            ],
+            "10": [
+              [
+                149,
+                886,
+                "കുറ്റം ഞാൻ ചെയ്തവയെല്ലാം"
+              ]
+            ],
+            "11": [
+              [
+                149,
+                886,
+                "വഴിതെറ്റിവലഞ്ഞാടതുപോൽ"
+              ]
+            ],
+            "12": [
+              [
+                149,
+                886,
+                "ദുർവൃത്തികളെല്ലാം ചെയ്തേൻ"
+              ]
+            ],
+            "13": [
+              [
+                149,
+                886,
+                "തിരുകല്പനകളശേഷം ഞാൻ"
+              ]
+            ],
+            "14": [
+              [
+                149,
+                886,
+                "ദൈവപിതാവേ നിനക്കും നിൻ"
+              ]
+            ],
+            "15": [
+              [
+                149,
+                886,
+                "ആദിയുമന്തവുമില്ലാത്തോ-"
+              ]
+            ],
+            "16": [
+              [
+                149,
+                886,
+                "മരണത്തിന്നുടെ ദുഃഖമതും"
+              ]
+            ],
+            "17": [
+              [
+                149,
+                886,
+                "ശരണം നീയല്ലാതില്ല"
+              ]
+            ],
+            "18": [
+              [
+                149,
+                886,
+                "മാ പാപികളെ രക്ഷിപ്പാൻ"
+              ]
+            ],
+            "19": [
+              [
+                149,
+                886,
+                "നരവേഷത്തെ കൈക്കൊണ്ടു"
+              ]
+            ],
+            "20": [
+              [
+                149,
+                886,
+                "മരണത്തെയും വെന്നു പിതാ"
+              ]
+            ],
+            "21": [
+              [
+                149,
+                886,
+                "അഘമകലുന്നതിനായെന്റെ"
+              ]
+            ],
+            "22": [
+              [
+                149,
+                886,
+                "വിലമതിയാരക്തത്താലെൻ"
+              ]
+            ],
+            "23": [
+              [
+                149,
+                886,
+                "രാമത്തെ വരവിൽ നീ"
+              ]
+            ],
+            "24": [
+              [
+                149,
+                886,
+                "നിത്യം നീയധിപതിയെന്നും"
+              ]
+            ],
+            "25": [
+              [
+                149,
+                886,
+                "മഹിമകളുടയമഹാത്മാവേ"
+              ]
+            ],
+            "26": [
+              [
+                149,
+                886,
+                "ദൈവപിതാവേ! നിനക്കും നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK15-page-1-system-2.png",
+      "width": 910,
+      "height": 137.90929203539824,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              514
+            ],
+            [
+              521,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                31,
+                62
+              ],
+              [
+                63,
+                78
+              ]
+            ],
+            "2": [
+              [
+                154,
+                181
+              ],
+              [
+                182,
+                198
+              ]
+            ],
+            "3": [
+              [
+                273,
+                305
+              ],
+              [
+                306,
+                335
+              ]
+            ],
+            "4": [
+              [
+                396,
+                422
+              ],
+              [
+                423,
+                444
+              ]
+            ],
+            "5": [
+              [
+                513,
+                544
+              ],
+              [
+                545,
+                571
+              ]
+            ],
+            "6": [
+              [
+                632,
+                660
+              ],
+              [
+                661,
+                676
+              ]
+            ],
+            "7": [
+              [
+                752,
+                779
+              ],
+              [
+                780,
+                810
+              ]
+            ],
+            "8": [
+              [
+                864,
+                893
+              ],
+              [
+                894,
+                919
+              ]
+            ],
+            "9": [
+              [
+                979,
+                1007
+              ],
+              [
+                1008,
+                1038
+              ]
+            ],
+            "10": [
+              [
+                1104,
+                1129
+              ],
+              [
+                1130,
+                1154
+              ]
+            ],
+            "11": [
+              [
+                1229,
+                1262
+              ],
+              [
+                1263,
+                1288
+              ]
+            ],
+            "12": [
+              [
+                1352,
+                1381
+              ],
+              [
+                1382,
+                1409
+              ]
+            ],
+            "13": [
+              [
+                1475,
+                1500
+              ],
+              [
+                1501,
+                1528
+              ]
+            ],
+            "14": [
+              [
+                1593,
+                1617
+              ],
+              [
+                1618,
+                1638
+              ]
+            ],
+            "15": [
+              [
+                1700,
+                1731
+              ],
+              [
+                1732,
+                1746
+              ]
+            ],
+            "16": [
+              [
+                1827,
+                1852
+              ],
+              [
+                1853,
+                1878
+              ]
+            ],
+            "17": [
+              [
+                1937,
+                1964
+              ],
+              [
+                1965,
+                1992
+              ]
+            ],
+            "18": [
+              [
+                2058,
+                2083
+              ],
+              [
+                2084,
+                2110
+              ]
+            ],
+            "19": [
+              [
+                2167,
+                2192
+              ],
+              [
+                2193,
+                2223
+              ]
+            ],
+            "20": [
+              [
+                2288,
+                2317
+              ],
+              [
+                2318,
+                2344
+              ]
+            ],
+            "21": [
+              [
+                2402,
+                2430
+              ],
+              [
+                2431,
+                2457
+              ]
+            ],
+            "22": [
+              [
+                2516,
+                2544
+              ],
+              [
+                2545,
+                2575
+              ]
+            ],
+            "23": [
+              [
+                2637,
+                2662
+              ],
+              [
+                2663,
+                2687
+              ]
+            ],
+            "24": [
+              [
+                2748,
+                2774
+              ],
+              [
+                2775,
+                2806
+              ]
+            ],
+            "25": [
+              [
+                2869,
+                2895
+              ],
+              [
+                2896,
+                2925
+              ]
+            ],
+            "26": [
+              [
+                2988,
+                3012
+              ],
+              [
+                3013,
+                3033
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                514,
+                "തനുവിനുമന്തം വരുമെന്നും,"
+              ],
+              [
+                521,
+                886,
+                "ദിനകരനാദിയും"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                514,
+                "ശമനം മനസ്സിൽ വരുത്തണമേ"
+              ],
+              [
+                521,
+                886,
+                "അനഘമുറക്കത്തിലുമെന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                514,
+                "കിരണനുമായുള്ളവനേ നിൻ"
+              ],
+              [
+                521,
+                886,
+                "കരുണയുടെ ചിറകിൻ"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                514,
+                "വൻതരവീഴ്ച പൊറുക്കണമേ,"
+              ],
+              [
+                521,
+                886,
+                "അന്തിയിലും സുഖമതുപോലെൻ"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                514,
+                "എരിയും നരകത്തീക്കുഴിയും"
+              ],
+              [
+                521,
+                886,
+                "ഉരുകും യാതന"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                514,
+                "ജീവനുമോചനരക്ഷകളും"
+              ],
+              [
+                521,
+                886,
+                "ഭാവിയിൽ സുഖമീയാശകളെൻ"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                514,
+                "സത്തമത്തിന്റെ അരിഷ്ടതയും"
+              ],
+              [
+                521,
+                886,
+                "അല്പായുസ്സും മമ ചിത്തേ"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                514,
+                "സത്യാസത്യങ്ങളെയും ഞാൻ"
+              ],
+              [
+                521,
+                886,
+                "കൃത്യാകൃത്യവുമറിവാൻ എൻ"
+              ]
+            ],
+            "10": [
+              [
+                111,
+                514,
+                "ഏറ്റയ്യോ പറയുന്നടിയാൻ"
+              ],
+              [
+                521,
+                886,
+                "ചുറ്റുമിതാ വൻമലപോലെ"
+              ]
+            ],
+            "11": [
+              [
+                111,
+                514,
+                "പിഴകൾ പെരുത്തൊരു വൻകാട്ടിൽ"
+              ],
+              [
+                521,
+                886,
+                "ഉഴലുന്നതിനാലഴലേറി"
+              ]
+            ],
+            "12": [
+              [
+                111,
+                514,
+                "ദുർവ്വഹമാം ദുശ്ചിന്തകളും"
+              ],
+              [
+                521,
+                886,
+                "ഗർവ്വമോടടിയൻ ചിന്തിച്ചേൻ"
+              ]
+            ],
+            "13": [
+              [
+                111,
+                514,
+                "പരിലംഘിച്ചതിനാൽ നിന്നെ"
+              ],
+              [
+                521,
+                886,
+                "പരിഹാസം ചെയ്തതിദുഃഖേ"
+              ]
+            ],
+            "14": [
+              [
+                111,
+                514,
+                "ഏകസുതൻ മശിഹായിക്കും"
+              ],
+              [
+                521,
+                886,
+                "അതുപോലെ റൂഹായിക്കും"
+              ]
+            ],
+            "15": [
+              [
+                111,
+                514,
+                "രാദിപിതാവേ! കരുണകൾ നീ"
+              ],
+              [
+                521,
+                886,
+                "ഈ ദിനമെന്നോടു"
+              ]
+            ],
+            "16": [
+              [
+                111,
+                514,
+                "നരകത്തിന്നുടെ വേദനയും"
+              ],
+              [
+                521,
+                886,
+                "അരികത്തായി വലഞ്ഞയ്യോ"
+              ]
+            ],
+            "17": [
+              [
+                111,
+                514,
+                "പരമില്ലടിയനൊരാശ്രയവും"
+              ],
+              [
+                521,
+                886,
+                "പെരുകുന്നാധികളെണ്ണിയിവൻ"
+              ]
+            ],
+            "18": [
+              [
+                111,
+                514,
+                "വാനവനവനീചരനായി,"
+              ],
+              [
+                521,
+                886,
+                "വൻപാടുകളേറ്റതുമീശോ"
+              ]
+            ],
+            "19": [
+              [
+                111,
+                514,
+                "നരദുരിതത്തെ കയ്യേറ്റു"
+              ],
+              [
+                521,
+                886,
+                "ക്രൂശിൽ തൂങ്ങി മരിച്ചതുമെൻ"
+              ]
+            ],
+            "20": [
+              [
+                111,
+                514,
+                "വരികത്തങ്ങുഗമിച്ചതു നിൻ"
+              ],
+              [
+                521,
+                886,
+                "ശരണപ്പെട്ടവരെ മോക്ഷ"
+              ]
+            ],
+            "21": [
+              [
+                111,
+                514,
+                "അകമതിനെ പുതുതാക്കണമേ"
+              ],
+              [
+                521,
+                886,
+                "അകവെളിവിന്നാത്മാവിനെ നീ"
+              ]
+            ],
+            "22": [
+              [
+                111,
+                514,
+                "മനമഖിലം നീ കഴുകണമേ,"
+              ],
+              [
+                521,
+                886,
+                "വലുതായൊരുദിവസത്തിൽ ഞാൻ"
+              ]
+            ],
+            "23": [
+              [
+                111,
+                514,
+                "രായുലകു പിരിക്കുമ്പോൾ"
+              ],
+              [
+                521,
+                886,
+                "ആവനേ നിൻവലഭാഗേ"
+              ]
+            ],
+            "24": [
+              [
+                111,
+                514,
+                "സത്യം സകലേശ്വരനെന്നും"
+              ],
+              [
+                521,
+                886,
+                "ശുദ്ധൻ നീ ശുഭകരനെന്നും"
+              ]
+            ],
+            "25": [
+              [
+                111,
+                514,
+                "മഹിമനിറഞ്ഞൊരു നിൻനാമം"
+              ],
+              [
+                521,
+                886,
+                "മഹിയതിൽ ഞങ്ങൾക്കെപ്പോഴും"
+              ]
+            ],
+            "26": [
+              [
+                111,
+                514,
+                "ഏകസുതൻ മശിഹായിക്കും."
+              ],
+              [
+                521,
+                886,
+                "അതുപോലെ റൂഹായിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK15-page-1-system-3.png",
+      "width": 910,
+      "height": 147.97566371681415,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                79,
+                120
+              ]
+            ],
+            "2": [
+              [
+                199,
+                239
+              ]
+            ],
+            "3": [
+              [
+                336,
+                361
+              ]
+            ],
+            "4": [
+              [
+                445,
+                478
+              ]
+            ],
+            "5": [
+              [
+                572,
+                594
+              ]
+            ],
+            "6": [
+              [
+                677,
+                717
+              ]
+            ],
+            "7": [
+              [
+                811,
+                836
+              ]
+            ],
+            "8": [
+              [
+                920,
+                945
+              ]
+            ],
+            "9": [
+              [
+                1041,
+                1067
+              ]
+            ],
+            "10": [
+              [
+                1157,
+                1181
+              ]
+            ],
+            "11": [
+              [
+                1289,
+                1314
+              ]
+            ],
+            "12": [
+              [
+                1412,
+                1437
+              ]
+            ],
+            "13": [
+              [
+                1531,
+                1558
+              ]
+            ],
+            "14": [
+              [
+                1641,
+                1665
+              ]
+            ],
+            "15": [
+              [
+                1747,
+                1791
+              ]
+            ],
+            "16": [
+              [
+                1879,
+                1905
+              ]
+            ],
+            "17": [
+              [
+                1995,
+                2024
+              ]
+            ],
+            "18": [
+              [
+                2113,
+                2136
+              ]
+            ],
+            "19": [
+              [
+                2226,
+                2254
+              ]
+            ],
+            "20": [
+              [
+                2344,
+                2370
+              ]
+            ],
+            "21": [
+              [
+                2460,
+                2483
+              ]
+            ],
+            "22": [
+              [
+                2578,
+                2604
+              ]
+            ],
+            "23": [
+              [
+                2690,
+                2712
+              ]
+            ],
+            "24": [
+              [
+                2809,
+                2834
+              ]
+            ],
+            "25": [
+              [
+                2926,
+                2954
+              ]
+            ],
+            "26": [
+              [
+                3036,
+                3063
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                886,
+                "മാറുമെന്നും അനുദിനമോർക്കേണമേ നീ,"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                886,
+                "മനനം നിൻമേലാകണമേ,"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                886,
+                "നിഴലിൽ കനിവോടെനേ കാക്കണമേ,"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                886,
+                "അന്ത്യത്തിങ്കലുമേകണമേ"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                886,
+                "വേദനയും കരുതാൻ നീയരുളീടണമേ,"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                886,
+                "ജീവാധാരമതാകണമേ,"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                886,
+                "എപ്പോഴുമോർക്കേണമേ നീ"
+              ]
+            ],
+            "9": [
+              [
+                111,
+                886,
+                "ചിത്തേ വെളിവുണ്ടാകണമേ,"
+              ]
+            ],
+            "10": [
+              [
+                111,
+                886,
+                "മുറ്റുന്നെന്നുടെ പാപങ്ങൾ"
+              ]
+            ],
+            "11": [
+              [
+                111,
+                886,
+                "കുഴയുന്നേൻഞാൻ കർത്താവേ"
+              ]
+            ],
+            "12": [
+              [
+                111,
+                886,
+                "സർവ്വജ്ഞതാ! നിൻതിരുമുമ്പിൽ"
+              ]
+            ],
+            "13": [
+              [
+                111,
+                886,
+                "പരിണാമത്തിലകപ്പെട്ടേൻ"
+              ]
+            ],
+            "14": [
+              [
+                111,
+                886,
+                "സ്തുതിയുണ്ടാകണമെന്നേക്കും."
+              ]
+            ],
+            "15": [
+              [
+                111,
+                886,
+                "ചെയ്തതിനായ് മോദമോടെ സ്തുതി ചെയ്യുന്നേൻ"
+              ]
+            ],
+            "16": [
+              [
+                111,
+                886,
+                "ദുരിതം നീ പോക്കീടണമേ."
+              ]
+            ],
+            "17": [
+              [
+                111,
+                886,
+                "കരയുന്നതു നീ കേൾക്കണമേ"
+              ]
+            ],
+            "18": [
+              [
+                111,
+                886,
+                "നിൻകാരുണ്യം കൊണ്ടല്ലോ"
+              ]
+            ],
+            "19": [
+              [
+                111,
+                886,
+                "ദുരിതത്തെ പ്രതിയല്ലോ നീ"
+              ]
+            ],
+            "20": [
+              [
+                111,
+                886,
+                "വരണം ചെയ്‌വതിനായല്ലോ"
+              ]
+            ],
+            "21": [
+              [
+                111,
+                886,
+                "അകമേ നിവസിപ്പിക്കണമേ."
+              ]
+            ],
+            "22": [
+              [
+                111,
+                886,
+                "നിലകൊൾവാൻ ബലമേകണമേ."
+              ]
+            ],
+            "23": [
+              [
+                111,
+                886,
+                "കൊണ്ടീടണമേ നീയെന്നെ"
+              ]
+            ],
+            "24": [
+              [
+                111,
+                886,
+                "മർത്ത്യന്നവലംബനമെന്നും"
+              ]
+            ],
+            "25": [
+              [
+                111,
+                886,
+                "മഹിതതയോടെ വിളങ്ങണമേ."
+              ]
+            ],
+            "26": [
+              [
+                111,
+                886,
+                "സ്തുതിയുണ്ടാകണമെന്നേക്കും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0015-malayalam-1.jpg",
-    "../../choir/KK-0015-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "I"
-    },
-    "1": {
-      "manglish": "1. Aadiyum anthavumillaaththo-raadi pithaave! Karunhakalh nee\nEe dinamennodu cheythathinaai – modamode sthuthi cheyyunnen"
-    },
-    "2": {
-      "manglish": "2. Maranhaththinude dukhamathum – narakaththinude vedanayum\nArikaththaayi valhanjayyo duritham nee pokkeedenhame"
-    },
-    "3": {
-      "manglish": "3. Sharanham neeyallathilla – paramilladiyanoraashrayavum\nPerukunnaadhikalhennhiyivan – karayunnathu nee kelhkkenhame"
-    },
-    "4": {
-      "manglish": "4. Maa paapikalhe rakshippaan – vaanavan avaneecharanaayi\nVan paadukalhettathumeesho – nin kaarunhyam kondallo"
-    },
-    "5": {
-      "manglish": "5. Naraveshaththe kaikondu – naradurithaththe kayyettu\nKrooshil thoongi marichathumen – durithaththe prathiyallo nee"
-    },
-    "6": {
-      "manglish": "6. Maranhaththeyum vennu pithaa-varikaththangu gamichathu nin\nSharanhappettavare moksha-varanham cheyvathinaayallo"
-    },
-    "7": {
-      "manglish": "7. Aghamakalunnathinaayente – akamathine puthuthaakkenhame\nAkavelhivinnaathmavine nee – akame nivasippikkenhame"
-    },
-    "8": {
-      "manglish": "8. Vilamathiyaarakthathaalen – manamkhilam nee kazhukenhame\nValuthaayoru divasaththil njan – nilakolhvaan balamekanhame"
-    },
-    "9": {
-      "manglish": "9. Randaamaththe varavil nee – randaayulaku pirikkumbolh\nAandavane nin valabhaage – kondeedanhame neeyenne"
-    },
-    "10": {
-      "manglish": "10. Nithyam neeyadhipathiyennum – sathyam sakaleshwaranennum\nShudhdhar nee shubhakaran-ennum – marthyannavalambanamennum"
-    },
-    "11": {
-      "manglish": "11. mahimakalhude mahaathmaave – mahimanirhanjoru ninnaamam\nMahiyathil njangalhkkeppozhum mahithathayode vilhangenhame"
-    },
-    "12": {
-      "manglish": "12. Daivapithaave! Ninakkum nin aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyundaakanhamennekkum\n\n(Chekkottashan)\n\n\n\n\n\n\n\n\n\n\n\n\nShushrooshaarambham"
-    },
-    "13": {
-      "manglish": "13. Thirukalpanakalhashesham njan – parilanghichathinaal nine\nParihaasam cheythathi dukhe – parninhaamaththilakappetten"
-    },
-    "14": {
-      "manglish": "14. Daivapithaave ninakkum nin – aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyunkanhamennekkum\n\nII"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Choose a stanza from Part I or Part II. Both printed parts use the same three systems. Check the later-stanza word breaks."
 }
