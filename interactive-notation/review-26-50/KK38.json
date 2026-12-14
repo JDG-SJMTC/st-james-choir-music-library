@@ -1,0 +1,353 @@
+{
+  "song": "KK-0038",
+  "title": "Sreeyeshunaamame Thirunaamam",
+  "malTitle": "ശ്രീയേശുനാമമെ തിരുനാമം",
+  "source": "1. Shree Yeshu naamamey thirunaamam – ithu\nbhoolokamengum môtham nalkum naamam\n\n2. Paapikalhey rakshacheyyum divya naamam parithaapi-\nkalhkkaashwaasam nalkum thirunaamam\n\n3.Paapabhaaram neekkidum vishudhdha naamam - paapa\nBandhanam thakarththidunna sathya naamam\n\n4. Enniley paapangalhellaam theertha naamam – entey\nmantha budhdhi neekki shudhdhi cheitha naamam\n\n5. Mallanaam pishaachiney jayichcha naamam – entey\nallalellaam than shirassilètta naamam\n\n6. Jeevaney paapikalhkkaai chorinja naamam – puthu\njeevaney nalki aashwasippichcha naamam\n\n7. Nithya moksha paathaye thuranna naamam – thantey\nsathya bhaktharil pramodam nalkum naamam\n\n8. Akshayaathma maari chorinjeedum naamam – thantey\nvakshassil prajakalhey chumakkum naamam\n\n\n\n(T. J. Varkey)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK38-page-1-system-1.png",
+      "width": 910,
+      "height": 333.19690265486724,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                64
+              ]
+            ],
+            "2": [
+              [
+                83,
+                133
+              ]
+            ],
+            "3": [
+              [
+                173,
+                221
+              ]
+            ],
+            "4": [
+              [
+                267,
+                315
+              ]
+            ],
+            "5": [
+              [
+                366,
+                413
+              ]
+            ],
+            "6": [
+              [
+                456,
+                503
+              ]
+            ],
+            "7": [
+              [
+                547,
+                595
+              ]
+            ],
+            "8": [
+              [
+                641,
+                689
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                884,
+                "പാപികളെ രക്ഷചെയ്യും ദിവ്യനാമം പരി-"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                884,
+                "പാപഭാരം നീക്കിടും വിശുദ്ധനാമം പാപ-"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                884,
+                "എന്നിലെ പാപങ്ങളെല്ലാം തീർത്ത നാമം എന്റെ-"
+              ]
+            ],
+            "5": [
+              [
+                140,
+                884,
+                "മല്ലനാം പിശാചിനെ ജയിച്ച നാമം എന്റെ-"
+              ]
+            ],
+            "6": [
+              [
+                140,
+                884,
+                "ജീവനെ പാപികൾക്കായ് ചൊരിഞ്ഞ നാമം പുതു-"
+              ]
+            ],
+            "7": [
+              [
+                140,
+                884,
+                "നിത്യമോക്ഷപാതയെ തുറന്ന നാമം തന്റെ"
+              ]
+            ],
+            "8": [
+              [
+                140,
+                884,
+                "അക്ഷയാത്മമാരി ചൊരിഞ്ഞീടും നാമം തന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK38-page-1-system-2.png",
+      "width": 910,
+      "height": 153.00884955752213,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              103,
+              423
+            ],
+            [
+              430,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                65,
+                78
+              ],
+              [
+                38,
+                78
+              ]
+            ],
+            "2": [
+              [
+                134,
+                169
+              ],
+              [
+                122,
+                169
+              ]
+            ],
+            "3": [
+              [
+                222,
+                262
+              ],
+              [
+                216,
+                262
+              ]
+            ],
+            "4": [
+              [
+                316,
+                361
+              ],
+              [
+                310,
+                361
+              ]
+            ],
+            "5": [
+              [
+                414,
+                451
+              ],
+              [
+                408,
+                451
+              ]
+            ],
+            "6": [
+              [
+                504,
+                542
+              ],
+              [
+                498,
+                542
+              ]
+            ],
+            "7": [
+              [
+                596,
+                636
+              ],
+              [
+                588,
+                636
+              ]
+            ],
+            "8": [
+              [
+                690,
+                729
+              ],
+              [
+                682,
+                729
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                103,
+                423,
+                "താപികൾക്കാശ്വാസം നൽകും തിരുനാമം"
+              ],
+              [
+                430,
+                884,
+                "പരിതാപികൾക്കാശ്വാസം നൽകും തിരുനാമം"
+              ]
+            ],
+            "3": [
+              [
+                103,
+                423,
+                "ബന്ധനം തകർത്തിടുന്ന സത്യനാമം"
+              ],
+              [
+                430,
+                884,
+                "പാപബന്ധനം തകർത്തിടുന്ന സത്യനാമം"
+              ]
+            ],
+            "4": [
+              [
+                103,
+                423,
+                "മന്ദബുദ്ധി നീക്കി ശുദ്ധി ചെയ്ത നാമം"
+              ],
+              [
+                430,
+                884,
+                "എന്റെ മന്ദബുദ്ധി നീക്കി ശുദ്ധി ചെയ്ത നാമം"
+              ]
+            ],
+            "5": [
+              [
+                103,
+                423,
+                "അല്ലലെല്ലാം തൻ ശിരസ്സിലേറ്റ നാമം"
+              ],
+              [
+                430,
+                884,
+                "എന്റെ അല്ലലെല്ലാം തൻ ശിരസ്സിലേറ്റ നാമം"
+              ]
+            ],
+            "6": [
+              [
+                103,
+                423,
+                "ജീവനെ നൽകീയാശ്വസിപ്പിച്ച നാമം"
+              ],
+              [
+                430,
+                884,
+                "പുതുജീവനെ നൽകീയാശ്വസിപ്പിച്ച നാമം"
+              ]
+            ],
+            "7": [
+              [
+                103,
+                423,
+                "സത്യഭക്തരിൽ പ്രമോദം നൽകും നാമം"
+              ],
+              [
+                430,
+                884,
+                "തന്റെ സത്യഭക്തരിൽ പ്രമോദം നൽകും നാമം"
+              ]
+            ],
+            "8": [
+              [
+                103,
+                423,
+                "വക്ഷസ്സിൽ പ്രജകളെ ചുമക്കും നാമം"
+              ],
+              [
+                430,
+                884,
+                "തന്റെ വക്ഷസ്സിൽ പ്രജകളെ ചുമക്കും നാമം"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second lyric line finishes on system 2 and then repeats. Check the later-stanza word breaks."
+}

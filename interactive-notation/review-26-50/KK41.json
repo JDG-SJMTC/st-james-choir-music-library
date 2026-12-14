@@ -1,0 +1,61 @@
+{
+  "song": "KK-0041",
+  "title": "Maanasame Sreeyeshuve Bhaja Nee",
+  "malTitle": "മാനസമേ ശ്രീയേശുവെ ഭജ നീ",
+  "source": "Maanasamey shree Yeshuvey bhaja nee\nmathikettupôkaathey\n1. Mannava mannava-nunnatha naayaka\nNandananaam manu-vèlaney ennum\n\n\n-maana...\n\n2. Bèthalèm puriyathi – loru pashu shaaley\nYoodajayaayoru-naariyil janichchon\n\n\n-maana...\n\n3. Paaridarudey para-maadhikalh theerppaan\nKroorathayèriya vèdana-sahichchon\n\n\n-maana...\n\n4. Yarushalam nagariyi-luyiru vedinju\nOru kurishathila-angèri marichchôn\n\n\n-maana...\n\n5. Narakaarishtatha- theertthudaney mun-\nArulh pol moonnaam divasamuyirththôn\n\n\n-maana...\n\n6. Nararipu varaney-jayichchathighosham\nParamandalamathilèri-yiripp aan\n\n\n\n-maana...\n\n\n\n\n\n\n\n\n\n\n(K.M.Varughese)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 629.4585635359116,
+      "image": "../../choir/KK-0041-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0041-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Maanasamey shree Yeshuvey bhaja nee\nmathikettupôkaathey"
+    },
+    "1": {
+      "manglish": "1. Mannava mannava-nunnatha naayaka\nNandananaam manu-vèlaney ennum\n\n\n-maana..."
+    },
+    "2": {
+      "manglish": "2. Bèthalèm puriyathi – loru pashu shaaley\nYoodajayaayoru-naariyil janichchon\n\n\n-maana..."
+    },
+    "3": {
+      "manglish": "3. Paaridarudey para-maadhikalh theerppaan\nKroorathayèriya vèdana-sahichchon\n\n\n-maana..."
+    },
+    "4": {
+      "manglish": "4. Yarushalam nagariyi-luyiru vedinju\nOru kurishathila-angèri marichchôn\n\n\n-maana..."
+    },
+    "5": {
+      "manglish": "5. Narakaarishtatha- theertthudaney mun-\nArulh pol moonnaam divasamuyirththôn\n\n\n-maana..."
+    },
+    "6": {
+      "manglish": "6. Nararipu varaney-jayichchathighosham\nParamandalamathilèri-yiripp aan\n\n\n\n-maana...\n\n\n\n\n\n\n\n\n\n\n(K.M.Varughese)"
+    }
+  }
+}

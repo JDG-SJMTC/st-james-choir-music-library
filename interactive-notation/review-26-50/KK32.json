@@ -1,0 +1,59 @@
+{
+  "song": "KK-0032",
+  "title": "Yeshunatha Nithisoorya",
+  "malTitle": "യേശുനാഥാ നിതിസൂര്യാ",
+  "source": "1. Yeshunaadha neethi surya\nEkanham nin aathma daanam\nDaasarileesamayaththil naathaney\nSarva - maalozhichu divyadaanam nalkuka\n\n2. Innu nintey sannidhiyil\nVannirikkum njangalhey nee\nNintey divyaasheesham nalki paalikka\nSarva - maaya chintha doorey neeki kaakkuka\n\n3. Ithranaalhum ninkripayé\nVyarthamaakki theerthu poyé\nAththalellaam neekki nee kaithaanguka\nNintey – sathya bodham njangalhil nee nalkuka\n\n4. Aathma daathaavaaya ninné\nSwanthamaakki theerthiduvaan\nAathmadaaham njangalhil nee nalkuka\nSarva – swaartha chiththam doorey neeki\nkaakkuka\n\n5. Nintey sneham arinjittu\nNinney snehippathinaayi\nSneha heenar aayavaril vègamé\nNithya – sneharoopanaaya ninney kaattuka\n\n6. Nee pozhikkum thein mozhikalh\nNjangalhullhil aakkeeduvaan\nPaaram kothi nalkidenham Daivamé\nEllaam – cheithu nalla daasaraayi theeruvaan\n\n7. Nalla pankaay ullhathiney\nNjangalhellaam eduththeedaan\nNalla daanam adiyaarku nalkenham\nAarum – vyartham aayi poyidalley Daivamé\n\n (Muthampakkal  Kochukunju Upadeshi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 791.0852713178294,
+      "image": "../../choir/KK-0032-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0032-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Yeshunaadha neethi surya\nEkanham nin aathma daanam\nDaasarileesamayaththil naathaney\nSarva - maalozhichu divyadaanam nalkuka"
+    },
+    "2": {
+      "manglish": "2. Innu nintey sannidhiyil\nVannirikkum njangalhey nee\nNintey divyaasheesham nalki paalikka\nSarva - maaya chintha doorey neeki kaakkuka"
+    },
+    "3": {
+      "manglish": "3. Ithranaalhum ninkripayé\nVyarthamaakki theerthu poyé\nAththalellaam neekki nee kaithaanguka\nNintey – sathya bodham njangalhil nee nalkuka"
+    },
+    "4": {
+      "manglish": "4. Aathma daathaavaaya ninné\nSwanthamaakki theerthiduvaan\nAathmadaaham njangalhil nee nalkuka\nSarva – swaartha chiththam doorey neeki\nkaakkuka"
+    },
+    "5": {
+      "manglish": "5. Nintey sneham arinjittu\nNinney snehippathinaayi\nSneha heenar aayavaril vègamé\nNithya – sneharoopanaaya ninney kaattuka"
+    },
+    "6": {
+      "manglish": "6. Nee pozhikkum thein mozhikalh\nNjangalhullhil aakkeeduvaan\nPaaram kothi nalkidenham Daivamé\nEllaam – cheithu nalla daasaraayi theeruvaan"
+    },
+    "7": {
+      "manglish": "7. Nalla pankaay ullhathiney\nNjangalhellaam eduththeedaan\nNalla daanam adiyaarku nalkenham\nAarum – vyartham aayi poyidalley Daivamé\n\n (Muthampakkal  Kochukunju Upadeshi)"
+    }
+  }
+}

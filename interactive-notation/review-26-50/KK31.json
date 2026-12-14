@@ -1,0 +1,53 @@
+{
+  "song": "KK-0031",
+  "title": "Aashissaam Maariyundaakum",
+  "malTitle": "ആശിസ്സാം മാരിയുണ്ടാകും",
+  "source": "There shall be showers of blessing - E.L.Nathan\n1. Aashissaam maariyundaakum\nAnanda vaagdaththamey\nMelninnu Rakshakan nalkum\nAashwaasa kaalangalhey\nAashissaam maari\nAashisham peyyenhamey\nKripakalh veezhunnu chaari\nVanmazha thaa Daivamey!\n\n2. Aashissaam maariyundaakum\nVeendum nal unharvundaam\nKunnu pallhangalhinmèlum\nVanmazhayin swaram kèlh\n          -aashi...\n\n3. Aashissaam maariyundaakum\nHaa! Karthaa! Njanghalhkum thaa\nIppolh Nin vaagdaththamorthu\nNalvaram thanneeduka\n          -aashi...\n\n4. Aashissaam maariyundaakum\nEthra nanninnu peikil\nPuthrantey péril thannalum\nDaivamey! inneraththil\n         -aashi...\n\n  (Translation: Rev. T. Koshy)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1400.3060109289618,
+      "image": "../../choir/KK-0031-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0031-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "There shall be showers of blessing - E.L.Nathan"
+    },
+    "1": {
+      "manglish": "1. Aashissaam maariyundaakum\nAnanda vaagdaththamey\nMelninnu Rakshakan nalkum\nAashwaasa kaalangalhey\nAashissaam maari\nAashisham peyyenhamey\nKripakalh veezhunnu chaari\nVanmazha thaa Daivamey!"
+    },
+    "2": {
+      "manglish": "2. Aashissaam maariyundaakum\nVeendum nal unharvundaam\nKunnu pallhangalhinmèlum\nVanmazhayin swaram kèlh\n          -aashi..."
+    },
+    "3": {
+      "manglish": "3. Aashissaam maariyundaakum\nHaa! Karthaa! Njanghalhkum thaa\nIppolh Nin vaagdaththamorthu\nNalvaram thanneeduka\n          -aashi..."
+    },
+    "4": {
+      "manglish": "4. Aashissaam maariyundaakum\nEthra nanninnu peikil\nPuthrantey péril thannalum\nDaivamey! inneraththil\n         -aashi...\n\n  (Translation: Rev. T. Koshy)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "song": "KK-0048",
+  "title": "Yeshudevaa Yeshunaayakaa",
+  "malTitle": "യേശുദേവാ യേശുനായകാ",
+  "source": "Yeshudevaa! Yeshunaayakaa! Shreeyeshu naadhaa!\n\n\nYeshudevaa! Yeshunaayaka!\n\n1. Daasarinnazhalozhichulhil - aanandamekum\nYeshuve! Kripayinnazhake!\nNaasha lokaththil manushyanaayudhicha meyvelicham\nVeeshumathi shobhayulloru - velhichamathin\nEeshane! Yeshu naayakane!\n\n\n\n-yeshu...\n\n2. Aayiramaayiram vaanavar - vanhangum pathi-\nNaayiram periluththamane!\nKaayameduthaatham paapamettathine maatuvaanai\nMaayamattullhoru kunjaadai mannhithil vanna\nmannavane ! yeshu naadhane!\n\n\n\n-yeshu…\n\n3. Paapanellanozhippathinai - pithaavil ninnum\nThaapamattorranhayinaale\nShobhanamai mudrayittullhoru padachatta neette-\n-ttappanishtam cheyvathinayi vannoru yeshu\nKristhane! Mahaa purohithaa!\n\n\n\n-yeshu\n\n4. Paathakanaakunna saathaane - jayippathinnu\nYoodakulashekharanaayi\nBethelemennoorathil daaveedinillam thannillullha\nKannimeri thannudarathil - vannupirhanna\nYeshumahaa raajaraajane!\n\n\n\n-yeshu\n\n5. Gnaanamattullhoru lokathi-nnirulhakatti\nVaanaraajyathin rahasyangalh\nMaanavarinnulhillakki deenamokke bhedamaakki\nHeenare cherthu suvishesham elhiyavarkku\nThanna yeshuve! Pravaachakaa!\n\n\n\n-yeshu\n\n6. Elhiya shishyarkkamalanaathmave - nalkuvaan swarga-\nSthalapithaavin valamamarnnone!\nPuzhuvathaayoradiyanu nin kazhalinhaththaarabhayamaanhe\nKaralhalinju kripayil nadaththi - nee varunneram\nKanakalokam cherthu kollhuka\n\n\n\n-yeshu\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1202.0,
+      "image": "../../choir/KK-0048-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0048-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshudevaa! Yeshunaayakaa! Shreeyeshu naadhaa!\n\n\nYeshudevaa! Yeshunaayaka!"
+    },
+    "1": {
+      "manglish": "1. Daasarinnazhalozhichulhil - aanandamekum\nYeshuve! Kripayinnazhake!\nNaasha lokaththil manushyanaayudhicha meyvelicham\nVeeshumathi shobhayulloru - velhichamathin\nEeshane! Yeshu naayakane!\n\n\n\n-yeshu..."
+    },
+    "2": {
+      "manglish": "2. Aayiramaayiram vaanavar - vanhangum pathi-\nNaayiram periluththamane!\nKaayameduthaatham paapamettathine maatuvaanai\nMaayamattullhoru kunjaadai mannhithil vanna\nmannavane ! yeshu naadhane!\n\n\n\n-yeshu…"
+    },
+    "3": {
+      "manglish": "3. Paapanellanozhippathinai - pithaavil ninnum\nThaapamattorranhayinaale\nShobhanamai mudrayittullhoru padachatta neette-\n-ttappanishtam cheyvathinayi vannoru yeshu\nKristhane! Mahaa purohithaa!\n\n\n\n-yeshu"
+    },
+    "4": {
+      "manglish": "4. Paathakanaakunna saathaane - jayippathinnu\nYoodakulashekharanaayi\nBethelemennoorathil daaveedinillam thannillullha\nKannimeri thannudarathil - vannupirhanna\nYeshumahaa raajaraajane!\n\n\n\n-yeshu"
+    },
+    "5": {
+      "manglish": "5. Gnaanamattullhoru lokathi-nnirulhakatti\nVaanaraajyathin rahasyangalh\nMaanavarinnulhillakki deenamokke bhedamaakki\nHeenare cherthu suvishesham elhiyavarkku\nThanna yeshuve! Pravaachakaa!\n\n\n\n-yeshu"
+    },
+    "6": {
+      "manglish": "6. Elhiya shishyarkkamalanaathmave - nalkuvaan swarga-\nSthalapithaavin valamamarnnone!\nPuzhuvathaayoradiyanu nin kazhalinhaththaarabhayamaanhe\nKaralhalinju kripayil nadaththi - nee varunneram\nKanakalokam cherthu kollhuka\n\n\n\n-yeshu\n\n(Yusthus Youseph)"
+    }
+  }
+}

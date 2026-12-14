@@ -1,0 +1,61 @@
+{
+  "song": "KK-0026",
+  "title": "Aashisham Nalkaname",
+  "malTitle": "ആശിഷം നൽകണമേ",
+  "source": "Aashisham nalkenhamey Mashihaayey\nAashisham nalkenhamey\n\n1. Eeshaney Neeyenye Aashrayamaarullhu!\nAashritha vathsalaney Anugraha maari ayakkanhamey!\n\n\n-aashi...\n\n2. Aagrahikkunnavar- kaayi Ninneythanney\nSheeghram Nee nalkeedumey Sandehamillorththithaa kenchidunnen\n-aashi...\n\n3. Aashrayam Nee thanney Daasaraam njangalhku\nVishrutha vandithaney! Ninneythanney sheeghram Nee nalkanhamey\n-aashi...\n\n\n\n\n\n\n\n\n\n\n\n4. Kaashinu polumee Daasarkilley vila\nMaashillaa vallabhaney Nin naamaththil daasarey kelhkenhamey\n-aashi...\n\n5. Raajakumaaraney Poojitha poornhaney\nSarva janeshwaraney Anaaratham kaaththarulhum paraney\n\n-aashi...\n\n6. Thejassinaal Nintey Daasareyaakey Nee\nAasharyamaai niraikka Nin naamaththey vaazhththi pukazhththiduvaan\n-aashi…\n\n\n\n\n\n\n\n\n\n\n\n   (T.J.Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 890.8738938053098,
+      "image": "../../choir/KK-0026-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0026-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Aashisham nalkenhamey Mashihaayey\nAashisham nalkenhamey"
+    },
+    "1": {
+      "manglish": "1. Eeshaney Neeyenye Aashrayamaarullhu!\nAashritha vathsalaney Anugraha maari ayakkanhamey!\n\n\n-aashi..."
+    },
+    "2": {
+      "manglish": "2. Aagrahikkunnavar- kaayi Ninneythanney\nSheeghram Nee nalkeedumey Sandehamillorththithaa kenchidunnen\n-aashi..."
+    },
+    "3": {
+      "manglish": "3. Aashrayam Nee thanney Daasaraam njangalhku\nVishrutha vandithaney! Ninneythanney sheeghram Nee nalkanhamey\n-aashi..."
+    },
+    "4": {
+      "manglish": "4. Kaashinu polumee Daasarkilley vila\nMaashillaa vallabhaney Nin naamaththil daasarey kelhkenhamey\n-aashi..."
+    },
+    "5": {
+      "manglish": "5. Raajakumaaraney Poojitha poornhaney\nSarva janeshwaraney Anaaratham kaaththarulhum paraney\n\n-aashi..."
+    },
+    "6": {
+      "manglish": "6. Thejassinaal Nintey Daasareyaakey Nee\nAasharyamaai niraikka Nin naamaththey vaazhththi pukazhththiduvaan\n-aashi…\n\n\n\n\n\n\n\n\n\n\n\n   (T.J.Varkey)"
+    }
+  }
+}

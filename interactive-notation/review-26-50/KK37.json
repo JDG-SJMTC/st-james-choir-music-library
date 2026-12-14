@@ -1,0 +1,65 @@
+{
+  "song": "KK-0037",
+  "title": "Yeshumaheshane Njaan Chinthippathen",
+  "malTitle": "യേശുമഹേശനെ ഞാൻ ചിന്തിപ്പതെൻ",
+  "source": "Yeshumaheshaney njaan chinthippathen\nullhaththin aanandamey\n\n1. Eeshanudey thirusannidhi chernnini\nVishramam cheithu thantey thirumukham\nKaanhmath athyaanandamey\n\n\n\n-yeshu...\n\n2. Vaana sainyangalhkkum maanusha jaathikkum\nOonamillaathey ninney varnhikkuvaan\nsaadhyamathaakayilla\n\n\n\n\n-yeshu...\n\n3. Maanusha rakshakaa! Ninnudey naamam pol\nVaanilum bhoomiyilum illey oru\nNaamam ninappathinu\n\n\n\n\n-yeshu...\n\n4. Ullham nurungiyorkkullha prathyaashayum\nNalla prasaadavum nee sarveshwaraa!\nsoumyathayullhavarkey\n\n\n\n\n-yeshu...\n\n5. Ethradayaaparan veezhunnavarkkeshu\nEthra nallagunhavaan thedidunna\nMarthya ganhangalhkku thaan\n\n\n\n-yeshu...\n\n6. Kandeedum maanavark enthoraahlaadam nee\nUndonaavum penayum varnnhikkuvaan\nAa nalla sandarbhaththey\n\n\n\n\n-yeshu...\n\n7. Yeshuvin sneham athenthennu cholluvaan\nAaswadichhorkkallaathey mattaarkkum a-\nsaadhyamaarinjeeduvaan\n\n\n\n\n-yeshu...\n\n(Rev. T. Koshy)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 885.973597359736,
+      "image": "../../choir/KK-0037-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0037-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshumaheshaney njaan chinthippathen\nullhaththin aanandamey"
+    },
+    "1": {
+      "manglish": "1. Eeshanudey thirusannidhi chernnini\nVishramam cheithu thantey thirumukham\nKaanhmath athyaanandamey\n\n\n\n-yeshu..."
+    },
+    "2": {
+      "manglish": "2. Vaana sainyangalhkkum maanusha jaathikkum\nOonamillaathey ninney varnhikkuvaan\nsaadhyamathaakayilla\n\n\n\n\n-yeshu..."
+    },
+    "3": {
+      "manglish": "3. Maanusha rakshakaa! Ninnudey naamam pol\nVaanilum bhoomiyilum illey oru\nNaamam ninappathinu\n\n\n\n\n-yeshu..."
+    },
+    "4": {
+      "manglish": "4. Ullham nurungiyorkkullha prathyaashayum\nNalla prasaadavum nee sarveshwaraa!\nsoumyathayullhavarkey\n\n\n\n\n-yeshu..."
+    },
+    "5": {
+      "manglish": "5. Ethradayaaparan veezhunnavarkkeshu\nEthra nallagunhavaan thedidunna\nMarthya ganhangalhkku thaan\n\n\n\n-yeshu..."
+    },
+    "6": {
+      "manglish": "6. Kandeedum maanavark enthoraahlaadam nee\nUndonaavum penayum varnnhikkuvaan\nAa nalla sandarbhaththey\n\n\n\n\n-yeshu..."
+    },
+    "7": {
+      "manglish": "7. Yeshuvin sneham athenthennu cholluvaan\nAaswadichhorkkallaathey mattaarkkum a-\nsaadhyamaarinjeeduvaan\n\n\n\n\n-yeshu...\n\n(Rev. T. Koshy)"
+    }
+  }
+}

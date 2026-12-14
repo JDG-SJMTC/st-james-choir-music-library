@@ -1,0 +1,39 @@
+{
+  "song": "KK-0047",
+  "title": "Senakalin Paran Yehovaa",
+  "malTitle": "സേനകളിൻ പരൻ യഹോവാ",
+  "source": "1. Senakalhin - paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nThirumahathwam - niranjeedunnu\nPaarilengum - Haalèluyya\n\n2. Sarvashakthan paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nIrunnavan thaan irikkunnavan\nVarunnavan thaan Haalèluyya\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 779.2817679558011,
+      "image": "../../choir/KK-0047-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0047-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Senakalhin - paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nThirumahathwam - niranjeedunnu\nPaarilengum - Haalèluyya"
+    },
+    "2": {
+      "manglish": "2. Sarvashakthan paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nIrunnavan thaan irikkunnavan\nVarunnavan thaan Haalèluyya\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "song": "KK-0049",
+  "title": "Sthuthippin Sthuthippin Yeshudevane",
+  "malTitle": "സ്തുതിപ്പിൻ സ്തുതിപ്പിൻ യേശുദേവനെ",
+  "source": "Sthuthippin sthuthippin Yeshudevaney – Hallelu-yya paadi\nSthuthippin sthuthippin Yeshudevaney\n\n\n\n\nSthuthippin lokaththin Paapaththey neekkuvaan\nAdhipanaai vanna Daivakunjaadiney\n\n\n-sthuthi...\n\n1. Karunha niranja kannhullhonavan- Than janaththin karachchil\nKaralhalinju kèlhkkum kaathullhon -Loka paapa chumadiney\nShirassu kondu chumannozhippathinnu\n\nKurisheduththu gol-gothaavil pôyôney\n\n\n-sthuthi...\n\n2. Vazhiyum sathyavum jeevanumivaney - Avannarikil varuvin\nVazhiyum aashwaasamèkumey -Avan papa chumadozhichavan\nMayazhum manjum peyyumbolullhil kripa\nPozhiyumey mèghaththunhil ninnum paadi\n\n-sthuthi...\n\n3. Marichchavaril ninnaadyam janichchavan - bhoomi raajaakanmaarey\nBharichchu vaazhum èkanaayakan - Nammey snehichchavan thiru\nChôrayil kazhuki nammeyellaam shudhdhee\nkarichcha vishwastha saakshiyé ninachchu\n\n-sthuthi...\n\n4. Èzhu pon nilavilhakkukalh ullhil - nilayanki dharichchum\nÉzhu nakshathram valankaiyillum maarvil -pon kachcha poondum\nVaayilirumuna vaalhumagni jwaala-\n poley kannhumullha maanava makaney\n\n\n-sthuthi...\n\n5.Kaalukalhulayil kaachchippa –zhuppichcha nalla pichchalhaikkoththathum\nChèlodu mukhabhaava maadithyan shakthiyodu prakaashikkum\nPôleyum thala mudi dhavalhappanji\nPôleyu mirikkunna Daivaputhraney\n\n\n-sthuthi...\n\n6. Valharey vellhaththinnirachil kkoththathum shavakkallarayil ninnum\nVelhiyé marichcho ruyirththuvaruvaanaai - thakka vallabhamullhathum\nElhiya janam chevikkolhvathumaaya\nValiya gambheera shabdavumullhoney\n\n\n-sthuthi...\n\n7. Valiya Daivadoothantey shabdavum - Daiva kaahalhavum thantey\nVilhiyodidakalarnnu muzhangavey - vaanalokaththil ninneshu\nJwalikkum agnimeghaththil velhippedum\n\nKalangum dushtar thanmakkalhaanandikkum\n\n-sthuthi...\n\n8. Mannava mannanaakunna mashihaayé mahaasenayin karththaney\nMannhum vinnhum padachchavaney manuvèla - manu nandananey para\nNandananey Mary nandananey raja\nNandananey ningalh nanniyodu paadi\n\n\n-sthuthi...\n\n9. Halleluyya paadi sthuthippin Yeshuvey - Yeshu naamaththinu jayam\nAllalellaamavanakaleykkalhay umey – Yeshu raajaavinnoshannaa\nNallavanaameshu naathan varum, sarvva\nVallabhaa Yeshuvey vegam varanhamey\n\n\n-sthuthi...\n    (Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1345.0,
+      "image": "../../choir/KK-0049-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0049-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthuthippin sthuthippin Yeshudevaney – Hallelu-yya paadi\nSthuthippin sthuthippin Yeshudevaney\n\n\n\n\nSthuthippin lokaththin Paapaththey neekkuvaan\nAdhipanaai vanna Daivakunjaadiney\n\n\n-sthuthi..."
+    },
+    "1": {
+      "manglish": "1. Karunha niranja kannhullhonavan- Than janaththin karachchil\nKaralhalinju kèlhkkum kaathullhon -Loka paapa chumadiney\nShirassu kondu chumannozhippathinnu\n\nKurisheduththu gol-gothaavil pôyôney\n\n\n-sthuthi..."
+    },
+    "2": {
+      "manglish": "2. Vazhiyum sathyavum jeevanumivaney - Avannarikil varuvin\nVazhiyum aashwaasamèkumey -Avan papa chumadozhichavan\nMayazhum manjum peyyumbolullhil kripa\nPozhiyumey mèghaththunhil ninnum paadi\n\n-sthuthi..."
+    },
+    "3": {
+      "manglish": "3. Marichchavaril ninnaadyam janichchavan - bhoomi raajaakanmaarey\nBharichchu vaazhum èkanaayakan - Nammey snehichchavan thiru\nChôrayil kazhuki nammeyellaam shudhdhee\nkarichcha vishwastha saakshiyé ninachchu\n\n-sthuthi..."
+    },
+    "4": {
+      "manglish": "4. Èzhu pon nilavilhakkukalh ullhil - nilayanki dharichchum\nÉzhu nakshathram valankaiyillum maarvil -pon kachcha poondum\nVaayilirumuna vaalhumagni jwaala-\n poley kannhumullha maanava makaney\n\n\n-sthuthi..."
+    },
+    "5": {
+      "manglish": "5.Kaalukalhulayil kaachchippa –zhuppichcha nalla pichchalhaikkoththathum\nChèlodu mukhabhaava maadithyan shakthiyodu prakaashikkum\nPôleyum thala mudi dhavalhappanji\nPôleyu mirikkunna Daivaputhraney\n\n\n-sthuthi..."
+    },
+    "6": {
+      "manglish": "6. Valharey vellhaththinnirachil kkoththathum shavakkallarayil ninnum\nVelhiyé marichcho ruyirththuvaruvaanaai - thakka vallabhamullhathum\nElhiya janam chevikkolhvathumaaya\nValiya gambheera shabdavumullhoney\n\n\n-sthuthi..."
+    },
+    "7": {
+      "manglish": "7. Valiya Daivadoothantey shabdavum - Daiva kaahalhavum thantey\nVilhiyodidakalarnnu muzhangavey - vaanalokaththil ninneshu\nJwalikkum agnimeghaththil velhippedum\n\nKalangum dushtar thanmakkalhaanandikkum\n\n-sthuthi..."
+    },
+    "8": {
+      "manglish": "8. Mannava mannanaakunna mashihaayé mahaasenayin karththaney\nMannhum vinnhum padachchavaney manuvèla - manu nandananey para\nNandananey Mary nandananey raja\nNandananey ningalh nanniyodu paadi\n\n\n-sthuthi..."
+    },
+    "9": {
+      "manglish": "9. Halleluyya paadi sthuthippin Yeshuvey - Yeshu naamaththinu jayam\nAllalellaamavanakaleykkalhay umey – Yeshu raajaavinnoshannaa\nNallavanaameshu naathan varum, sarvva\nVallabhaa Yeshuvey vegam varanhamey\n\n\n-sthuthi...\n    (Yusthus Youseph)"
+    }
+  }
+}

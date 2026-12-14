@@ -1,0 +1,55 @@
+{
+  "song": "KK-0034",
+  "title": "Deva Deva Thriloka Natha",
+  "malTitle": "ദേവാ ദേവാ ത്രിലോക നാഥാ",
+  "source": "1. Devaa! Devaa! Thriloka Naathaa\nLôkôdhdhaaraka! Kristhô! Devaa\nDaasaraamengalhey kaaththu\nrakshikkanhey  -deva…\n\n2. Aazhimeethey nadanna Deva\nAnchappam kondayyaayiraththey\nAthishayakaramaai pôshippichchavaney\n\n\n\n\n-deva…\n\n3. Kaanaaviley kalyaanha virunnil\nShudhdha jalaththey veenjaakki theertha\nKarunhaanidhiye! Kaniyènham dinavum\n\n\n\n\n-deva…\n4. Maanavarey rakshacheivaan\nMulhmudi shirassil vahichchum kondu\nKurishathilèri jeevaney vedinja\n\n\n\n\n                -deva…\n\n5. Naathaa! Mamagathi neeye thaathaa!\nAarththajanangalhkkekaalamb ham\nNeeyenye aarullhu deena dayaalo\n\n\n\n\n\n      -deva…\n\n6. Nintey raajyam vègam varanhey\nNithyaananda môksham chèraan\nBhaktharaam daasarey\nanugrahichcheeduka -deva…",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 630.4640883977901,
+      "image": "../../choir/KK-0034-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0034-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Devaa! Devaa! Thriloka Naathaa\nLôkôdhdhaaraka! Kristhô! Devaa\nDaasaraamengalhey kaaththu\nrakshikkanhey  -deva…"
+    },
+    "2": {
+      "manglish": "2. Aazhimeethey nadanna Deva\nAnchappam kondayyaayiraththey\nAthishayakaramaai pôshippichchavaney\n\n\n\n\n-deva…"
+    },
+    "3": {
+      "manglish": "3. Kaanaaviley kalyaanha virunnil\nShudhdha jalaththey veenjaakki theertha\nKarunhaanidhiye! Kaniyènham dinavum\n\n\n\n\n-deva…"
+    },
+    "4": {
+      "manglish": "4. Maanavarey rakshacheivaan\nMulhmudi shirassil vahichchum kondu\nKurishathilèri jeevaney vedinja\n\n\n\n\n                -deva…"
+    },
+    "5": {
+      "manglish": "5. Naathaa! Mamagathi neeye thaathaa!\nAarththajanangalhkkekaalamb ham\nNeeyenye aarullhu deena dayaalo\n\n\n\n\n\n      -deva…"
+    },
+    "6": {
+      "manglish": "6. Nintey raajyam vègam varanhey\nNithyaananda môksham chèraan\nBhaktharaam daasarey\nanugrahichcheeduka -deva…"
+    }
+  }
+}

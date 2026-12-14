@@ -1,0 +1,49 @@
+{
+  "song": "KK-0042",
+  "title": "Naatha Choriyaname Nin Krupa",
+  "malTitle": "നാഥാ ചൊരിയണമേ നിൻ കൃപ",
+  "source": "Naadhaa choriyenhamey - Nin kripa daasarinmel\nÈkidenham aashishamaari - Ezhakalhin naduvil\n\n1. Paadipukazhththidaan paapikalh njangalh\nPaavanamaam Nin parishudhdhanaamam\nVaanilum bhoovilum melaayanaamam (2)\nUnnathaneshu naamam\n\n-naadhaa...\n\n\n\n\n\n\n\n\n\n\n2. Praarthanacheivaan praapthiyé nalkaan\nKaaththirunneedaan kaazhchayekuka\nVishwasippaan aashrayippan (2)\nShakthi nalkeeduka\n\n-naadhaa...\n\n3. Unnatha Deva nin vachanangalh\nUllhiley kanhkalh ullhapol kaanhmaan\nUllhangalhey unharththeedanhey (2)\nSarva vallabhaney\n\n\n-naadhaa...\n\n\n\n\n\n\n\n\n(John Philip, Ayathil)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 921.0242290748898,
+      "image": "../../choir/KK-0042-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0042-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Naadhaa choriyenhamey - Nin kripa daasarinmel\nÈkidenham aashishamaari - Ezhakalhin naduvil"
+    },
+    "1": {
+      "manglish": "1. Paadipukazhththidaan paapikalh njangalh\nPaavanamaam Nin parishudhdhanaamam\nVaanilum bhoovilum melaayanaamam (2)\nUnnathaneshu naamam\n\n-naadhaa..."
+    },
+    "2": {
+      "manglish": "2. Praarthanacheivaan praapthiyé nalkaan\nKaaththirunneedaan kaazhchayekuka\nVishwasippaan aashrayippan (2)\nShakthi nalkeeduka\n\n-naadhaa..."
+    },
+    "3": {
+      "manglish": "3. Unnatha Deva nin vachanangalh\nUllhiley kanhkalh ullhapol kaanhmaan\nUllhangalhey unharththeedanhey (2)\nSarva vallabhaney\n\n\n-naadhaa...\n\n\n\n\n\n\n\n\n(John Philip, Ayathil)"
+    }
+  }
+}

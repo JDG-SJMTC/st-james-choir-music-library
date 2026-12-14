@@ -1,0 +1,480 @@
+{
+  "song": "KK-0028",
+  "title": "Vannidenam Yeshunatha",
+  "malTitle": "വന്നിടേണം യേശുനാഥാ",
+  "source": "1. Vanneedenham Yeshu naathaa\nInneeyoga madhyé nee\nThannarulhka nin varanghalh\nNin sthuthi kondaaduvaan.\n\n2. Mannidaththil vanna naathaa\nPonnu thirumeniyé\nNanniyodithaa nin daasar\nvannukoodunney munbil\n\n3. Thaathaney kripaanidhey\nShreeyeshunaamam moolamey\nThannidenham aathmadaanam\nPraarthana cheitheeduvaan\n\n4. Vedavaakyanghalhey innu\nModamodulhkollhuvaan\nThaathaney thurakkayengha-\nllhullhaththey thrikaikalhaal\n\n5. Paapamokkey èttu chonnu\nMochanam labhichcheedaan\nPaapa bodhamèki inna-\nnugrahikka Daivamey\n\n6. Innu nin thiru vachanam\nGhoshikkum nin daasanum\nNinnanugraha niravin\nShakthiyé nalkeedenham\n(T.K. Joseph)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK28-page-1-system-1.png",
+      "width": 910,
+      "height": 325.1438053097345,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              153,
+              588
+            ],
+            [
+              594,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                29
+              ],
+              [
+                30,
+                39
+              ]
+            ],
+            "2": [
+              [
+                109,
+                136
+              ],
+              [
+                137,
+                148
+              ]
+            ],
+            "3": [
+              [
+                206,
+                229
+              ],
+              [
+                230,
+                243
+              ]
+            ],
+            "4": [
+              [
+                312,
+                335
+              ],
+              [
+                336,
+                346
+              ]
+            ],
+            "5": [
+              [
+                418,
+                441
+              ],
+              [
+                442,
+                450
+              ]
+            ],
+            "6": [
+              [
+                513,
+                536
+              ],
+              [
+                537,
+                551
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                153,
+                588,
+                "മന്നിടത്തിൽ വന്ന നാഥാ"
+              ],
+              [
+                594,
+                883,
+                "പൊന്നുതിരു"
+              ]
+            ],
+            "3": [
+              [
+                153,
+                588,
+                "താതനേ കൃപാനിധേ"
+              ],
+              [
+                594,
+                883,
+                "ശ്രീയേശുനാ"
+              ]
+            ],
+            "4": [
+              [
+                153,
+                588,
+                "വേദവാക്യങ്ങളെയിന്നു"
+              ],
+              [
+                594,
+                883,
+                "മോദമോടുൾ"
+              ]
+            ],
+            "5": [
+              [
+                153,
+                588,
+                "പാപമൊക്കെയേറ്റു ചൊന്നു"
+              ],
+              [
+                594,
+                883,
+                "മോചനം"
+              ]
+            ],
+            "6": [
+              [
+                153,
+                588,
+                "ഇന്നു നിൻ തിരുവചനം"
+              ],
+              [
+                594,
+                883,
+                "ഘോഷിക്കും നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK28-page-1-system-2.png",
+      "width": 910,
+      "height": 144.95575221238937,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              346
+            ],
+            [
+              353,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                50
+              ],
+              [
+                51,
+                70
+              ]
+            ],
+            "2": [
+              [
+                148,
+                154
+              ],
+              [
+                155,
+                176
+              ]
+            ],
+            "3": [
+              [
+                243,
+                255
+              ],
+              [
+                256,
+                275
+              ]
+            ],
+            "4": [
+              [
+                346,
+                356
+              ],
+              [
+                357,
+                383
+              ]
+            ],
+            "5": [
+              [
+                451,
+                466
+              ],
+              [
+                467,
+                488
+              ]
+            ],
+            "6": [
+              [
+                552,
+                560
+              ],
+              [
+                561,
+                576
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                346,
+                "മേനിയേ"
+              ],
+              [
+                353,
+                884,
+                "നന്ദിയോടിതാ നിൻ ദാ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                346,
+                "മം മൂലമേ"
+              ],
+              [
+                353,
+                884,
+                "തന്നിടേണം ആത്മ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                346,
+                "ക്കൊള്ളുവാൻ"
+              ],
+              [
+                353,
+                884,
+                "താതനേ തുറക്കയെങ്ങ-"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                346,
+                "ലഭിച്ചീടാൻ"
+              ],
+              [
+                353,
+                884,
+                "പാപബോധമേകിയിന്ന-"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                346,
+                "ദാസനും"
+              ],
+              [
+                353,
+                884,
+                "നിന്നനുഗ്രഹ നി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK28-page-1-system-3.png",
+      "width": 910,
+      "height": 158.0420353982301,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              293
+            ],
+            [
+              300,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                70,
+                78
+              ],
+              [
+                79,
+                104
+              ]
+            ],
+            "2": [
+              [
+                176,
+                179
+              ],
+              [
+                180,
+                201
+              ]
+            ],
+            "3": [
+              [
+                275,
+                281
+              ],
+              [
+                282,
+                307
+              ]
+            ],
+            "4": [
+              [
+                384,
+                398
+              ],
+              [
+                399,
+                413
+              ]
+            ],
+            "5": [
+              [
+                489,
+                499
+              ],
+              [
+                500,
+                508
+              ]
+            ],
+            "6": [
+              [
+                576,
+                581
+              ],
+              [
+                582,
+                604
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                293,
+                "സർ"
+              ],
+              [
+                300,
+                882,
+                "വന്നുകൂടുന്നേ മുമ്പിൽ"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                293,
+                "ദാനം"
+              ],
+              [
+                300,
+                882,
+                "പ്രാർത്ഥന ചെയ്തീടുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                105,
+                293,
+                "ളുള്ളത്തെ"
+              ],
+              [
+                300,
+                882,
+                "തൃക്കൈകളാൽ"
+              ]
+            ],
+            "5": [
+              [
+                105,
+                293,
+                "നുഗ്രഹിക്ക"
+              ],
+              [
+                300,
+                882,
+                "ദൈവമേ"
+              ]
+            ],
+            "6": [
+              [
+                105,
+                293,
+                "റവിൻ"
+              ],
+              [
+                300,
+                882,
+                "ശക്തിയേ നൽകീടേണം."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the later-stanza word breaks at the start of systems 2 and 3."
+}

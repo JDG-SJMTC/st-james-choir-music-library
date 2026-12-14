@@ -1,0 +1,61 @@
+{
+  "song": "KK-0044",
+  "title": "Yeshuvin Naamam Madhurimanaamam",
+  "malTitle": "യേശുവിൻ നാമം മധുരിമനാമം",
+  "source": "Yeshuvin naamam madhurima naamam\nInhayillaa naamam imbanaamam\n\n1. Paapaththin bhaaravum shaapavum neekkum\nParama santhosham ekidum naamam (2)\n\n\n\n-yeshu...\n\n2. Parimala thailampol Yeshuvin naamam\nPaarengum vaasana veeshidum naamam (2)\n\n\n-yeshu...\n\n3. Vaanilum bhoovilum melaaya naamam\nVaanavar vaazhthidum Yeshuvin naamam (2)\n\n\n-yeshu...\n\n4. Vaagdaththa makhilavum nalkeedum naamam\nAashritharkkaalamba daayaka naamam (2)\n\n\n-yeshu...\n\n\n\n\n\n\n\n\n\n\n\n5. Muzhankaalukalh ellaam madangeedum naamam\nEvarum orupol vanhangeedum naamam (2)\n\n\n-yeshu...\n\n6. Ethra mahaathbhutham Yeshuvin naamam\nParishudhdhan parishudhdhan parishudhdha naamam (2)\n-yeshu...\n\nSthothrageethangalh",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 487.7519379844961,
+      "image": "../../choir/KK-0044-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0044-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshuvin naamam madhurima naamam\nInhayillaa naamam imbanaamam"
+    },
+    "1": {
+      "manglish": "1. Paapaththin bhaaravum shaapavum neekkum\nParama santhosham ekidum naamam (2)\n\n\n\n-yeshu..."
+    },
+    "2": {
+      "manglish": "2. Parimala thailampol Yeshuvin naamam\nPaarengum vaasana veeshidum naamam (2)\n\n\n-yeshu..."
+    },
+    "3": {
+      "manglish": "3. Vaanilum bhoovilum melaaya naamam\nVaanavar vaazhthidum Yeshuvin naamam (2)\n\n\n-yeshu..."
+    },
+    "4": {
+      "manglish": "4. Vaagdaththa makhilavum nalkeedum naamam\nAashritharkkaalamba daayaka naamam (2)\n\n\n-yeshu..."
+    },
+    "5": {
+      "manglish": "5. Muzhankaalukalh ellaam madangeedum naamam\nEvarum orupol vanhangeedum naamam (2)\n\n\n-yeshu..."
+    },
+    "6": {
+      "manglish": "6. Ethra mahaathbhutham Yeshuvin naamam\nParishudhdhan parishudhdhan parishudhdha naamam (2)\n-yeshu...\n\nSthothrageethangalh"
+    }
+  }
+}

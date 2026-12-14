@@ -1,0 +1,53 @@
+{
+  "song": "KK-0050",
+  "title": "Devanandanaa Vandanam",
+  "malTitle": "ദേവനന്ദനാ വന്ദനം",
+  "source": "Devanandanaa vandanam - Jeevanaathanaam\nDevanandanaa vandanam………..\nDevanandaney! Pi-thaavin valabhaagaththil\n\n\nMèvikondu dinavum - divyasthuthikalhelkkum\n-deva...\n\n1. Kanyaanandanaa vandanam - Bhoothaley vanna\nUnnathaadhipaa vandanam……….\nMannil duritham poonduzhannu parithaapappe-\ndunna Manujarekkaninju veendukondoru\n\n\n\n-deva...\n\n2. Ghôra sarppamaam saaththaantey - shirassu chatha-\nchchoru Naathaney vandanam……….\nKroorvèdanayèttu krooshil marichchuyirththu\nPaaram bahumaanam poondaarô-hanha maayoney\n\n-deva…\n\n3. Vèda kaaranha Karthaney! Sarvva lôkangalh-\nkkaathi kaaranhaa vandanam……….\nDootharkkum manujarin - jaathikku madhipanaai\nNeethiyôdey bharanham - cheitharulhunnavanaam\n\n-deva...\n\n4. Karunha niranja Karthaavey! Ashudhdhi neekkaan\nUrava thuranna srishtaavey……….\nDuritha mozhichchengalhey arikil vilhichchu kripaa\nVarangalh thanniduvaan Nin karalhalinjeedenhamey\n\n-deva...\n\n\n\n\n\n\n\n\n\n\n    (Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 780.0,
+      "image": "../../choir/KK-0050-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0050-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Devanandanaa vandanam - Jeevanaathanaam\nDevanandanaa vandanam………..\nDevanandaney! Pi-thaavin valabhaagaththil\n\n\nMèvikondu dinavum - divyasthuthikalhelkkum\n-deva..."
+    },
+    "1": {
+      "manglish": "1. Kanyaanandanaa vandanam - Bhoothaley vanna\nUnnathaadhipaa vandanam……….\nMannil duritham poonduzhannu parithaapappe-\ndunna Manujarekkaninju veendukondoru\n\n\n\n-deva..."
+    },
+    "2": {
+      "manglish": "2. Ghôra sarppamaam saaththaantey - shirassu chatha-\nchchoru Naathaney vandanam……….\nKroorvèdanayèttu krooshil marichchuyirththu\nPaaram bahumaanam poondaarô-hanha maayoney\n\n-deva…"
+    },
+    "3": {
+      "manglish": "3. Vèda kaaranha Karthaney! Sarvva lôkangalh-\nkkaathi kaaranhaa vandanam……….\nDootharkkum manujarin - jaathikku madhipanaai\nNeethiyôdey bharanham - cheitharulhunnavanaam\n\n-deva..."
+    },
+    "4": {
+      "manglish": "4. Karunha niranja Karthaavey! Ashudhdhi neekkaan\nUrava thuranna srishtaavey……….\nDuritha mozhichchengalhey arikil vilhichchu kripaa\nVarangalh thanniduvaan Nin karalhalinjeedenhamey\n\n-deva...\n\n\n\n\n\n\n\n\n\n\n    (Yusthus Youseph)"
+    }
+  }
+}

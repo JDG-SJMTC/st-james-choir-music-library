@@ -1,0 +1,53 @@
+{
+  "song": "KK-0033",
+  "title": "Saannidhyam Aakenam",
+  "malTitle": "സാന്നിദ്ധ്യം ആകേണം",
+  "source": "Revive thy work Lord\n\n-Albert Midlane\n1. Saannidhyam aakenham-\nKarthaaadi Karthaavey\nEe yogam innu kelkenham\nNin shakthi vaakkiney\nJeevan nalkidenham\nVandikkum neramey\nAashirvaadam nalkidenham-\nKaarunhya vaaridhey!\n\n2. Saanidhyam aakenham\nNin naamam vaazhattey\nNin sneham oro nenchakam\nJwalichchu veeshattey\n-jeevan...\n\n3. Saanidhyam aakenham\nNin vaakyam kelhkayil\nNin aashirvaadam nalkenham\nJeeva vishwaasaththil\n-jeevan...\n\n4. Saanidhyam aakenham\nNin aathma shakthiyum\nMahathwam Ninteythaakanham\nNjangalhkku rakshayum\n-jeevan...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1394.8034934497816,
+      "image": "../../choir/KK-0033-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0033-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Revive thy work Lord\n\n-Albert Midlane"
+    },
+    "1": {
+      "manglish": "1. Saannidhyam aakenham-\nKarthaaadi Karthaavey\nEe yogam innu kelkenham\nNin shakthi vaakkiney\nJeevan nalkidenham\nVandikkum neramey\nAashirvaadam nalkidenham-\nKaarunhya vaaridhey!"
+    },
+    "2": {
+      "manglish": "2. Saanidhyam aakenham\nNin naamam vaazhattey\nNin sneham oro nenchakam\nJwalichchu veeshattey\n-jeevan..."
+    },
+    "3": {
+      "manglish": "3. Saanidhyam aakenham\nNin vaakyam kelhkayil\nNin aashirvaadam nalkenham\nJeeva vishwaasaththil\n-jeevan..."
+    },
+    "4": {
+      "manglish": "4. Saanidhyam aakenham\nNin aathma shakthiyum\nMahathwam Ninteythaakanham\nNjangalhkku rakshayum\n-jeevan..."
+    }
+  }
+}

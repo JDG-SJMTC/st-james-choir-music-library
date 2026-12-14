@@ -1,0 +1,57 @@
+{
+  "song": "KK-0039",
+  "title": "Yeshu Ennulla Naamame Lokam",
+  "malTitle": "യേശു എന്നുള്ളനാമമേ ലോകം",
+  "source": "Yeshu ennullha naamamey lokam\nEngum vishesha naamamey\n\nNaashamundaakum paapa-\nNaasham varuththaan para-\nmèshan jagaththil marthyu\nVèsham dharichchu vanna            –Yeshu…\n\n1. Munnam Gabriel vinhdoothan chonna\nMôkshadaayaka naamamey\nKanni Mariyam kèttu\nKaaththirunnu vilhichcha-\nMannidaththengum bhaagyam\nVaruththum vallabha naamam      –Yeshu…\n\n2. Aarkkum chollaakunna naamam engum\nAaradhippaanullha naamam\nPèikkum pèyinpadaikkum\nBheethi chèrkunna naamam\nMoorkha paapikalhkkum vi-\nmôksham nalkunna naamam        –Yeshu…\n\n3. Mannar chakravarththi- kalhum vaazhthi\nVannichcheedum mahanaamam\nVinnhin geethaththin naamam\nVèdaanthasaaranaamam\nPunhyam peruththa naamam\nBhoovil prashastha naamam         –Yeshu…\n\n4. Vinhmannum chèrtheedum naamam\njapam\nVinnhil kondaadunna naamam\nNanma nidhi para nin\nNyaayam neethi kripaikkum\nUnhmayaam saakshiyaayi-\ntuyarnnuthoongiya naamam         –Yeshu…\n\n5. Kalnenchudaikkunna naamam – mana\nkkaadaakey vettunna naamam\nEnnum puthiyathupol\nÈrey madhuranaamam\nThannil pala saarangalh\nDharichchirikkunna naamam          -Yeshu…\n       (Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 792.353591160221,
+      "image": "../../choir/KK-0039-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0039-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshu ennullha naamamey lokam\nEngum vishesha naamamey\n\nNaashamundaakum paapa-\nNaasham varuththaan para-\nmèshan jagaththil marthyu\nVèsham dharichchu vanna            –Yeshu…"
+    },
+    "1": {
+      "manglish": "1. Munnam Gabriel vinhdoothan chonna\nMôkshadaayaka naamamey\nKanni Mariyam kèttu\nKaaththirunnu vilhichcha-\nMannidaththengum bhaagyam\nVaruththum vallabha naamam      –Yeshu…"
+    },
+    "2": {
+      "manglish": "2. Aarkkum chollaakunna naamam engum\nAaradhippaanullha naamam\nPèikkum pèyinpadaikkum\nBheethi chèrkunna naamam\nMoorkha paapikalhkkum vi-\nmôksham nalkunna naamam        –Yeshu…"
+    },
+    "3": {
+      "manglish": "3. Mannar chakravarththi- kalhum vaazhthi\nVannichcheedum mahanaamam\nVinnhin geethaththin naamam\nVèdaanthasaaranaamam\nPunhyam peruththa naamam\nBhoovil prashastha naamam         –Yeshu…"
+    },
+    "4": {
+      "manglish": "4. Vinhmannum chèrtheedum naamam\njapam\nVinnhil kondaadunna naamam\nNanma nidhi para nin\nNyaayam neethi kripaikkum\nUnhmayaam saakshiyaayi-\ntuyarnnuthoongiya naamam         –Yeshu…"
+    },
+    "5": {
+      "manglish": "5. Kalnenchudaikkunna naamam – mana\nkkaadaakey vettunna naamam\nEnnum puthiyathupol\nÈrey madhuranaamam\nThannil pala saarangalh\nDharichchirikkunna naamam          -Yeshu…\n       (Moshavatsalam)"
+    }
+  }
+}

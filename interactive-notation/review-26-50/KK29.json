@@ -1,0 +1,353 @@
+{
+  "song": "KK-0029",
+  "title": "Varasundara Paramandala",
+  "malTitle": "വരസുന്ദര പരമണ്ഡല",
+  "source": "1. Varasundara paramandala\nParaneshu Naathaney!\n\nVannarulh swaamin!\n\nSthuthi mangalham jaya mangalham\nNinakkey Yahovayé\n\n2. Dharamandalam paramandalam\nSrishti cheitha Dèvaney!\n\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n3. Naradevaney Gurunaathaney\nNara raksha Karthaavey!\n\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n4. Pashukkoodathil muzhukaadathil\nNaranaaya Karththaney!\n\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n5. Nararkkaayoru beliyaaya Dè-\nvaney priya Karthaavey!\n\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n6. Murivanchinaal narupancha\nPaathakam theertha Karthaney!\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n7. Thava bhaktharin japam thaathan mun\nShubhamaakkum Karthaney!\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n8. Paramaasanam karunhaasanam\nVazhi nin sabhayithil!\n\n\nVannarulh swaamin!\n\n\n-sthuthi...\n\n       (Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK29-page-1-system-1.png",
+      "width": 910,
+      "height": 334.5736434108527,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              178,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                63
+              ]
+            ],
+            "2": [
+              [
+                124,
+                192
+              ]
+            ],
+            "3": [
+              [
+                215,
+                281
+              ]
+            ],
+            "4": [
+              [
+                304,
+                374
+              ]
+            ],
+            "5": [
+              [
+                397,
+                465
+              ]
+            ],
+            "6": [
+              [
+                488,
+                559
+              ]
+            ],
+            "7": [
+              [
+                582,
+                658
+              ]
+            ],
+            "8": [
+              [
+                681,
+                747
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                178,
+                885,
+                "ധരമണ്ഡലം പരമണ്ഡലം സൃഷ്ടിചെയ്ത ദേവനേ! വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "3": [
+              [
+                178,
+                885,
+                "നരദേവനേ ഗുരുനാഥനേ! നരരക്ഷകർത്തനേ വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "4": [
+              [
+                178,
+                885,
+                "പശുക്കുടത്തിൽ മുഴുക്കാടത്തിൽ നരനായ കർത്തനേ! വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "5": [
+              [
+                178,
+                885,
+                "നരർക്കായൊരു ബലിയായ ദേവനേ പ്രിയ കർത്തനേ വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "6": [
+              [
+                178,
+                885,
+                "മുറിവഞ്ചിനാൽ നരപഞ്ചപാതകം തീർത്ത കർത്തനേ വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "7": [
+              [
+                178,
+                885,
+                "തവഭക്തരിൻ ജപം താതൻ മുൻ ശുഭമാക്കും കർത്തനേ വന്നരുൾ സ്വാ"
+              ]
+            ],
+            "8": [
+              [
+                178,
+                885,
+                "പരമാസനം കരുണാസനം വഴി നിൻ സഭയിതിൽ വന്നരുൾ സ്വാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK29-page-1-system-2.png",
+      "width": 910,
+      "height": 166.27906976744185,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              269
+            ],
+            [
+              278,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                63,
+                67
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "2": [
+              [
+                192,
+                196
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "3": [
+              [
+                281,
+                285
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "4": [
+              [
+                374,
+                378
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "5": [
+              [
+                465,
+                469
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "6": [
+              [
+                559,
+                563
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "7": [
+              [
+                658,
+                662
+              ],
+              [
+                69,
+                119
+              ]
+            ],
+            "8": [
+              [
+                747,
+                751
+              ],
+              [
+                69,
+                119
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                144,
+                269,
+                "മിൻ"
+              ],
+              [
+                278,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse ends with Vannarulh swaamin across the system break. The chorus follows on system 2."
+}

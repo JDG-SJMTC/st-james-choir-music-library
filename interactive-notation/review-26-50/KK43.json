@@ -1,0 +1,53 @@
+{
+  "song": "KK-0043",
+  "title": "Sreeyeshunaamam Athishayanaamam",
+  "malTitle": "ശ്രീയേശുനാമം അതിശയനാമം",
+  "source": "Shree Yeshu naamam athishaya naamam\nEzhayenikkimba naamam\n\n1.Ellaa naamatthilum melaaya naamam\nBhakthajanam vaazhthum naamam\nEllaa muzhankaalum madangum than thirumunpil\nVallabhathwam ulhlha naamam\n\n\n\n-shree...\n\n2.Ennhamilla paapam ennilninnum neekkaan\nEnmel kaninja naamam\nAnyanenna melezhuththu ennekkumaai maaichuthanna\nUnnathantey vandyanaamam\n\n\n\n-shree...\n\n3. Bhoothabaaditharkum naanaa vyaadikaarkkum\nMochanam kodukkum naamam\nKurudarkum mudantharkum kushtarogikalhkum ellam\nViduthal nalkunna naamam\n\n\n\n-shree...\n\n4. Paapaparihaaram paathakarku nalkaan\nPaaridaththil vanna naamam\nPaapamatta jeevithaththil maathrukaye kaattithanna\nPaavanamaam punhyanaamam\n\n\n\n-shree...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 628.141592920354,
+      "image": "../../choir/KK-0043-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0043-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Shree Yeshu naamam athishaya naamam\nEzhayenikkimba naamam"
+    },
+    "1": {
+      "manglish": "1.Ellaa naamatthilum melaaya naamam\nBhakthajanam vaazhthum naamam\nEllaa muzhankaalum madangum than thirumunpil\nVallabhathwam ulhlha naamam\n\n\n\n-shree..."
+    },
+    "2": {
+      "manglish": "2.Ennhamilla paapam ennilninnum neekkaan\nEnmel kaninja naamam\nAnyanenna melezhuththu ennekkumaai maaichuthanna\nUnnathantey vandyanaamam\n\n\n\n-shree..."
+    },
+    "3": {
+      "manglish": "3. Bhoothabaaditharkum naanaa vyaadikaarkkum\nMochanam kodukkum naamam\nKurudarkum mudantharkum kushtarogikalhkum ellam\nViduthal nalkunna naamam\n\n\n\n-shree..."
+    },
+    "4": {
+      "manglish": "4. Paapaparihaaram paathakarku nalkaan\nPaaridaththil vanna naamam\nPaapamatta jeevithaththil maathrukaye kaattithanna\nPaavanamaam punhyanaamam\n\n\n\n-shree..."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "song": "KK-0046",
+  "title": "Haaleluyaa Haaleluyaa",
+  "malTitle": "ഹാലേലുയ്യാ ഹാലേലുയ്യാ",
+  "source": "Haaleluyya! -Haaleluyya! - Haaleluyya! - Aaamen\n\n1. Anpu thingeedum nal anantha Pithaavey!\n\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n2. Kripa niranjeedum nal Kristhu Karthaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n3. Vishudhdhi nalkeedum nal Parishudhdhaathmaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n4. Thaatha Suthaathmaavaam Daiva Thriyèkaa\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 485.46875,
+      "image": "../../choir/KK-0046-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0046-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Haaleluyya! -Haaleluyya! - Haaleluyya! - Aaamen"
+    },
+    "1": {
+      "manglish": "1. Anpu thingeedum nal anantha Pithaavey!\n\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
+    },
+    "2": {
+      "manglish": "2. Kripa niranjeedum nal Kristhu Karthaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
+    },
+    "3": {
+      "manglish": "3. Vishudhdhi nalkeedum nal Parishudhdhaathmaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
+    },
+    "4": {
+      "manglish": "4. Thaatha Suthaathmaavaam Daiva Thriyèkaa\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}
