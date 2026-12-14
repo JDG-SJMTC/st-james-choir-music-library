@@ -4,7 +4,7 @@
   "malTitle": "വരിക നൽവരങ്ങളേ",
   "source": "Varika nalvarangalhey Nee tharika Aaviye -\nShubha karunha vaapiye! (3)\n1. Thava janaabhishèkaththin sugandha thailamey\nDivya snaana thailamey (3)\n2. Praavu pôleyo dehanajwaala pôleyo\nKathirolhivu pôleyo (3)\n3. Vaazhka! Manassin durvichaaram aakey maattuvaan\nGunham èriththèruvaan (3)\n4. Paapakkadalin aazham kanda paapi njaan ayyo\nEnnil kôpiyaathayyo! (3)\n5. Dôshachchelhiyil muzhukivaazhum dôshi njaanayyo\nGunha dôshi Neeyallo (3)\n6. Prakruthi kondu vikrathamaaya hridayam maaruvaan\nNava hridayam aakuvaan (3)\n7. Irulh akannennakamathinkal velhivanhayuvaan\nVèdaththelhivunharuvaan (3)\n8. Sathya dharma neethi maarga murakalh aakuvaan\nKripa valharey nalkuvaan (3)\n  (Mani John Kochukunju)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -15,7 +15,15 @@
     8
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 8",
+    "2": "Stanza 2 of 8",
+    "3": "Stanza 3 of 8",
+    "4": "Stanza 4 of 8",
+    "5": "Stanza 5 of 8",
+    "6": "Stanza 6 of 8",
+    "7": "Stanza 7 of 8",
+    "8": "Stanza 8 of 8"
   },
   "tunes": [
     1
@@ -24,46 +32,663 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK187-page-1-system-1.png",
       "width": 910,
-      "height": 639.1304347826087,
-      "image": "../../choir/KK-0187-notation-1.jpg",
-      "lanes": []
+      "height": 341.8840579710145,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              131,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                74,
+                115
+              ]
+            ],
+            "2": [
+              [
+                149,
+                180
+              ]
+            ],
+            "3": [
+              [
+                210,
+                253
+              ]
+            ],
+            "4": [
+              [
+                287,
+                327
+              ]
+            ],
+            "5": [
+              [
+                359,
+                403
+              ]
+            ],
+            "6": [
+              [
+                435,
+                479
+              ]
+            ],
+            "7": [
+              [
+                514,
+                553
+              ]
+            ],
+            "8": [
+              [
+                589,
+                630
+              ]
+            ],
+            "9": [
+              [
+                0,
+                38
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                131,
+                881,
+                "തവജനാഭിഷേകത്തിൻ സുഗന്ധ തൈല"
+              ]
+            ],
+            "2": [
+              [
+                131,
+                881,
+                "പ്രാവുപോലെയോ ദഹനജ്വാല പോലെ"
+              ]
+            ],
+            "3": [
+              [
+                131,
+                881,
+                "വാഴ്ക മനസ്സിൻ ദുർവിചാരം ആകെ മാറ്റു"
+              ]
+            ],
+            "4": [
+              [
+                131,
+                881,
+                "പാപക്കടലിൽ ആഴം കണ്ട പാപി ഞാൻ അ"
+              ]
+            ],
+            "5": [
+              [
+                131,
+                881,
+                "ദോഷച്ചെളിയിൽ മുഴുകി വാഴും ദോഷി ഞാന"
+              ]
+            ],
+            "6": [
+              [
+                131,
+                881,
+                "പ്രകൃതികൊണ്ടു വികൃതമായ ഹൃദയം മാറു"
+              ]
+            ],
+            "7": [
+              [
+                131,
+                881,
+                "ഇരുൾ അകന്നെന്നകമതിങ്കൽ വെളിവണയു"
+              ]
+            ],
+            "8": [
+              [
+                131,
+                881,
+                "സത്യ ധർമ്മ നീതി മാർഗമുറകൾ ആകു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK187-page-1-system-2.png",
+      "width": 910,
+      "height": 145.07246376811594,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              91,
+              206
+            ],
+            [
+              215,
+              677
+            ],
+            [
+              691,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                115,
+                118
+              ],
+              [
+                119,
+                141
+              ],
+              [
+                119,
+                124
+              ]
+            ],
+            "2": [
+              [
+                160,
+                162
+              ],
+              [
+                183,
+                202
+              ],
+              [
+                183,
+                188
+              ]
+            ],
+            "3": [
+              [
+                253,
+                257
+              ],
+              [
+                258,
+                279
+              ],
+              [
+                258,
+                264
+              ]
+            ],
+            "4": [
+              [
+                327,
+                330
+              ],
+              [
+                331,
+                351
+              ],
+              [
+                331,
+                336
+              ]
+            ],
+            "5": [
+              [
+                403,
+                406
+              ],
+              [
+                407,
+                427
+              ],
+              [
+                407,
+                412
+              ]
+            ],
+            "6": [
+              [
+                479,
+                483
+              ],
+              [
+                484,
+                506
+              ],
+              [
+                484,
+                488
+              ]
+            ],
+            "7": [
+              [
+                553,
+                557
+              ],
+              [
+                558,
+                581
+              ],
+              [
+                558,
+                562
+              ]
+            ],
+            "8": [
+              [
+                630,
+                634
+              ],
+              [
+                635,
+                659
+              ],
+              [
+                635,
+                640
+              ]
+            ],
+            "9": [
+              [
+                38,
+                42
+              ],
+              [
+                43,
+                66
+              ],
+              [
+                43,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                91,
+                206,
+                "മേ!"
+              ],
+              [
+                215,
+                677,
+                "ദിവ്യസ്നാന തൈലമേ"
+              ],
+              [
+                691,
+                881,
+                "ദിവ്യ"
+              ]
+            ],
+            "2": [
+              [
+                91,
+                206,
+                "യോ"
+              ],
+              [
+                215,
+                677,
+                "കതിരൊളിവു പോലെയോ"
+              ],
+              [
+                691,
+                881,
+                "കതി"
+              ]
+            ],
+            "3": [
+              [
+                91,
+                206,
+                "വാൻ"
+              ],
+              [
+                215,
+                677,
+                "ഗുണം ഏറിത്തേറുവാൻ"
+              ],
+              [
+                691,
+                881,
+                "ഗുണം"
+              ]
+            ],
+            "4": [
+              [
+                91,
+                206,
+                "യ്യോ!"
+              ],
+              [
+                215,
+                677,
+                "എന്നിൽ കോപിയാതയ്യോ"
+              ],
+              [
+                691,
+                881,
+                "എന്നിൽ"
+              ]
+            ],
+            "5": [
+              [
+                91,
+                206,
+                "ല്ലോ"
+              ],
+              [
+                215,
+                677,
+                "ഗുണദോഷി നീയല്ലോ"
+              ],
+              [
+                691,
+                881,
+                "ഗുണ"
+              ]
+            ],
+            "6": [
+              [
+                91,
+                206,
+                "വാൻ"
+              ],
+              [
+                215,
+                677,
+                "നവഹൃദയം ആകുവാൻ"
+              ],
+              [
+                691,
+                881,
+                "നവ"
+              ]
+            ],
+            "7": [
+              [
+                91,
+                206,
+                "വാൻ"
+              ],
+              [
+                215,
+                677,
+                "വേദത്തെളിവുണരുവാൻ"
+              ],
+              [
+                691,
+                881,
+                "വേദ"
+              ]
+            ],
+            "8": [
+              [
+                91,
+                206,
+                "വാൻ"
+              ],
+              [
+                215,
+                677,
+                "കൃപ വളരെ നൽകുവാൻ"
+              ],
+              [
+                691,
+                881,
+                "കൃപ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK187-page-1-system-3.png",
+      "width": 910,
+      "height": 152.17391304347825,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              99,
+              416
+            ],
+            [
+              422,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                125,
+                141
+              ],
+              [
+                119,
+                141
+              ]
+            ],
+            "2": [
+              [
+                188,
+                202
+              ],
+              [
+                183,
+                202
+              ]
+            ],
+            "3": [
+              [
+                265,
+                279
+              ],
+              [
+                258,
+                279
+              ]
+            ],
+            "4": [
+              [
+                337,
+                351
+              ],
+              [
+                331,
+                351
+              ]
+            ],
+            "5": [
+              [
+                413,
+                427
+              ],
+              [
+                407,
+                427
+              ]
+            ],
+            "6": [
+              [
+                489,
+                506
+              ],
+              [
+                484,
+                506
+              ]
+            ],
+            "7": [
+              [
+                562,
+                581
+              ],
+              [
+                558,
+                581
+              ]
+            ],
+            "8": [
+              [
+                641,
+                659
+              ],
+              [
+                635,
+                659
+              ]
+            ],
+            "9": [
+              [
+                50,
+                66
+              ],
+              [
+                43,
+                66
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                99,
+                416,
+                "സ്നാന തൈലമേ"
+              ],
+              [
+                422,
+                881,
+                "ദിവ്യസ്നാന തൈലമേ"
+              ]
+            ],
+            "2": [
+              [
+                99,
+                416,
+                "രൊളിവു പോലെയോ"
+              ],
+              [
+                422,
+                881,
+                "കതിരൊളിവു പോലെയോ"
+              ]
+            ],
+            "3": [
+              [
+                99,
+                416,
+                "ഏറിത്തേറുവാൻ"
+              ],
+              [
+                422,
+                881,
+                "ഗുണം ഏറിത്തേറുവാൻ"
+              ]
+            ],
+            "4": [
+              [
+                99,
+                416,
+                "കോപിയാതയ്യോ"
+              ],
+              [
+                422,
+                881,
+                "എന്നിൽ കോപിയാതയ്യോ"
+              ]
+            ],
+            "5": [
+              [
+                99,
+                416,
+                "ദോഷി നീയല്ലോ"
+              ],
+              [
+                422,
+                881,
+                "ഗുണദോഷി നീയല്ലോ"
+              ]
+            ],
+            "6": [
+              [
+                99,
+                416,
+                "ഹൃദയം ആകുവാൻ"
+              ],
+              [
+                422,
+                881,
+                "നവഹൃദയം ആകുവാൻ"
+              ]
+            ],
+            "7": [
+              [
+                99,
+                416,
+                "ത്തെളിവുണരുവാൻ"
+              ],
+              [
+                422,
+                881,
+                "വേദത്തെളിവുണരുവാൻ"
+              ]
+            ],
+            "8": [
+              [
+                99,
+                416,
+                "വളരെ നൽകുവാൻ"
+              ],
+              [
+                422,
+                881,
+                "കൃപ വളരെ നൽകുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0187-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Varika nalvarangalhey Nee tharika Aaviye -\nShubha karunha vaapiye! (3)"
-    },
-    "1": {
-      "manglish": "1. Thava janaabhishèkaththin sugandha thailamey\nDivya snaana thailamey (3)"
-    },
-    "2": {
-      "manglish": "2. Praavu pôleyo dehanajwaala pôleyo\nKathirolhivu pôleyo (3)"
-    },
-    "3": {
-      "manglish": "3. Vaazhka! Manassin durvichaaram aakey maattuvaan\nGunham èriththèruvaan (3)"
-    },
-    "4": {
-      "manglish": "4. Paapakkadalin aazham kanda paapi njaan ayyo\nEnnil kôpiyaathayyo! (3)"
-    },
-    "5": {
-      "manglish": "5. Dôshachchelhiyil muzhukivaazhum dôshi njaanayyo\nGunha dôshi Neeyallo (3)"
-    },
-    "6": {
-      "manglish": "6. Prakruthi kondu vikrathamaaya hridayam maaruvaan\nNava hridayam aakuvaan (3)"
-    },
-    "7": {
-      "manglish": "7. Irulh akannennakamathinkal velhivanhayuvaan\nVèdaththelhivunharuvaan (3)"
-    },
-    "8": {
-      "manglish": "8. Sathya dharma neethi maarga murakalh aakuvaan\nKripa valharey nalkuvaan (3)\n  (Mani John Kochukunju)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. The second lyric line is sung three times, with the middle repetition crossing from system 2 to system 3."
 }

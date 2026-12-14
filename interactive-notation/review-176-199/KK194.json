@@ -21,43 +21,525 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK194-page-1-system-1.png",
       "width": 910,
-      "height": 634.4861878453039,
-      "image": "../../choir/KK-0194-notation-1.jpg",
-      "lanes": []
+      "height": 330.81767955801104,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                41
+              ]
+            ],
+            "2": [
+              [
+                130,
+                166
+              ]
+            ],
+            "3": [
+              [
+                269,
+                305
+              ]
+            ],
+            "4": [
+              [
+                404,
+                445
+              ]
+            ],
+            "5": [
+              [
+                544,
+                578
+              ]
+            ],
+            "6": [
+              [
+                679,
+                709
+              ]
+            ],
+            "7": [
+              [
+                811,
+                853
+              ]
+            ],
+            "8": [
+              [
+                945,
+                982
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                892,
+                "തങ്കച്ചിറകടി എത്രനാൾ കേട്ടിട്ടും"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                892,
+                "കർത്തനേ! എത്ര അനുഗ്രഹങ്ങളയ്യോ"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                892,
+                "ശൂന്യവും പാഴുമായ് തള്ളിയതാമീ നിൻ"
+              ]
+            ],
+            "5": [
+              [
+                140,
+                892,
+                "ജീവിതമിന്നും ശരിയായിട്ടില്ലയ്യോ"
+              ]
+            ],
+            "6": [
+              [
+                140,
+                892,
+                "ശക്തിയിൻ സിംഹാസനമതിലേറി"
+              ]
+            ],
+            "7": [
+              [
+                140,
+                892,
+                "എന്നലങ്കാരവസ്ത്രം ധരിച്ചീടും ഞാൻ"
+              ]
+            ],
+            "8": [
+              [
+                140,
+                892,
+                "ഈ വിധത്തിൽ പരിപാലിക്കപ്പെട്ടിടാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK194-page-1-system-2.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              638
+            ],
+            [
+              648,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                69
+              ],
+              [
+                70,
+                88
+              ]
+            ],
+            "2": [
+              [
+                167,
+                201
+              ],
+              [
+                202,
+                227
+              ]
+            ],
+            "3": [
+              [
+                306,
+                336
+              ],
+              [
+                337,
+                357
+              ]
+            ],
+            "4": [
+              [
+                446,
+                473
+              ],
+              [
+                474,
+                496
+              ]
+            ],
+            "5": [
+              [
+                579,
+                611
+              ],
+              [
+                612,
+                631
+              ]
+            ],
+            "6": [
+              [
+                710,
+                740
+              ],
+              [
+                741,
+                757
+              ]
+            ],
+            "7": [
+              [
+                854,
+                883
+              ],
+              [
+                884,
+                901
+              ]
+            ],
+            "8": [
+              [
+                983,
+                1015
+              ],
+              [
+                1016,
+                1033
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                638,
+                "ശങ്ക കൂടാതെ നിന്നെ തള്ളി"
+              ],
+              [
+                648,
+                875,
+                "സങ്കേതം ഞാൻ കൊടു-"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                638,
+                "നഷ്ടമാക്കി ഈ വിധം ഇന്നും"
+              ],
+              [
+                648,
+                875,
+                "കഷ്ടത തന്നിൽ വ-"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                638,
+                "മന്ദിരം തന്നിലിന്നു ദേവാ!"
+              ],
+              [
+                648,
+                875,
+                "വന്നു പാർത്തു ശുദ്ധി-"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                638,
+                "ജീവിപ്പിക്കും കർത്തനേ വന്നു"
+              ],
+              [
+                648,
+                875,
+                "ജീവനും ശക്തിയും"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                638,
+                "വസിക്കുന്ന യേശുരാജൻ എന്നിൽ"
+              ],
+              [
+                648,
+                875,
+                "ശക്തിയോടെ വന്നു"
+              ]
+            ],
+            "7": [
+              [
+                111,
+                638,
+                "ഇന്നുമുതൽ ദൈവമേ മേലാൽ"
+              ],
+              [
+                648,
+                875,
+                "എന്നിലശുദ്ധനും"
+              ]
+            ],
+            "8": [
+              [
+                111,
+                638,
+                "ദൈവാത്മാവേ! വന്നെന്നിൽ എന്നും"
+              ],
+              [
+                648,
+                875,
+                "ആവസിച്ചു തവ-"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK194-page-1-system-3.png",
+      "width": 910,
+      "height": 156.86187845303868,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              101,
+              437
+            ],
+            [
+              444,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                88,
+                108
+              ],
+              [
+                109,
+                125
+              ]
+            ],
+            "2": [
+              [
+                227,
+                244
+              ],
+              [
+                245,
+                264
+              ]
+            ],
+            "3": [
+              [
+                357,
+                375
+              ],
+              [
+                376,
+                399
+              ]
+            ],
+            "4": [
+              [
+                497,
+                520
+              ],
+              [
+                521,
+                539
+              ]
+            ],
+            "5": [
+              [
+                632,
+                651
+              ],
+              [
+                652,
+                674
+              ]
+            ],
+            "6": [
+              [
+                758,
+                778
+              ],
+              [
+                779,
+                806
+              ]
+            ],
+            "7": [
+              [
+                902,
+                921
+              ],
+              [
+                922,
+                940
+              ]
+            ],
+            "8": [
+              [
+                1034,
+                1051
+              ],
+              [
+                1052,
+                1075
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                101,
+                437,
+                "ത്തന്യർക്കെന്നോർത്തിതാ"
+              ],
+              [
+                444,
+                882,
+                "സങ്കടപ്പെട്ടിടുന്നു."
+              ]
+            ],
+            "3": [
+              [
+                101,
+                437,
+                "ലയുന്നു ഞാനിതാ"
+              ],
+              [
+                444,
+                882,
+                "തട്ടിയുണർത്തണമേ!"
+              ]
+            ],
+            "4": [
+              [
+                101,
+                437,
+                "ചെയ്തു നിൻ വീട്ടിന്റെ"
+              ],
+              [
+                444,
+                882,
+                "നിന്ദയകറ്റണമേ"
+              ]
+            ],
+            "5": [
+              [
+                101,
+                437,
+                "സ്നേഹവും തന്നെന്നെ"
+              ],
+              [
+                444,
+                882,
+                "ജീവിപ്പിച്ചീടണമേ"
+              ]
+            ],
+            "6": [
+              [
+                101,
+                437,
+                "വാണിടും നേരത്തിൽ"
+              ],
+              [
+                444,
+                882,
+                "ശക്തനായ് ജീവിക്കും ഞാൻ"
+              ]
+            ],
+            "7": [
+              [
+                101,
+                437,
+                "ചേലയില്ലാത്തോനും"
+              ],
+              [
+                444,
+                882,
+                "ചേർന്നുവരികയില്ല"
+              ]
+            ],
+            "8": [
+              [
+                101,
+                437,
+                "തേജസ്സാലെന്നുടെ"
+              ],
+              [
+                444,
+                882,
+                "ജീവൻ പ്രശോഭിപ്പിക്ക"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0194-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Ennullhilennum vasichcheeduvaan swarga\nMandapam vittirangi – vanna\nUnnathanaam thankapraavey neevannennil\nennumadhivasikka"
-    },
-    "2": {
-      "manglish": "2. Thankachirakadi ethranaalh kettittum\nShanka koodaathey Ninney – thallhi\nSanketham njaan koduththanyarkkennorthitha\nsankadappetteedunnu"
-    },
-    "3": {
-      "manglish": "3. Karththaney ethra anugrahangalh ayyo\nNasthamaakki ee vidham - innum\nKashtatha thannil valayunnu njaanithaa\nthattiyunharththanhamey"
-    },
-    "4": {
-      "manglish": "4. Shoonyavum paazhumaaithallhiyathaamee nin\nMandiram thannilinnu - Deva\nVannu paarthu shudhdhi cheithu nin veetttintey\nnindayakattenhamey"
-    },
-    "5": {
-      "manglish": "5. Jeevithaminnum shariyaayittillayyo\nJeevippikkum Karththaney - vannu\nJeevanum shakthiyum snehavum thannenney\njeevippichcheedenhamey"
-    },
-    "6": {
-      "manglish": "6. Shakthiyin simhaasanamathileri\nVasikkunna Yeshuraajan - ennil\nShakthiyodevannu vaanhidum nèraththil\nShakthanaai jeevikkum njaan"
-    },
-    "7": {
-      "manglish": "7. Ennalankaara vasthram dharichcheedum\nnjaan\nInnu muthal Daivamey - melaal\nEnnilashudhdhanum chèlayillaaththonum\nchernnuvarikayilla"
-    },
-    "8": {
-      "manglish": "8. Ee vidhaththil paripaalikkappettidaan\nDaivaathmaavey vannennil – ennum\nAavasichchu Thava thèjassaalennudey\nJeevan prashobhippikkaa\n(Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The third verse line starts at the end of system 2 and carries into system 3. Check the later-stanza pickups."
 }

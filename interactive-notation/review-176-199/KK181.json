@@ -4,14 +4,18 @@
   "malTitle": "വന്നിടുവിൻ യേശുപാദം ചേർന്നിടുവിൻ",
   "source": "Vanneeduveen yeshupaadam cherneeduvin\n\n\nPaapathe vittodeeduvin\n\nVaruvinnareyum orunaalhum njaan\n\nThallhukayillennurachu yeshu\n-vanneedu…\n\n1. Paapathin shambalham maranhame\nAthu ninne nashippikkume\nDaivakripayo kristhuvil nithya-\nJeevanaanhennu vishwasichittu\n-vanneedu…\n\n2. Innu nee marichaalengu pom?\nDaivakopoam neengiyo?\nNinakkai yeshu kurishil mari-\nchchuyirthezhunnallhi mahimayil\n\n\n\n\n\n-vanneedu…\n\n3. Maranhame ninayaa nerame-\nAthu ninne sandhikkume\nMarichor daivaputhrante shabdam\nKettu jeevikkum neramaayallo\n\n\n\n\n\n-vanneedu…\n\n4. Ithaa njan vegam varunnuvennu\nYeshuraajan arulhiyallo\nYeshuve! Vegam meghathil vannu\nNithya raajyathil cherkka njangalhe\n\n\n\n\n-vanneedu…",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,269 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK181-page-1-system-1.png",
       "width": 910,
-      "height": 506.33849557522126,
-      "image": "../../choir/KK-0181-notation-1.jpg",
-      "lanes": []
+      "height": 330.17699115044246,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              522
+            ],
+            [
+              530,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                141,
+                171
+              ],
+              [
+                172,
+                196
+              ]
+            ],
+            "2": [
+              [
+                274,
+                301
+              ],
+              [
+                302,
+                323
+              ]
+            ],
+            "3": [
+              [
+                406,
+                431
+              ],
+              [
+                432,
+                454
+              ]
+            ],
+            "4": [
+              [
+                536,
+                565
+              ],
+              [
+                566,
+                589
+              ]
+            ],
+            "9": [
+              [
+                0,
+                37
+              ],
+              [
+                40,
+                62
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                138,
+                522,
+                "പാപത്തിൻ ശമ്പളം മരണമേ"
+              ],
+              [
+                530,
+                885,
+                "അതു നിന്നെ നശിപ്പിക്കുമേ"
+              ]
+            ],
+            "2": [
+              [
+                138,
+                522,
+                "ഇന്നു നീ മരിച്ചാലെങ്ങു പോം?"
+              ],
+              [
+                530,
+                885,
+                "ദൈവകോപം നീങ്ങിയോ?"
+              ]
+            ],
+            "3": [
+              [
+                138,
+                522,
+                "മരണമേ നിനയാ നേരമേ"
+              ],
+              [
+                530,
+                885,
+                "അതു നിന്നെ സന്ധിക്കുമേ"
+              ]
+            ],
+            "4": [
+              [
+                138,
+                522,
+                "ഇതാ ഞാൻ വേഗം വരുന്നുവെന്ന്"
+              ],
+              [
+                530,
+                885,
+                "യേശുരാജൻ അരുളിയല്ലോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK181-page-1-system-2.png",
+      "width": 910,
+      "height": 176.16150442477877,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              466
+            ],
+            [
+              473,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                197,
+                228
+              ],
+              [
+                229,
+                258
+              ]
+            ],
+            "2": [
+              [
+                324,
+                353
+              ],
+              [
+                354,
+                385
+              ]
+            ],
+            "3": [
+              [
+                455,
+                486
+              ],
+              [
+                487,
+                515
+              ]
+            ],
+            "4": [
+              [
+                590,
+                620
+              ],
+              [
+                621,
+                656
+              ]
+            ],
+            "9": [
+              [
+                64,
+                95
+              ],
+              [
+                97,
+                125
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                104,
+                466,
+                "ദൈവകൃപയോ ക്രിസ്തുവിൽ നിത്യ-"
+              ],
+              [
+                473,
+                887,
+                "ജീവനാണെന്നു വിശ്വസിച്ചിട്ട്"
+              ]
+            ],
+            "2": [
+              [
+                104,
+                466,
+                "നിനക്കായ് യേശു കുരിശിൽ മരി-"
+              ],
+              [
+                473,
+                887,
+                "ച്ചുയിർത്തേഴുന്നള്ളി മഹിമയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                104,
+                466,
+                "മരിച്ചോർ ദൈവപുത്രന്റെ ശബ്ദം"
+              ],
+              [
+                473,
+                887,
+                "കേട്ടു ജീവിക്കും നേരമായല്ലോ"
+              ]
+            ],
+            "4": [
+              [
+                104,
+                466,
+                "യേശുവേ! വേഗം മേഘത്തിൽവന്നു"
+              ],
+              [
+                473,
+                887,
+                "നിത്യരാജ്യത്തിൽ ചേർക്ക ഞങ്ങളെ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0181-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vanneeduveen yeshupaadam cherneeduvin\n\n\nPaapathe vittodeeduvin\n\nVaruvinnareyum orunaalhum njaan\n\nThallhukayillennurachu yeshu\n-vanneedu…"
-    },
-    "1": {
-      "manglish": "1. Paapathin shambalham maranhame\nAthu ninne nashippikkume\nDaivakripayo kristhuvil nithya-\nJeevanaanhennu vishwasichittu\n-vanneedu…"
-    },
-    "2": {
-      "manglish": "2. Innu nee marichaalengu pom?\nDaivakopoam neengiyo?\nNinakkai yeshu kurishil mari-\nchchuyirthezhunnallhi mahimayil\n\n\n\n\n\n-vanneedu…"
-    },
-    "3": {
-      "manglish": "3. Maranhame ninayaa nerame-\nAthu ninne sandhikkume\nMarichor daivaputhrante shabdam\nKettu jeevikkum neramaayallo\n\n\n\n\n\n-vanneedu…"
-    },
-    "4": {
-      "manglish": "4. Ithaa njan vegam varunnuvennu\nYeshuraajan arulhiyallo\nYeshuve! Vegam meghathil vannu\nNithya raajyathil cherkka njangalhe\n\n\n\n\n-vanneedu…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed refrain. Return to the opening and sing through Fine after the verse."
 }

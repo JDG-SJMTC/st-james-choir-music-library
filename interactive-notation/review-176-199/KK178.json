@@ -4,15 +4,12 @@
   "malTitle": "വിലയേറിയ കാലം അഴിക്കരുതേ",
   "source": "Vilayèriya kaalam azhikkaruthey Vilayèriya kaalam (2)\n1. Valiya dhanaththeykkaalhumMahima keerthiyékkaalhum\nPalabhaagyangalheykkaalhum Paaril ellaatteykkaalhum\n\n\n-vila...\n\n2. Vinhkripa nèduvaanum Vinayam sambaathippaanum\nVinhprasaadam labhichchu Vilhangi shobhichchidaanum\n\n\n-vila...\n\n3. Mochanam neethi mana Swasthatha vishudhdhiyum\nNeechappaapi labhichu Nirantham prakaashippanum\n\n\n-vila...\n\n4. Ullham puravum maari Unnatha divya shôbha\nThellum sandèhamenye Thelhinju vilhanguvaanum\n\n\n-vila…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,293 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK178-page-1-system-1.png",
       "width": 910,
-      "height": 628.6184210526316,
-      "image": "../../choir/KK-0178-notation-1.jpg",
-      "lanes": []
+      "height": 329.2763157894737,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                49
+              ]
+            ],
+            "2": [
+              [
+                0,
+                49
+              ]
+            ],
+            "3": [
+              [
+                0,
+                49
+              ]
+            ],
+            "4": [
+              [
+                0,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK178-page-1-system-2.png",
+      "width": 910,
+      "height": 139.69298245614036,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              483
+            ],
+            [
+              492,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                57,
+                83
+              ],
+              [
+                83,
+                107
+              ]
+            ],
+            "2": [
+              [
+                175,
+                195
+              ],
+              [
+                196,
+                220
+              ]
+            ],
+            "3": [
+              [
+                288,
+                308
+              ],
+              [
+                309,
+                333
+              ]
+            ],
+            "4": [
+              [
+                397,
+                417
+              ],
+              [
+                418,
+                438
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                483,
+                "വിണ്‍കൃപ നേടുവാനും"
+              ],
+              [
+                492,
+                882,
+                "വിനയം സമ്പാദിപ്പാനും"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                483,
+                "മോചനം, നീതി, മന:-"
+              ],
+              [
+                492,
+                882,
+                "സ്വസ്ഥത, വിശുദ്ധിയും"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                483,
+                "ഉള്ളം പുറവും മാറി"
+              ],
+              [
+                492,
+                882,
+                "ഉന്നത ദിവ്യശോഭ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK178-page-1-system-3.png",
+      "width": 910,
+      "height": 159.64912280701753,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              114,
+              484
+            ],
+            [
+              492,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                108,
+                134
+              ],
+              [
+                135,
+                159
+              ]
+            ],
+            "2": [
+              [
+                221,
+                245
+              ],
+              [
+                246,
+                272
+              ]
+            ],
+            "3": [
+              [
+                334,
+                355
+              ],
+              [
+                356,
+                381
+              ]
+            ],
+            "4": [
+              [
+                439,
+                459
+              ],
+              [
+                460,
+                484
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                114,
+                484,
+                "വിണ്‍പ്രസാദം ലഭിച്ചു"
+              ],
+              [
+                492,
+                882,
+                "വിളങ്ങി ശോഭിച്ചിടാനും"
+              ]
+            ],
+            "3": [
+              [
+                114,
+                484,
+                "നീചപ്പാപി ലഭിച്ചു"
+              ],
+              [
+                492,
+                882,
+                "നിരന്തരം പ്രകാശിപ്പാനും"
+              ]
+            ],
+            "4": [
+              [
+                114,
+                484,
+                "തെല്ലും സന്ദേഹമെന്യേ"
+              ],
+              [
+                492,
+                882,
+                "തെളിഞ്ഞു വിളങ്ങുവാനും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0178-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vilayèriya kaalam azhikkaruthey Vilayèriya kaalam (2)"
-    },
-    "1": {
-      "manglish": "1. Valiya dhanaththeykkaalhumMahima keerthiyékkaalhum\nPalabhaagyangalheykkaalhum Paaril ellaatteykkaalhum\n\n\n-vila..."
-    },
-    "2": {
-      "manglish": "2. Vinhkripa nèduvaanum Vinayam sambaathippaanum\nVinhprasaadam labhichchu Vilhangi shobhichchidaanum\n\n\n-vila..."
-    },
-    "3": {
-      "manglish": "3. Mochanam neethi mana Swasthatha vishudhdhiyum\nNeechappaapi labhichu Nirantham prakaashippanum\n\n\n-vila..."
-    },
-    "4": {
-      "manglish": "4. Ullham puravum maari Unnatha divya shôbha\nThellum sandèhamenye Thelhinju vilhanguvaanum\n\n\n-vila…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Sing the shared opening through Fine on system 1. The selected verse is on systems 2 and 3."
 }
