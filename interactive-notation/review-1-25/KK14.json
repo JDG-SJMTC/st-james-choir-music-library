@@ -1,0 +1,61 @@
+{
+  "song": "KK-0014",
+  "title": "Theernnu Pakalkkaalam",
+  "malTitle": "തീർന്നു പകൽക്കാലം",
+  "source": "‘Now the day is over’\n- Rev. S. Baring Gould\n1. Theernu pakalkaalam raavanhayunnu\nKoorirulhin chchaaya vaanam moodunnu\n\n2. Thaaraka ganhangal minnunnoronnaay\nSrishtiganhamaakey urakkaththilaay\n\n3. Ksheenhichchonu Yeshu! Swastham nalkuka\nNidrayaalen kanhkalhvegam mooduka\n\n4. Raamuzhuvanum nindoothar kaakattey\nChirakavarenmèl virichcheedattey\n\n5. Sooryodayaththodey njaan unharattey\nNinteydrishtiyil njaan shudhdhanaakattey\n\n6. Thaathanu mahathwam Suthanum-ennum\nAathmanum avannham undaakattennum",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 893.0928961748634,
+      "image": "../../choir/KK-0014-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0014-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "‘Now the day is over’\n- Rev. S. Baring Gould"
+    },
+    "1": {
+      "manglish": "1. Theernu pakalkaalam raavanhayunnu\nKoorirulhin chchaaya vaanam moodunnu"
+    },
+    "2": {
+      "manglish": "2. Thaaraka ganhangal minnunnoronnaay\nSrishtiganhamaakey urakkaththilaay"
+    },
+    "3": {
+      "manglish": "3. Ksheenhichchonu Yeshu! Swastham nalkuka\nNidrayaalen kanhkalhvegam mooduka"
+    },
+    "4": {
+      "manglish": "4. Raamuzhuvanum nindoothar kaakattey\nChirakavarenmèl virichcheedattey"
+    },
+    "5": {
+      "manglish": "5. Sooryodayaththodey njaan unharattey\nNinteydrishtiyil njaan shudhdhanaakattey"
+    },
+    "6": {
+      "manglish": "6. Thaathanu mahathwam Suthanum-ennum\nAathmanum avannham undaakattennum"
+    }
+  }
+}

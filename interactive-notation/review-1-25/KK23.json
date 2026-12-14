@@ -1,0 +1,63 @@
+{
+  "song": "KK-0023",
+  "title": "Varuvin Naam Yehovaykku Paaduka",
+  "malTitle": "വരുവിൻ നാം യഹോവയ്ക്കു പാടുക",
+  "source": "Psalms 95\nVaruvin naam Yehovakku paaduka – raksha\nTharunna jeevapaaraykaarthiduka\n\nThirumunbil sthuthiyodaadaravaay chennu naamellaa-\nVarum sankeerthanangalhodorumichchaarthu ghoshikka\n\n-varuvin...\n\n1. Yahovayaayavan mahaa Daivam - avan\nSakala devakalhkum mèl raajan\nMahiyin thaanhidangalhavantey kaiyyil\nMahidaronnathangalhum thantey\nMahodadhi yumavantey vakayaakunnu, thaanathu\nPadachchithu karayeyum - mahaan kaikalh mananjithu\n\n-varuvin...\n\n2. Varuvin naam thozhuthu vannikkuka Dèva\nThirumun chennu naam muttukutthuka\nParan nammey padachchavanaakayaal thanney\nParan nammudey Dèvan aakunnu\nKaruththan mèchilin janam karaththinnaadukalh naam than\nSwaraththey ningalhinganu swarathodinnu kelhkuvin\n\n-varuvin...\n\n3. Porulh vivaadamaam meribaayilum artham\nPareekshayaakunna massaanaalhiley\nMarubhoovinkalumenna polavey - ningalh\nKadinamaakkaruth ullhamennentey\nKaraththin vanpravarthikalh marichcha ningalhinnachar\nDarshichaareyumenne parikshichangu shodhichu\n\n-varuvin...\n\n4. Enikku naalpathaandaa vamshaththodu – rasam\nJanichchillaayvarullhil thettunna\nJanavumen vazhiyariyaaththoru -mennu\nMozhinjnen swasthathayinkalaayavar\nAnhanjhulh pookayillennu chinaththodaanhayittu njaan\nDinamennum Thriyekaney vanhangivaazhtthidaama ammen\n-varuvin...\n\n\n\n\n\n\n\n\n\n\n            (Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1339.944933920705,
+      "image": "../../choir/KK-0023-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 1320.9030837004404,
+      "image": "../../choir/KK-0023-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0023-malayalam-1.jpg",
+    "../../choir/KK-0023-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Psalms 95\nVaruvin naam Yehovakku paaduka – raksha\nTharunna jeevapaaraykaarthiduka\n\nThirumunbil sthuthiyodaadaravaay chennu naamellaa-\nVarum sankeerthanangalhodorumichchaarthu ghoshikka\n\n-varuvin..."
+    },
+    "1": {
+      "manglish": "1. Yahovayaayavan mahaa Daivam - avan\nSakala devakalhkum mèl raajan\nMahiyin thaanhidangalhavantey kaiyyil\nMahidaronnathangalhum thantey\nMahodadhi yumavantey vakayaakunnu, thaanathu\nPadachchithu karayeyum - mahaan kaikalh mananjithu\n\n-varuvin..."
+    },
+    "2": {
+      "manglish": "2. Varuvin naam thozhuthu vannikkuka Dèva\nThirumun chennu naam muttukutthuka\nParan nammey padachchavanaakayaal thanney\nParan nammudey Dèvan aakunnu\nKaruththan mèchilin janam karaththinnaadukalh naam than\nSwaraththey ningalhinganu swarathodinnu kelhkuvin\n\n-varuvin..."
+    },
+    "3": {
+      "manglish": "3. Porulh vivaadamaam meribaayilum artham\nPareekshayaakunna massaanaalhiley\nMarubhoovinkalumenna polavey - ningalh\nKadinamaakkaruth ullhamennentey\nKaraththin vanpravarthikalh marichcha ningalhinnachar\nDarshichaareyumenne parikshichangu shodhichu\n\n-varuvin..."
+    },
+    "4": {
+      "manglish": "4. Enikku naalpathaandaa vamshaththodu – rasam\nJanichchillaayvarullhil thettunna\nJanavumen vazhiyariyaaththoru -mennu\nMozhinjnen swasthathayinkalaayavar\nAnhanjhulh pookayillennu chinaththodaanhayittu njaan\nDinamennum Thriyekaney vanhangivaazhtthidaama ammen\n-varuvin...\n\n\n\n\n\n\n\n\n\n\n            (Yusthus Youseph)"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "song": "KK-0013",
+  "title": "Sandhye Sooryasthamana Mun",
+  "malTitle": "സന്ധ്യേ സൂര്യാസ്തമന മുൻ",
+  "source": "At even ere the sun was set – Canon.H.Twells\n1. Sandhyay sooryaasthamana mun\nVyaadikkaar karththan chuttumaai\nEthra aadhiyil kidannor\nEthra modamodey poyi\n2. Veendumithaa sandhyayinkal\nKashtapedunnoramenghal\nKaanhaathenkilum nee chaarey\nUndennarinju varunney\n3. Karthaney thaapam theerkkanham\nNjangalhil rogadukhithar\nNinney snehikkaththaavarum\nMun sneham vittorumundey\n4. Aakulachinthayaal palar\nSamshaya bhaaraththaal chilar\nDehamohaththaalum chilar\nKhedikkunnu! Raksha nee thaan\n\n5. Lokam maayayaai kandittum\nLokaththey vidaanjor chilar\nMithrangal drohichchittum nin\nMithrathwam thèdaanjor chilar\n6. Paapa bandham vidaanjathaal\nSwaasthyamillaarkum naathane\nNin sevaikkettam thalparan\nHriththil thettetam kaanhunnu\n7. Karththaa nee marthyanaayallo\nKashtadukhangal orkkum nee\nNaanhaththaal moodum vranhavum\nKaanhunnu nin kanh spashtamaai\n\n8. Innu nin sparsham phalikkum\nOnnum pizheykkaa nin vaakkum\nSandhyayithil kelhyaachana\nSwaasthyam nalki njangalhkellaam\n(P.V. Thommi)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 928.9168490153173,
+      "image": "../../choir/KK-0013-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0013-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "At even ere the sun was set – Canon.H.Twells"
+    },
+    "1": {
+      "manglish": "1. Sandhyay sooryaasthamana mun\nVyaadikkaar karththan chuttumaai\nEthra aadhiyil kidannor\nEthra modamodey poyi"
+    },
+    "2": {
+      "manglish": "2. Veendumithaa sandhyayinkal\nKashtapedunnoramenghal\nKaanhaathenkilum nee chaarey\nUndennarinju varunney"
+    },
+    "3": {
+      "manglish": "3. Karthaney thaapam theerkkanham\nNjangalhil rogadukhithar\nNinney snehikkaththaavarum\nMun sneham vittorumundey"
+    },
+    "4": {
+      "manglish": "4. Aakulachinthayaal palar\nSamshaya bhaaraththaal chilar\nDehamohaththaalum chilar\nKhedikkunnu! Raksha nee thaan"
+    },
+    "5": {
+      "manglish": "5. Lokam maayayaai kandittum\nLokaththey vidaanjor chilar\nMithrangal drohichchittum nin\nMithrathwam thèdaanjor chilar"
+    },
+    "6": {
+      "manglish": "6. Paapa bandham vidaanjathaal\nSwaasthyamillaarkum naathane\nNin sevaikkettam thalparan\nHriththil thettetam kaanhunnu"
+    },
+    "7": {
+      "manglish": "7. Karththaa nee marthyanaayallo\nKashtadukhangal orkkum nee\nNaanhaththaal moodum vranhavum\nKaanhunnu nin kanh spashtamaai"
+    },
+    "8": {
+      "manglish": "8. Innu nin sparsham phalikkum\nOnnum pizheykkaa nin vaakkum\nSandhyayithil kelhyaachana\nSwaasthyam nalki njangalhkellaam\n(P.V. Thommi)"
+    }
+  }
+}

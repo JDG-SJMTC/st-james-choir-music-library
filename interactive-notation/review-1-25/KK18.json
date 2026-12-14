@@ -1,0 +1,53 @@
+{
+  "song": "KK-0018",
+  "title": "Varikasuraadhipa Paramaparaa",
+  "malTitle": "വരികസുരാധിപ പരമപരാ",
+  "source": "Varika suraadhipa Parama Paraa! Nin\nKarunhaasanam vazhiyaay sabhayil (2)\n\nOru manassodey nin thirubhavaney\nParichodadiyaar varunnathukaanh\n\n-Varika...\n\n1. Bhakthiyodadiyar Nin Thrippaadaththil\n    Praarthana cheithu varam labhippaan\n    Nithyavum nin parishudhdhaathma\n    Shakthi thannarulhaan bhajichcheedumbol\n-Varika...\n\n2. Thirumanassiney kurichochoru manassaay\n    Iruvaro moovaro varunnidaththil\n    Karunhayodey ezhunnarulhumannu\n    Thiruvaachaa arulhiya paramasuthaa\n\n-Varika...\n\n3. Vannadiyaarudey kanhmashavum\n    Thinmayasheshavum durmanassum\n    Onnodasheshavum neekkidenham\n    Ennum mokshey adiyaar nilpaan\n\n-Varika...\n\n4. Dootharudey sthuthiyil vasikkum\n    Neethiswaroopanaam Yehovaaykkum\n    Bhoothala Rakshaka Mashihaaykkum\n    Parishudhdhathamavinum sthothram\n\n-Varika...\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 748.0,
+      "image": "../../choir/KK-0018-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0018-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Varika suraadhipa Parama Paraa! Nin\nKarunhaasanam vazhiyaay sabhayil (2)\n\nOru manassodey nin thirubhavaney\nParichodadiyaar varunnathukaanh\n\n-Varika..."
+    },
+    "1": {
+      "manglish": "1. Bhakthiyodadiyar Nin Thrippaadaththil\n    Praarthana cheithu varam labhippaan\n    Nithyavum nin parishudhdhaathma\n    Shakthi thannarulhaan bhajichcheedumbol\n-Varika..."
+    },
+    "2": {
+      "manglish": "2. Thirumanassiney kurichochoru manassaay\n    Iruvaro moovaro varunnidaththil\n    Karunhayodey ezhunnarulhumannu\n    Thiruvaachaa arulhiya paramasuthaa\n\n-Varika..."
+    },
+    "3": {
+      "manglish": "3. Vannadiyaarudey kanhmashavum\n    Thinmayasheshavum durmanassum\n    Onnodasheshavum neekkidenham\n    Ennum mokshey adiyaar nilpaan\n\n-Varika..."
+    },
+    "4": {
+      "manglish": "4. Dootharudey sthuthiyil vasikkum\n    Neethiswaroopanaam Yehovaaykkum\n    Bhoothala Rakshaka Mashihaaykkum\n    Parishudhdhathamavinum sthothram\n\n-Varika...\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

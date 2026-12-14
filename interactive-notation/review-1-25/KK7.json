@@ -1,0 +1,87 @@
+{
+  "song": "KK-0007",
+  "title": "Aathmave Unaruka",
+  "malTitle": "ആത്മാവേ ഉണരുക",
+  "source": "1. Aathmavey unharuka neram - Pularunnathinakamey nintey\nDaivika karmaniyamangal - cheivathinuzhareeduka vegam\n\n2. Arkanudichchuvarunnallo - paarkaruthey paramaathmaavil\nPakkalanhappaan poojakalhe - Vekkamorukkuka pularkaaley\n\n3. Kaalam poyi vruthaagathamaam - Kaalam thavaveendiduka nee\nKaalam inisheshichchathiney - Paalichchiduka phalamodé\n\n4. Kaala vilhambanamaruthey nal - Kaalamithey kalhayaruthey nin\nNaalhavasaanichchenorthi - naalhil jeevichcheeduka nee\n\n5. Valiyoru naalhu varunnallo - malakalhumannu viraykkumbol\nBelamoduneeyum nilpathinnaay - Belamudayoney sthuthicheika\n\n\n\n\n\n\n\n\n\n\n\n6. Paramapadaththey snehikka - paragathivauvaan mohikka\nParasnehaththey paalikka - Paramaarththam samsaarikka\n\n7. Manassuthelhinyu prakaashikka - Mahimaathmaavinkannhuk al nin\nManamathilullha rahasyangal - Maravukalh maattikaakkunnu\n\n8. Unharuka manamey, unharuka poycheruka maalaakhamaarod-\nUyaranghalhilathyunnatha - nanguchchai sthuthi paadam cheika\n\n9. Sainyangalhude naadha! Nee shudhdhan, shudhdhan parishudhdhan\nEnnanavaratham paadunna Vrindamodoththu vanhangavaney\n\n10. Nidrayathaamen kanhkalhudey - Mudraye neekkuvathinnaayi\nAardratha valharey kaattiya nin - Kaalthalhiril panhicheiyunnen\n\n11. Nidrayilee njaan veenhappolh shathruvil - Ninnidal kaathenney\nBhadramaayippaalichoru nin kaalthalhiril panhicheiyyunnen\n\n12. Irulhnirathannudey maramuzhuvan viravodu rahasivalichchudaney\nIrulokaththil velhivutharum - karamathiney sthuthi cheiyyunnen\n\n13. Garbhagruhaththiladanjath il njaan arbhakanaayi valharnnappolh\nAthbhudamaay paripaalichcha Salparaney sthuthicheiyyunney\n\n14. Daivapithaavey ninakkum nin eka suthan mashihaayikkum\nAthupoley roohaaykkum sthuthiyundaakanhamenn eykkum\n\n\n\n\n\n\n\n\n\n\n(Chekottashan)\nSandhya Keerthanangalh",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 631.6941694169417,
+      "image": "../../choir/KK-0007-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0007-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Aathmavey unharuka neram - Pularunnathinakamey nintey\nDaivika karmaniyamangal - cheivathinuzhareeduka vegam"
+    },
+    "2": {
+      "manglish": "2. Arkanudichchuvarunnallo - paarkaruthey paramaathmaavil\nPakkalanhappaan poojakalhe - Vekkamorukkuka pularkaaley"
+    },
+    "3": {
+      "manglish": "3. Kaalam poyi vruthaagathamaam - Kaalam thavaveendiduka nee\nKaalam inisheshichchathiney - Paalichchiduka phalamodé"
+    },
+    "4": {
+      "manglish": "4. Kaala vilhambanamaruthey nal - Kaalamithey kalhayaruthey nin\nNaalhavasaanichchenorthi - naalhil jeevichcheeduka nee"
+    },
+    "5": {
+      "manglish": "5. Valiyoru naalhu varunnallo - malakalhumannu viraykkumbol\nBelamoduneeyum nilpathinnaay - Belamudayoney sthuthicheika"
+    },
+    "6": {
+      "manglish": "6. Paramapadaththey snehikka - paragathivauvaan mohikka\nParasnehaththey paalikka - Paramaarththam samsaarikka"
+    },
+    "7": {
+      "manglish": "7. Manassuthelhinyu prakaashikka - Mahimaathmaavinkannhuk al nin\nManamathilullha rahasyangal - Maravukalh maattikaakkunnu"
+    },
+    "8": {
+      "manglish": "8. Unharuka manamey, unharuka poycheruka maalaakhamaarod-\nUyaranghalhilathyunnatha - nanguchchai sthuthi paadam cheika"
+    },
+    "9": {
+      "manglish": "9. Sainyangalhude naadha! Nee shudhdhan, shudhdhan parishudhdhan\nEnnanavaratham paadunna Vrindamodoththu vanhangavaney"
+    },
+    "10": {
+      "manglish": "10. Nidrayathaamen kanhkalhudey - Mudraye neekkuvathinnaayi\nAardratha valharey kaattiya nin - Kaalthalhiril panhicheiyunnen"
+    },
+    "11": {
+      "manglish": "11. Nidrayilee njaan veenhappolh shathruvil - Ninnidal kaathenney\nBhadramaayippaalichoru nin kaalthalhiril panhicheiyyunnen"
+    },
+    "12": {
+      "manglish": "12. Irulhnirathannudey maramuzhuvan viravodu rahasivalichchudaney\nIrulokaththil velhivutharum - karamathiney sthuthi cheiyyunnen"
+    },
+    "13": {
+      "manglish": "13. Garbhagruhaththiladanjath il njaan arbhakanaayi valharnnappolh\nAthbhudamaay paripaalichcha Salparaney sthuthicheiyyunney"
+    },
+    "14": {
+      "manglish": "14. Daivapithaavey ninakkum nin eka suthan mashihaayikkum\nAthupoley roohaaykkum sthuthiyundaakanhamenn eykkum\n\n\n\n\n\n\n\n\n\n\n(Chekottashan)\nSandhya Keerthanangalh"
+    }
+  }
+}

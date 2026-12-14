@@ -1,0 +1,57 @@
+{
+  "song": "KK-0020",
+  "title": "Paramadeva Nin Vilaasam",
+  "malTitle": "പരമദേവാ നിൻ വിലാസം",
+  "source": "Parama Deva! Nin vilaasam\nArulh inneyramey\nkripa valharum theeramey (3)\n\n1. Kaarunhya sanaa! Prathaapa\n    sakala vandithaa!\n    Swar parama unnathaa (3)\n\n2. Suravara narar namichchuvaazhthum\n    Parama naayakaa!\n    Nal karunhadaayakaa (3)\n\n3. Unnathaththil ninnenneykaakkum\n    Oruparaapara!\n    Nal karunhayambaram (3)\n\n4. Naraka maranham akattisakalam\n    Adimaveendoru\n    than adimakondoru (3)\n\n5. Dinam dinam kaninjirangukengalhil\n    Neethisooryaney!\n    sarva jeevapaalaney (3)\n        (Mani John Kochukunju)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 629.4585635359116,
+      "image": "../../choir/KK-0020-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0020-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Parama Deva! Nin vilaasam\nArulh inneyramey\nkripa valharum theeramey (3)"
+    },
+    "1": {
+      "manglish": "1. Kaarunhya sanaa! Prathaapa\n    sakala vandithaa!\n    Swar parama unnathaa (3)"
+    },
+    "2": {
+      "manglish": "2. Suravara narar namichchuvaazhthum\n    Parama naayakaa!\n    Nal karunhadaayakaa (3)"
+    },
+    "3": {
+      "manglish": "3. Unnathaththil ninnenneykaakkum\n    Oruparaapara!\n    Nal karunhayambaram (3)"
+    },
+    "4": {
+      "manglish": "4. Naraka maranham akattisakalam\n    Adimaveendoru\n    than adimakondoru (3)"
+    },
+    "5": {
+      "manglish": "5. Dinam dinam kaninjirangukengalhil\n    Neethisooryaney!\n    sarva jeevapaalaney (3)\n        (Mani John Kochukunju)"
+    }
+  }
+}

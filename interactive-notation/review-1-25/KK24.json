@@ -1,0 +1,73 @@
+{
+  "song": "KK-0024",
+  "title": "Yeshu Sannidhi Mama Bhaagyam",
+  "malTitle": "യേശുസന്നിധി മമ ഭാഗ്യം",
+  "source": "Yeshu sannidhi mama bhaagyam!\nKlèsham maatti mahaa santhosham nalkunna –\nYeshu...\n\n1. Shudhdhaathmaavanudinam ennullhil vasichenney\nPraarthippaan padipikkum nèrameppozhum –\n\n\nYeshu...\n\n2. Daiva vachanamathil dhyaanichcheeduvaa nathi\nRaaviley than paadam praapikkum nèram–\n\n\nYeshu...\n\n3. Paapaththaalashudhdhanaai theerum samayamanu-\nthaapa hridayamodey njaananhayumbolh–\n\n\nYeshu...\n\n4. Lôkachinthakalhaakum bhaarachchumadathi naal\naakulapettu thalharnnidunna nèram–\n\n\n\nYeshu...\n\n\n\n\n\n\n\n\n\n\n\n5. Dukhangalh hridayaththey muttum thakarththidumbolh\nokkeyym sahichcheedaan shakthi nalkunna–\n\n\nYeshu...\n\n6. Yaathoru samayamen andhathayathumoolam\npaathayariyaathey njaan valayumbolh–\n\n\n\nYeshu...\n\n7. Thakka samayamellaa muttum prayaasavum than\nmakkalhkku theerththu koduththeedunnôren–\n\n\nYeshu...\n\n8. Shathruvin pareekshayen nèrey vannidunnoru\nmaathrayil jayam nalki rakshichcheedunna–\n\n\nYeshu...\n\n9. Mannida mathilentey kannhadanjathin shèsham\nponnu lôkavaasaththil ennum ennekum–\n\n\n\nYeshu...\n\n\n\n\n\n\n\n\n\n\n(T.D. George)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 882.8508287292817,
+      "image": "../../choir/KK-0024-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0024-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshu sannidhi mama bhaagyam!\nKlèsham maatti mahaa santhosham nalkunna –\nYeshu..."
+    },
+    "1": {
+      "manglish": "1. Shudhdhaathmaavanudinam ennullhil vasichenney\nPraarthippaan padipikkum nèrameppozhum –\n\n\nYeshu..."
+    },
+    "2": {
+      "manglish": "2. Daiva vachanamathil dhyaanichcheeduvaa nathi\nRaaviley than paadam praapikkum nèram–\n\n\nYeshu..."
+    },
+    "3": {
+      "manglish": "3. Paapaththaalashudhdhanaai theerum samayamanu-\nthaapa hridayamodey njaananhayumbolh–\n\n\nYeshu..."
+    },
+    "4": {
+      "manglish": "4. Lôkachinthakalhaakum bhaarachchumadathi naal\naakulapettu thalharnnidunna nèram–\n\n\n\nYeshu..."
+    },
+    "5": {
+      "manglish": "5. Dukhangalh hridayaththey muttum thakarththidumbolh\nokkeyym sahichcheedaan shakthi nalkunna–\n\n\nYeshu..."
+    },
+    "6": {
+      "manglish": "6. Yaathoru samayamen andhathayathumoolam\npaathayariyaathey njaan valayumbolh–\n\n\n\nYeshu..."
+    },
+    "7": {
+      "manglish": "7. Thakka samayamellaa muttum prayaasavum than\nmakkalhkku theerththu koduththeedunnôren–\n\n\nYeshu..."
+    },
+    "8": {
+      "manglish": "8. Shathruvin pareekshayen nèrey vannidunnoru\nmaathrayil jayam nalki rakshichcheedunna–\n\n\nYeshu..."
+    },
+    "9": {
+      "manglish": "9. Mannida mathilentey kannhadanjathin shèsham\nponnu lôkavaasaththil ennum ennekum–\n\n\n\nYeshu...\n\n\n\n\n\n\n\n\n\n\n(T.D. George)"
+    }
+  }
+}

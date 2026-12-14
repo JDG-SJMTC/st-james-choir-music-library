@@ -1,0 +1,59 @@
+{
+  "song": "KK-0012",
+  "title": "Innu Pakal Muzhuvan",
+  "malTitle": "ഇന്നു പകൽ മുഴുവൻ",
+  "source": "1.Innu pakal muzhuvan\nKarunhayodenney sookshichchavaney\nNanniyode thirunaamaththinu sadaa\nVandanam cheitheedunnen\n\n2. Anna vastraadikalhum\nSukham belamenneevakal samastham\nThannadiyaaney nithyam\nPottidunna unnathan nee paraney\n\n3. Mannidam thannilinnum\nPalajanam khinnaraai mevidumbol\nNinnadiyaanu sukham\nThanna kripa vandaneeyam paraney\n\n4. Thettukuttangalhennil\nVannathalhavatta nintey kripayaal\nMuttum kshemikkenhamey\nAdiyaaney uttu snehippavaney\n\n5. En karunheshanudey\nBelamezhum thankanaamam enikku\nSanketha pattanhamaam\nAthilaaham shankayennyey vasikkum\n\n6. Vallabhan neeyurangaathey\nNinnenney nallapol kaathidumbol\nIlla ripuganhangal\nkkadikaaramallal peduththeeduvaan\n\n7. Shaanthathayodu karthaa\nThirumunbil chanthamaayinnurangi\nSanthoshamod unharenham njaan\nthiru kaanthi kandullassippaan\n\n(P.V. Thommi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 777.2707182320441,
+      "image": "../../choir/KK-0012-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0012-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1.Innu pakal muzhuvan\nKarunhayodenney sookshichchavaney\nNanniyode thirunaamaththinu sadaa\nVandanam cheitheedunnen"
+    },
+    "2": {
+      "manglish": "2. Anna vastraadikalhum\nSukham belamenneevakal samastham\nThannadiyaaney nithyam\nPottidunna unnathan nee paraney"
+    },
+    "3": {
+      "manglish": "3. Mannidam thannilinnum\nPalajanam khinnaraai mevidumbol\nNinnadiyaanu sukham\nThanna kripa vandaneeyam paraney"
+    },
+    "4": {
+      "manglish": "4. Thettukuttangalhennil\nVannathalhavatta nintey kripayaal\nMuttum kshemikkenhamey\nAdiyaaney uttu snehippavaney"
+    },
+    "5": {
+      "manglish": "5. En karunheshanudey\nBelamezhum thankanaamam enikku\nSanketha pattanhamaam\nAthilaaham shankayennyey vasikkum"
+    },
+    "6": {
+      "manglish": "6. Vallabhan neeyurangaathey\nNinnenney nallapol kaathidumbol\nIlla ripuganhangal\nkkadikaaramallal peduththeeduvaan"
+    },
+    "7": {
+      "manglish": "7. Shaanthathayodu karthaa\nThirumunbil chanthamaayinnurangi\nSanthoshamod unharenham njaan\nthiru kaanthi kandullassippaan\n\n(P.V. Thommi)"
+    }
+  }
+}

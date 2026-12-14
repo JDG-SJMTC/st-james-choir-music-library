@@ -416,8 +416,9 @@ License-Reference: /usr/share/common-licenses/GPL-3
 const params = new URLSearchParams(location.search);
 const songNumber = params.get('song');
 const songId = Number(songNumber);
+const firstBatch = songId >= 1 && songId <= 25 && ![1, 2, 3, 4, 5, 6, 8].includes(songId);
 const earlyBeta = songId >= 100 && songId <= 199 && songId !== 150;
-if (!/^\d{3}$/.test(songNumber ?? '') || !(earlyBeta || (songId >= 252 && songId <= 299))) {
+if (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || earlyBeta || (songId >= 252 && songId <= 299))) {
   throw new Error('Choose a song from the beta catalogue.');
 }
 const fromLibrary = params.get('from') === 'library';
@@ -426,9 +427,9 @@ if (fromLibrary) {
   libraryLink.href = '../../index.html';
   libraryLink.textContent = '‹ Library';
 }
-const edition = !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
-const directory = !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : songId <= 175 ? "../review-151-175/" : "../review-176-199/";
-const response = await fetch(`${directory}KK${songNumber}.json${edition}`);
+const edition = !firstBatch && !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
+const directory = firstBatch ? "../review-1-25/" : !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : songId <= 175 ? "../review-151-175/" : "../review-176-199/";
+const response = await fetch(`${directory}KK${firstBatch ? songId : songNumber}.json${edition}`);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();
 const byId = id => document.getElementById(id);

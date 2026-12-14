@@ -1,0 +1,332 @@
+{
+  "song": "KK-0010",
+  "title": "Innu Pakalilenne",
+  "malTitle": "ഇന്നു പകലിലെന്നെ",
+  "source": "1. Innu pakalilenney\nNannaay anugrahichchu\nMannavaa sthuthi nina\nKkennekum cheitheedunnen\n\n2. Sarvashakthiyullha nin\nChirakin keezhadiyaney\nSarvanèravum raaja\nRaajaney kaaththukolhka\n\n3. Ee divasam njaan cheitha\nDoshamaakavey nintey\nPreethiyerum makaney\nOrththu kshamikka Deva\n\n4. Innu njaanurangum mu-\nnbanyunamanassaakshi\nNinnodum janaththodum\nUndaavaan thunhayka nee\n\n5. Maranham nirmalashayya\nShayanam nirbhayamaayi\nSaadaram thonnumaaren\nDaivamey padippikka\n\n6. Kaahalha dhwani kettu\nVegam nin mahathwaththé\nKaanhmaan njaan kothikkunnu\nKarunhaavaaridhey Deva!\n         (Rev. T. Koshy)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK10-page-1-system-1.png",
+      "width": 910,
+      "height": 371.03867403314916,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              471
+            ],
+            [
+              478,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                20
+              ],
+              [
+                21,
+                42
+              ]
+            ],
+            "2": [
+              [
+                94,
+                116
+              ],
+              [
+                117,
+                139
+              ]
+            ],
+            "3": [
+              [
+                187,
+                211
+              ],
+              [
+                212,
+                232
+              ]
+            ],
+            "4": [
+              [
+                281,
+                302
+              ],
+              [
+                303,
+                323
+              ]
+            ],
+            "5": [
+              [
+                374,
+                396
+              ],
+              [
+                397,
+                419
+              ]
+            ],
+            "6": [
+              [
+                466,
+                487
+              ],
+              [
+                488,
+                511
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                471,
+                "സർവ്വശക്തിയുള്ള നിൻ"
+              ],
+              [
+                478,
+                885,
+                "ചിറകിൻ കീഴടിയനെ"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                471,
+                "ഈ ദിവസം ഞാൻ ചെയ്ത"
+              ],
+              [
+                478,
+                885,
+                "ദോഷമാകവെ നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                471,
+                "ഇന്നു ഞാനുറങ്ങും മു-"
+              ],
+              [
+                478,
+                885,
+                "മ്പന്യൂന മനസ്സാക്ഷി"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                471,
+                "മരണം നിർമ്മലശയ്യാ-"
+              ],
+              [
+                478,
+                885,
+                "ശയനം നിർഭയമായി"
+              ]
+            ],
+            "6": [
+              [
+                145,
+                471,
+                "കാഹളധ്വനി കേട്ടു"
+              ],
+              [
+                478,
+                885,
+                "വേഗം നിൻ മഹത്വത്തെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK10-page-1-system-2.png",
+      "width": 910,
+      "height": 187.02762430939225,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              477
+            ],
+            [
+              484,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                43,
+                64
+              ],
+              [
+                65,
+                89
+              ]
+            ],
+            "2": [
+              [
+                140,
+                158
+              ],
+              [
+                159,
+                182
+              ]
+            ],
+            "3": [
+              [
+                233,
+                253
+              ],
+              [
+                254,
+                276
+              ]
+            ],
+            "4": [
+              [
+                324,
+                345
+              ],
+              [
+                346,
+                369
+              ]
+            ],
+            "5": [
+              [
+                420,
+                441
+              ],
+              [
+                442,
+                461
+              ]
+            ],
+            "6": [
+              [
+                512,
+                539
+              ],
+              [
+                540,
+                563
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                477,
+                "സർവ്വനേരവും രാജ"
+              ],
+              [
+                484,
+                886,
+                "രാജനേ കാത്തുകൊൾക"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                477,
+                "പ്രീതിയേറും മകനെ"
+              ],
+              [
+                484,
+                886,
+                "ഓർത്തു ക്ഷമിക്ക ദേവാ!"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                477,
+                "നിന്നോടും ജനത്തോടു-"
+              ],
+              [
+                484,
+                886,
+                "മുണ്ടാവാൻ തുണയ്ക്ക നീ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                477,
+                "സാദരം തോന്നുമാറെൻ"
+              ],
+              [
+                484,
+                886,
+                "ദൈവമേ പഠിപ്പിക്ക"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                477,
+                "കാണ്മാൻ ഞാൻ കൊതിക്കുന്നു"
+              ],
+              [
+                484,
+                886,
+                "കരുണാവാരിധേ ദേവാ!"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each system carries two printed lyric lines."
+}

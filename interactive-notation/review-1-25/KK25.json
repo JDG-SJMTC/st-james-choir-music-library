@@ -1,0 +1,73 @@
+{
+  "song": "KK-0025",
+  "title": "Nin Thirumukhashobhaye",
+  "malTitle": "നിൻ തിരുമുഖശോഭയെ",
+  "source": "Nin Thiru mukha shobhayé dinam thorumey kaanhenhamey – Nin…\n\n1. Yeshuvey! Nin thanka-mukham Aashaadaasaneykumey - Dinam thorumey kaanhenhame\n  -Nin...\n2. Kandidumbôlh undenikku vènduvôlhamaashrayam - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n3. Ennilunharvundaho Nin kannhilnokkunnudaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n4. Yeshu jeevi-kkunnathaalee Daasan jeevichcheedumey - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n5. Shakthi ennil perukunnu nin shakthiyerumaaviyaal - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n6. Ullhamennil jwalichcheedum nin ullhin snehamorthangu - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n7. Paapasneham parithyajippaan paapahaari naathaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n8. Daivasneham perukeeduvaan divya daanamèkuka - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...\n9. Thèjomayanaam nin shobha thèjassodarulh Devaa - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 629.4585635359116,
+      "image": "../../choir/KK-0025-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0025-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Nin Thiru mukha shobhayé dinam thorumey kaanhenhamey – Nin…"
+    },
+    "1": {
+      "manglish": "1. Yeshuvey! Nin thanka-mukham Aashaadaasaneykumey - Dinam thorumey kaanhenhame\n  -Nin..."
+    },
+    "2": {
+      "manglish": "2. Kandidumbôlh undenikku vènduvôlhamaashrayam - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "3": {
+      "manglish": "3. Ennilunharvundaho Nin kannhilnokkunnudaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "4": {
+      "manglish": "4. Yeshu jeevi-kkunnathaalee Daasan jeevichcheedumey - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "5": {
+      "manglish": "5. Shakthi ennil perukunnu nin shakthiyerumaaviyaal - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "6": {
+      "manglish": "6. Ullhamennil jwalichcheedum nin ullhin snehamorthangu - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "7": {
+      "manglish": "7. Paapasneham parithyajippaan paapahaari naathaney - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "8": {
+      "manglish": "8. Daivasneham perukeeduvaan divya daanamèkuka - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    },
+    "9": {
+      "manglish": "9. Thèjomayanaam nin shobha thèjassodarulh Devaa - Dinam thorumey kaanhenhamey\n\n\n\n\n\n\n\n\n\n\n\n\n  -Nin..."
+    }
+  }
+}

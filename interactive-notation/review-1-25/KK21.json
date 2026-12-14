@@ -1,0 +1,53 @@
+{
+  "song": "KK-0021",
+  "title": "Bhoovaasikal Sarvvarume",
+  "malTitle": "ഭൂവാസികൾ സർവ്വരുമേ",
+  "source": "All people that on earth do dwell\n- Psalms 100\n1. Bhoovaasikalh sarvarumé\nSanthoshamullha swaraththey\nKarthaavinnuyartheeduvin\nAnandaththodey vandippin\n\n2. Yahovaa Daivam ennumey\nNaam alla avan maathramey\nNammey nirmichchu paalichchu\nThan janamaai veendeduththu\n\n3. Than aalayé praveshippin\nAanandaththodey sthuthippin\nSankeerthanangalh paaduvin\nSanthoshaththodey irippin\n\n4. Than sneham nithyamullhathu\nThan kripa sthiramullhathu\nThan vaagdaththangalh okkeyum\nEppozhum thaan nivarththikkum",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1174.9618320610687,
+      "image": "../../choir/KK-0021-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0021-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "All people that on earth do dwell\n- Psalms 100"
+    },
+    "1": {
+      "manglish": "1. Bhoovaasikalh sarvarumé\nSanthoshamullha swaraththey\nKarthaavinnuyartheeduvin\nAnandaththodey vandippin"
+    },
+    "2": {
+      "manglish": "2. Yahovaa Daivam ennumey\nNaam alla avan maathramey\nNammey nirmichchu paalichchu\nThan janamaai veendeduththu"
+    },
+    "3": {
+      "manglish": "3. Than aalayé praveshippin\nAanandaththodey sthuthippin\nSankeerthanangalh paaduvin\nSanthoshaththodey irippin"
+    },
+    "4": {
+      "manglish": "4. Than sneham nithyamullhathu\nThan kripa sthiramullhathu\nThan vaagdaththangalh okkeyum\nEppozhum thaan nivarththikkum"
+    }
+  }
+}

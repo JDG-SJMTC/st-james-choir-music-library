@@ -1,0 +1,69 @@
+{
+  "song": "KK-0009",
+  "title": "En Aathmavin Aadithyane",
+  "malTitle": "എൻ ആത്മാവിൻ ആദിത്യനേ",
+  "source": "‘Sun of my Soul’\n- John Keble\n1. En aathmaavin aadithyané\nEn priya rakshaakarané\nNee vasikkilen sameepé\nRaathri pakal polaakumé\n\n2. Bhoojaathamaam megham athaal\nMarappaan ninnil ninnenney\nIdayaakkaruthey raavil\nKaakkanhey sarvashakthaney\n\n3. Kanhmayangi njaan nidrayil\nKidakkumbolh ksheenhathayil\nEn rakshakaa nin madiyil\nVishramikkunnenorppikka\n\n4. Ninne koodaathey jeevippaan\nPaathramalley onninaalum\nSandhyayil koodey irippaan\nUshassolham nee vannaalum\n5. Illaathaakaan bhayam lesham\nRaavinn irulhathinaalum\nEn sameepey venham vaasam\nKaividalley orikkalum\n\n6. Thetti alanjeedunnorum\nMathsaripporum sarvarum\nPaapanidra cheitheedaaivaan\nKripaavèla thudarnnarulh.\n\n7. Dukhithannu kaaval neeyey\nAgathikku dhanam neeyey\nKarayunnavantey nidra\nShishuvin samamaakkuka\n\n8. Unharum samayam vannu\nVaazhththanham arikey ninnu\nRaajyam cherumvarey sneham\nThannil vazhi nadathenham",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 936.9112814895948,
+      "image": "../../choir/KK-0009-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0009-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "‘Sun of my Soul’\n- John Keble"
+    },
+    "1": {
+      "manglish": "1. En aathmaavin aadithyané\nEn priya rakshaakarané\nNee vasikkilen sameepé\nRaathri pakal polaakumé"
+    },
+    "2": {
+      "manglish": "2. Bhoojaathamaam megham athaal\nMarappaan ninnil ninnenney\nIdayaakkaruthey raavil\nKaakkanhey sarvashakthaney"
+    },
+    "3": {
+      "manglish": "3. Kanhmayangi njaan nidrayil\nKidakkumbolh ksheenhathayil\nEn rakshakaa nin madiyil\nVishramikkunnenorppikka"
+    },
+    "4": {
+      "manglish": "4. Ninne koodaathey jeevippaan\nPaathramalley onninaalum\nSandhyayil koodey irippaan\nUshassolham nee vannaalum"
+    },
+    "5": {
+      "manglish": "5. Illaathaakaan bhayam lesham\nRaavinn irulhathinaalum\nEn sameepey venham vaasam\nKaividalley orikkalum"
+    },
+    "6": {
+      "manglish": "6. Thetti alanjeedunnorum\nMathsaripporum sarvarum\nPaapanidra cheitheedaaivaan\nKripaavèla thudarnnarulh."
+    },
+    "7": {
+      "manglish": "7. Dukhithannu kaaval neeyey\nAgathikku dhanam neeyey\nKarayunnavantey nidra\nShishuvin samamaakkuka"
+    },
+    "8": {
+      "manglish": "8. Unharum samayam vannu\nVaazhththanham arikey ninnu\nRaajyam cherumvarey sneham\nThannil vazhi nadathenham"
+    }
+  }
+}

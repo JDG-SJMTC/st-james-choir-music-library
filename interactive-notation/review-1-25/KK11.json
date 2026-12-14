@@ -1,0 +1,424 @@
+{
+  "song": "KK-0011",
+  "title": "Karthaneyippakalilenne Nee",
+  "malTitle": "കർത്തനേയിപ്പകലിലെന്നെ നീ",
+  "source": "1.Karthaney ippakalilenné Nee\nKaaval cheithathi modamai\nCherththanhachchu nin paadaththilaaya-\nthorththadi panhiyunnu njaan\n\n\n\n\n\nKarthaney...\n2. Pakshikalh koodanhanju kondava\nNirbhayamaai vasikumpol\nPakshamodentey rakshakaa! Thava\nvakshasil anhanjeedunnen\n\n\n\n\nKarthaney...\n3. Bhoothaleyudichuyarna soorya\nShobha poi maranjeedunnu\nNeethi sooryaney modamodaka-\nthaaril neeyudikkenhamey\n\n\n\n\nKarthaney...\n4. Keshaadipaadam sarvvavum bhari-\nchchidenham parishudhdhaney\nDaasan nin thiru sannidhiyinpra-\nkaashaththil vasicheeduvan\n\n\n\n\nKarthaney...\n5. Nidrayil nin chirakinkeezhenney\nbhadramaai maraikenhamey\nRaathri muzhuvannaviyaalenney\nShathruvil ninnu kaakkuka\n\n\n\n\nKarthaney...\n\n\n\n\n\n\n\n\n\n\n\n\n\n6. Raathriyil njaan kidakkayil praanha-\nnaathaney vedavaakyangal\nOrththu dhyaanichchu modamaai praarthi\nchcheduvaan kripanalkuké\n\n\n\n\nKarthaney...\n\n7. Praanhanaayakan Yeshuvey neeyee\nRaathriyil ezhunnallhiyaal\nAnandaththodey daasanum ethi-\nrelkkuvaan thunhaikkenhamey\n\n\n\n\nKarthaney...\n8. Innu raathriyil entey jeevaney\nNee eduththeedukil vibho\nNinnil njaan nidrakondu vishrami-\nchcheeduvaan kripanalkanhey\n\n\n\n\nKarthaney…\n(P.V. Thommi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK11-page-1-system-1.png",
+      "width": 910,
+      "height": 331.18362831858406,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              153,
+              504
+            ],
+            [
+              510,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                2,
+                29
+              ],
+              [
+                30,
+                55
+              ]
+            ],
+            "2": [
+              [
+                145,
+                175
+              ],
+              [
+                176,
+                199
+              ]
+            ],
+            "3": [
+              [
+                277,
+                305
+              ],
+              [
+                306,
+                330
+              ]
+            ],
+            "4": [
+              [
+                405,
+                436
+              ],
+              [
+                437,
+                464
+              ]
+            ],
+            "5": [
+              [
+                545,
+                576
+              ],
+              [
+                577,
+                601
+              ]
+            ],
+            "6": [
+              [
+                691,
+                727
+              ],
+              [
+                728,
+                752
+              ]
+            ],
+            "7": [
+              [
+                838,
+                869
+              ],
+              [
+                870,
+                896
+              ]
+            ],
+            "8": [
+              [
+                975,
+                1005
+              ],
+              [
+                1006,
+                1030
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                153,
+                504,
+                "പക്ഷികൾ കൂടണഞ്ഞുകൊണ്ടവ"
+              ],
+              [
+                510,
+                883,
+                "നിർഭയമായ് വസിക്കുമ്പോൾ"
+              ]
+            ],
+            "3": [
+              [
+                153,
+                504,
+                "ഭൂതലേ ഉദിച്ചുയർന്ന സൂര്യ-"
+              ],
+              [
+                510,
+                883,
+                "ശോഭ പോയ് മറഞ്ഞിടുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                153,
+                504,
+                "കേശാദിപാദം സർവ്വവും ഭരി-"
+              ],
+              [
+                510,
+                883,
+                "ച്ചിടേണം പരിശുദ്ധനേ"
+              ]
+            ],
+            "5": [
+              [
+                153,
+                504,
+                "നിദ്രയിൽ നിൻ ചിറകിൻ കീഴെന്നെ"
+              ],
+              [
+                510,
+                883,
+                "ഭദ്രമായ് മറയ്ക്കേണമേ"
+              ]
+            ],
+            "6": [
+              [
+                153,
+                504,
+                "രാത്രിയിൽ ഞാൻ കിടക്കയിൽ പ്രാണ-"
+              ],
+              [
+                510,
+                883,
+                "നാഥനേ വേദവാക്യങ്ങൾ"
+              ]
+            ],
+            "7": [
+              [
+                153,
+                504,
+                "പ്രാണനായകനേശുവേ നീയീ-"
+              ],
+              [
+                510,
+                883,
+                "രാത്രിയിൽ എഴുന്നള്ളിയാൽ"
+              ]
+            ],
+            "8": [
+              [
+                153,
+                504,
+                "ഇന്നു രാത്രിയിൽ എന്റെ ജീവനെ"
+              ],
+              [
+                510,
+                883,
+                "നീയെടുത്തീടുകിൽ വിഭോ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK11-page-1-system-2.png",
+      "width": 910,
+      "height": 149.98893805309734,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              505
+            ],
+            [
+              512,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                56,
+                94
+              ],
+              [
+                95,
+                123
+              ]
+            ],
+            "2": [
+              [
+                200,
+                231
+              ],
+              [
+                232,
+                256
+              ]
+            ],
+            "3": [
+              [
+                331,
+                359
+              ],
+              [
+                360,
+                384
+              ]
+            ],
+            "4": [
+              [
+                465,
+                497
+              ],
+              [
+                498,
+                524
+              ]
+            ],
+            "5": [
+              [
+                602,
+                631
+              ],
+              [
+                632,
+                657
+              ]
+            ],
+            "6": [
+              [
+                753,
+                791
+              ],
+              [
+                792,
+                816
+              ]
+            ],
+            "7": [
+              [
+                897,
+                926
+              ],
+              [
+                927,
+                954
+              ]
+            ],
+            "8": [
+              [
+                1031,
+                1064
+              ],
+              [
+                1065,
+                1092
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                505,
+                "പക്ഷമോടെന്റെ രക്ഷകാ! തവ"
+              ],
+              [
+                512,
+                885,
+                "വക്ഷസ്സിലണഞ്ഞീടുന്നേൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                505,
+                "നീതിസൂര്യനേ മോദമോടക-"
+              ],
+              [
+                512,
+                885,
+                "താരിൽ നീയുദിക്കേണമേ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                505,
+                "ദാസൻ നിൻ തിരുസന്നിധിയിൻ പ്ര-"
+              ],
+              [
+                512,
+                885,
+                "കാശത്തിൽ വസിച്ചിടുവാൻ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                505,
+                "രാത്രിമുഴുവനാവിയാലെന്നെ"
+              ],
+              [
+                512,
+                885,
+                "ശത്രുവിൽനിന്നു കാക്കുക"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                505,
+                "ഓർത്തു ധ്യാനിച്ചു മോദമായ് പ്രാർത്ഥി-"
+              ],
+              [
+                512,
+                885,
+                "ച്ചീടുവാൻ കൃപ നൽകുകേ"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                505,
+                "ആനന്ദത്തോടെ ദാസനും എതി-"
+              ],
+              [
+                512,
+                885,
+                "രേല്ക്കുവാൻ തുണയ്ക്കേണമേ"
+              ]
+            ],
+            "8": [
+              [
+                110,
+                505,
+                "നിന്നിൽ ഞാൻ നിദ്രകൊണ്ടു വിശ്രമി-"
+              ],
+              [
+                512,
+                885,
+                "ച്ചീടുവാൻ കൃപ നൽകണേ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each system carries two printed lyric lines."
+}

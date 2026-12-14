@@ -1,0 +1,55 @@
+{
+  "song": "KK-0017",
+  "title": "Mannavane Mahonnatha",
+  "malTitle": "മന്നവനേ മഹോന്നതാ",
+  "source": "1. Mannavaney mahonnatha Ninney njangalh vandikunnu\n    Eedharayil Neeyozhinjillaarumey -njangalh-\n    kkashrayamaai mèlilum Nee maathramey\n\n2. Daivadootha sainyam Ninney namikkunnu parishudhdha\n    Doshikalhaam njangalhathinenthullhu -orththaal-\n    Nintey naamam chollidaanum poraayé\n\n3. Mahaadeva! makkalh njangalh Thirumunbil vanhangunnu\n    Maaripolinnanugraham nalkenham -Sarva-\n    khedavum theerthu Nee njangalhkkaakenham\n\n4. Ninneppolor dhanamilla Ninneppolor sukhamilla\n    Ennennekum Ninmukhaththil vaazhuvaan -daasar-\n    kkanuvaadam thannu maarvil cherkkenham\n\n5. Ponnu Naathaa! ponnu Naathaa! Nin mukham kandaanandippaan\n    Swarggadeshaththennu vannuchernnidum -Loka-\n    Sankadangalhozhinjangu vaazhuvaan\n\n6. Bhakthanmaarey! raappakal naam Thirumunbil-aaraadhippaan\n    Ethravegam vaanaraajye poyidaam - Sarvva\n    Sammodavum labhichennum paartheedaam\n       (Muthampakkal  Kochukunju Upadeshi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 758.1657458563536,
+      "image": "../../choir/KK-0017-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0017-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Mannavaney mahonnatha Ninney njangalh vandikunnu\n    Eedharayil Neeyozhinjillaarumey -njangalh-\n    kkashrayamaai mèlilum Nee maathramey"
+    },
+    "2": {
+      "manglish": "2. Daivadootha sainyam Ninney namikkunnu parishudhdha\n    Doshikalhaam njangalhathinenthullhu -orththaal-\n    Nintey naamam chollidaanum poraayé"
+    },
+    "3": {
+      "manglish": "3. Mahaadeva! makkalh njangalh Thirumunbil vanhangunnu\n    Maaripolinnanugraham nalkenham -Sarva-\n    khedavum theerthu Nee njangalhkkaakenham"
+    },
+    "4": {
+      "manglish": "4. Ninneppolor dhanamilla Ninneppolor sukhamilla\n    Ennennekum Ninmukhaththil vaazhuvaan -daasar-\n    kkanuvaadam thannu maarvil cherkkenham"
+    },
+    "5": {
+      "manglish": "5. Ponnu Naathaa! ponnu Naathaa! Nin mukham kandaanandippaan\n    Swarggadeshaththennu vannuchernnidum -Loka-\n    Sankadangalhozhinjangu vaazhuvaan"
+    },
+    "6": {
+      "manglish": "6. Bhakthanmaarey! raappakal naam Thirumunbil-aaraadhippaan\n    Ethravegam vaanaraajye poyidaam - Sarvva\n    Sammodavum labhichennum paartheedaam\n       (Muthampakkal  Kochukunju Upadeshi)"
+    }
+  }
+}

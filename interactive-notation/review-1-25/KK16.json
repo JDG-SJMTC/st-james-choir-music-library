@@ -1,0 +1,53 @@
+{
+  "song": "KK-0016",
+  "title": "Shuddha Shuddha Shuddha",
+  "malTitle": "ശുദ്ധാ ശുദ്ധാ ശുദ്ധാ",
+  "source": "Holy Holy Holy\n- R. Heber\n1. Shudhdha! Shudhdha! Shudhdha! Sarva shaktha Devaa\nBhakthageetham kaaley Njangalh anguyarththumey\nPaapam shaapam pokum kaarunhya Yahovaa\nDeva Thriyèka, bhaagya Thrithwamey\n\n2. Shudhdha! Shudhdha! Shudhdha! Sarvadivyar vaazhthi\nAarththu ponkireedangalh Nin kaalkal veezhthunnu\nAasthayôdu dootha vrindavum pukazhthi\nAadyanthaheena, Ninney vaazhththunnu\n\n3. Shudhdha! Shudhdha! Shudhdha! Koorirulh anhanju\nBhakthiheenan ninprabhaavam kaanha enkilum\nShudhdhan Neeyey thulyan anyanilla engum\nAardratha sathyam shakthi onnilum\n\n4. Shudhdha! Shudhdha! Shudhdha! Sarvanaathaa Devaa\nSwargam bhoomi srishti sarvam ninne vaazhthunnu\nShaapadosham pokum kaarunhya Yehova\nDeva Thriyeka, bhaagya Thrithwamey",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1389.2600652883568,
+      "image": "../../choir/KK-0016-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0016-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Holy Holy Holy\n- R. Heber"
+    },
+    "1": {
+      "manglish": "1. Shudhdha! Shudhdha! Shudhdha! Sarva shaktha Devaa\nBhakthageetham kaaley Njangalh anguyarththumey\nPaapam shaapam pokum kaarunhya Yahovaa\nDeva Thriyèka, bhaagya Thrithwamey"
+    },
+    "2": {
+      "manglish": "2. Shudhdha! Shudhdha! Shudhdha! Sarvadivyar vaazhthi\nAarththu ponkireedangalh Nin kaalkal veezhthunnu\nAasthayôdu dootha vrindavum pukazhthi\nAadyanthaheena, Ninney vaazhththunnu"
+    },
+    "3": {
+      "manglish": "3. Shudhdha! Shudhdha! Shudhdha! Koorirulh anhanju\nBhakthiheenan ninprabhaavam kaanha enkilum\nShudhdhan Neeyey thulyan anyanilla engum\nAardratha sathyam shakthi onnilum"
+    },
+    "4": {
+      "manglish": "4. Shudhdha! Shudhdha! Shudhdha! Sarvanaathaa Devaa\nSwargam bhoomi srishti sarvam ninne vaazhthunnu\nShaapadosham pokum kaarunhya Yehova\nDeva Thriyeka, bhaagya Thrithwamey"
+    }
+  }
+}

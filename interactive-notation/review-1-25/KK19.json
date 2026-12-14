@@ -1,0 +1,71 @@
+{
+  "song": "KK-0019",
+  "title": "Senayin Yehovaye Nee",
+  "malTitle": "സേനയിൻ യഹോവയേ നീ",
+  "source": "Senayin Yehovaye! Nee\nVaanasenayodezhunna-\nllhenhamey shaalemil\n\nSeenayenna maamalayil\nVaanasenayodezhunna   -Senayin...\n\n1.Heenaraamee-maanavaril\nMaanasam kaninjaho\nMaanuvelaney thannoru\nPraanhanaayakaa Inneram..       -Senayin…\n\n2.  Shalomon panhinjathaam de-\nVaalayaththilannannu-\nkoolamodezhunna yisra-\nyelin Daivame! Inneram -\n      -Senayin...\n\n3. Naalu jeevikalhodoru\nNaalu mooppanmaar madhye\nMamahathwamodaho sim-\nhaasana sthanaayivaazhum       -Senayin...\n\n4.Yeshaya pravaachakan ka-\nndaalayaththilullhathaaya\nMechchamoduyarnnathaa m sim-\nhaasana sthaneyinneram\n      -Senayin...\n\n5.Aarhu chirhakullha sraapha-\ndoothasanghamaakave ya-\nangaarthu paattucholli sarva\nNaalhilum sthuthikkunnoru        -Senayin...\n\n6. Nèraay ninnaathmaavurachcha\nkurullhoru cholkalhaal nin\nAalayam chernnengalh paattu\npaadum-kettanugrahippaan       -Senayin...\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 786.3204419889503,
+      "image": "../../choir/KK-0019-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 784.1703539823009,
+      "image": "../../choir/KK-0019-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0019-malayalam-1.jpg",
+    "../../choir/KK-0019-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Senayin Yehovaye! Nee\nVaanasenayodezhunna-\nllhenhamey shaalemil\n\nSeenayenna maamalayil\nVaanasenayodezhunna   -Senayin..."
+    },
+    "1": {
+      "manglish": "1.Heenaraamee-maanavaril\nMaanasam kaninjaho\nMaanuvelaney thannoru\nPraanhanaayakaa Inneram..       -Senayin…"
+    },
+    "2": {
+      "manglish": "2.  Shalomon panhinjathaam de-\nVaalayaththilannannu-\nkoolamodezhunna yisra-\nyelin Daivame! Inneram -\n      -Senayin..."
+    },
+    "3": {
+      "manglish": "3. Naalu jeevikalhodoru\nNaalu mooppanmaar madhye\nMamahathwamodaho sim-\nhaasana sthanaayivaazhum       -Senayin..."
+    },
+    "4": {
+      "manglish": "4.Yeshaya pravaachakan ka-\nndaalayaththilullhathaaya\nMechchamoduyarnnathaa m sim-\nhaasana sthaneyinneram\n      -Senayin..."
+    },
+    "5": {
+      "manglish": "5.Aarhu chirhakullha sraapha-\ndoothasanghamaakave ya-\nangaarthu paattucholli sarva\nNaalhilum sthuthikkunnoru        -Senayin..."
+    },
+    "6": {
+      "manglish": "6. Nèraay ninnaathmaavurachcha\nkurullhoru cholkalhaal nin\nAalayam chernnengalh paattu\npaadum-kettanugrahippaan       -Senayin...\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

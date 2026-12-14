@@ -1,0 +1,94 @@
+{
+  "song": "KK-0015",
+  "title": "Aadiyumanthavumillathoraadipithave",
+  "malTitle": "ആദിയുമന്തവുമില്ലാത്തോരാദിപിതാവേ",
+  "source": "I\n1. Aadiyumanthavumillaaththo-raadipithaave! Karunhakalh nee,\nEe dinam ennodu cheythathinaai modamode sthuthicheyyunnen\n\n2. Dinamathinantham vannathupol thanuvinumantham varumennum\nDinakaranaadiyum maarhumennum – anudinamorppikkenhame nee\n\n3. Swapnamenikku vaarum munpe – shamanam manassil varuththanhame\nAnaghamurhakkaththilum-ente – mananam ninmel-aakenhame,\n\n4. Nirupama gunhanum neethikripa-kiranhanumaayullhavane nin\nKarunhayude chirhakin nizhalil kanivodenne kaakkenhame,\n\n5. ninthirusuthane prathiyente – vanthara veezhcha porhukkanhame\nAnthiyilum sukhamathupolen anthythinkalumekanhame\n\n6. Maranham shikshavidhi, chodyam – ariyum narakaththeekkuzhiyum\nUrukum yaathana vedanayum – karuthaan neeyarulheedenhame\n\n7. Jeevanuyirppim nithyathayum – jeevanumochana rakshakalhum\nBhaaviyil sukhameeyaashakalhen jeevaadhaaramathaakanhame\n\n8. Aathmavalippavumeedehe sathmaththinte-yarishtathayum\nAlpaayussum mama chiththe eppozhumorppikkanhame nee\n\n9. Nithyaanithyangalheyum nin – sathyaa sathyangalheyum njan\nKrithyaa krithyavumarhivaan en – chiththe velhivundakanhame\n\n10. Kuttam njan cheythavayellaam – aettayyo parhayunnadiyaan\nChuttumithaa vanmalapole – muttunnennude paapangalh\n\n\n\n\n\n\n\n\n\n\n\n\n11. Vazhithetti valanjaadathupol – pizhakalh peruththoru van kaattil\nUzhalunnathinaalazhalerhi kuzhayunnen njan karthave\n\n12. Durvriththikalhelaam cheythen – durvvahamaam duschinthakalhum\nGarvvamodadiyan chinthichen – sarvajnja! Ninthirumumbil\n\n13. Thirukalpanakalhashesham njan – parilanghichathinaal nine\nParihaasam cheythathi dukhe – parninhaamaththilakappetten\n\n14. Daivapithaave ninakkum nin – aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyunkanhamennekkum\n\nII\n1. Aadiyum anthavumillaaththo-raadi pithaave! Karunhakalh nee\nEe dinamennodu cheythathinaai – modamode sthuthi cheyyunnen\n\n2. Maranhaththinude dukhamathum – narakaththinude vedanayum\nArikaththaayi valhanjayyo duritham nee pokkeedenhame\n\n3. Sharanham neeyallathilla – paramilladiyanoraashrayavum\nPerukunnaadhikalhennhiyivan – karayunnathu nee kelhkkenhame\n\n4. Maa paapikalhe rakshippaan – vaanavan avaneecharanaayi\nVan paadukalhettathumeesho – nin kaarunhyam kondallo\n\n5. Naraveshaththe kaikondu – naradurithaththe kayyettu\nKrooshil thoongi marichathumen – durithaththe prathiyallo nee\n\n6. Maranhaththeyum vennu pithaa-varikaththangu gamichathu nin\nSharanhappettavare moksha-varanham cheyvathinaayallo\n\n7. Aghamakalunnathinaayente – akamathine puthuthaakkenhame\nAkavelhivinnaathmavine nee – akame nivasippikkenhame\n\n8. Vilamathiyaarakthathaalen – manamkhilam nee kazhukenhame\nValuthaayoru divasaththil njan – nilakolhvaan balamekanhame\n\n9. Randaamaththe varavil nee – randaayulaku pirikkumbolh\nAandavane nin valabhaage – kondeedanhame neeyenne\n\n10. Nithyam neeyadhipathiyennum – sathyam sakaleshwaranennum\nShudhdhar nee shubhakaran-ennum – marthyannavalambanamennum\n\n11. mahimakalhude mahaathmaave – mahimanirhanjoru ninnaamam\nMahiyathil njangalhkkeppozhum mahithathayode vilhangenhame\n\n12. Daivapithaave! Ninakkum nin aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyundaakanhamennekkum\n\n(Chekkottashan)\n\n\n\n\n\n\n\n\n\n\n\n\nShushrooshaarambham",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 617.0685840707964,
+      "image": "../../choir/KK-0015-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0015-malayalam-1.jpg",
+    "../../choir/KK-0015-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "I"
+    },
+    "1": {
+      "manglish": "1. Aadiyum anthavumillaaththo-raadi pithaave! Karunhakalh nee\nEe dinamennodu cheythathinaai – modamode sthuthi cheyyunnen"
+    },
+    "2": {
+      "manglish": "2. Maranhaththinude dukhamathum – narakaththinude vedanayum\nArikaththaayi valhanjayyo duritham nee pokkeedenhame"
+    },
+    "3": {
+      "manglish": "3. Sharanham neeyallathilla – paramilladiyanoraashrayavum\nPerukunnaadhikalhennhiyivan – karayunnathu nee kelhkkenhame"
+    },
+    "4": {
+      "manglish": "4. Maa paapikalhe rakshippaan – vaanavan avaneecharanaayi\nVan paadukalhettathumeesho – nin kaarunhyam kondallo"
+    },
+    "5": {
+      "manglish": "5. Naraveshaththe kaikondu – naradurithaththe kayyettu\nKrooshil thoongi marichathumen – durithaththe prathiyallo nee"
+    },
+    "6": {
+      "manglish": "6. Maranhaththeyum vennu pithaa-varikaththangu gamichathu nin\nSharanhappettavare moksha-varanham cheyvathinaayallo"
+    },
+    "7": {
+      "manglish": "7. Aghamakalunnathinaayente – akamathine puthuthaakkenhame\nAkavelhivinnaathmavine nee – akame nivasippikkenhame"
+    },
+    "8": {
+      "manglish": "8. Vilamathiyaarakthathaalen – manamkhilam nee kazhukenhame\nValuthaayoru divasaththil njan – nilakolhvaan balamekanhame"
+    },
+    "9": {
+      "manglish": "9. Randaamaththe varavil nee – randaayulaku pirikkumbolh\nAandavane nin valabhaage – kondeedanhame neeyenne"
+    },
+    "10": {
+      "manglish": "10. Nithyam neeyadhipathiyennum – sathyam sakaleshwaranennum\nShudhdhar nee shubhakaran-ennum – marthyannavalambanamennum"
+    },
+    "11": {
+      "manglish": "11. mahimakalhude mahaathmaave – mahimanirhanjoru ninnaamam\nMahiyathil njangalhkkeppozhum mahithathayode vilhangenhame"
+    },
+    "12": {
+      "manglish": "12. Daivapithaave! Ninakkum nin aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyundaakanhamennekkum\n\n(Chekkottashan)\n\n\n\n\n\n\n\n\n\n\n\n\nShushrooshaarambham"
+    },
+    "13": {
+      "manglish": "13. Thirukalpanakalhashesham njan – parilanghichathinaal nine\nParihaasam cheythathi dukhe – parninhaamaththilakappetten"
+    },
+    "14": {
+      "manglish": "14. Daivapithaave ninakkum nin – aekasuthan mashihaaykkum\nAthupole roohaaykkum – sthuthiyunkanhamennekkum\n\nII"
+    }
+  }
+}
