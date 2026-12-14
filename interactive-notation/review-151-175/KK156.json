@@ -4,13 +4,11 @@
   "malTitle": "ഇന്നേശു രാജനുയിർത്തെഴുന്നേറ്റല്ലേലുയ്യാ",
   "source": "1.Inneshuraajanu-yirthezhunnett allèlu-yya!\nVan naasha shaapa chaavukalh jayichchallèlu-yya!\n\n\nMahaa santhoshamey! Mahaa santhoshamey!\n\nParaa para sutha neshunaathaney vaazhththippaaduvin\n\nJayageetham paaduvin - Jayageetham paaduvin\n\nPakalo nudhi chchiralhodi olhichchithaa vanniduvin\nMahaa santhoshamey! Mahaa santhoshamey!\n\n2. Daiva doothar kallurutti neekki vaathilil ninnu\naakaavalkaar marichcha varey poleyaai vannu\n\n-mahaa...\n\n3. Athi-raavil Pèthra Yohannanmaarôdi vannaho!\nShava kallaraikkullhil nôkki vishwasichchee dee naaraho\n-mahaa...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
+    1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -18,28 +16,423 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK156-page-1-system-1.png",
       "width": 910,
-      "height": 1103.2394366197184,
-      "image": "../../choir/KK-0156-notation-1.jpg",
-      "lanes": []
+      "height": 485.07042253521126,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              159,
+              760
+            ],
+            [
+              766,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                2,
+                43
+              ],
+              [
+                44,
+                47
+              ]
+            ],
+            "2": [
+              [
+                329,
+                376
+              ],
+              [
+                377,
+                381
+              ]
+            ],
+            "3": [
+              [
+                436,
+                479
+              ],
+              [
+                480,
+                485
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                159,
+                760,
+                "ദൈവദൂതർ കല്ലുരുട്ടി നീക്കി വാതിലിൽനിന്നു"
+              ],
+              [
+                766,
+                889,
+                "അക്കാ"
+              ]
+            ],
+            "3": [
+              [
+                159,
+                760,
+                "അതിരാവിൽ പೇತ್ರയോഹന്നാന്മാരോടി വന്നഹോ!"
+              ],
+              [
+                766,
+                889,
+                "ശവ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Printed lyric row 2",
+          "phraseRegions": [
+            [
+              159,
+              760
+            ],
+            [
+              766,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                0
+              ],
+              [
+                136,
+                138
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Printed lyric row 3",
+          "phraseRegions": [
+            [
+              159,
+              760
+            ],
+            [
+              766,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                0
+              ],
+              [
+                234,
+                238
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK156-page-1-system-2.png",
+      "width": 910,
+      "height": 321.40845070422534,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              794
+            ],
+            [
+              800,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                92
+              ],
+              [
+                95,
+                97
+              ]
+            ],
+            "2": [
+              [
+                382,
+                420
+              ],
+              [
+                95,
+                97
+              ]
+            ],
+            "3": [
+              [
+                486,
+                535
+              ],
+              [
+                95,
+                97
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                794,
+                "വൽക്കാർ മരിച്ചവരെപ്പോലെയായ് വന്നു"
+              ],
+              [
+                800,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                116,
+                794,
+                "ക്കല്ലറയ്ക്കുള്ളിൽ നോക്കി വിശ്വസിച്ചീടിനാരഹോ"
+              ],
+              [
+                800,
+                882,
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Printed lyric row 2",
+          "phraseRegions": [
+            [
+              116,
+              794
+            ],
+            [
+              800,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                138,
+                187
+              ],
+              [
+                189,
+                193
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Printed lyric row 3",
+          "phraseRegions": [
+            [
+              116,
+              794
+            ],
+            [
+              800,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                238,
+                284
+              ],
+              [
+                285,
+                287
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK156-page-1-system-3.png",
+      "width": 910,
+      "height": 296.76056338028167,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              466
+            ],
+            [
+              475,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                97,
+                114
+              ],
+              [
+                95,
+                114
+              ]
+            ],
+            "2": [
+              [
+                97,
+                114
+              ],
+              [
+                95,
+                114
+              ]
+            ],
+            "3": [
+              [
+                97,
+                114
+              ],
+              [
+                95,
+                114
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                466,
+                ""
+              ],
+              [
+                475,
+                877,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                466,
+                ""
+              ],
+              [
+                475,
+                877,
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Printed lyric row 2",
+          "phraseRegions": [
+            [
+              113,
+              466
+            ],
+            [
+              475,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                193,
+                209
+              ],
+              [
+                189,
+                209
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Printed lyric row 3",
+          "phraseRegions": [
+            [
+              113,
+              466
+            ],
+            [
+              475,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                287,
+                304
+              ],
+              [
+                285,
+                304
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0156-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "1.Inneshuraajanu-yirthezhunnett allèlu-yya!\nVan naasha shaapa chaavukalh jayichchallèlu-yya!\n\n\nMahaa santhoshamey! Mahaa santhoshamey!\n\nParaa para sutha neshunaathaney vaazhththippaaduvin\n\nJayageetham paaduvin - Jayageetham paaduvin\n\nPakalo nudhi chchiralhodi olhichchithaa vanniduvin\nMahaa santhoshamey! Mahaa santhoshamey!"
-    },
-    "2": {
-      "manglish": "2. Daiva doothar kallurutti neekki vaathilil ninnu\naakaavalkaar marichcha varey poleyaai vannu\n\n-mahaa..."
-    },
-    "3": {
-      "manglish": "3. Athi-raavil Pèthra Yohannanmaarôdi vannaho!\nShava kallaraikkullhil nôkki vishwasichchee dee naaraho\n-mahaa...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Read the first lyric row across all three systems. In stanza 1, sing the two additional printed rows across the same systems in order."
 }

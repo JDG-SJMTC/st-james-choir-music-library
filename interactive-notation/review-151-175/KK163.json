@@ -4,16 +4,14 @@
   "malTitle": "പാപികളിൻ രക്ഷകൻ താനിവൻ",
   "source": "Paapikalhin rakshakan Thaan-\nIvan paadam vanhangidu nee\n\n1.Paapam shaapam theerpaan\nPaaril janichchoru\nDèva Sutha naakumèshu\nNaayaka nivanarika\n          -paapi...\n\n2. Aadi vachanamaai\nBhèdamenye ninnu\nMèdini yôdakhilavum\nModamaai chamachchathinavan     -paapi...\n\n3. Aadi pithaakalhkku\nÈka sharanhamaai\nSaadaram ninnoru divya\nDaana vasthuvaayathivan             -paapi...\n4. Divya belikalhkko\nravyaaja shakthiyaai\nBhavyamaayirunna nithya\nDivya vasthuvaayathivan\n          -paapi...\n\n5. Krooshil marichchathaal\nNaashamozhichchu than\nAashayam thelhinjudan pra-\nthyaashayin vazhi thurannaal           -paapi...\n\n6. Jeevanil pookènda\nVaathilaam thannilu\nDaavalaayaduppor divya\nJeevanil kadannidunnu\n          -paapi...\n\n(K.V. Simon)",
   "stanzas": [
-    0,
+    1,
     2,
     3,
     4,
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +19,663 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK163-page-1-system-1.png",
       "width": 910,
-      "height": 747.2847682119206,
-      "image": "../../choir/KK-0163-notation-1.jpg",
-      "lanes": []
+      "height": 323.4216335540839,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              866
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                51
+              ]
+            ],
+            "2": [
+              [
+                0,
+                51
+              ]
+            ],
+            "3": [
+              [
+                0,
+                51
+              ]
+            ],
+            "4": [
+              [
+                0,
+                51
+              ]
+            ],
+            "5": [
+              [
+                0,
+                51
+              ]
+            ],
+            "6": [
+              [
+                0,
+                51
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                866,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                866,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                866,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                113,
+                866,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                113,
+                866,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK163-page-1-system-2.png",
+      "width": 910,
+      "height": 130.57395143487858,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              82,
+              146
+            ],
+            [
+              149,
+              755
+            ],
+            [
+              759,
+              872
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ],
+            "2": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ],
+            "3": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ],
+            "4": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ],
+            "5": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ],
+            "6": [
+              [
+                52,
+                55
+              ],
+              [
+                29,
+                55
+              ],
+              [
+                29,
+                33
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                82,
+                146,
+                ""
+              ],
+              [
+                149,
+                755,
+                ""
+              ],
+              [
+                759,
+                872,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                82,
+                146,
+                ""
+              ],
+              [
+                149,
+                755,
+                ""
+              ],
+              [
+                759,
+                872,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                82,
+                146,
+                ""
+              ],
+              [
+                149,
+                755,
+                ""
+              ],
+              [
+                759,
+                872,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                82,
+                146,
+                ""
+              ],
+              [
+                149,
+                755,
+                ""
+              ],
+              [
+                759,
+                872,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                82,
+                146,
+                ""
+              ],
+              [
+                149,
+                755,
+                ""
+              ],
+              [
+                759,
+                872,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK163-page-1-system-3.png",
+      "width": 910,
+      "height": 133.58719646799116,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              84,
+              431
+            ],
+            [
+              485,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                55
+              ],
+              [
+                59,
+                83
+              ]
+            ],
+            "2": [
+              [
+                34,
+                55
+              ],
+              [
+                168,
+                184
+              ]
+            ],
+            "3": [
+              [
+                34,
+                55
+              ],
+              [
+                268,
+                286
+              ]
+            ],
+            "4": [
+              [
+                34,
+                55
+              ],
+              [
+                376,
+                393
+              ]
+            ],
+            "5": [
+              [
+                34,
+                55
+              ],
+              [
+                487,
+                510
+              ]
+            ],
+            "6": [
+              [
+                34,
+                55
+              ],
+              [
+                613,
+                630
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                84,
+                431,
+                ""
+              ],
+              [
+                485,
+                875,
+                "ആദിവചനമായ്"
+              ]
+            ],
+            "3": [
+              [
+                84,
+                431,
+                ""
+              ],
+              [
+                485,
+                875,
+                "ആദിപിതാക്കൾക്കു"
+              ]
+            ],
+            "4": [
+              [
+                84,
+                431,
+                ""
+              ],
+              [
+                485,
+                875,
+                "ദിവ്യബലികൾക്കൊ-"
+              ]
+            ],
+            "5": [
+              [
+                84,
+                431,
+                ""
+              ],
+              [
+                485,
+                875,
+                "ക്രൂശിൽ മരിച്ചതാൽ"
+              ]
+            ],
+            "6": [
+              [
+                84,
+                431,
+                ""
+              ],
+              [
+                485,
+                875,
+                "ജീവനിൽ പൂകേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK163-page-1-system-4.png",
+      "width": 910,
+      "height": 159.7019867549669,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              87,
+              328
+            ],
+            [
+              333,
+              592
+            ],
+            [
+              597,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                84,
+                102
+              ],
+              [
+                103,
+                124
+              ],
+              [
+                125,
+                143
+              ]
+            ],
+            "2": [
+              [
+                185,
+                201
+              ],
+              [
+                202,
+                221
+              ],
+              [
+                222,
+                249
+              ]
+            ],
+            "3": [
+              [
+                287,
+                303
+              ],
+              [
+                304,
+                326
+              ],
+              [
+                327,
+                350
+              ]
+            ],
+            "4": [
+              [
+                394,
+                414
+              ],
+              [
+                415,
+                438
+              ],
+              [
+                439,
+                462
+              ]
+            ],
+            "5": [
+              [
+                511,
+                532
+              ],
+              [
+                533,
+                559
+              ],
+              [
+                560,
+                588
+              ]
+            ],
+            "6": [
+              [
+                631,
+                650
+              ],
+              [
+                651,
+                673
+              ],
+              [
+                674,
+                695
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                87,
+                328,
+                "ഭേദമെന്യേ നിന്നു"
+              ],
+              [
+                333,
+                592,
+                "മേദിനിയോടഖിലവും"
+              ],
+              [
+                597,
+                892,
+                "മോദമായ് ചമച്ചതിവൻ"
+              ]
+            ],
+            "3": [
+              [
+                87,
+                328,
+                "ഏകശരണമായ്"
+              ],
+              [
+                333,
+                592,
+                "സാദരം നിന്നൊരു ദിവ്യ-"
+              ],
+              [
+                597,
+                892,
+                "ദാനവസ്തുവായതിവൻ"
+              ]
+            ],
+            "4": [
+              [
+                87,
+                328,
+                "രവ്യാജശക്തിയായ്"
+              ],
+              [
+                333,
+                592,
+                "ഭവ്യമായിരുന്ന നിത്യ-"
+              ],
+              [
+                597,
+                892,
+                "ദിവ്യ വസ്തുവായതിവൻ"
+              ]
+            ],
+            "5": [
+              [
+                87,
+                328,
+                "നാശമൊഴിച്ചു തൻ"
+              ],
+              [
+                333,
+                592,
+                "ആശയം തെളിഞ്ഞുടൻ"
+              ],
+              [
+                597,
+                892,
+                "പ്രത്യാശയ്‌തിൻ വഴി തുറന്നാൻ"
+              ]
+            ],
+            "6": [
+              [
+                87,
+                328,
+                "വാതിലാം തന്നിലു-"
+              ],
+              [
+                333,
+                592,
+                "ടാവലായടുപ്പോർ ദിവ്യ-"
+              ],
+              [
+                597,
+                892,
+                "ജീവനിൽ കടന്നിടുന്നു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0163-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paapikalhin rakshakan Thaan-\nIvan paadam vanhangidu nee\n\n1.Paapam shaapam theerpaan\nPaaril janichchoru\nDèva Sutha naakumèshu\nNaayaka nivanarika\n          -paapi..."
-    },
-    "2": {
-      "manglish": "2. Aadi vachanamaai\nBhèdamenye ninnu\nMèdini yôdakhilavum\nModamaai chamachchathinavan     -paapi..."
-    },
-    "3": {
-      "manglish": "3. Aadi pithaakalhkku\nÈka sharanhamaai\nSaadaram ninnoru divya\nDaana vasthuvaayathivan             -paapi..."
-    },
-    "4": {
-      "manglish": "4. Divya belikalhkko\nravyaaja shakthiyaai\nBhavyamaayirunna nithya\nDivya vasthuvaayathivan\n          -paapi..."
-    },
-    "5": {
-      "manglish": "5. Krooshil marichchathaal\nNaashamozhichchu than\nAashayam thelhinjudan pra-\nthyaashayin vazhi thurannaal           -paapi..."
-    },
-    "6": {
-      "manglish": "6. Jeevanil pookènda\nVaathilaam thannilu\nDaavalaayaduppor divya\nJeevanil kadannidunnu\n          -paapi...\n\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The opening is shared. Start the selected verse after Fine on system 3 and return to Fine after system 4."
 }
