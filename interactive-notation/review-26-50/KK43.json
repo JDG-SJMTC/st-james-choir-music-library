@@ -4,15 +4,12 @@
   "malTitle": "ശ്രീയേശുനാമം അതിശയനാമം",
   "source": "Shree Yeshu naamam athishaya naamam\nEzhayenikkimba naamam\n\n1.Ellaa naamatthilum melaaya naamam\nBhakthajanam vaazhthum naamam\nEllaa muzhankaalum madangum than thirumunpil\nVallabhathwam ulhlha naamam\n\n\n\n-shree...\n\n2.Ennhamilla paapam ennilninnum neekkaan\nEnmel kaninja naamam\nAnyanenna melezhuththu ennekkumaai maaichuthanna\nUnnathantey vandyanaamam\n\n\n\n-shree...\n\n3. Bhoothabaaditharkum naanaa vyaadikaarkkum\nMochanam kodukkum naamam\nKurudarkum mudantharkum kushtarogikalhkum ellam\nViduthal nalkunna naamam\n\n\n\n-shree...\n\n4. Paapaparihaaram paathakarku nalkaan\nPaaridaththil vanna naamam\nPaapamatta jeevithaththil maathrukaye kaattithanna\nPaavanamaam punhyanaamam\n\n\n\n-shree...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,293 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK43-page-1-system-1.png",
       "width": 910,
-      "height": 628.141592920354,
-      "image": "../../choir/KK-0043-notation-1.jpg",
-      "lanes": []
+      "height": 325.1438053097345,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              146,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                57
+              ]
+            ],
+            "2": [
+              [
+                0,
+                57
+              ]
+            ],
+            "3": [
+              [
+                0,
+                57
+              ]
+            ],
+            "4": [
+              [
+                0,
+                57
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                146,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                146,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                146,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK43-page-1-system-2.png",
+      "width": 910,
+      "height": 140.92920353982302,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              508
+            ],
+            [
+              518,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                94
+              ],
+              [
+                95,
+                124
+              ]
+            ],
+            "2": [
+              [
+                214,
+                252
+              ],
+              [
+                253,
+                273
+              ]
+            ],
+            "3": [
+              [
+                365,
+                406
+              ],
+              [
+                407,
+                431
+              ]
+            ],
+            "4": [
+              [
+                522,
+                557
+              ],
+              [
+                558,
+                584
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                508,
+                "എണ്ണമില്ലാ പാപം എന്നിൽനിന്നു നീക്കാൻ"
+              ],
+              [
+                518,
+                885,
+                "എന്മേൽ കനിഞ്ഞനാമം"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                508,
+                "ഭൂതബാധിതർക്കും നാനാ വ്യാധിക്കാർക്കും"
+              ],
+              [
+                518,
+                885,
+                "മോചനം കൊടുക്കും നാമം"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                508,
+                "പാപപരിഹാരം പാതകർക്കു നൽകാൻ"
+              ],
+              [
+                518,
+                885,
+                "പാരിടത്തിൽ വന്ന നാമം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK43-page-1-system-3.png",
+      "width": 910,
+      "height": 162.06858407079645,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              609
+            ],
+            [
+              616,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                125,
+                169
+              ],
+              [
+                170,
+                197
+              ]
+            ],
+            "2": [
+              [
+                274,
+                322
+              ],
+              [
+                323,
+                347
+              ]
+            ],
+            "3": [
+              [
+                432,
+                479
+              ],
+              [
+                480,
+                504
+              ]
+            ],
+            "4": [
+              [
+                585,
+                635
+              ],
+              [
+                636,
+                660
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                609,
+                "അന്യനെന്ന മേലെഴുത്ത് എന്നേക്കുമായ് മായ്ച്ചുതന്ന"
+              ],
+              [
+                616,
+                885,
+                "ഉന്നതന്റെ വന്ദ്യനാമം"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                609,
+                "കുരുടർക്കും മുടന്തർക്കും കുഷ്ഠരോഗികൾക്കും എല്ലാം"
+              ],
+              [
+                616,
+                885,
+                "വിടുതലെ നൽകും നാമം"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                609,
+                "പാപമറ്റ ജീവിതത്തിൽ മാതൃകയെ കാട്ടിത്തന്ന"
+              ],
+              [
+                616,
+                885,
+                "പാവനമാം പുണ്യനാമം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0043-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Shree Yeshu naamam athishaya naamam\nEzhayenikkimba naamam"
-    },
-    "1": {
-      "manglish": "1.Ellaa naamatthilum melaaya naamam\nBhakthajanam vaazhthum naamam\nEllaa muzhankaalum madangum than thirumunpil\nVallabhathwam ulhlha naamam\n\n\n\n-shree..."
-    },
-    "2": {
-      "manglish": "2.Ennhamilla paapam ennilninnum neekkaan\nEnmel kaninja naamam\nAnyanenna melezhuththu ennekkumaai maaichuthanna\nUnnathantey vandyanaamam\n\n\n\n-shree..."
-    },
-    "3": {
-      "manglish": "3. Bhoothabaaditharkum naanaa vyaadikaarkkum\nMochanam kodukkum naamam\nKurudarkum mudantharkum kushtarogikalhkum ellam\nViduthal nalkunna naamam\n\n\n\n-shree..."
-    },
-    "4": {
-      "manglish": "4. Paapaparihaaram paathakarku nalkaan\nPaaridaththil vanna naamam\nPaapamatta jeevithaththil maathrukaye kaattithanna\nPaavanamaam punhyanaamam\n\n\n\n-shree..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The shared opening is system 1. The selected verse follows across systems 2 and 3."
 }

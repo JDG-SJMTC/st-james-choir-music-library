@@ -17,31 +17,328 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK45-page-1-system-1.png",
       "width": 910,
-      "height": 632.7814569536424,
-      "image": "../../choir/KK-0045-notation-1.jpg",
-      "lanes": []
+      "height": 333.46578366445914,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              165,
+              499
+            ],
+            [
+              507,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                25
+              ],
+              [
+                26,
+                36
+              ]
+            ],
+            "2": [
+              [
+                52,
+                76
+              ],
+              [
+                77,
+                87
+              ]
+            ],
+            "3": [
+              [
+                103,
+                127
+              ],
+              [
+                128,
+                138
+              ]
+            ],
+            "4": [
+              [
+                154,
+                176
+              ],
+              [
+                177,
+                187
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                165,
+                499,
+                "താതനാം എൻ ദൈവമേ!"
+              ],
+              [
+                507,
+                878,
+                "ഹല്ലേലുയ്യാ"
+              ]
+            ],
+            "3": [
+              [
+                165,
+                499,
+                "മാ പരിശുദ്ധാത്മാവേ!"
+              ],
+              [
+                507,
+                878,
+                "ഹല്ലേലുയ്യാ"
+              ]
+            ],
+            "4": [
+              [
+                165,
+                499,
+                "ദൈവമേ ത്രിയേകനേ!"
+              ],
+              [
+                507,
+                878,
+                "ഹല്ലേലുയ്യാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK45-page-1-system-2.png",
+      "width": 910,
+      "height": 145.6401766004415,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              474
+            ],
+            [
+              483,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                25
+              ],
+              [
+                26,
+                43
+              ]
+            ],
+            "2": [
+              [
+                52,
+                76
+              ],
+              [
+                77,
+                94
+              ]
+            ],
+            "3": [
+              [
+                103,
+                127
+              ],
+              [
+                128,
+                145
+              ]
+            ],
+            "4": [
+              [
+                154,
+                176
+              ],
+              [
+                177,
+                194
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                474,
+                "താതനാം എൻ ദൈവമേ!"
+              ],
+              [
+                483,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                474,
+                "മാ പരിശുദ്ധാത്മാവേ!"
+              ],
+              [
+                483,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                474,
+                "ദൈവമേ ത്രിയേകനേ!"
+              ],
+              [
+                483,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK45-page-1-system-3.png",
+      "width": 910,
+      "height": 153.67549668874173,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              453
+            ],
+            [
+              461,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                25
+              ],
+              [
+                26,
+                43
+              ]
+            ],
+            "2": [
+              [
+                52,
+                76
+              ],
+              [
+                77,
+                94
+              ]
+            ],
+            "3": [
+              [
+                103,
+                127
+              ],
+              [
+                128,
+                145
+              ]
+            ],
+            "4": [
+              [
+                154,
+                176
+              ],
+              [
+                177,
+                194
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                453,
+                "താതനാം എൻ ദൈവമേ!"
+              ],
+              [
+                461,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                453,
+                "മാ പരിശുദ്ധാത്മാവേ!"
+              ],
+              [
+                461,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                453,
+                "ദൈവമേ ത്രിയേകനേ!"
+              ],
+              [
+                461,
+                881,
+                "ഹല്ലേലുയ്യാ ആമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0045-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Naathaney en Yeshuvey! halleluyya – Amen (2)"
-    },
-    "2": {
-      "manglish": "2. Thaathanaam en Daivamey! halleluyya – Amen (2)"
-    },
-    "3": {
-      "manglish": "3. Maa parishudhaathmaavey! halleluyya – Amen (2)"
-    },
-    "4": {
-      "manglish": "4. Daivamey Thriyenkaney! halleluyya – Amen (2)\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The score writes three statements. Sing Amen at the ends of systems 2 and 3."
 }

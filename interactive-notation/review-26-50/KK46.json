@@ -4,15 +4,12 @@
   "malTitle": "ഹാലേലുയ്യാ ഹാലേലുയ്യാ",
   "source": "Haaleluyya! -Haaleluyya! - Haaleluyya! - Aaamen\n\n1. Anpu thingeedum nal anantha Pithaavey!\n\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n2. Kripa niranjeedum nal Kristhu Karthaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n3. Vishudhdhi nalkeedum nal Parishudhdhaathmaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n4. Thaatha Suthaathmaavaam Daiva Thriyèkaa\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,189 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK46-page-1-system-1.png",
       "width": 910,
-      "height": 485.46875,
-      "image": "../../choir/KK-0046-notation-1.jpg",
-      "lanes": []
+      "height": 332.109375,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              137,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                137,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                137,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                137,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK46-page-1-system-2.png",
+      "width": 910,
+      "height": 153.359375,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              197
+            ],
+            [
+              208,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                47
+              ],
+              [
+                52,
+                90
+              ]
+            ],
+            "2": [
+              [
+                44,
+                47
+              ],
+              [
+                138,
+                178
+              ]
+            ],
+            "3": [
+              [
+                44,
+                47
+              ],
+              [
+                225,
+                271
+              ]
+            ],
+            "4": [
+              [
+                44,
+                47
+              ],
+              [
+                318,
+                357
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                197,
+                ""
+              ],
+              [
+                208,
+                885,
+                "കൃപ നിറഞ്ഞീടും നൽ ക്രിസ്തു കർത്താവേ!"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                197,
+                ""
+              ],
+              [
+                208,
+                885,
+                "വിശുദ്ധി നൽകീടും നൽ പരിശുദ്ധാത്മാവേ!"
+              ]
+            ],
+            "4": [
+              [
+                105,
+                197,
+                ""
+              ],
+              [
+                208,
+                885,
+                "താതസുതാത്മാവാം ദൈവത്രിയേക!"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0046-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Haaleluyya! -Haaleluyya! - Haaleluyya! - Aaamen"
-    },
-    "1": {
-      "manglish": "1. Anpu thingeedum nal anantha Pithaavey!\n\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
-    },
-    "2": {
-      "manglish": "2. Kripa niranjeedum nal Kristhu Karthaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
-    },
-    "3": {
-      "manglish": "3. Vishudhdhi nalkeedum nal Parishudhdhaathmaavey\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen"
-    },
-    "4": {
-      "manglish": "4. Thaatha Suthaathmaavaam Daiva Thriyèkaa\nHaalèluyya! Haalèluyya! Haalèluyya! Aamen\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The refrain ends at Fine on system 2. Sing the verse phrase twice between the repeat bars, then return to the opening through Fine."
 }
