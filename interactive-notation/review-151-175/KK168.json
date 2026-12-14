@@ -4,15 +4,12 @@
   "malTitle": "നസറായനാകും യേശുനാഥൻ",
   "source": "Nassrayanaakum yeshu naa-dhan - daiva\n\n\nNannanan ezhunnarulheedunnu kripayodinneram\n\n\nNaashamundakkunna paapa naashangalakatti\n\nMaasuvishesha rakshaye mangalamai nalkeeduvaan\n\n-Nassr…\n\n1. Aanhi chertha paadangalhaal anpil nadako-ndu -\nAlivullhathiru kanhkalh chuttum nokkikondu\nKsheenamenye nanmacheyyum thrikarangalh neettikondu\nDevaneethi nivarthichu divya kripa-shobhayode\n\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n\n2. Paaparogangalkku thakka aushadhangal kondu\nPaavappettavarkku nalkaan nanma bali kondu -\nKopamillatha gunhavaan guruvaayudicha paran\nKodi lokangalhkku raajan karunhakkanhkalhullhavan\n\n-Nassr…\n\n3. Paapakushta rogikalhe pakshathodu nokki -\nPakshavaatham neekkum shakthi kaanhichidaan nokki\nShaapa kurudarkku kaazhcha chanthame nalkunnathinum\nChatha paapikalhkku jeevan shakthiyum arulhvathinum\n\n-Nassr…\n\n4. Pedi lajjayullhavare kadakkannhaal nokki -\nPizhacha maa paapikalhe alivodu nokki -\nVaadi nilkkum paapikalhe vilhichu karunhayode\nMahathwam raksha nalkeedan ezhunnarulhunnenpode\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,570 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK168-page-1-system-1.png",
       "width": 910,
-      "height": 1005.4194260485651,
-      "image": "../../choir/KK-0168-notation-1.jpg",
-      "lanes": []
+      "height": 321.4128035320088,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                62
+              ]
+            ],
+            "2": [
+              [
+                0,
+                62
+              ]
+            ],
+            "3": [
+              [
+                0,
+                62
+              ]
+            ],
+            "4": [
+              [
+                0,
+                62
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK168-page-1-system-2.png",
+      "width": 910,
+      "height": 140.61810154525386,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              384
+            ],
+            [
+              391,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                62,
+                83
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "2": [
+              [
+                62,
+                83
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "3": [
+              [
+                62,
+                83
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "4": [
+              [
+                62,
+                83
+              ],
+              [
+                0,
+                29
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                384,
+                ""
+              ],
+              [
+                391,
+                879,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                384,
+                ""
+              ],
+              [
+                391,
+                879,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                384,
+                ""
+              ],
+              [
+                391,
+                879,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK168-page-1-system-3.png",
+      "width": 910,
+      "height": 130.57395143487858,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                86,
+                150
+              ]
+            ],
+            "2": [
+              [
+                86,
+                150
+              ]
+            ],
+            "3": [
+              [
+                86,
+                150
+              ]
+            ],
+            "4": [
+              [
+                86,
+                150
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                878,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                878,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                878,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK168-page-1-system-4.png",
+      "width": 910,
+      "height": 136.60044150110375,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              377
+            ],
+            [
+              384,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                151,
+                174
+              ],
+              [
+                188,
+                234
+              ]
+            ],
+            "2": [
+              [
+                151,
+                174
+              ],
+              [
+                400,
+                442
+              ]
+            ],
+            "3": [
+              [
+                151,
+                174
+              ],
+              [
+                595,
+                636
+              ]
+            ],
+            "4": [
+              [
+                151,
+                174
+              ],
+              [
+                804,
+                846
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                377,
+                ""
+              ],
+              [
+                384,
+                884,
+                "പാപരോഗങ്ങൾക്കു തക്ക ഔഷധങ്ങൾകൊണ്ടു"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                377,
+                ""
+              ],
+              [
+                384,
+                884,
+                "പാപ കുഷ്ഠരോഗികളെ പക്ഷത്തോടെ നോക്കി"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                377,
+                ""
+              ],
+              [
+                384,
+                884,
+                "പേടിലജ്ജയുള്ളവരെ കടക്കണ്ണാൽ നോക്കി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK168-page-1-system-5.png",
+      "width": 910,
+      "height": 132.58278145695365,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              598
+            ],
+            [
+              605,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                235,
+                277
+              ],
+              [
+                278,
+                303
+              ]
+            ],
+            "2": [
+              [
+                443,
+                487
+              ],
+              [
+                488,
+                510
+              ]
+            ],
+            "3": [
+              [
+                637,
+                686
+              ],
+              [
+                687,
+                713
+              ]
+            ],
+            "4": [
+              [
+                847,
+                886
+              ],
+              [
+                887,
+                911
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                598,
+                "പാവപ്പെട്ടവർക്കു നൽകാൻ നന്മ ബലി കൊണ്ടു"
+              ],
+              [
+                605,
+                884,
+                "കോപമില്ലാത്ത ഗുണവാൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                598,
+                "പക്ഷവാതം നീക്കും ശക്തി കാണിച്ചിടാൻ നോക്കി"
+              ],
+              [
+                605,
+                884,
+                "ശാപ കുരുടർക്കു കാഴ്ച"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                598,
+                "പിഴച്ച മാ പാപികളെ അലിവോടു നോക്കി"
+              ],
+              [
+                605,
+                884,
+                "വാടി നിൽക്കും പാപികളെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-151-175/KK168-page-1-system-6.png",
+      "width": 910,
+      "height": 143.63134657836645,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              346
+            ],
+            [
+              353,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                304,
+                329
+              ],
+              [
+                330,
+                375
+              ]
+            ],
+            "2": [
+              [
+                511,
+                531
+              ],
+              [
+                532,
+                581
+              ]
+            ],
+            "3": [
+              [
+                714,
+                738
+              ],
+              [
+                739,
+                790
+              ]
+            ],
+            "4": [
+              [
+                912,
+                932
+              ],
+              [
+                933,
+                980
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                346,
+                "ഗുരുവായുദിച്ച പരൻ"
+              ],
+              [
+                353,
+                884,
+                "കോടി ലോകങ്ങൾക്കു രാജൻ കരുണക്കൺകളുള്ളവൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                346,
+                "ചന്തമേ നൽകുന്നതിന്നും"
+              ],
+              [
+                353,
+                884,
+                "ചത്തപാപികൾക്കു ജീവൻ ശക്തിയും അരുൾവതിന്നും"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                346,
+                "വിളിച്ചു കരുണയോടെ"
+              ],
+              [
+                353,
+                884,
+                "മഹത്വം രക്ഷ നൽകിടാൻ എഴുന്നരുളുന്നൻപോടെ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0168-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Nassrayanaakum yeshu naa-dhan - daiva\n\n\nNannanan ezhunnarulheedunnu kripayodinneram\n\n\nNaashamundakkunna paapa naashangalakatti\n\nMaasuvishesha rakshaye mangalamai nalkeeduvaan\n\n-Nassr…"
-    },
-    "1": {
-      "manglish": "1. Aanhi chertha paadangalhaal anpil nadako-ndu -\nAlivullhathiru kanhkalh chuttum nokkikondu\nKsheenamenye nanmacheyyum thrikarangalh neettikondu\nDevaneethi nivarthichu divya kripa-shobhayode\n\n\n-Nassr…"
-    },
-    "2": {
-      "manglish": "2. Paaparogangalkku thakka aushadhangal kondu\nPaavappettavarkku nalkaan nanma bali kondu -\nKopamillatha gunhavaan guruvaayudicha paran\nKodi lokangalhkku raajan karunhakkanhkalhullhavan\n\n-Nassr…"
-    },
-    "3": {
-      "manglish": "3. Paapakushta rogikalhe pakshathodu nokki -\nPakshavaatham neekkum shakthi kaanhichidaan nokki\nShaapa kurudarkku kaazhcha chanthame nalkunnathinum\nChatha paapikalhkku jeevan shakthiyum arulhvathinum\n\n-Nassr…"
-    },
-    "4": {
-      "manglish": "4. Pedi lajjayullhavare kadakkannhaal nokki -\nPizhacha maa paapikalhe alivodu nokki -\nVaadi nilkkum paapikalhe vilhichu karunhayode\nMahathwam raksha nalkeedan ezhunnarulhunnenpode\n\n-Nassr…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins after the return marking on system 4. Check the later-stanza carryover from system 5 to system 6."
 }
