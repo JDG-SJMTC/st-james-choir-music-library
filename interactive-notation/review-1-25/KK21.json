@@ -4,15 +4,12 @@
   "malTitle": "ഭൂവാസികൾ സർവ്വരുമേ",
   "source": "All people that on earth do dwell\n- Psalms 100\n1. Bhoovaasikalh sarvarumé\nSanthoshamullha swaraththey\nKarthaavinnuyartheeduvin\nAnandaththodey vandippin\n\n2. Yahovaa Daivam ennumey\nNaam alla avan maathramey\nNammey nirmichchu paalichchu\nThan janamaai veendeduththu\n\n3. Than aalayé praveshippin\nAanandaththodey sthuthippin\nSankeerthanangalh paaduvin\nSanthoshaththodey irippin\n\n4. Than sneham nithyamullhathu\nThan kripa sthiramullhathu\nThan vaagdaththangalh okkeyum\nEppozhum thaan nivarththikkum",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,328 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK21-page-1-system-1.png",
       "width": 910,
-      "height": 1174.9618320610687,
-      "image": "../../choir/KK-0021-notation-1.jpg",
-      "lanes": []
+      "height": 466.412213740458,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              158,
+              697
+            ],
+            [
+              704,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                73
+              ],
+              [
+                74,
+                83
+              ]
+            ],
+            "2": [
+              [
+                156,
+                178
+              ],
+              [
+                179,
+                188
+              ]
+            ],
+            "3": [
+              [
+                266,
+                290
+              ],
+              [
+                291,
+                298
+              ]
+            ],
+            "4": [
+              [
+                376,
+                403
+              ],
+              [
+                404,
+                414
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                158,
+                697,
+                "യഹോവാ ദൈവം എന്നുമേ"
+              ],
+              [
+                704,
+                884,
+                "നാം അല്ല"
+              ]
+            ],
+            "3": [
+              [
+                158,
+                697,
+                "തൻ ആലയേ പ്രവേശിപ്പിൻ"
+              ],
+              [
+                704,
+                884,
+                "ആനന്ദ"
+              ]
+            ],
+            "4": [
+              [
+                158,
+                697,
+                "തൻ സ്നേഹം നിത്യമുള്ളത്"
+              ],
+              [
+                704,
+                884,
+                "തൻ കൃപ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK21-page-1-system-2.png",
+      "width": 910,
+      "height": 281.8320610687023,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              468
+            ],
+            [
+              475,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                83,
+                101
+              ],
+              [
+                102,
+                116
+              ]
+            ],
+            "2": [
+              [
+                189,
+                204
+              ],
+              [
+                205,
+                222
+              ]
+            ],
+            "3": [
+              [
+                298,
+                318
+              ],
+              [
+                319,
+                336
+              ]
+            ],
+            "4": [
+              [
+                415,
+                430
+              ],
+              [
+                431,
+                452
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                468,
+                "അവൻ മാത്രമേ"
+              ],
+              [
+                475,
+                887,
+                "നമ്മെ നിർമ്മിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                468,
+                "ത്തോടെ സ്തുതിപ്പിൻ"
+              ],
+              [
+                475,
+                887,
+                "സങ്കീർത്തനങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                468,
+                "സ്ഥിരമുള്ളത്"
+              ],
+              [
+                475,
+                887,
+                "തൻ വാഗ്ദത്തങ്ങൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK21-page-1-system-3.png",
+      "width": 910,
+      "height": 281.8320610687023,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              316
+            ],
+            [
+              323,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                116,
+                126
+              ],
+              [
+                127,
+                151
+              ]
+            ],
+            "2": [
+              [
+                223,
+                233
+              ],
+              [
+                234,
+                261
+              ]
+            ],
+            "3": [
+              [
+                337,
+                345
+              ],
+              [
+                346,
+                371
+              ]
+            ],
+            "4": [
+              [
+                453,
+                460
+              ],
+              [
+                461,
+                490
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                316,
+                "പാലിച്ചു"
+              ],
+              [
+                323,
+                887,
+                "തൻ ജനമായ് വീണ്ടെടുത്തു"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                316,
+                "പാടുവിൻ"
+              ],
+              [
+                323,
+                887,
+                "സന്തോഷത്തോടെ ഇരിപ്പിൻ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                316,
+                "ഒക്കെയും"
+              ],
+              [
+                323,
+                887,
+                "എപ്പോഴും താൻ നിവർത്തിക്കും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0021-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "All people that on earth do dwell\n- Psalms 100"
-    },
-    "1": {
-      "manglish": "1. Bhoovaasikalh sarvarumé\nSanthoshamullha swaraththey\nKarthaavinnuyartheeduvin\nAnandaththodey vandippin"
-    },
-    "2": {
-      "manglish": "2. Yahovaa Daivam ennumey\nNaam alla avan maathramey\nNammey nirmichchu paalichchu\nThan janamaai veendeduththu"
-    },
-    "3": {
-      "manglish": "3. Than aalayé praveshippin\nAanandaththodey sthuthippin\nSankeerthanangalh paaduvin\nSanthoshaththodey irippin"
-    },
-    "4": {
-      "manglish": "4. Than sneham nithyamullhathu\nThan kripa sthiramullhathu\nThan vaagdaththangalh okkeyum\nEppozhum thaan nivarththikkum"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the later-stanza carryovers at the start of both systems 2 and 3."
 }

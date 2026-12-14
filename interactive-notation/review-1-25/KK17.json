@@ -19,37 +19,557 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK17-page-1-system-1.png",
       "width": 910,
-      "height": 758.1657458563536,
-      "image": "../../choir/KK-0017-notation-1.jpg",
-      "lanes": []
+      "height": 333.83425414364643,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              624
+            ],
+            [
+              630,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                24
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "2": [
+              [
+                144,
+                163
+              ],
+              [
+                164,
+                181
+              ]
+            ],
+            "3": [
+              [
+                290,
+                317
+              ],
+              [
+                318,
+                329
+              ]
+            ],
+            "4": [
+              [
+                434,
+                456
+              ],
+              [
+                434,
+                445
+              ]
+            ],
+            "5": [
+              [
+                577,
+                606
+              ],
+              [
+                607,
+                617
+              ]
+            ],
+            "6": [
+              [
+                725,
+                755
+              ],
+              [
+                756,
+                768
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                624,
+                "ദൈവദൂതസൈന്യം"
+              ],
+              [
+                630,
+                883,
+                "നിന്നെ നമിക്കുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                144,
+                624,
+                "മഹാദേവാ! മക്കൾ ഞങ്ങൾ"
+              ],
+              [
+                630,
+                883,
+                "തിരുമുമ്പിൽ"
+              ]
+            ],
+            "4": [
+              [
+                144,
+                624,
+                "നിന്നെപ്പോലോർ ധനമില്ല"
+              ],
+              [
+                630,
+                883,
+                "നിന്നെപ്പോലോർ"
+              ]
+            ],
+            "5": [
+              [
+                144,
+                624,
+                "പൊന്നുനാഥാ! പൊന്നുനാഥാ!"
+              ],
+              [
+                630,
+                883,
+                "നിൻമുഖം"
+              ]
+            ],
+            "6": [
+              [
+                144,
+                624,
+                "ഭക്തന്മാരേ! രാപ്പകൽ നാം"
+              ],
+              [
+                630,
+                883,
+                "തിരുമുമ്പിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK17-page-1-system-2.png",
+      "width": 910,
+      "height": 141.77900552486187,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              365
+            ],
+            [
+              374,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                41,
+                51
+              ],
+              [
+                56,
+                78
+              ]
+            ],
+            "2": [
+              [
+                182,
+                194
+              ],
+              [
+                199,
+                224
+              ]
+            ],
+            "3": [
+              [
+                330,
+                341
+              ],
+              [
+                346,
+                366
+              ]
+            ],
+            "4": [
+              [
+                469,
+                479
+              ],
+              [
+                484,
+                509
+              ]
+            ],
+            "5": [
+              [
+                618,
+                634
+              ],
+              [
+                639,
+                665
+              ]
+            ],
+            "6": [
+              [
+                768,
+                781
+              ],
+              [
+                786,
+                808
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                365,
+                "പരിശുദ്ധാ!"
+              ],
+              [
+                374,
+                884,
+                "ദോഷികളാം ഞങ്ങളതിനെ"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                365,
+                "വണങ്ങുന്നു"
+              ],
+              [
+                374,
+                884,
+                "മാരിപോലിന്നനുഗ്രഹം"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                365,
+                "സുഖമില്ല"
+              ],
+              [
+                374,
+                884,
+                "എന്നെന്നേക്കും നിൻമുഖത്തിൽ"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                365,
+                "കണ്ടാനന്ദിപ്പാൻ"
+              ],
+              [
+                374,
+                884,
+                "സ്വർഗ്ഗദേശത്തെന്നു വന്നു"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                365,
+                "ആരാധിപ്പാൻ"
+              ],
+              [
+                374,
+                884,
+                "എത്രവേഗം വാനരാജ്യേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK17-page-1-system-3.png",
+      "width": 910,
+      "height": 127.70165745856353,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              409
+            ],
+            [
+              416,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                78,
+                87
+              ],
+              [
+                88,
+                116
+              ]
+            ],
+            "2": [
+              [
+                224,
+                234
+              ],
+              [
+                235,
+                264
+              ]
+            ],
+            "3": [
+              [
+                367,
+                376
+              ],
+              [
+                377,
+                406
+              ]
+            ],
+            "4": [
+              [
+                510,
+                520
+              ],
+              [
+                521,
+                552
+              ]
+            ],
+            "5": [
+              [
+                665,
+                675
+              ],
+              [
+                676,
+                704
+              ]
+            ],
+            "6": [
+              [
+                809,
+                817
+              ],
+              [
+                818,
+                849
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                409,
+                "ന്തുള്ളു"
+              ],
+              [
+                416,
+                883,
+                "ഓർത്താൽ നിന്റെ നാമം"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                409,
+                "നൽകണം"
+              ],
+              [
+                416,
+                883,
+                "സർവ്വ ഖേദവും തീർത്തു"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                409,
+                "വാഴുവാൻ"
+              ],
+              [
+                416,
+                883,
+                "ദാസർക്കനുവാദം തന്നു"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                409,
+                "ചേർന്നിടും"
+              ],
+              [
+                416,
+                883,
+                "ലോകസങ്കടങ്ങളൊഴി"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                409,
+                "പോയിടാം"
+              ],
+              [
+                416,
+                883,
+                "സർവ്വസമ്മോദവും ലഭിച്ചെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK17-page-1-system-4.png",
+      "width": 910,
+      "height": 154.85082872928177,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                117,
+                139
+              ]
+            ],
+            "2": [
+              [
+                265,
+                285
+              ]
+            ],
+            "3": [
+              [
+                407,
+                429
+              ]
+            ],
+            "4": [
+              [
+                553,
+                572
+              ]
+            ],
+            "5": [
+              [
+                704,
+                720
+              ]
+            ],
+            "6": [
+              [
+                849,
+                867
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                877,
+                "ചൊല്ലിടാനും പോരായേ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                877,
+                "നീ ഞങ്ങൾക്കാകണം"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                877,
+                "മാറിൽ ചേർക്കണം"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                877,
+                "ഞ്ഞങ്ങു വാഴുവാൻ"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                877,
+                "ന്നും പാർത്തിടാം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0017-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Mannavaney mahonnatha Ninney njangalh vandikunnu\n    Eedharayil Neeyozhinjillaarumey -njangalh-\n    kkashrayamaai mèlilum Nee maathramey"
-    },
-    "2": {
-      "manglish": "2. Daivadootha sainyam Ninney namikkunnu parishudhdha\n    Doshikalhaam njangalhathinenthullhu -orththaal-\n    Nintey naamam chollidaanum poraayé"
-    },
-    "3": {
-      "manglish": "3. Mahaadeva! makkalh njangalh Thirumunbil vanhangunnu\n    Maaripolinnanugraham nalkenham -Sarva-\n    khedavum theerthu Nee njangalhkkaakenham"
-    },
-    "4": {
-      "manglish": "4. Ninneppolor dhanamilla Ninneppolor sukhamilla\n    Ennennekum Ninmukhaththil vaazhuvaan -daasar-\n    kkanuvaadam thannu maarvil cherkkenham"
-    },
-    "5": {
-      "manglish": "5. Ponnu Naathaa! ponnu Naathaa! Nin mukham kandaanandippaan\n    Swarggadeshaththennu vannuchernnidum -Loka-\n    Sankadangalhozhinjangu vaazhuvaan"
-    },
-    "6": {
-      "manglish": "6. Bhakthanmaarey! raappakal naam Thirumunbil-aaraadhippaan\n    Ethravegam vaanaraajye poyidaam - Sarvva\n    Sammodavum labhichennum paartheedaam\n       (Muthampakkal  Kochukunju Upadeshi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The repeat begins midway through system 3. Follow the printed first and second endings on system 4."
 }

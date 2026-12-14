@@ -4,7 +4,7 @@
   "malTitle": "സേനയിൻ യഹോവയേ നീ",
   "source": "Senayin Yehovaye! Nee\nVaanasenayodezhunna-\nllhenhamey shaalemil\n\nSeenayenna maamalayil\nVaanasenayodezhunna   -Senayin...\n\n1.Heenaraamee-maanavaril\nMaanasam kaninjaho\nMaanuvelaney thannoru\nPraanhanaayakaa Inneram..       -Senayin…\n\n2.  Shalomon panhinjathaam de-\nVaalayaththilannannu-\nkoolamodezhunna yisra-\nyelin Daivame! Inneram -\n      -Senayin...\n\n3. Naalu jeevikalhodoru\nNaalu mooppanmaar madhye\nMamahathwamodaho sim-\nhaasana sthanaayivaazhum       -Senayin...\n\n4.Yeshaya pravaachakan ka-\nndaalayaththilullhathaaya\nMechchamoduyarnnathaa m sim-\nhaasana sthaneyinneram\n      -Senayin...\n\n5.Aarhu chirhakullha sraapha-\ndoothasanghamaakave ya-\nangaarthu paattucholli sarva\nNaalhilum sthuthikkunnoru        -Senayin...\n\n6. Nèraay ninnaathmaavurachcha\nkurullhoru cholkalhaal nin\nAalayam chernnengalh paattu\npaadum-kettanugrahippaan       -Senayin...\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -13,7 +13,13 @@
     6
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 6",
+    "2": "Stanza 2 of 6",
+    "3": "Stanza 3 of 6",
+    "4": "Stanza 4 of 6",
+    "5": "Stanza 5 of 6",
+    "6": "Stanza 6 of 6"
   },
   "tunes": [
     1,
@@ -23,49 +29,1007 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-1-25/KK19-page-1-system-1.png",
       "width": 910,
-      "height": 786.3204419889503,
-      "image": "../../choir/KK-0019-notation-1.jpg",
-      "lanes": []
+      "height": 336.8508287292818,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                124,
+                150
+              ]
+            ],
+            "2": [
+              [
+                235,
+                261
+              ]
+            ],
+            "3": [
+              [
+                354,
+                378
+              ]
+            ],
+            "4": [
+              [
+                468,
+                492
+              ]
+            ],
+            "5": [
+              [
+                592,
+                619
+              ]
+            ],
+            "6": [
+              [
+                722,
+                749
+              ]
+            ],
+            "9": [
+              [
+                0,
+                27
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                143,
+                885,
+                "ഹീനരാമീമാനവരിൽ മാ"
+              ]
+            ],
+            "2": [
+              [
+                143,
+                885,
+                "ശാലോമോൻ പണിഞ്ഞതാം"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                885,
+                "നാലു ജീവികളോടാരു- നാ"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                885,
+                "എശയാ പ്രവാചകൻ ക-"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                885,
+                "ആറു ചിറകുള്ള സ്രാഫ-"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                885,
+                "നേരായ് നിന്നാത്മാവുറച്ച"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-1-25/KK19-page-1-system-2.png",
+      "width": 910,
+      "height": 118.65193370165746,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                150,
+                173
+              ]
+            ],
+            "2": [
+              [
+                262,
+                293
+              ]
+            ],
+            "3": [
+              [
+                378,
+                410
+              ]
+            ],
+            "4": [
+              [
+                493,
+                526
+              ]
+            ],
+            "5": [
+              [
+                620,
+                649
+              ]
+            ],
+            "6": [
+              [
+                750,
+                780
+              ]
+            ],
+            "9": [
+              [
+                27,
+                58
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                883,
+                "നസം കനിഞ്ഞഹോ മാനുവേ"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                883,
+                "ദേവാലയത്തിലനനു- കൂലമോടെഴു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                883,
+                "ലുമൂപ്പന്മാർ മദ്ധ്യേ മാമഹത്വ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                883,
+                "ണ്ടാലയത്തിലുള്ളതായ മെച്ച"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                883,
+                "ദൂതസംഘമാകവെയ- ങ്ങാർ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                883,
+                "കുറുള്ളൊരു ചൊൽകൾഹാൽ നിൻ ആല"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-1-25/KK19-page-1-system-3.png",
+      "width": 910,
+      "height": 138.76243093922653,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              406
+            ],
+            [
+              413,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                173,
+                187
+              ],
+              [
+                188,
+                203
+              ]
+            ],
+            "2": [
+              [
+                293,
+                306
+              ],
+              [
+                307,
+                321
+              ]
+            ],
+            "3": [
+              [
+                410,
+                421
+              ],
+              [
+                422,
+                429
+              ]
+            ],
+            "4": [
+              [
+                526,
+                547
+              ],
+              [
+                548,
+                555
+              ]
+            ],
+            "5": [
+              [
+                649,
+                672
+              ],
+              [
+                673,
+                682
+              ]
+            ],
+            "6": [
+              [
+                780,
+                804
+              ],
+              [
+                805,
+                812
+              ]
+            ],
+            "9": [
+              [
+                58,
+                63
+              ],
+              [
+                65,
+                81
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                107,
+                406,
+                "ലനെ തന്നോരു"
+              ],
+              [
+                413,
+                884,
+                "പ്രാണനായകാ!"
+              ]
+            ],
+            "2": [
+              [
+                107,
+                406,
+                "ന്ന യിസ്ര-"
+              ],
+              [
+                413,
+                884,
+                "യേലിൻ ദൈവമേ!"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                406,
+                "മോടഹോ സിം-"
+              ],
+              [
+                413,
+                884,
+                "ഹാസന"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                406,
+                "മോടുയർന്നതാം സിം-"
+              ],
+              [
+                413,
+                884,
+                "ഹാസന"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                406,
+                "ത്തു പാട്ടുചൊല്ലി സർവ്വ-"
+              ],
+              [
+                413,
+                884,
+                "നാളിലും"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                406,
+                "യം ചേർന്നെങ്ങൾ പാട്ടു"
+              ],
+              [
+                413,
+                884,
+                "പാടും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-1-25/KK19-page-1-system-4.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                204,
+                213
+              ]
+            ],
+            "2": [
+              [
+                322,
+                331
+              ]
+            ],
+            "3": [
+              [
+                430,
+                446
+              ]
+            ],
+            "4": [
+              [
+                556,
+                570
+              ]
+            ],
+            "5": [
+              [
+                683,
+                698
+              ]
+            ],
+            "6": [
+              [
+                812,
+                829
+              ]
+            ],
+            "9": [
+              [
+                81,
+                106
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                107,
+                884,
+                "ഇന്നേരം"
+              ]
+            ],
+            "2": [
+              [
+                107,
+                884,
+                "ഇന്നേരം"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                884,
+                "സ്ഥനായ് വാഴും"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                884,
+                "സ്ഥനേയിന്നേരം"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                884,
+                "സ്തുതിക്കുന്നോരു"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                884,
+                "കേട്ടനുഗ്രഹിപ്പാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 5,
+      "image": "../review-1-25/KK19-page-2-system-1.png",
       "width": 910,
-      "height": 784.1703539823009,
-      "image": "../../choir/KK-0019-notation-2.jpg",
-      "lanes": []
+      "height": 330.17699115044246,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                124,
+                150
+              ]
+            ],
+            "2": [
+              [
+                235,
+                261
+              ]
+            ],
+            "3": [
+              [
+                354,
+                378
+              ]
+            ],
+            "4": [
+              [
+                468,
+                492
+              ]
+            ],
+            "5": [
+              [
+                592,
+                619
+              ]
+            ],
+            "6": [
+              [
+                722,
+                749
+              ]
+            ],
+            "9": [
+              [
+                0,
+                27
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                143,
+                885,
+                "ഹീനരാമീമാനവരിൽ മാ"
+              ]
+            ],
+            "2": [
+              [
+                143,
+                885,
+                "ശാലോമോൻ പണിഞ്ഞതാം"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                885,
+                "നാലു ജീവികളോടാരു- നാ"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                885,
+                "എശയാ പ്രവാചകൻ ക-"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                885,
+                "ആറു ചിറകുള്ള സ്രാഫ-"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                885,
+                "നേരായ് നിന്നാത്മാവുറച്ച"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-1-25/KK19-page-2-system-2.png",
+      "width": 910,
+      "height": 129.85619469026548,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                150,
+                173
+              ]
+            ],
+            "2": [
+              [
+                262,
+                293
+              ]
+            ],
+            "3": [
+              [
+                378,
+                410
+              ]
+            ],
+            "4": [
+              [
+                493,
+                526
+              ]
+            ],
+            "5": [
+              [
+                620,
+                649
+              ]
+            ],
+            "6": [
+              [
+                750,
+                780
+              ]
+            ],
+            "9": [
+              [
+                27,
+                58
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                883,
+                "നസം കനിഞ്ഞഹോ മാനുവേ"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                883,
+                "ദേവാലയത്തിലനനു- കൂലമോടെഴു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                883,
+                "ലുമൂപ്പന്മാർ മദ്ധ്യേ മാമഹത്വ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                883,
+                "ണ്ടാലയത്തിലുള്ളതായ മെച്ച"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                883,
+                "ദൂതസംഘമാകവെയ- ങ്ങാർ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                883,
+                "കുറുള്ളൊരു ചൊൽകൾഹാൽ നിൻ ആല"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-1-25/KK19-page-2-system-3.png",
+      "width": 910,
+      "height": 140.92920353982302,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              406
+            ],
+            [
+              413,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                173,
+                187
+              ],
+              [
+                188,
+                203
+              ]
+            ],
+            "2": [
+              [
+                293,
+                306
+              ],
+              [
+                307,
+                321
+              ]
+            ],
+            "3": [
+              [
+                410,
+                421
+              ],
+              [
+                422,
+                429
+              ]
+            ],
+            "4": [
+              [
+                526,
+                547
+              ],
+              [
+                548,
+                555
+              ]
+            ],
+            "5": [
+              [
+                649,
+                672
+              ],
+              [
+                673,
+                682
+              ]
+            ],
+            "6": [
+              [
+                780,
+                804
+              ],
+              [
+                805,
+                812
+              ]
+            ],
+            "9": [
+              [
+                58,
+                63
+              ],
+              [
+                65,
+                81
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                107,
+                406,
+                "ലനെ തന്നോരു"
+              ],
+              [
+                413,
+                884,
+                "പ്രാണനായകാ!"
+              ]
+            ],
+            "2": [
+              [
+                107,
+                406,
+                "ന്ന യിസ്ര-"
+              ],
+              [
+                413,
+                884,
+                "യേലിൻ ദൈവമേ!"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                406,
+                "മോടഹോ സിം-"
+              ],
+              [
+                413,
+                884,
+                "ഹാസന"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                406,
+                "മോടുയർന്നതാം സിം-"
+              ],
+              [
+                413,
+                884,
+                "ഹാസന"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                406,
+                "ത്തു പാട്ടുചൊല്ലി സർവ്വ-"
+              ],
+              [
+                413,
+                884,
+                "നാളിലും"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                406,
+                "യം ചേർന്നെങ്ങൾ പാട്ടു"
+              ],
+              [
+                413,
+                884,
+                "പാടും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-1-25/KK19-page-2-system-4.png",
+      "width": 910,
+      "height": 144.95575221238937,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                204,
+                213
+              ]
+            ],
+            "2": [
+              [
+                322,
+                331
+              ]
+            ],
+            "3": [
+              [
+                430,
+                446
+              ]
+            ],
+            "4": [
+              [
+                556,
+                570
+              ]
+            ],
+            "5": [
+              [
+                683,
+                698
+              ]
+            ],
+            "6": [
+              [
+                812,
+                829
+              ]
+            ],
+            "9": [
+              [
+                81,
+                106
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                107,
+                884,
+                "ഇന്നേരം"
+              ]
+            ],
+            "2": [
+              [
+                107,
+                884,
+                "ഇന്നേരം"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                884,
+                "സ്ഥനായ് വാഴും"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                884,
+                "സ്ഥനേയിന്നേരം"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                884,
+                "സ്തുതിക്കുന്നോരു"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                884,
+                "കേട്ടനുഗ്രഹിപ്പാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0019-malayalam-1.jpg",
-    "../../choir/KK-0019-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Senayin Yehovaye! Nee\nVaanasenayodezhunna-\nllhenhamey shaalemil\n\nSeenayenna maamalayil\nVaanasenayodezhunna   -Senayin..."
-    },
-    "1": {
-      "manglish": "1.Heenaraamee-maanavaril\nMaanasam kaninjaho\nMaanuvelaney thannoru\nPraanhanaayakaa Inneram..       -Senayin…"
-    },
-    "2": {
-      "manglish": "2.  Shalomon panhinjathaam de-\nVaalayaththilannannu-\nkoolamodezhunna yisra-\nyelin Daivame! Inneram -\n      -Senayin..."
-    },
-    "3": {
-      "manglish": "3. Naalu jeevikalhodoru\nNaalu mooppanmaar madhye\nMamahathwamodaho sim-\nhaasana sthanaayivaazhum       -Senayin..."
-    },
-    "4": {
-      "manglish": "4.Yeshaya pravaachakan ka-\nndaalayaththilullhathaaya\nMechchamoduyarnnathaa m sim-\nhaasana sthaneyinneram\n      -Senayin..."
-    },
-    "5": {
-      "manglish": "5.Aarhu chirhakullha sraapha-\ndoothasanghamaakave ya-\nangaarthu paattucholli sarva\nNaalhilum sthuthikkunnoru        -Senayin..."
-    },
-    "6": {
-      "manglish": "6. Nèraay ninnaathmaavurachcha\nkurullhoru cholkalhaal nin\nAalayam chernnengalh paattu\npaadum-kettanugrahippaan       -Senayin...\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the refrain in either tune. The return ends at Fine on system 3. Check the later-stanza word breaks."
 }
