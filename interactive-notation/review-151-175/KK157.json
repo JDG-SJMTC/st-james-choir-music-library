@@ -4,7 +4,6 @@
   "malTitle": "ജീവനായകനെ മനുവേലേ",
   "source": "Jeevanaayakane manuvele! En-en-en-en\n\n1. Jeevakripayin nija viyarppuvellham ente\nMelozhichu paapathil ninnunharthi\nNaaviloru puthiya praarthanaye pakarnna\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n2. Thannuyirinniripathaam rudhiram thanni-\nLlennumirikkushnham thannenikku\nEnnuyiril maruvum maranhavishamozhicha\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n3. Vishudhi varumaarhu thannaathmaavenikku nalki-\nttashudhamaamirulhennil ninnakatti\nVishwasam prathyaasha snehamente hridayathil thanna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n4. Uyirthu marhiyakku prathyakshamaaya po-lippaa-\npiyaamennulhil prathyakshamaayavan\nOzhukum sneham vaakkaallennullhamokkeyum kavarhnna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n5. Thannude jadathodumasthiyodumonnaa-yenne\nEnnum piriyaathe vannham cherthukondavan\nThannullham thurhannu manamellamennodarhiyicha-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n6. Aadhikalhaalenne kaakkunnavan bhaksha-\nNhaadhikalh thanny nithyam pottunnavan\nNeethi vazhiyilenne nadathikkonduvarunna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n7. Njanavanum avanenikkum swantham\nNjan avanozhike mattareyume-\nNoonamarhiyunnillavanenikkellaamaaya-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -13,9 +12,7 @@
     6,
     7
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -23,44 +20,699 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK157-page-1-system-1.png",
       "width": 910,
-      "height": 756.1546961325967,
-      "image": "../../choir/KK-0157-notation-1.jpg",
-      "lanes": []
+      "height": 322.77348066298345,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              455
+            ],
+            [
+              468,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "2": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "3": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "4": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "5": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "6": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ],
+            "7": [
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                21
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                145,
+                455,
+                ""
+              ],
+              [
+                468,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK157-page-1-system-2.png",
+      "width": 910,
+      "height": 137.75690607734808,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              332
+            ],
+            [
+              340,
+              603
+            ],
+            [
+              615,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                41,
+                59
+              ]
+            ],
+            "2": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                190,
+                207
+              ]
+            ],
+            "3": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                335,
+                354
+              ]
+            ],
+            "4": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                504,
+                522
+              ]
+            ],
+            "5": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                672,
+                690
+              ]
+            ],
+            "6": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                837,
+                853
+              ]
+            ],
+            "7": [
+              [
+                21,
+                36
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                991,
+                1007
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "തന്നുയിരിന്നിരി"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "വിശുദ്ധി വരുമാറു"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "ഉയിർത്തു മറിയയ്ക്കു"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "തന്നുടെ ജഡത്തോടു"
+              ]
+            ],
+            "6": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "ആധികളൊഴിച്ചെന്നെ"
+              ]
+            ],
+            "7": [
+              [
+                115,
+                332,
+                ""
+              ],
+              [
+                340,
+                603,
+                ""
+              ],
+              [
+                615,
+                880,
+                "ഞാനവനും അവനെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK157-page-1-system-3.png",
+      "width": 910,
+      "height": 134.7403314917127,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                114
+              ]
+            ],
+            "2": [
+              [
+                207,
+                261
+              ]
+            ],
+            "3": [
+              [
+                355,
+                416
+              ]
+            ],
+            "4": [
+              [
+                523,
+                585
+              ]
+            ],
+            "5": [
+              [
+                690,
+                753
+              ]
+            ],
+            "6": [
+              [
+                854,
+                914
+              ]
+            ],
+            "7": [
+              [
+                1007,
+                1051
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                875,
+                "പ്പതാം രുധിരം തന്നി- ലെന്നുമിരിക്കുമുഷ്ണം തന്നെനിക്കു"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                875,
+                "തന്നാത്മാവെനിക്കു നൽകി- ട്ടശുദ്ധമാമിരുളെന്നിൽ നിന്നകറ്റി"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                875,
+                "പ്രത്യക്ഷമായപോലിപ്പാ- പിയാമെന്നുള്ളത്തിൽ പ്രത്യക്ഷമായവൻ"
+              ]
+            ],
+            "5": [
+              [
+                116,
+                875,
+                "മസ്ഥിയോടുമൊന്നായെന്നെ എന്നും പിരിയാതെവണ്ണം ചേർത്തുകൊണ്ടവൻ"
+              ]
+            ],
+            "6": [
+              [
+                116,
+                875,
+                "കാക്കുന്നവൻ ഭക്ഷ- ണാദികൾ തന്നു നിത്യം പോറ്റുന്നവൻ"
+              ]
+            ],
+            "7": [
+              [
+                116,
+                875,
+                "നിക്കുമെന്നും സ്വന്തം ഞാനവനൊഴികെ മറ്റാരെയുമേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK157-page-1-system-4.png",
+      "width": 910,
+      "height": 160.88397790055248,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              594
+            ],
+            [
+              604,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                115,
+                154
+              ],
+              [
+                155,
+                172
+              ]
+            ],
+            "2": [
+              [
+                262,
+                300
+              ],
+              [
+                301,
+                318
+              ]
+            ],
+            "3": [
+              [
+                417,
+                469
+              ],
+              [
+                470,
+                487
+              ]
+            ],
+            "4": [
+              [
+                586,
+                637
+              ],
+              [
+                638,
+                655
+              ]
+            ],
+            "5": [
+              [
+                754,
+                801
+              ],
+              [
+                802,
+                819
+              ]
+            ],
+            "6": [
+              [
+                915,
+                956
+              ],
+              [
+                957,
+                974
+              ]
+            ],
+            "7": [
+              [
+                1052,
+                1089
+              ],
+              [
+                1090,
+                1107
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                594,
+                "എന്നുയിരിൽ മരുവും മരണവിഷമൊഴിച്ച-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                594,
+                "വിശ്വാസം, പ്രത്യാശ, സ്നേഹമെന്റെ ഹൃദയത്തിൽ തന്ന-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                594,
+                "ഒഴുകും സ്നേഹവാക്കാലെന്നുള്ളമൊക്കെയും കവർന്ന-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ],
+            "5": [
+              [
+                116,
+                594,
+                "തന്നുള്ളം തുറന്നു മനമെല്ലാമെന്നോടറിയിച്ച-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ],
+            "6": [
+              [
+                116,
+                594,
+                "നീതിവഴിയിലെന്നെ നടത്തിക്കൊണ്ടു വരുന്ന-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ],
+            "7": [
+              [
+                116,
+                594,
+                "നൂനമറിയുന്നില്ലവനെനിക്കെല്ലാമായ-"
+              ],
+              [
+                604,
+                877,
+                "-വൻ എൻ എൻ എൻ എൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0157-malayalam-1.jpg",
-    "../../choir/KK-0157-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Jeevanaayakane manuvele! En-en-en-en"
-    },
-    "1": {
-      "manglish": "1. Jeevakripayin nija viyarppuvellham ente\nMelozhichu paapathil ninnunharthi\nNaaviloru puthiya praarthanaye pakarnna\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "2": {
-      "manglish": "2. Thannuyirinniripathaam rudhiram thanni-\nLlennumirikkushnham thannenikku\nEnnuyiril maruvum maranhavishamozhicha\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "3": {
-      "manglish": "3. Vishudhi varumaarhu thannaathmaavenikku nalki-\nttashudhamaamirulhennil ninnakatti\nVishwasam prathyaasha snehamente hridayathil thanna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "4": {
-      "manglish": "4. Uyirthu marhiyakku prathyakshamaaya po-lippaa-\npiyaamennulhil prathyakshamaayavan\nOzhukum sneham vaakkaallennullhamokkeyum kavarhnna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "5": {
-      "manglish": "5. Thannude jadathodumasthiyodumonnaa-yenne\nEnnum piriyaathe vannham cherthukondavan\nThannullham thurhannu manamellamennodarhiyicha-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "6": {
-      "manglish": "6. Aadhikalhaalenne kaakkunnavan bhaksha-\nNhaadhikalh thanny nithyam pottunnavan\nNeethi vazhiyilenne nadathikkonduvarunna-\nVan - en-en-en-en\n\n\n\n\n-jeeva…"
-    },
-    "7": {
-      "manglish": "7. Njanavanum avanenikkum swantham\nNjan avanozhike mattareyume-\nNoonamarhiyunnillavanenikkellaamaaya-\nVan - en-en-en-en\n\n\n\n\n-jeeva…\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins at the end of system 2. Check the later-stanza pickups and word breaks at the start of system 3."
 }
