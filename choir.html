@@ -4,6 +4,13 @@
   const match = /^KK-0([0-9]{3})$/.exec(id);
   if (!match) return;
   const song = Number(match[1]);
+  if (song >= 100 && song <= 199) {
+    const viewer = song === 113 || song === 150
+      ? `KK${song}-Malayalam-and-Manglish.html?from=library`
+      : `review-251-300/view.html?song=${song}&from=library`;
+    location.replace(`interactive-notation/${viewer}`);
+    return;
+  }
   if (song >= 200 && song <= 299) {
     const viewer = song <= 250
       ? `review-200-299/view.html?song=${song}&from=library`
