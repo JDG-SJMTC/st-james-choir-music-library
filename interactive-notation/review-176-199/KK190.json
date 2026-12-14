@@ -4,11 +4,14 @@
   "malTitle": "വിശുദ്ധാത്മാവേ വരിക",
   "source": "Vishudhaathmaave! Varika doshiyaam en nejil vasikka!\nNin hitham ethra arinjaalum paapame\nNithyam cheythidunnu njan - enmel\nNee kadaakshikenham allenkil paapi njan\nNithya chaavinnirayaam\n          -vishu…\nPaapiyaamen moolam paadupetten yeshu\nPaaril marichathine - pala\nPraavashyam paapimarhannu maa paapangalh\nPakshamai cheythu poyen             -vishu…\nJeevanundennoru naamame ullhennil\nJeevanille parane - bhavaan\nKaivittaal paapi njan chaavanidayaame\nKopichupo-karuthe\n\n          -vishu…\n\nNinnodapakshichu vandanam cheyvaanum\nNin sathyam kelhpathinum - maannyam\nEnnil palappozhum - vannupoye, kshama-\nThannu nee vanneeduka\n          -vishu…\nEe loka maayayil kaalam kazhichu njaan\nMel lokathe marhannen - ini\nAaloka kaaryangalh chinthippathinu nee\nAagraham thanneeduka\n          -vishu…\nKallu polullha en vallatha nenjine\nNallavanhamurukki - ullha\nVallaatha chinthakalh neekki ennullhil nee\nPallhikondeedanhame\n          -vishu…\n\n\n\n          (Rev. T. Koshy)",
   "stanzas": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
   ],
-  "stanzaLabels": {
-    "1": "Full lyrics"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -16,22 +19,853 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK190-page-1-system-1.png",
       "width": 910,
-      "height": 1096.6152149944874,
-      "image": "../../choir/KK-0190-notation-1.jpg",
-      "lanes": []
+      "height": 327.07828004410146,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                40
+              ]
+            ],
+            "2": [
+              [
+                0,
+                40
+              ]
+            ],
+            "3": [
+              [
+                0,
+                40
+              ]
+            ],
+            "4": [
+              [
+                0,
+                40
+              ]
+            ],
+            "5": [
+              [
+                0,
+                40
+              ]
+            ],
+            "6": [
+              [
+                0,
+                40
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK190-page-1-system-2.png",
+      "width": 910,
+      "height": 141.46637265711135,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              470
+            ],
+            [
+              479,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "2": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "3": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "4": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "5": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "6": [
+              [
+                40,
+                52
+              ],
+              [
+                25,
+                40
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                470,
+                ""
+              ],
+              [
+                479,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                470,
+                ""
+              ],
+              [
+                479,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                470,
+                ""
+              ],
+              [
+                479,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                470,
+                ""
+              ],
+              [
+                479,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                111,
+                470,
+                ""
+              ],
+              [
+                479,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK190-page-1-system-3.png",
+      "width": 910,
+      "height": 143.47298787210585,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              685
+            ],
+            [
+              694,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                52
+              ],
+              [
+                53,
+                63
+              ]
+            ],
+            "2": [
+              [
+                40,
+                52
+              ],
+              [
+                204,
+                212
+              ]
+            ],
+            "3": [
+              [
+                40,
+                52
+              ],
+              [
+                353,
+                360
+              ]
+            ],
+            "4": [
+              [
+                40,
+                52
+              ],
+              [
+                491,
+                498
+              ]
+            ],
+            "5": [
+              [
+                40,
+                52
+              ],
+              [
+                643,
+                650
+              ]
+            ],
+            "6": [
+              [
+                40,
+                52
+              ],
+              [
+                788,
+                797
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                685,
+                ""
+              ],
+              [
+                694,
+                882,
+                "പാപിയാ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                685,
+                ""
+              ],
+              [
+                694,
+                882,
+                "ജീവനു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                685,
+                ""
+              ],
+              [
+                694,
+                882,
+                "നിന്നോട"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                685,
+                ""
+              ],
+              [
+                694,
+                882,
+                "ഈലോക"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                685,
+                ""
+              ],
+              [
+                694,
+                882,
+                "കല്ലുപോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK190-page-1-system-4.png",
+      "width": 910,
+      "height": 145.47960308710034,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              555
+            ],
+            [
+              561,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                64,
+                88
+              ],
+              [
+                89,
+                109
+              ]
+            ],
+            "2": [
+              [
+                212,
+                240
+              ],
+              [
+                241,
+                260
+              ]
+            ],
+            "3": [
+              [
+                360,
+                386
+              ],
+              [
+                387,
+                404
+              ]
+            ],
+            "4": [
+              [
+                498,
+                527
+              ],
+              [
+                528,
+                552
+              ]
+            ],
+            "5": [
+              [
+                651,
+                681
+              ],
+              [
+                682,
+                703
+              ]
+            ],
+            "6": [
+              [
+                797,
+                822
+              ],
+              [
+                823,
+                840
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                555,
+                "മെൻമൂലം പാടുപെട്ടെൻ യേശു"
+              ],
+              [
+                561,
+                883,
+                "പാരിൽ മരിച്ചതിനെ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                555,
+                "ണ്ടെന്നൊരു നാമമേ ഉള്ളെന്നിൽ"
+              ],
+              [
+                561,
+                883,
+                "ജീവനില്ലേ പരനേ!"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                555,
+                "പേക്ഷിച്ചു വന്ദനം ചെയ്‌വാനും"
+              ],
+              [
+                561,
+                883,
+                "നിൻസത്യം കേൾപ്പതിനും"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                555,
+                "മായയിൽ കാലം കഴിച്ചു ഞാൻ"
+              ],
+              [
+                561,
+                883,
+                "മേൽലോകത്തെ മറന്നേൻ"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                555,
+                "ലുള്ള എൻ വല്ലാത്ത നെഞ്ചിനെ"
+              ],
+              [
+                561,
+                883,
+                "നല്ലവണ്ണമുരുക്കി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK190-page-1-system-5.png",
+      "width": 910,
+      "height": 155.51267916207277,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              234
+            ],
+            [
+              245,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                110,
+                114
+              ],
+              [
+                117,
+                151
+              ]
+            ],
+            "2": [
+              [
+                263,
+                267
+              ],
+              [
+                268,
+                297
+              ]
+            ],
+            "3": [
+              [
+                407,
+                414
+              ],
+              [
+                415,
+                445
+              ]
+            ],
+            "4": [
+              [
+                555,
+                563
+              ],
+              [
+                564,
+                594
+              ]
+            ],
+            "5": [
+              [
+                706,
+                709
+              ],
+              [
+                710,
+                744
+              ]
+            ],
+            "6": [
+              [
+                797,
+                802
+              ],
+              [
+                849,
+                887
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                234,
+                "പല-"
+              ],
+              [
+                245,
+                884,
+                "പ്രാവശ്യം പാപി മറന്നു മാ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                234,
+                "ഭവാൻ"
+              ],
+              [
+                245,
+                884,
+                "കൈവിട്ടാൽ പാപി ഞാൻ ചാവാനി"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                234,
+                "മാന്ദ്യം"
+              ],
+              [
+                245,
+                884,
+                "എന്നിൽ പലപ്പോഴും വന്നു പോയേ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                234,
+                "ഇനി"
+              ],
+              [
+                245,
+                884,
+                "ആലോകകാര്യങ്ങൾ ചിന്തിപ്പതിനു"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                234,
+                "ഉള്ള"
+              ],
+              [
+                245,
+                884,
+                "വല്ലാത്ത ചിന്തകൾ നീക്കി എന്നുള്ളിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-176-199/KK190-page-1-system-6.png",
+      "width": 910,
+      "height": 183.6052921719956,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              357
+            ],
+            [
+              365,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                152,
+                162
+              ],
+              [
+                163,
+                185
+              ]
+            ],
+            "2": [
+              [
+                298,
+                308
+              ],
+              [
+                309,
+                332
+              ]
+            ],
+            "3": [
+              [
+                445,
+                452
+              ],
+              [
+                453,
+                470
+              ]
+            ],
+            "4": [
+              [
+                595,
+                602
+              ],
+              [
+                603,
+                624
+              ]
+            ],
+            "5": [
+              [
+                745,
+                748
+              ],
+              [
+                749,
+                769
+              ]
+            ],
+            "6": [
+              [
+                871,
+                874
+              ],
+              [
+                892,
+                911
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                357,
+                "പാപങ്ങൾ"
+              ],
+              [
+                365,
+                878,
+                "പക്ഷമായ് ചെയ്തു പോയേൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                357,
+                "ടയാമേ"
+              ],
+              [
+                365,
+                878,
+                "കോപിച്ചു പോകരുതേ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                357,
+                "ക്ഷമ"
+              ],
+              [
+                365,
+                878,
+                "തന്നു നീ വന്നീടുക"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                357,
+                "നീ"
+              ],
+              [
+                365,
+                878,
+                "ആഗ്രഹം തന്നീടുക"
+              ]
+            ],
+            "6": [
+              [
+                111,
+                357,
+                "നീ"
+              ],
+              [
+                365,
+                878,
+                "പള്ളികൊണ്ടീടണമേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0190-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "Vishudhaathmaave! Varika doshiyaam en nejil vasikka!\nNin hitham ethra arinjaalum paapame\nNithyam cheythidunnu njan - enmel\nNee kadaakshikenham allenkil paapi njan\nNithya chaavinnirayaam\n          -vishu…\nPaapiyaamen moolam paadupetten yeshu\nPaaril marichathine - pala\nPraavashyam paapimarhannu maa paapangalh\nPakshamai cheythu poyen             -vishu…\nJeevanundennoru naamame ullhennil\nJeevanille parane - bhavaan\nKaivittaal paapi njan chaavanidayaame\nKopichupo-karuthe\n\n          -vishu…\n\nNinnodapakshichu vandanam cheyvaanum\nNin sathyam kelhpathinum - maannyam\nEnnil palappozhum - vannupoye, kshama-\nThannu nee vanneeduka\n          -vishu…\nEe loka maayayil kaalam kazhichu njaan\nMel lokathe marhannen - ini\nAaloka kaaryangalh chinthippathinu nee\nAagraham thanneeduka\n          -vishu…\nKallu polullha en vallatha nenjine\nNallavanhamurukki - ullha\nVallaatha chinthakalh neekki ennullhil nee\nPallhikondeedanhame\n          -vishu…\n\n\n\n          (Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins after Fine on system 3. Check later-stanza word breaks across systems 3–6."
 }

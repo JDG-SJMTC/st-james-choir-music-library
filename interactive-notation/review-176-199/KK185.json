@@ -4,7 +4,6 @@
   "malTitle": "അയ്യോ പാപി നീ എൻ പാടു കാണുക",
   "source": "Ayyo paapi! Nee en - paadu kaanhuka!\nPaathakam nee cheythaal nee - paadu njan petten!\n-ayyo…\n1. Paramaanandam njaan - vittu ninmoolam\nPerum kaattinnulh njan - vannu ninmoolam\nKeerhiya vasthram puthchen - paarinnudayon\n\n\n\n\n\n-ayyo…\n\n2. Naramaathavin chol-keezhadangi njan\nOru yaachakan pol jeevanam cheythen\nAere vishappum daahavum - aettu ninmoolam\n\n\n\n\n\n-ayyo…\n\n3. Idikondente mei - ninte paapathaal\nAdi kondere njan ninte doshathaal\nKettukhalh thozhikalhkkumo - attamillalo!\n\n\n\n\n\n-ayyo…\n\n4. Irumbaanhiyaal en - kaikalh novunne!\nIrupaadanhalho-raanhimelaaye\nKaralhilum kuntham kadannu - choriyunne raktham\n\n\n\n\n\n-ayyo…\n\n5. Ninte paapathaal njan - novunneevannham\nNinte perkkallo njan thoongunneevannham\nNinte paapathinu vendi - njan adikonden\n\n\n\n\n\n\n-ayyo…\n\n6. Paarhakalh polumen paadu kaanhunne\nPaaram njettunne - kanh - neerozhukunne\nDheeranaai nee enne nokki thala kulukkaathe!\n\n\n\n\n\n-ayyo…\n\n7. Kunnanpeyode nee - chernnu nilkaathe\nEnne krooshinmel nee veendum thookkathe\nNinnude perkkullha shiksha ennilaayithaa!\n\n\n\n\n\n-ayyo…\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -13,9 +12,7 @@
     6,
     7
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -23,43 +20,833 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK185-page-1-system-1.png",
       "width": 910,
-      "height": 783.0232558139535,
-      "image": "../../choir/KK-0185-notation-1.jpg",
-      "lanes": []
+      "height": 325.50387596899225,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                40
+              ]
+            ],
+            "2": [
+              [
+                0,
+                40
+              ]
+            ],
+            "3": [
+              [
+                0,
+                40
+              ]
+            ],
+            "4": [
+              [
+                0,
+                40
+              ]
+            ],
+            "5": [
+              [
+                0,
+                40
+              ]
+            ],
+            "6": [
+              [
+                0,
+                40
+              ]
+            ],
+            "7": [
+              [
+                0,
+                40
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                143,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK185-page-1-system-2.png",
+      "width": 910,
+      "height": 141.08527131782947,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              659
+            ],
+            [
+              667,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "2": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "3": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "4": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "5": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "6": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ],
+            "7": [
+              [
+                40,
+                85
+              ],
+              [
+                0,
+                15
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                108,
+                659,
+                ""
+              ],
+              [
+                667,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK185-page-1-system-3.png",
+      "width": 910,
+      "height": 142.09302325581396,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              399
+            ],
+            [
+              407,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                16,
+                36
+              ],
+              [
+                96,
+                123
+              ]
+            ],
+            "2": [
+              [
+                16,
+                36
+              ],
+              [
+                234,
+                264
+              ]
+            ],
+            "3": [
+              [
+                16,
+                36
+              ],
+              [
+                364,
+                387
+              ]
+            ],
+            "4": [
+              [
+                16,
+                36
+              ],
+              [
+                491,
+                518
+              ]
+            ],
+            "5": [
+              [
+                16,
+                36
+              ],
+              [
+                621,
+                644
+              ]
+            ],
+            "6": [
+              [
+                16,
+                36
+              ],
+              [
+                758,
+                782
+              ]
+            ],
+            "7": [
+              [
+                16,
+                36
+              ],
+              [
+                894,
+                920
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "നരമാതാവിൻ ചൊൽക്കീഴടങ്ങി"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "ഇടികൊണ്ടെന്റെ മെയ് നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "ഇരുമ്പാണിയാൽ എൻ കൈകൾ"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "നിന്റെ പാപത്താൽ ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "പാറകൾ പോലും എൻപാടു"
+              ]
+            ],
+            "7": [
+              [
+                107,
+                399,
+                ""
+              ],
+              [
+                407,
+                886,
+                "കുന്നൻപേയോടെ നീ ചേർന്നു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              407,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                164
+              ]
+            ],
+            "2": [
+              [
+                270,
+                296
+              ]
+            ],
+            "3": [
+              [
+                399,
+                421
+              ]
+            ],
+            "4": [
+              [
+                528,
+                543
+              ]
+            ],
+            "5": [
+              [
+                661,
+                681
+              ]
+            ],
+            "6": [
+              [
+                793,
+                818
+              ]
+            ],
+            "7": [
+              [
+                931,
+                959
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                407,
+                886,
+                "ഒരു യാചകൻ പോൽ ജീവനം"
+              ]
+            ],
+            "3": [
+              [
+                407,
+                886,
+                "അടികൊണ്ടേറെ ഞാൻ നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                407,
+                886,
+                "ഇരുപാദങ്ങളൊ-"
+              ]
+            ],
+            "5": [
+              [
+                407,
+                886,
+                "നിന്റെ പേർക്കല്ലോ ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                407,
+                886,
+                "പാരം ഞെട്ടുന്നേ"
+              ]
+            ],
+            "7": [
+              [
+                407,
+                886,
+                "എന്നെ ക്രൂശിന്മേൽ നീ വീണ്ടും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK185-page-1-system-4.png",
+      "width": 910,
+      "height": 174.34108527131784,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              358
+            ],
+            [
+              364,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                124,
+                133
+              ],
+              [
+                175,
+                217
+              ]
+            ],
+            "2": [
+              [
+                265,
+                269
+              ],
+              [
+                306,
+                347
+              ]
+            ],
+            "3": [
+              [
+                388,
+                398
+              ],
+              [
+                433,
+                474
+              ]
+            ],
+            "4": [
+              [
+                519,
+                527
+              ],
+              [
+                557,
+                604
+              ]
+            ],
+            "5": [
+              [
+                645,
+                660
+              ],
+              [
+                701,
+                740
+              ]
+            ],
+            "6": [
+              [
+                783,
+                792
+              ],
+              [
+                833,
+                877
+              ]
+            ],
+            "7": [
+              [
+                921,
+                930
+              ],
+              [
+                971,
+                1012
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                358,
+                "ഞാൻ"
+              ],
+              [
+                364,
+                885,
+                "ഏറെ വിശപ്പും ദാഹവും ഏറ്റു നിൻമൂലം"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                358,
+                "പാപത്താൽ"
+              ],
+              [
+                364,
+                885,
+                "കെട്ടുകൾ തൊഴികൾക്കുമോ അറ്റമില്ലല്ലോ!"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                358,
+                "നോവുന്നേ!"
+              ],
+              [
+                364,
+                885,
+                "കരളിലും കുന്തം കടന്നു ചോരിയുന്നേ രക്തം"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                358,
+                "നോവുന്നീവണ്ണം"
+              ],
+              [
+                364,
+                885,
+                "നിന്റെ പാപത്തിനു വേണ്ടി ഞാൻ അടികൊണ്ടേൻ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                358,
+                "കാണുന്നേ"
+              ],
+              [
+                364,
+                885,
+                "ധീരനായ് നീ എന്നെ നോക്കി തലകുലുക്കാതെ!"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                358,
+                "നിൽക്കാതെ"
+              ],
+              [
+                364,
+                885,
+                "നിന്നുടെ പേർക്കുള്ള ശിക്ഷ എന്നിലായിതാ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              108,
+              358
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                165,
+                174
+              ]
+            ],
+            "2": [
+              [
+                297,
+                305
+              ]
+            ],
+            "3": [
+              [
+                422,
+                432
+              ]
+            ],
+            "4": [
+              [
+                543,
+                556
+              ]
+            ],
+            "5": [
+              [
+                682,
+                700
+              ]
+            ],
+            "6": [
+              [
+                819,
+                832
+              ]
+            ],
+            "7": [
+              [
+                960,
+                970
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                358,
+                "ചെയ്തേൻ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                358,
+                "ദോഷത്താൽ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                358,
+                "രാണിമേലായേ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                358,
+                "തൂങ്ങുന്നീവണ്ണം"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                358,
+                "കണ്ണീരൊഴുകുന്നേ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                358,
+                "തൂക്കാതെ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0185-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Ayyo paapi! Nee en - paadu kaanhuka!\nPaathakam nee cheythaal nee - paadu njan petten!\n-ayyo…"
-    },
-    "1": {
-      "manglish": "1. Paramaanandam njaan - vittu ninmoolam\nPerum kaattinnulh njan - vannu ninmoolam\nKeerhiya vasthram puthchen - paarinnudayon\n\n\n\n\n\n-ayyo…"
-    },
-    "2": {
-      "manglish": "2. Naramaathavin chol-keezhadangi njan\nOru yaachakan pol jeevanam cheythen\nAere vishappum daahavum - aettu ninmoolam\n\n\n\n\n\n-ayyo…"
-    },
-    "3": {
-      "manglish": "3. Idikondente mei - ninte paapathaal\nAdi kondere njan ninte doshathaal\nKettukhalh thozhikalhkkumo - attamillalo!\n\n\n\n\n\n-ayyo…"
-    },
-    "4": {
-      "manglish": "4. Irumbaanhiyaal en - kaikalh novunne!\nIrupaadanhalho-raanhimelaaye\nKaralhilum kuntham kadannu - choriyunne raktham\n\n\n\n\n\n-ayyo…"
-    },
-    "5": {
-      "manglish": "5. Ninte paapathaal njan - novunneevannham\nNinte perkkallo njan thoongunneevannham\nNinte paapathinu vendi - njan adikonden\n\n\n\n\n\n\n-ayyo…"
-    },
-    "6": {
-      "manglish": "6. Paarhakalh polumen paadu kaanhunne\nPaaram njettunne - kanh - neerozhukunne\nDheeranaai nee enne nokki thala kulukkaathe!\n\n\n\n\n\n-ayyo…"
-    },
-    "7": {
-      "manglish": "7. Kunnanpeyode nee - chernnu nilkaathe\nEnne krooshinmel nee veendum thookkathe\nNinnude perkkullha shiksha ennilaayithaa!\n\n\n\n\n\n-ayyo…\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Sing the upper verse row first on systems 3 and 4, then the lower row on the repeat. Continue after the repeat bar on system 4."
 }
