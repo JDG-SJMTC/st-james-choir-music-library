@@ -4,16 +4,13 @@
   "malTitle": "പാപി പരനരികിൽ വരിക നീ",
   "source": "Paa-pee paranarikil varika nee-\n\n\nNinte durithamakattumavan -\n\n-paapee…\n\n\nDeenaril manassalivudayavanaamivane\n\n\nKandu ke-nhu pizha thaa-nhu paranjeeduka\n-paapee…\n\n1. Mahathwa simhaasanathe vedinju ninperkku\nBahuthwa senakalhude sthuthikalh marhannu\nIhathil naravadivu dharichelhiyavanayi\nMahathwam ninakku varuthuvathinnithu ninachu\n\n-paapee...\n\n\n\n2. Thala chaayicheeduvathinidam kidayaathe\nAlanju ninnude paapavalayarhuppaanai\nValiya daivam ninnodu balamai vaaducheedunna-\nThalivu kondallayo nin malinatha neekkumavan\n\n-papee…\n\n3. Alanju vazhi vedinju nadannalanjoro-\ndanhanju varunnathinu paranju vaikathe\nNiranja karunhayode paranjidunnippozhum nee\nMaranjidaathodivaa nin niranja paapamakattum\n\n-paapee…\n\n4. Periya paadukalhettu karunhaye kaatti\nThiruninham chorinju ninnude kadam veetti\nArikil varunnavere anhappaan thrikaram neetti\nMaruvinnorakhilesha-nnarikil vaa thinma vittu\n\n-papee…\n\n5. Elhiyavarodu thirukkarunhakalh thonni\nThelhiyichu vishudha vazhiyunnupadesham\nKalhiyallinnithu ninte manathalhiril pathikki-\nllazhiyaa bhaagyam labhikkumathinu samshayamilla\n-papee...\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,729 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK169-page-1-system-1.png",
       "width": 910,
-      "height": 1004.1034103410341,
-      "image": "../../choir/KK-0169-notation-1.jpg",
-      "lanes": []
+      "height": 320.35203520352036,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              141,
+              874
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                61
+              ]
+            ],
+            "2": [
+              [
+                0,
+                61
+              ]
+            ],
+            "3": [
+              [
+                0,
+                61
+              ]
+            ],
+            "4": [
+              [
+                0,
+                61
+              ]
+            ],
+            "5": [
+              [
+                0,
+                61
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                141,
+                874,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                141,
+                874,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                141,
+                874,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                141,
+                874,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK169-page-1-system-2.png",
+      "width": 910,
+      "height": 144.15841584158414,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              580
+            ],
+            [
+              622,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                31
+              ],
+              [
+                74,
+                92
+              ]
+            ],
+            "2": [
+              [
+                0,
+                31
+              ],
+              [
+                74,
+                92
+              ]
+            ],
+            "3": [
+              [
+                0,
+                31
+              ],
+              [
+                74,
+                92
+              ]
+            ],
+            "4": [
+              [
+                0,
+                31
+              ],
+              [
+                74,
+                92
+              ]
+            ],
+            "5": [
+              [
+                0,
+                31
+              ],
+              [
+                74,
+                92
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                580,
+                ""
+              ],
+              [
+                622,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                580,
+                ""
+              ],
+              [
+                622,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                580,
+                ""
+              ],
+              [
+                622,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                108,
+                580,
+                ""
+              ],
+              [
+                622,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK169-page-1-system-3.png",
+      "width": 910,
+      "height": 136.14961496149616,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              710
+            ],
+            [
+              727,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                92,
+                152
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "2": [
+              [
+                92,
+                152
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "3": [
+              [
+                92,
+                152
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "4": [
+              [
+                92,
+                152
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            "5": [
+              [
+                92,
+                152
+              ],
+              [
+                0,
+                7
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                710,
+                ""
+              ],
+              [
+                727,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                710,
+                ""
+              ],
+              [
+                727,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                710,
+                ""
+              ],
+              [
+                727,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                710,
+                ""
+              ],
+              [
+                727,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK169-page-1-system-4.png",
+      "width": 910,
+      "height": 132.14521452145215,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              386
+            ],
+            [
+              402,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                8,
+                31
+              ],
+              [
+                166,
+                206
+              ]
+            ],
+            "2": [
+              [
+                8,
+                31
+              ],
+              [
+                351,
+                390
+              ]
+            ],
+            "3": [
+              [
+                8,
+                31
+              ],
+              [
+                532,
+                568
+              ]
+            ],
+            "4": [
+              [
+                8,
+                31
+              ],
+              [
+                711,
+                748
+              ]
+            ],
+            "5": [
+              [
+                8,
+                31
+              ],
+              [
+                896,
+                933
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                386,
+                ""
+              ],
+              [
+                402,
+                880,
+                "തല ചായിച്ചിടുവതിനിടം കിടയാതെ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                386,
+                ""
+              ],
+              [
+                402,
+                880,
+                "അലഞ്ഞു വഴിവെടിഞ്ഞു നടന്നലഞ്ഞോരോ-"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                386,
+                ""
+              ],
+              [
+                402,
+                880,
+                "പെരിയപാടുകളേറ്റു കരുണയെക്കാട്ടി"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                386,
+                ""
+              ],
+              [
+                402,
+                880,
+                "എളിയവരോടു തിരുക്കരുണകൾ തോന്നി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-151-175/KK169-page-1-system-5.png",
+      "width": 910,
+      "height": 134.14741474147414,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              580
+            ],
+            [
+              590,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                207,
+                248
+              ],
+              [
+                249,
+                267
+              ]
+            ],
+            "2": [
+              [
+                391,
+                427
+              ],
+              [
+                428,
+                449
+              ]
+            ],
+            "3": [
+              [
+                569,
+                607
+              ],
+              [
+                608,
+                627
+              ]
+            ],
+            "4": [
+              [
+                749,
+                790
+              ],
+              [
+                791,
+                809
+              ]
+            ],
+            "5": [
+              [
+                934,
+                973
+              ],
+              [
+                974,
+                996
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                580,
+                "അലഞ്ഞു നിന്നുടെ പാപവലയറുപ്പാനായ്"
+              ],
+              [
+                590,
+                882,
+                "വലിയ ദൈവം നിന്നോടു"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                580,
+                "ടണഞ്ഞു വരുന്നതിനു പറഞ്ഞു വൈകാതെ"
+              ],
+              [
+                590,
+                882,
+                "നിറഞ്ഞ കരുണയോടു"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                580,
+                "തിരുനിണം ചൊരിഞ്ഞു നിന്നുടെ കടം വീട്ടി"
+              ],
+              [
+                590,
+                882,
+                "അരികിൽ വരുന്നവരെ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                580,
+                "തെളിയിച്ചു വിശുദ്ധവഴിയിന്നുപദേശം"
+              ],
+              [
+                590,
+                882,
+                "കളിയല്ലിന്നിതു നിന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-151-175/KK169-page-1-system-6.png",
+      "width": 910,
+      "height": 147.16171617161717,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              328
+            ],
+            [
+              335,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                268,
+                287
+              ],
+              [
+                288,
+                332
+              ]
+            ],
+            "2": [
+              [
+                450,
+                473
+              ],
+              [
+                474,
+                518
+              ]
+            ],
+            "3": [
+              [
+                628,
+                651
+              ],
+              [
+                652,
+                696
+              ]
+            ],
+            "4": [
+              [
+                810,
+                836
+              ],
+              [
+                837,
+                882
+              ]
+            ],
+            "5": [
+              [
+                997,
+                1020
+              ],
+              [
+                1021,
+                1069
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                328,
+                "ബലമായ് വാദിച്ചിടുന്ന-"
+              ],
+              [
+                335,
+                878,
+                "തലിവുകൊണ്ടല്ലയോ നിൻ മലിനത നീക്കുമവൻ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                328,
+                "പറഞ്ഞിടുന്നിപ്പോഴും നീ"
+              ],
+              [
+                335,
+                878,
+                "മറഞ്ഞിടാതോടിവാ നിൻ നിറഞ്ഞ പാപമകറ്റും"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                328,
+                "അണപ്പാൻ തൃക്കരം നീട്ടി"
+              ],
+              [
+                335,
+                878,
+                "മരുവുന്നോരഖിലേശന്നരികിൽ വാ തിന്മവിട്ടു"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                328,
+                "മനതളിരിൽ പതിക്കി-"
+              ],
+              [
+                335,
+                878,
+                "ല്ലഴിയാഭാഗ്യം ലഭിക്കുമതിനു സംശയമില്ല"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0169-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paa-pee paranarikil varika nee-\n\n\nNinte durithamakattumavan -\n\n-paapee…\n\n\nDeenaril manassalivudayavanaamivane\n\n\nKandu ke-nhu pizha thaa-nhu paranjeeduka\n-paapee…"
-    },
-    "1": {
-      "manglish": "1. Mahathwa simhaasanathe vedinju ninperkku\nBahuthwa senakalhude sthuthikalh marhannu\nIhathil naravadivu dharichelhiyavanayi\nMahathwam ninakku varuthuvathinnithu ninachu\n\n-paapee..."
-    },
-    "2": {
-      "manglish": "2. Thala chaayicheeduvathinidam kidayaathe\nAlanju ninnude paapavalayarhuppaanai\nValiya daivam ninnodu balamai vaaducheedunna-\nThalivu kondallayo nin malinatha neekkumavan\n\n-papee…"
-    },
-    "3": {
-      "manglish": "3. Alanju vazhi vedinju nadannalanjoro-\ndanhanju varunnathinu paranju vaikathe\nNiranja karunhayode paranjidunnippozhum nee\nMaranjidaathodivaa nin niranja paapamakattum\n\n-paapee…"
-    },
-    "4": {
-      "manglish": "4. Periya paadukalhettu karunhaye kaatti\nThiruninham chorinju ninnude kadam veetti\nArikil varunnavere anhappaan thrikaram neetti\nMaruvinnorakhilesha-nnarikil vaa thinma vittu\n\n-papee…"
-    },
-    "5": {
-      "manglish": "5. Elhiyavarodu thirukkarunhakalh thonni\nThelhiyichu vishudha vazhiyunnupadesham\nKalhiyallinnithu ninte manathalhiril pathikki-\nllazhiyaa bhaagyam labhikkumathinu samshayamilla\n-papee...\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins on system 4. After system 6, return to the sign on system 2 and stop at Fine. Check the later-stanza carryover into system 6."
 }

@@ -4,15 +4,13 @@
   "malTitle": "ഓടി വാ കൃപയാം നദിയരികിൽ",
   "source": "Odivaa kripayaam nathiyarikil – nintey\nmalinatha neekkaan paapi\nOdivaa kripayaam nathiyarikil\n\n1. Thèdi ninney kaanhmaanèttam\nVaadi vazhannavannullham -\nÔdivannu paadukalhangèttu kurishil\nNèdi nintey raksha Yeshu\nMôdiyoduyirththu Pithaa-\nvôdirunnu madhyasthanaa-\naikkenhapèkshikkunnu vegam       -odivaa...\n\n2.Ashudhdhikalhozhichchu nin\nAkruthyangalhakatteedaan\nVishudhdhiyinnuravayeththuranna maarvil\nKulhichu nee anudinam\nVelhuppinchchankiye pinney\nKudichcheedil thadichchu nee\nVishudhdhanaai valharneedum      -odivaa...\n\n3. Parishudhdhaathmaavu nintey\nMaranhaavasthaye kandu\nKaralhalinjarikil vanneduththu ninney\nThirujeevan oothi ninnil\nMaruroopamaakki ninney\nThirusnaanam nalkiyavan\nParishudhdhanaai nadaththum      -odivaa...\n\n4. Sathyamaam thiruvachanam\nShuddhivaruththidum ninney\nShuddhiyin vazhiyathil nadaththum vachanam\nNithyam nintey paadangalhkku\nSathyavelhichcham thannittu\nShuddhathayin shuddhasthala\nThhetthuvôlham thunhachcheedum  -odivaa...\n\n5. Shuddhiyinnalankaaraththil\nShuddhimaanmaarey sthuthippin\nShuddhathayil vasikkum Yahovaye ningalh\nNithyam nithyam valharnnu naam\nShuddhathayil muthirnnu paa-\npaththey nashippichcheedukil\nKristhuvil jeevichcheedumnaam     -odivaa...\n(M. Mathen)",
   "stanzas": [
-    0,
     1,
+    2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -21,42 +19,1304 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-151-175/KK175-page-1-system-1.png",
       "width": 910,
-      "height": 755.1491712707183,
-      "image": "../../choir/KK-0175-notation-1.jpg",
-      "lanes": []
+      "height": 321.76795580110496,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                63
+              ]
+            ],
+            "2": [
+              [
+                0,
+                63
+              ]
+            ],
+            "3": [
+              [
+                0,
+                63
+              ]
+            ],
+            "4": [
+              [
+                0,
+                63
+              ]
+            ],
+            "5": [
+              [
+                0,
+                63
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                887,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                887,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                887,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                887,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-151-175/KK175-page-1-system-2.png",
+      "width": 910,
+      "height": 141.77900552486187,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              546
+            ],
+            [
+              557,
+              897
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                29
+              ],
+              [
+                98,
+                125
+              ]
+            ],
+            "2": [
+              [
+                0,
+                29
+              ],
+              [
+                310,
+                336
+              ]
+            ],
+            "3": [
+              [
+                0,
+                29
+              ],
+              [
+                528,
+                555
+              ]
+            ],
+            "4": [
+              [
+                0,
+                29
+              ],
+              [
+                737,
+                761
+              ]
+            ],
+            "5": [
+              [
+                0,
+                29
+              ],
+              [
+                964,
+                990
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                546,
+                ""
+              ],
+              [
+                557,
+                897,
+                "അശുദ്ധികളൊഴിച്ചു നിൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                546,
+                ""
+              ],
+              [
+                557,
+                897,
+                "പരിശുദ്ധാത്മാവു നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                546,
+                ""
+              ],
+              [
+                557,
+                897,
+                "സത്യമാം തിരുവചനം"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                546,
+                ""
+              ],
+              [
+                557,
+                897,
+                "ശുദ്ധിയിന്നലങ്കാരത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-151-175/KK175-page-1-system-3.png",
+      "width": 910,
+      "height": 133.73480662983425,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              365
+            ],
+            [
+              368,
+              704
+            ],
+            [
+              708,
+              892
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                126,
+                152
+              ],
+              [
+                153,
+                187
+              ],
+              [
+                188,
+                212
+              ]
+            ],
+            "2": [
+              [
+                337,
+                361
+              ],
+              [
+                362,
+                401
+              ],
+              [
+                402,
+                423
+              ]
+            ],
+            "3": [
+              [
+                556,
+                578
+              ],
+              [
+                579,
+                616
+              ],
+              [
+                617,
+                641
+              ]
+            ],
+            "4": [
+              [
+                762,
+                788
+              ],
+              [
+                789,
+                831
+              ],
+              [
+                832,
+                860
+              ]
+            ],
+            "5": [
+              [
+                991,
+                1020
+              ],
+              [
+                1021,
+                1060
+              ],
+              [
+                1061,
+                1091
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                365,
+                "അകൃത്യങ്ങളകറ്റിടാൻ"
+              ],
+              [
+                368,
+                704,
+                "വിശുദ്ധിയിന്നുറവയെ തുറന്ന മാറിൽ"
+              ],
+              [
+                708,
+                892,
+                "കുളിച്ചു നീ അനുദിനം"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                365,
+                "മരണാവസ്ഥയെ കണ്ട്"
+              ],
+              [
+                368,
+                704,
+                "കരളലിഞ്ഞരികിൽ വന്നെടുത്തു നിന്നെ"
+              ],
+              [
+                708,
+                892,
+                "തിരുജീവൻ ഊതി നിന്നിൽ"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                365,
+                "ശുദ്ധി വരുത്തിടും നിന്നെ"
+              ],
+              [
+                368,
+                704,
+                "ശുദ്ധിയിൻ വഴിയിൽ നടത്തും വചനം"
+              ],
+              [
+                708,
+                892,
+                "നിത്യം നിന്റെ പാദങ്ങൾക്കു"
+              ]
+            ],
+            "5": [
+              [
+                106,
+                365,
+                "ശുദ്ധിമാന്മാരേ സ്തുതിപ്പിൻ"
+              ],
+              [
+                368,
+                704,
+                "ശുദ്ധതയിൽ വസിക്കും യഹോവയെ നിങ്ങൾ"
+              ],
+              [
+                708,
+                892,
+                "നിത്യം നിത്യം വളർന്നു നാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-151-175/KK175-page-1-system-4.png",
+      "width": 910,
+      "height": 157.86740331491714,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              349
+            ],
+            [
+              354,
+              596
+            ],
+            [
+              602,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                213,
+                237
+              ],
+              [
+                238,
+                262
+              ],
+              [
+                263,
+                289
+              ]
+            ],
+            "2": [
+              [
+                424,
+                450
+              ],
+              [
+                451,
+                479
+              ],
+              [
+                480,
+                507
+              ]
+            ],
+            "3": [
+              [
+                642,
+                664
+              ],
+              [
+                665,
+                688
+              ],
+              [
+                689,
+                716
+              ]
+            ],
+            "4": [
+              [
+                861,
+                888
+              ],
+              [
+                889,
+                916
+              ],
+              [
+                917,
+                947
+              ]
+            ],
+            "5": [
+              [
+                1092,
+                1120
+              ],
+              [
+                1121,
+                1149
+              ],
+              [
+                1150,
+                1179
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                349,
+                "വെളുപ്പിച്ചങ്കിയെ പിന്നെ"
+              ],
+              [
+                354,
+                596,
+                "കുടിച്ചീടിൽ തടിച്ചു നീ"
+              ],
+              [
+                602,
+                884,
+                "വിശുദ്ധനായ് വളർന്നിടും"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                349,
+                "മറുരൂപമാക്കി നിന്നെ"
+              ],
+              [
+                354,
+                596,
+                "തിരുസ്നാനം നൽകിയവൻ"
+              ],
+              [
+                602,
+                884,
+                "പരിശുദ്ധനായ് നടത്തും"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                349,
+                "സത്യവെളിച്ചം തന്നിട്ടു"
+              ],
+              [
+                354,
+                596,
+                "ശുദ്ധതയിൻ ശുദ്ധസ്ഥല-"
+              ],
+              [
+                602,
+                884,
+                "ത്തെത്തുവോളം തുണച്ചിടും"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                349,
+                "ശുദ്ധതയിൽ മുതിർന്നു പാ-"
+              ],
+              [
+                354,
+                596,
+                "പത്തെ നശിപ്പിച്ചീടുകിൽ"
+              ],
+              [
+                602,
+                884,
+                "ക്രിസ്തുവിൽ ജീവിച്ചീടും നാം"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 5,
+      "image": "../review-151-175/KK175-page-2-system-1.png",
       "width": 910,
-      "height": 1443.6542669584246,
-      "image": "../../choir/KK-0175-notation-2.jpg",
-      "lanes": []
+      "height": 432.10065645514226,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              162,
+              660
+            ],
+            [
+              674,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                29
+              ],
+              [
+                32,
+                38
+              ]
+            ],
+            "2": [
+              [
+                0,
+                29
+              ],
+              [
+                32,
+                38
+              ]
+            ],
+            "3": [
+              [
+                0,
+                29
+              ],
+              [
+                32,
+                38
+              ]
+            ],
+            "4": [
+              [
+                0,
+                29
+              ],
+              [
+                32,
+                38
+              ]
+            ],
+            "5": [
+              [
+                0,
+                29
+              ],
+              [
+                32,
+                38
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                162,
+                660,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ],
+              [
+                674,
+                883,
+                "നിന്റെ"
+              ]
+            ],
+            "2": [
+              [
+                162,
+                660,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ],
+              [
+                674,
+                883,
+                "നിന്റെ"
+              ]
+            ],
+            "3": [
+              [
+                162,
+                660,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ],
+              [
+                674,
+                883,
+                "നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                162,
+                660,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ],
+              [
+                674,
+                883,
+                "നിന്റെ"
+              ]
+            ],
+            "5": [
+              [
+                162,
+                660,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ],
+              [
+                674,
+                883,
+                "നിന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-151-175/KK175-page-2-system-2.png",
+      "width": 910,
+      "height": 227.00218818380745,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              376
+            ],
+            [
+              392,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                63
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "2": [
+              [
+                39,
+                63
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "3": [
+              [
+                39,
+                63
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "4": [
+              [
+                39,
+                63
+              ],
+              [
+                0,
+                29
+              ]
+            ],
+            "5": [
+              [
+                39,
+                63
+              ],
+              [
+                0,
+                29
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                117,
+                376,
+                "മലിനത നീക്കാൻ പാപി"
+              ],
+              [
+                392,
+                879,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ]
+            ],
+            "2": [
+              [
+                117,
+                376,
+                "മലിനത നീക്കാൻ പാപി"
+              ],
+              [
+                392,
+                879,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                376,
+                "മലിനത നീക്കാൻ പാപി"
+              ],
+              [
+                392,
+                879,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                376,
+                "മലിനത നീക്കാൻ പാപി"
+              ],
+              [
+                392,
+                879,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                376,
+                "മലിനത നീക്കാൻ പാപി"
+              ],
+              [
+                392,
+                879,
+                "ഓടിവാ കൃപയാം നദിയരികിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-151-175/KK175-page-2-system-3.png",
+      "width": 910,
+      "height": 243.92778993435448,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              290,
+              577
+            ],
+            [
+              595,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                98,
+                125
+              ],
+              [
+                126,
+                152
+              ]
+            ],
+            "2": [
+              [
+                310,
+                336
+              ],
+              [
+                337,
+                361
+              ]
+            ],
+            "3": [
+              [
+                528,
+                555
+              ],
+              [
+                556,
+                578
+              ]
+            ],
+            "4": [
+              [
+                737,
+                761
+              ],
+              [
+                762,
+                788
+              ]
+            ],
+            "5": [
+              [
+                964,
+                990
+              ],
+              [
+                991,
+                1020
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                290,
+                577,
+                "തേടി നിന്നെ കാണ്മാനേറ്റം"
+              ],
+              [
+                595,
+                887,
+                "വാടി വലഞ്ഞവനുള്ള"
+              ]
+            ],
+            "2": [
+              [
+                290,
+                577,
+                "അശുദ്ധികളൊഴിച്ചു നിൻ"
+              ],
+              [
+                595,
+                887,
+                "അകൃത്യങ്ങളകറ്റിടാൻ"
+              ]
+            ],
+            "3": [
+              [
+                290,
+                577,
+                "പരിശുദ്ധാത്മാവു നിന്റെ"
+              ],
+              [
+                595,
+                887,
+                "മരണാവസ്ഥയെ കണ്ട്"
+              ]
+            ],
+            "4": [
+              [
+                290,
+                577,
+                "സത്യമാം തിരുവചനം"
+              ],
+              [
+                595,
+                887,
+                "ശുദ്ധി വരുത്തിടും നിന്നെ"
+              ]
+            ],
+            "5": [
+              [
+                290,
+                577,
+                "ശുദ്ധിയിന്നലങ്കാരത്തിൽ"
+              ],
+              [
+                595,
+                887,
+                "ശുദ്ധിമാന്മാരേ സ്തുതിപ്പിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-151-175/KK175-page-2-system-4.png",
+      "width": 910,
+      "height": 236.95842450765863,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              606
+            ],
+            [
+              619,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                153,
+                187
+              ],
+              [
+                188,
+                212
+              ]
+            ],
+            "2": [
+              [
+                362,
+                401
+              ],
+              [
+                402,
+                423
+              ]
+            ],
+            "3": [
+              [
+                579,
+                616
+              ],
+              [
+                617,
+                641
+              ]
+            ],
+            "4": [
+              [
+                789,
+                831
+              ],
+              [
+                832,
+                860
+              ]
+            ],
+            "5": [
+              [
+                1021,
+                1060
+              ],
+              [
+                1061,
+                1091
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                109,
+                606,
+                "ഓടിവന്നു പാടുകളങ്ങേറ്റു കുരിശിൽ"
+              ],
+              [
+                619,
+                878,
+                "നേടി നിന്റെ രക്ഷ യേശു"
+              ]
+            ],
+            "2": [
+              [
+                109,
+                606,
+                "വിശുദ്ധിയിന്നുറവയെ തുറന്ന മാറിൽ"
+              ],
+              [
+                619,
+                878,
+                "കുളിച്ചു നീ അനുദിനം"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                606,
+                "കരളലിഞ്ഞരികിൽ വന്നെടുത്തു നിന്നെ"
+              ],
+              [
+                619,
+                878,
+                "തിരുജീവൻ ഊതി നിന്നിൽ"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                606,
+                "ശുദ്ധിയിൻ വഴിയിൽ നടത്തും വചനം"
+              ],
+              [
+                619,
+                878,
+                "നിത്യം നിന്റെ പാദങ്ങൾക്കു"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                606,
+                "ശുദ്ധതയിൽ വസിക്കും യഹോവയെ നിങ്ങൾ"
+              ],
+              [
+                619,
+                878,
+                "നിത്യം നിത്യം വളർന്നു നാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 9,
+      "image": "../review-151-175/KK175-page-2-system-5.png",
+      "width": 910,
+      "height": 303.6652078774617,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              357
+            ],
+            [
+              378,
+              620
+            ],
+            [
+              643,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                213,
+                237
+              ],
+              [
+                238,
+                262
+              ],
+              [
+                263,
+                289
+              ]
+            ],
+            "2": [
+              [
+                424,
+                450
+              ],
+              [
+                451,
+                479
+              ],
+              [
+                480,
+                507
+              ]
+            ],
+            "3": [
+              [
+                642,
+                664
+              ],
+              [
+                665,
+                688
+              ],
+              [
+                689,
+                716
+              ]
+            ],
+            "4": [
+              [
+                861,
+                888
+              ],
+              [
+                889,
+                916
+              ],
+              [
+                917,
+                947
+              ]
+            ],
+            "5": [
+              [
+                1092,
+                1120
+              ],
+              [
+                1121,
+                1149
+              ],
+              [
+                1150,
+                1179
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                117,
+                357,
+                "മോടിയോടുയിർത്തു പിതാ"
+              ],
+              [
+                378,
+                620,
+                "വോടിരുന്നു മദ്ധ്യസ്ഥനാ"
+              ],
+              [
+                643,
+                885,
+                "യ്ക്കപേക്ഷിക്കുന്നു വേഗം"
+              ]
+            ],
+            "2": [
+              [
+                117,
+                357,
+                "വെളുപ്പിച്ചങ്കിയെ പിന്നെ"
+              ],
+              [
+                378,
+                620,
+                "കുടിച്ചീടിൽ തടിച്ചു നീ"
+              ],
+              [
+                643,
+                885,
+                "വിശുദ്ധനായ് വളർന്നിടും"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                357,
+                "മറുരൂപമാക്കി നിന്നെ"
+              ],
+              [
+                378,
+                620,
+                "തിരുസ്നാനം നൽകിയവൻ"
+              ],
+              [
+                643,
+                885,
+                "പരിശുദ്ധനായ് നടത്തും"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                357,
+                "സത്യവെളിച്ചം തന്നിട്ടു"
+              ],
+              [
+                378,
+                620,
+                "ശുദ്ധതയിൻ ശുദ്ധസ്ഥല-"
+              ],
+              [
+                643,
+                885,
+                "ത്തെത്തുവോളം തുണച്ചിടും"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                357,
+                "ശുദ്ധതയിൽ മുതിർന്നു പാ-"
+              ],
+              [
+                378,
+                620,
+                "പത്തെ നശിപ്പിച്ചീടുകിൽ"
+              ],
+              [
+                643,
+                885,
+                "ക്രിസ്തുവിൽ ജീവിച്ചീടും നാം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0175-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Odivaa kripayaam nathiyarikil – nintey\nmalinatha neekkaan paapi\nOdivaa kripayaam nathiyarikil"
-    },
-    "1": {
-      "manglish": "1. Thèdi ninney kaanhmaanèttam\nVaadi vazhannavannullham -\nÔdivannu paadukalhangèttu kurishil\nNèdi nintey raksha Yeshu\nMôdiyoduyirththu Pithaa-\nvôdirunnu madhyasthanaa-\naikkenhapèkshikkunnu vegam       -odivaa...\n\n2.Ashudhdhikalhozhichchu nin\nAkruthyangalhakatteedaan\nVishudhdhiyinnuravayeththuranna maarvil\nKulhichu nee anudinam\nVelhuppinchchankiye pinney\nKudichcheedil thadichchu nee\nVishudhdhanaai valharneedum      -odivaa..."
-    },
-    "3": {
-      "manglish": "3. Parishudhdhaathmaavu nintey\nMaranhaavasthaye kandu\nKaralhalinjarikil vanneduththu ninney\nThirujeevan oothi ninnil\nMaruroopamaakki ninney\nThirusnaanam nalkiyavan\nParishudhdhanaai nadaththum      -odivaa..."
-    },
-    "4": {
-      "manglish": "4. Sathyamaam thiruvachanam\nShuddhivaruththidum ninney\nShuddhiyin vazhiyathil nadaththum vachanam\nNithyam nintey paadangalhkku\nSathyavelhichcham thannittu\nShuddhathayin shuddhasthala\nThhetthuvôlham thunhachcheedum  -odivaa..."
-    },
-    "5": {
-      "manglish": "5. Shuddhiyinnalankaaraththil\nShuddhimaanmaarey sthuthippin\nShuddhathayil vasikkum Yahovaye ningalh\nNithyam nithyam valharnnu naam\nShuddhathayil muthirnnu paa-\npaththey nashippichcheedukil\nKristhuvil jeevichcheedumnaam     -odivaa...\n(M. Mathen)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Tune 1 starts the verse after Fine on system 2. Tune 2 starts the verse after the double bar on system 3. Tune 2 has no printed lyrics. Its underlay follows the score’s repeated refrain and verse measures and needs choir review."
 }
