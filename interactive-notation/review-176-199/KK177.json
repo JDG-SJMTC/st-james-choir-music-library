@@ -4,7 +4,6 @@
   "malTitle": "പിന്നാലെ വരിക",
   "source": "Pinnaale varika kurisheduththen\n\n\nPinnaale nee varika ninne verhuththen\n\n\nPinnaale nee varika!\nPinnaale nee varika peyaadum chinthavittu\n\nInneram maayalaabham ellaam upekshichu nee\n\n-pinnaale…\n\n1. Ennil aashrayikka ennil anpu vekka\nEnnude aathmasahaayam kettu kolhka\nMannil guruvai vannen mahathwa karthaavu njaane!\nOnnum vidaathe thadam oronnum nokkikkonden\n\n\n-pinnaale…\n\n2. Paapa pareeksha bhayamenye jayikka\nThaapam ninnna himsakalh sarvavum sahikka\nRaappakal paranodu ramichu japichu kolhka!\nKopam vedinjellaarkkum - gunham cheykathu neevaayi\n\n-pinnaale…\n\n3. Chintha neeyenudetheu chethassi darikka\nSwantha jadechchakalh jayichozhicheeduka\nAntham chinthichu ninne - akhilam verhuththirikka\nSanthatham thudarnnu vaa - sakala thalangalhilum\n\n-pinnaale…\n\n4. Sukhamillathidathum - durkhada sthalathum\nAkathu khedippaan ekanaai nee ninneedilum\nPakalullha velhichathum bhramamekum iruttilum\nThukayoden thadam kandu sookshichu nadannente\n\n-pinnaale…\n\n5. Dheeranaai varika chernnu pinvarika\nPaaram santhushtanai parasyamai varika\nVerhe kaanhunnavare vilhichukooti varika\nVerhe kootarodellaam sneham kaanhichu konden\n\n-pinnaale…\n\n6. Paapiyaayaalum pakachonaayalum\nThaapiyaakathe nee vaa dayayodu vilhichen\nPaapikalhe rakshippaan parama kanaanil cherppaan\nShaapam chumannu theerthen samayam poyidum mun\n\n-pinnaale…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,683 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK177-page-1-system-1.png",
       "width": 910,
-      "height": 1260.3097345132744,
-      "image": "../../choir/KK-0177-notation-1.jpg",
-      "lanes": []
+      "height": 324.1371681415929,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              136,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                51
+              ]
+            ],
+            "2": [
+              [
+                0,
+                51
+              ]
+            ],
+            "3": [
+              [
+                0,
+                51
+              ]
+            ],
+            "4": [
+              [
+                0,
+                51
+              ]
+            ],
+            "5": [
+              [
+                0,
+                51
+              ]
+            ],
+            "6": [
+              [
+                0,
+                51
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                136,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                136,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                136,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                136,
+                883,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                136,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK177-page-1-system-2.png",
+      "width": 910,
+      "height": 150.99557522123894,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                114
+              ]
+            ],
+            "2": [
+              [
+                51,
+                114
+              ]
+            ],
+            "3": [
+              [
+                51,
+                114
+              ]
+            ],
+            "4": [
+              [
+                51,
+                114
+              ]
+            ],
+            "5": [
+              [
+                51,
+                114
+              ]
+            ],
+            "6": [
+              [
+                51,
+                114
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                106,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                106,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                106,
+                883,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                106,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK177-page-1-system-3.png",
+      "width": 910,
+      "height": 139.92256637168143,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                115,
+                180
+              ]
+            ],
+            "2": [
+              [
+                115,
+                180
+              ]
+            ],
+            "3": [
+              [
+                115,
+                180
+              ]
+            ],
+            "4": [
+              [
+                115,
+                180
+              ]
+            ],
+            "5": [
+              [
+                115,
+                180
+              ]
+            ],
+            "6": [
+              [
+                115,
+                180
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK177-page-1-system-4.png",
+      "width": 910,
+      "height": 148.98230088495575,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                197,
+                231
+              ]
+            ],
+            "2": [
+              [
+                376,
+                410
+              ]
+            ],
+            "3": [
+              [
+                563,
+                602
+              ]
+            ],
+            "4": [
+              [
+                759,
+                800
+              ]
+            ],
+            "5": [
+              [
+                951,
+                986
+              ]
+            ],
+            "6": [
+              [
+                1128,
+                1158
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                885,
+                "പാപപരീക്ഷ ഭയമെന്യേ ജയിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                885,
+                "ചിന്ത നീയെന്റേതു ചേതസ്സി ധരിക്ക"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                885,
+                "സുഖമില്ലാത്തിടത്തും ദുർഘടസ്ഥലത്തും"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                885,
+                "ധീരനായ് വരിക ചേർന്നു പിൻവരിക"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                885,
+                "പാപിയായാലും പകച്ചോനായാലും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK177-page-1-system-5.png",
+      "width": 910,
+      "height": 161.06194690265488,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                232,
+                266
+              ]
+            ],
+            "2": [
+              [
+                411,
+                452
+              ]
+            ],
+            "3": [
+              [
+                603,
+                643
+              ]
+            ],
+            "4": [
+              [
+                801,
+                842
+              ]
+            ],
+            "5": [
+              [
+                987,
+                1025
+              ]
+            ],
+            "6": [
+              [
+                1159,
+                1200
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                885,
+                "താപം നിന്ദ ഹിംസകൾ സർവ്വവും സഹിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                885,
+                "സ്വന്ത ജഡേച്ഛകൾ ജയിച്ചൊഴിച്ചീടുക"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                885,
+                "അകത്തു ഖേദിപ്പാൻ ഏകനായ് നീ നിന്നിടിലും"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                885,
+                "പാരം സന്തുഷ്ടനായി പരസ്യമായ് വരിക"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                885,
+                "താപിയാകാതെ നീ വാ ദയയോടു വിളിച്ചേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-176-199/KK177-page-1-system-6.png",
+      "width": 910,
+      "height": 166.09513274336283,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                267,
+                315
+              ]
+            ],
+            "2": [
+              [
+                453,
+                495
+              ]
+            ],
+            "3": [
+              [
+                644,
+                693
+              ]
+            ],
+            "4": [
+              [
+                843,
+                888
+              ]
+            ],
+            "5": [
+              [
+                1026,
+                1066
+              ]
+            ],
+            "6": [
+              [
+                1201,
+                1249
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                885,
+                "രാപ്പകൽ പരനോടു രമിച്ചു ജപിച്ചുകൊൾക"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                885,
+                "അന്തം ചിന്തിച്ചു നിന്നെ അഖിലം വെറുത്തിരിക്ക"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                885,
+                "പകലുള്ള വെളിച്ചത്തും ഭ്രമമേകുമിരുട്ടിലും"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                885,
+                "വേറെ കാണുന്നവരെ വിളിച്ചുകൂട്ടിവരിക"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                885,
+                "പാപികളെ രക്ഷിപ്പാൻ പരമകനാനിൽ ചേർപ്പാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-176-199/KK177-page-1-system-7.png",
+      "width": 910,
+      "height": 169.1150442477876,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                316,
+                358
+              ]
+            ],
+            "2": [
+              [
+                496,
+                546
+              ]
+            ],
+            "3": [
+              [
+                694,
+                742
+              ]
+            ],
+            "4": [
+              [
+                889,
+                934
+              ]
+            ],
+            "5": [
+              [
+                1067,
+                1111
+              ]
+            ],
+            "6": [
+              [
+                1250,
+                1296
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                879,
+                "കോപം വെടിഞ്ഞെല്ലാർക്കും ഗുണം ചെയ്ക തുനിവായ്"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                879,
+                "സന്തതം തുടർന്നുവാ സകല തലങ്ങളിലും"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                879,
+                "തുകയോടെൻ തടം കണ്ടു സൂക്ഷിച്ചു നടന്നെന്റെ"
+              ]
+            ],
+            "5": [
+              [
+                106,
+                879,
+                "വേറെ കൂട്ടരോടെല്ലാം സ്നേഹം കാണിച്ചുകൊണ്ടേൻ"
+              ]
+            ],
+            "6": [
+              [
+                106,
+                879,
+                "ശാപം ചുമന്നു തീർത്തേൻ സമയം പോയിടും മുൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0177-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Pinnaale varika kurisheduththen\n\n\nPinnaale nee varika ninne verhuththen\n\n\nPinnaale nee varika!\nPinnaale nee varika peyaadum chinthavittu\n\nInneram maayalaabham ellaam upekshichu nee\n\n-pinnaale…"
-    },
-    "1": {
-      "manglish": "1. Ennil aashrayikka ennil anpu vekka\nEnnude aathmasahaayam kettu kolhka\nMannil guruvai vannen mahathwa karthaavu njaane!\nOnnum vidaathe thadam oronnum nokkikkonden\n\n\n-pinnaale…"
-    },
-    "2": {
-      "manglish": "2. Paapa pareeksha bhayamenye jayikka\nThaapam ninnna himsakalh sarvavum sahikka\nRaappakal paranodu ramichu japichu kolhka!\nKopam vedinjellaarkkum - gunham cheykathu neevaayi\n\n-pinnaale…"
-    },
-    "3": {
-      "manglish": "3. Chintha neeyenudetheu chethassi darikka\nSwantha jadechchakalh jayichozhicheeduka\nAntham chinthichu ninne - akhilam verhuththirikka\nSanthatham thudarnnu vaa - sakala thalangalhilum\n\n-pinnaale…"
-    },
-    "4": {
-      "manglish": "4. Sukhamillathidathum - durkhada sthalathum\nAkathu khedippaan ekanaai nee ninneedilum\nPakalullha velhichathum bhramamekum iruttilum\nThukayoden thadam kandu sookshichu nadannente\n\n-pinnaale…"
-    },
-    "5": {
-      "manglish": "5. Dheeranaai varika chernnu pinvarika\nPaaram santhushtanai parasyamai varika\nVerhe kaanhunnavare vilhichukooti varika\nVerhe kootarodellaam sneham kaanhichu konden\n\n-pinnaale…"
-    },
-    "6": {
-      "manglish": "6. Paapiyaayaalum pakachonaayalum\nThaapiyaakathe nee vaa dayayodu vilhichen\nPaapikalhe rakshippaan parama kanaanil cherppaan\nShaapam chumannu theerthen samayam poyidum mun\n\n-pinnaale…\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The printed refrain occupies systems 1–3. The selected verse follows across systems 4–7."
 }

@@ -4,15 +4,12 @@
   "malTitle": "വന്നാവസിക്ക ദേവാത്മാവേ",
   "source": "Vannaa-va-si-kka! - devaathmaave! Nee\n\n\n\nVannaa-va-si-kka! -\n\nVannaavasikka vegam - ninnude maa kripayaal\n\nInneeyadiyaatinme-lunnathathinkal ninnu\n\n\n-vannaa...\n\n1. Karthaavin bhrithyarh penthi-kosthu perunnaalhinkal\nOthangorumayode - praarthichirikkunneram\nAettavum shakthiyullha - kaattottam polavarh mel\nEthi aavasicha po-lee daasariluminnu\n\n\n-vannaa…\n\n2. Karthaavarulhi cheytha-vaarthakalhellaamavarh\nUlhkkaambinkalormma va-ruththikkoduthu nalla\nShakthiyodeshuve pra-sidhapeduthippaanai\nAgninaavaalavrme-lannu vannapolinnu\n\n\n-vannaa…\n\n3. Annalhil moovaayiram aathmaakkalhinmel shakthi\nNannai jwalippicheshu-than naamathinkal cherthu\nPinneyangayyayira-thinmeloumoru naalhil\nNannai prakaashicha po-linneeyadiyaar melum\n\n-vannaa…\n\n4. Akkaalam thottu divya-shakthiyaal thirusabha\nUlhkaambil bhakthiyaai paa-likkapedunnathu pol\nIkkalathilum ninte prethyeka deepthimoolam\nIkkoottatheyum paalichiduvaanaikkondippolh\n\n-vannaa…\n\n\n\n\n\n\n\n\n\n\n         (Rev. T. Koshy)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,741 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK188-page-1-system-1.png",
       "width": 910,
-      "height": 1324.9118942731277,
-      "image": "../../choir/KK-0188-notation-1.jpg",
-      "lanes": []
+      "height": 327.72026431718064,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                30
+              ]
+            ],
+            "2": [
+              [
+                0,
+                30
+              ]
+            ],
+            "3": [
+              [
+                0,
+                30
+              ]
+            ],
+            "4": [
+              [
+                0,
+                30
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK188-page-1-system-2.png",
+      "width": 910,
+      "height": 136.29955947136563,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                30,
+                60
+              ]
+            ],
+            "2": [
+              [
+                30,
+                60
+              ]
+            ],
+            "3": [
+              [
+                30,
+                60
+              ]
+            ],
+            "4": [
+              [
+                30,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK188-page-1-system-3.png",
+      "width": 910,
+      "height": 139.30616740088107,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                62,
+                99
+              ]
+            ],
+            "2": [
+              [
+                62,
+                99
+              ]
+            ],
+            "3": [
+              [
+                62,
+                99
+              ]
+            ],
+            "4": [
+              [
+                62,
+                99
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK188-page-1-system-4.png",
+      "width": 910,
+      "height": 139.30616740088107,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                127
+              ]
+            ],
+            "2": [
+              [
+                99,
+                127
+              ]
+            ],
+            "3": [
+              [
+                99,
+                127
+              ]
+            ],
+            "4": [
+              [
+                99,
+                127
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                123,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK188-page-1-system-5.png",
+      "width": 910,
+      "height": 133.29295154185021,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              520
+            ],
+            [
+              528,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                127,
+                146
+              ],
+              [
+                164,
+                185
+              ]
+            ],
+            "2": [
+              [
+                127,
+                146
+              ],
+              [
+                358,
+                381
+              ]
+            ],
+            "3": [
+              [
+                127,
+                146
+              ],
+              [
+                541,
+                561
+              ]
+            ],
+            "4": [
+              [
+                127,
+                146
+              ],
+              [
+                734,
+                756
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                520,
+                ""
+              ],
+              [
+                528,
+                884,
+                "കർത്താവരുളിച്ചെയ്ത"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                520,
+                ""
+              ],
+              [
+                528,
+                884,
+                "അന്നാളിൽ മൂവായിരം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                520,
+                ""
+              ],
+              [
+                528,
+                884,
+                "അക്കാലം തൊട്ടു ദിവ്യ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-176-199/KK188-page-1-system-6.png",
+      "width": 910,
+      "height": 136.29955947136563,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                186,
+                217
+              ]
+            ],
+            "2": [
+              [
+                381,
+                407
+              ]
+            ],
+            "3": [
+              [
+                562,
+                594
+              ]
+            ],
+            "4": [
+              [
+                756,
+                782
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                887,
+                "വാർത്തകളെല്ലാമവർ ഉൾ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                887,
+                "ആത്മാക്കളിന്മേൽ ശക്തി നന്നായ്"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                887,
+                "ശക്തിയാൽ തിരുസഭ ഉൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-176-199/KK188-page-1-system-7.png",
+      "width": 910,
+      "height": 140.30837004405285,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                217,
+                250
+              ]
+            ],
+            "2": [
+              [
+                407,
+                442
+              ]
+            ],
+            "3": [
+              [
+                595,
+                627
+              ]
+            ],
+            "4": [
+              [
+                782,
+                821
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                887,
+                "ക്കാമ്പിങ്കലോർമ്മ വരുത്തിക്കൊടുത്തു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                887,
+                "ജ്വലിപ്പിച്ചേശു തൻ നാമത്തിങ്കൽ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                887,
+                "ക്കാമ്പിൽ ഭക്തിയായ് പാലിക്കപ്പെടുന്നതു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 8,
+      "image": "../review-176-199/KK188-page-1-system-8.png",
+      "width": 910,
+      "height": 172.37885462555067,
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                250,
+                285
+              ]
+            ],
+            "2": [
+              [
+                443,
+                469
+              ]
+            ],
+            "3": [
+              [
+                628,
+                653
+              ]
+            ],
+            "4": [
+              [
+                822,
+                854
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                887,
+                "നല്ല ശക്തിയോടേശുവെ പ്ര"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                887,
+                "ചേർത്തു പിന്നെയങ്ങയ്യായിര"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                887,
+                "പോൽ ഇക്കാലത്തിലും നിന്റെ പ്രത്യേക"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 9,
+      "image": "../review-176-199/KK188-page-2-system-1.png",
       "width": 910,
-      "height": 319.4573643410853,
-      "image": "../../choir/KK-0188-notation-2.jpg",
-      "lanes": []
+      "height": 160.2325581395349,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              100,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                285,
+                317
+              ]
+            ],
+            "2": [
+              [
+                470,
+                506
+              ]
+            ],
+            "3": [
+              [
+                653,
+                692
+              ]
+            ],
+            "4": [
+              [
+                855,
+                892
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                100,
+                889,
+                "സിദ്ധപ്പെടുത്തിപ്പാനായ് അഗ്നിനാവാലവരിൽമേ"
+              ]
+            ],
+            "3": [
+              [
+                100,
+                889,
+                "ത്തിന്മേലുമൊരു നാളിൽ നന്നായ് പ്രകാശി"
+              ]
+            ],
+            "4": [
+              [
+                100,
+                889,
+                "ദീപ്തിമൂലം ഇക്കൂട്ടത്തെയും പാലിച്ചീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 10,
+      "image": "../review-176-199/KK188-page-2-system-2.png",
+      "width": 910,
+      "height": 159.2248062015504,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              101,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                317,
+                342
+              ]
+            ],
+            "2": [
+              [
+                507,
+                525
+              ]
+            ],
+            "3": [
+              [
+                692,
+                719
+              ]
+            ],
+            "4": [
+              [
+                892,
+                911
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                101,
+                887,
+                "ലന്നു വന്നപോലിന്നു"
+              ]
+            ],
+            "3": [
+              [
+                101,
+                887,
+                "ച്ചപോലിന്നിയടിയാർ മേലും"
+              ]
+            ],
+            "4": [
+              [
+                101,
+                887,
+                "ടുവാനായ്ക്കൊണ്ടിപ്പോൾ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0188-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vannaa-va-si-kka! - devaathmaave! Nee\n\n\n\nVannaa-va-si-kka! -\n\nVannaavasikka vegam - ninnude maa kripayaal\n\nInneeyadiyaatinme-lunnathathinkal ninnu\n\n\n-vannaa..."
-    },
-    "1": {
-      "manglish": "1. Karthaavin bhrithyarh penthi-kosthu perunnaalhinkal\nOthangorumayode - praarthichirikkunneram\nAettavum shakthiyullha - kaattottam polavarh mel\nEthi aavasicha po-lee daasariluminnu\n\n\n-vannaa…"
-    },
-    "2": {
-      "manglish": "2. Karthaavarulhi cheytha-vaarthakalhellaamavarh\nUlhkkaambinkalormma va-ruththikkoduthu nalla\nShakthiyodeshuve pra-sidhapeduthippaanai\nAgninaavaalavrme-lannu vannapolinnu\n\n\n-vannaa…"
-    },
-    "3": {
-      "manglish": "3. Annalhil moovaayiram aathmaakkalhinmel shakthi\nNannai jwalippicheshu-than naamathinkal cherthu\nPinneyangayyayira-thinmeloumoru naalhil\nNannai prakaashicha po-linneeyadiyaar melum\n\n-vannaa…"
-    },
-    "4": {
-      "manglish": "4. Akkaalam thottu divya-shakthiyaal thirusabha\nUlhkaambil bhakthiyaai paa-likkapedunnathu pol\nIkkalathilum ninte prethyeka deepthimoolam\nIkkoottatheyum paalichiduvaanaikkondippolh\n\n-vannaa…\n\n\n\n\n\n\n\n\n\n\n         (Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins partway through system 5 and continues onto page 2. Check the later-stanza carryovers at the page turn."
 }
