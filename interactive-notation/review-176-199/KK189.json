@@ -4,7 +4,6 @@
   "malTitle": "ആത്മാവേ വന്നിടുക",
   "source": "Aathmaave! - vanneeduka………. Vishu-\n\n\n\nDhaathmaave! Vanneeduka…..\n\n1. Aathmaave! Vegam vannennathipaapanga-lhaake neeyorppikkuka - njan\nAayavayorththu alarhi kkaravathinnayi thunhacheeduka\n\n\n-aathma…\n\n2. Kephaavin kannhuneereppolhozhukumen Kannhil ninnum daivame! -nin\nThrippadathinkal veenhi-ppolhapekshikkunnippaapiye veedolla\n\n-aathma…\n\n3. Kallaam manassine thallithakarkka nin Chollale vegamayyo dinam\nVellhakkuzhiyaakkikkollhuka ennirukannhukalhe vegam nee\n\n-aathma…\n\n4. Yeshu kurishil maricha swaroopamen Maanasam thanil dinam\nrakaashippathinu thunhakka daivame! Leshavum thaamassiyaa\n\n-aathma…\n\n5. Ninne ethra thavanha dukhippichiri-kkunnu mahaa paapi njan - ninte\nPonnamupadesham thallhikalhanju njan thannishtanai nadannen\n-aathma…\n\n6. Nigalham durmoham avishwaasam vanchana pakayenniva ozhichu - en\nAkame vishwaasam prathyaasha snehangalhe vegam thanniduka nee\n-aathma…\n\n7. Appostholarilirhangiya vannham-ippolhaakasham pillharnnu - nee\nEppaapimelirangi hridayam thannil eppozhum vaanheeduka\n\n-aathma…\n\n8. Jeevajalame! Kaninjanpodennil nee Mevaathirikkumenkil - nithya\nChaavinnirayaayidum mahaa paapi njan daivame! Kaividolla\n\n-aathma…\n\n9. Chollikkoodaatha njarakkangaodathi Vallabhan munpillayyo - ee\nChellhaamenikkayapekshippathinu nee thellum thaamasikkola\n\n-aathma…\n\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -15,9 +14,7 @@
     8,
     9
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -25,49 +22,1065 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK189-page-1-system-1.png",
       "width": 910,
-      "height": 1099.8344370860927,
-      "image": "../../choir/KK-0189-notation-1.jpg",
-      "lanes": []
+      "height": 327.439293598234,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                50
+              ]
+            ],
+            "2": [
+              [
+                0,
+                50
+              ]
+            ],
+            "3": [
+              [
+                0,
+                50
+              ]
+            ],
+            "4": [
+              [
+                0,
+                50
+              ]
+            ],
+            "5": [
+              [
+                0,
+                50
+              ]
+            ],
+            "6": [
+              [
+                0,
+                50
+              ]
+            ],
+            "7": [
+              [
+                0,
+                50
+              ]
+            ],
+            "8": [
+              [
+                0,
+                50
+              ]
+            ],
+            "9": [
+              [
+                0,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                138,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK189-page-1-system-2.png",
+      "width": 910,
+      "height": 143.63134657836645,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              470
+            ],
+            [
+              479,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "2": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "3": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "4": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "5": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "6": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "7": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "8": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ],
+            "9": [
+              [
+                51,
+                64
+              ],
+              [
+                28,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                110,
+                470,
+                ""
+              ],
+              [
+                479,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK189-page-1-system-3.png",
+      "width": 910,
+      "height": 141.6225165562914,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              643
+            ],
+            [
+              650,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                64
+              ],
+              [
+                69,
+                79
+              ]
+            ],
+            "2": [
+              [
+                51,
+                64
+              ],
+              [
+                203,
+                212
+              ]
+            ],
+            "3": [
+              [
+                51,
+                64
+              ],
+              [
+                342,
+                359
+              ]
+            ],
+            "4": [
+              [
+                51,
+                64
+              ],
+              [
+                475,
+                489
+              ]
+            ],
+            "5": [
+              [
+                51,
+                64
+              ],
+              [
+                604,
+                615
+              ]
+            ],
+            "6": [
+              [
+                51,
+                64
+              ],
+              [
+                744,
+                761
+              ]
+            ],
+            "7": [
+              [
+                51,
+                64
+              ],
+              [
+                883,
+                896
+              ]
+            ],
+            "8": [
+              [
+                51,
+                64
+              ],
+              [
+                1015,
+                1027
+              ]
+            ],
+            "9": [
+              [
+                51,
+                64
+              ],
+              [
+                1149,
+                1165
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "കേഫാവിൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "കല്ലാം മനസ്സിനെ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "യേശു കുരിശിൽ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "നിന്നെ എത്ര"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "നിഗളം ദുർമോഹം"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "അപ്പോസ്തോലരിൽ"
+              ]
+            ],
+            "8": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "ജീവജലമേ!"
+              ]
+            ],
+            "9": [
+              [
+                110,
+                643,
+                ""
+              ],
+              [
+                650,
+                886,
+                "ചൊല്ലിക്കൂടാത്ത"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK189-page-1-system-4.png",
+      "width": 910,
+      "height": 145.6401766004415,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                80,
+                125
+              ]
+            ],
+            "2": [
+              [
+                213,
+                259
+              ]
+            ],
+            "3": [
+              [
+                360,
+                398
+              ]
+            ],
+            "4": [
+              [
+                490,
+                525
+              ]
+            ],
+            "5": [
+              [
+                616,
+                657
+              ]
+            ],
+            "6": [
+              [
+                762,
+                794
+              ]
+            ],
+            "7": [
+              [
+                896,
+                941
+              ]
+            ],
+            "8": [
+              [
+                1028,
+                1068
+              ]
+            ],
+            "9": [
+              [
+                1166,
+                1205
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                887,
+                "കണ്ണുനീരെപ്പോലൊഴുകുമെൻ കണ്ണിൽ നിന്നു ദൈവ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                887,
+                "തല്ലി തകർക്ക നിൻ ചൊല്ലാലെ വേഗമയ്യോ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                887,
+                "മരിച്ച സ്വരൂപമെൻ മാനസം തന്നിൽ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                887,
+                "തവണ ദുഃഖിപ്പിച്ചിരിക്കുന്നു മഹാ പാപി"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                887,
+                "അവിശ്വാസം വഞ്ചന പകയെന്നിവ"
+              ]
+            ],
+            "7": [
+              [
+                110,
+                887,
+                "ഇറങ്ങിയവണ്ണമിപ്പോളാകാശം പിളർന്നു"
+              ]
+            ],
+            "8": [
+              [
+                110,
+                887,
+                "കനിഞ്ഞൻപോടെന്നിൽ നീ മേവാതിരിക്കുമെങ്കിൽ"
+              ]
+            ],
+            "9": [
+              [
+                110,
+                887,
+                "ഞരക്കങ്ങളോടതി വല്ലഭൻ മുൻപിലയ്യോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK189-page-1-system-5.png",
+      "width": 910,
+      "height": 159.7019867549669,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              376
+            ],
+            [
+              384,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                125,
+                134
+              ],
+              [
+                135,
+                162
+              ]
+            ],
+            "2": [
+              [
+                259,
+                267
+              ],
+              [
+                268,
+                307
+              ]
+            ],
+            "3": [
+              [
+                399,
+                404
+              ],
+              [
+                405,
+                439
+              ]
+            ],
+            "4": [
+              [
+                526,
+                531
+              ],
+              [
+                532,
+                564
+              ]
+            ],
+            "5": [
+              [
+                658,
+                670
+              ],
+              [
+                671,
+                702
+              ]
+            ],
+            "6": [
+              [
+                795,
+                807
+              ],
+              [
+                808,
+                848
+              ]
+            ],
+            "7": [
+              [
+                942,
+                945
+              ],
+              [
+                946,
+                979
+              ]
+            ],
+            "8": [
+              [
+                1069,
+                1077
+              ],
+              [
+                1078,
+                1114
+              ]
+            ],
+            "9": [
+              [
+                1206,
+                1210
+              ],
+              [
+                1211,
+                1246
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                376,
+                "മേ! നിൻ"
+              ],
+              [
+                384,
+                885,
+                "തൃപ്പാദത്തിങ്കൽ വീണിപ്പോളപേക്ഷിക്കു-"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                376,
+                "ദിനം"
+              ],
+              [
+                384,
+                885,
+                "വെള്ളക്കുഴിയാക്കിക്കൊള്ളുക എന്നിരു-"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                376,
+                "ദിനം"
+              ],
+              [
+                384,
+                885,
+                "പ്രകാശിപ്പതിനു തുണയ്ക്കുക ദൈവ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                376,
+                "ഞാൻ നിന്റെ"
+              ],
+              [
+                384,
+                885,
+                "പൊന്നാമുപദേശം തള്ളിക്കളഞ്ഞു"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                376,
+                "യൊഴിച്ചു എൻ"
+              ],
+              [
+                384,
+                885,
+                "അകമെ വിശ്വാസം, പ്രത്യാശ, സ്നേഹങ്ങളെ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                376,
+                "നീ"
+              ],
+              [
+                384,
+                885,
+                "ഇപ്പാപിമേലിറങ്ങി ഹൃദയം തന്നിൽ"
+              ]
+            ],
+            "8": [
+              [
+                108,
+                376,
+                "നിത്യ-"
+              ],
+              [
+                384,
+                885,
+                "ചാവിന്നിരയായിടും മഹാ പാപി ഞാൻ"
+              ]
+            ],
+            "9": [
+              [
+                108,
+                376,
+                "ഈ"
+              ],
+              [
+                384,
+                885,
+                "ചെല്ലാമെനിക്കായപേക്ഷിപ്പതിനു നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-176-199/KK189-page-1-system-6.png",
+      "width": 910,
+      "height": 181.79911699779248,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                162,
+                187
+              ]
+            ],
+            "2": [
+              [
+                307,
+                327
+              ]
+            ],
+            "3": [
+              [
+                439,
+                460
+              ]
+            ],
+            "4": [
+              [
+                564,
+                589
+              ]
+            ],
+            "5": [
+              [
+                703,
+                730
+              ]
+            ],
+            "6": [
+              [
+                849,
+                869
+              ]
+            ],
+            "7": [
+              [
+                980,
+                1000
+              ]
+            ],
+            "8": [
+              [
+                1115,
+                1134
+              ]
+            ],
+            "9": [
+              [
+                1247,
+                1268
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                885,
+                "ന്നിപ്പാപിയെ വിടൊല്ലാ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                885,
+                "കണ്ണുകളെ വേഗം നീ"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                885,
+                "മേ! ലേശവും താമസിയാ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                885,
+                "ഞാൻ തന്നിഷ്ടനായ് നടന്നേൻ"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                885,
+                "വേഗം തന്നീടുക നീ"
+              ]
+            ],
+            "7": [
+              [
+                109,
+                885,
+                "എപ്പോഴും വാണീടുക"
+              ]
+            ],
+            "8": [
+              [
+                109,
+                885,
+                "ദൈവമേ! കൈവിടൊല്ലാ"
+              ]
+            ],
+            "9": [
+              [
+                109,
+                885,
+                "തെല്ലും താമസിക്കൊലാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0189-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Aathmaave! - vanneeduka………. Vishu-\n\n\n\nDhaathmaave! Vanneeduka….."
-    },
-    "1": {
-      "manglish": "1. Aathmaave! Vegam vannennathipaapanga-lhaake neeyorppikkuka - njan\nAayavayorththu alarhi kkaravathinnayi thunhacheeduka\n\n\n-aathma…"
-    },
-    "2": {
-      "manglish": "2. Kephaavin kannhuneereppolhozhukumen Kannhil ninnum daivame! -nin\nThrippadathinkal veenhi-ppolhapekshikkunnippaapiye veedolla\n\n-aathma…"
-    },
-    "3": {
-      "manglish": "3. Kallaam manassine thallithakarkka nin Chollale vegamayyo dinam\nVellhakkuzhiyaakkikkollhuka ennirukannhukalhe vegam nee\n\n-aathma…"
-    },
-    "4": {
-      "manglish": "4. Yeshu kurishil maricha swaroopamen Maanasam thanil dinam\nrakaashippathinu thunhakka daivame! Leshavum thaamassiyaa\n\n-aathma…"
-    },
-    "5": {
-      "manglish": "5. Ninne ethra thavanha dukhippichiri-kkunnu mahaa paapi njan - ninte\nPonnamupadesham thallhikalhanju njan thannishtanai nadannen\n-aathma…"
-    },
-    "6": {
-      "manglish": "6. Nigalham durmoham avishwaasam vanchana pakayenniva ozhichu - en\nAkame vishwaasam prathyaasha snehangalhe vegam thanniduka nee\n-aathma…"
-    },
-    "7": {
-      "manglish": "7. Appostholarilirhangiya vannham-ippolhaakasham pillharnnu - nee\nEppaapimelirangi hridayam thannil eppozhum vaanheeduka\n\n-aathma…"
-    },
-    "8": {
-      "manglish": "8. Jeevajalame! Kaninjanpodennil nee Mevaathirikkumenkil - nithya\nChaavinnirayaayidum mahaa paapi njan daivame! Kaividolla\n\n-aathma…"
-    },
-    "9": {
-      "manglish": "9. Chollikkoodaatha njarakkangaodathi Vallabhan munpillayyo - ee\nChellhaamenikkayapekshippathinu nee thellum thaamasikkola\n\n-aathma…\n\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts after Fine on system 3. Check the later-stanza word breaks through system 6."
 }
