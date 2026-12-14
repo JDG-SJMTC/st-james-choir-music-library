@@ -4,7 +4,6 @@
   "malTitle": "എൻ ജീവൻ ഞാൻ തന്നു",
   "source": "I gave my life for thee\n\n- F. R. Havergal\n\n1. En jeevan Njaan thannu\nEn raktham chorinju\nNinney veededuppaan\nNee ennum jeevippaan\nEn jeevan Njaan thannu\nEnthu thannenikku?\n\n2. Deergha kaalam pôki\nDukham kashtangalhil\nAanandamôkshaththin\nArhanaai theeraan nee\nEthra shramichu Njaan\nEnthu cheithenikkaai?\n\n3. Vitten Pithrugruham\nThèjassoththaasanam\nDhaathriyil alanju\nDukhichchum thanichum\nEllaam nin pèrkkallo\nEnthu cheithenikkaai?\n\n4. Paadenthu Njaan pettu\nPaathakar kayyaaley\nNaavaal avarnhyamaam\nNaasham ozhinjithey\nPaadèrey Njaan pettu\nPaapi enthèttu nee?\n\n5. Swargaththil ninnu Njaan\nSoujanya rakshayum\nSneham mochanavum\nSarva varangalhum\nKondu vannillayo\nKondu vannenthu nee?\n\n6. Ninnaayusenikkaai\nNee prathishtikkinney\nLokavum verukka\nModikka thaapaththil\nSarvavum veruththu\nRakshakan koodey vaa.\n\n\n(Translation: Rev. T. Koshy)\n\n\n\n\n\n\n\n\n\n\nParishudhdhaathmaavu",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,462 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK186-page-1-system-1.png",
       "width": 910,
-      "height": 919.9020674646355,
-      "image": "../../choir/KK-0186-notation-1.jpg",
-      "lanes": []
+      "height": 422.8182807399347,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              459
+            ],
+            [
+              466,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                68
+              ],
+              [
+                69,
+                88
+              ]
+            ],
+            "2": [
+              [
+                176,
+                195
+              ],
+              [
+                196,
+                216
+              ]
+            ],
+            "3": [
+              [
+                307,
+                326
+              ],
+              [
+                327,
+                346
+              ]
+            ],
+            "4": [
+              [
+                435,
+                456
+              ],
+              [
+                457,
+                476
+              ]
+            ],
+            "5": [
+              [
+                563,
+                587
+              ],
+              [
+                588,
+                606
+              ]
+            ],
+            "6": [
+              [
+                685,
+                702
+              ],
+              [
+                703,
+                724
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                459,
+                "ദീർഘകാലം പോകി"
+              ],
+              [
+                466,
+                880,
+                "ദുഃഖം കഷ്ടങ്ങളിൽ"
+              ]
+            ],
+            "3": [
+              [
+                149,
+                459,
+                "വിട്ടെൻ പിതൃഗൃഹം"
+              ],
+              [
+                466,
+                880,
+                "തേജസ്സൊത്താസനം"
+              ]
+            ],
+            "4": [
+              [
+                149,
+                459,
+                "പാടെന്തു ഞാൻ പെട്ടു"
+              ],
+              [
+                466,
+                880,
+                "പാതകർ കയ്യാലേ"
+              ]
+            ],
+            "5": [
+              [
+                149,
+                459,
+                "സ്വർഗ്ഗത്തിൽ നിന്നു ഞാൻ"
+              ],
+              [
+                466,
+                880,
+                "സൗജന്യ രക്ഷയും"
+              ]
+            ],
+            "6": [
+              [
+                149,
+                459,
+                "നിന്നായുസ്സെനിക്കായ്"
+              ],
+              [
+                466,
+                880,
+                "നീ പ്രതിഷ്ഠിക്കുന്നേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK186-page-1-system-2.png",
+      "width": 910,
+      "height": 236.65941240478782,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              454
+            ],
+            [
+              460,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                89,
+                108
+              ],
+              [
+                109,
+                129
+              ]
+            ],
+            "2": [
+              [
+                217,
+                236
+              ],
+              [
+                237,
+                258
+              ]
+            ],
+            "3": [
+              [
+                347,
+                365
+              ],
+              [
+                366,
+                387
+              ]
+            ],
+            "4": [
+              [
+                477,
+                497
+              ],
+              [
+                498,
+                517
+              ]
+            ],
+            "5": [
+              [
+                607,
+                624
+              ],
+              [
+                625,
+                642
+              ]
+            ],
+            "6": [
+              [
+                725,
+                740
+              ],
+              [
+                741,
+                761
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                454,
+                "ആനന്ദമോക്ഷത്തിൻ"
+              ],
+              [
+                460,
+                882,
+                "അർഹനായ് തീരാൻ നീ"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                454,
+                "ധാത്രിയിൽ അലഞ്ഞു"
+              ],
+              [
+                460,
+                882,
+                "ദുഃഖിച്ചും തനിച്ചും"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                454,
+                "നാവാൽ അവർണ്ണ്യമാം"
+              ],
+              [
+                460,
+                882,
+                "നാശം ഒഴിഞ്ഞിതേ"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                454,
+                "സ്നേഹം മോചനവും"
+              ],
+              [
+                460,
+                882,
+                "സർവ്വ വരങ്ങളും"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                454,
+                "ലോകവും വെറുക്ക"
+              ],
+              [
+                460,
+                882,
+                "മോദിക്ക താപത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK186-page-1-system-3.png",
+      "width": 910,
+      "height": 260.42437431991294,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              517
+            ],
+            [
+              523,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                68
+              ],
+              [
+                153,
+                171
+              ]
+            ],
+            "2": [
+              [
+                259,
+                280
+              ],
+              [
+                281,
+                302
+              ]
+            ],
+            "3": [
+              [
+                388,
+                408
+              ],
+              [
+                409,
+                430
+              ]
+            ],
+            "4": [
+              [
+                518,
+                538
+              ],
+              [
+                539,
+                558
+              ]
+            ],
+            "5": [
+              [
+                643,
+                659
+              ],
+              [
+                660,
+                680
+              ]
+            ],
+            "6": [
+              [
+                762,
+                780
+              ],
+              [
+                781,
+                802
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                104,
+                517,
+                "എത്ര ശ്രമിച്ചു ഞാൻ"
+              ],
+              [
+                523,
+                884,
+                "എന്തു ചെയ്തെനിക്കായ്?"
+              ]
+            ],
+            "3": [
+              [
+                104,
+                517,
+                "എല്ലാം നിൻ പേർക്കല്ലോ"
+              ],
+              [
+                523,
+                884,
+                "എന്തു ചെയ്തെനിക്കായ്?"
+              ]
+            ],
+            "4": [
+              [
+                104,
+                517,
+                "പാടേറെ ഞാൻ പെട്ടു"
+              ],
+              [
+                523,
+                884,
+                "പാപി എന്തേറ്റു നീ?"
+              ]
+            ],
+            "5": [
+              [
+                104,
+                517,
+                "കൊണ്ടു വന്നില്ലയോ"
+              ],
+              [
+                523,
+                884,
+                "കൊണ്ടു വന്നെന്തു നീ?"
+              ]
+            ],
+            "6": [
+              [
+                104,
+                517,
+                "സർവ്വവും വെറുത്തു"
+              ],
+              [
+                523,
+                884,
+                "രക്ഷകൻ കൂടെ വാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0186-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "I gave my life for thee\n\n- F. R. Havergal"
-    },
-    "1": {
-      "manglish": "1. En jeevan Njaan thannu\nEn raktham chorinju\nNinney veededuppaan\nNee ennum jeevippaan\nEn jeevan Njaan thannu\nEnthu thannenikku?"
-    },
-    "2": {
-      "manglish": "2. Deergha kaalam pôki\nDukham kashtangalhil\nAanandamôkshaththin\nArhanaai theeraan nee\nEthra shramichu Njaan\nEnthu cheithenikkaai?"
-    },
-    "3": {
-      "manglish": "3. Vitten Pithrugruham\nThèjassoththaasanam\nDhaathriyil alanju\nDukhichchum thanichum\nEllaam nin pèrkkallo\nEnthu cheithenikkaai?"
-    },
-    "4": {
-      "manglish": "4. Paadenthu Njaan pettu\nPaathakar kayyaaley\nNaavaal avarnhyamaam\nNaasham ozhinjithey\nPaadèrey Njaan pettu\nPaapi enthèttu nee?"
-    },
-    "5": {
-      "manglish": "5. Swargaththil ninnu Njaan\nSoujanya rakshayum\nSneham mochanavum\nSarva varangalhum\nKondu vannillayo\nKondu vannenthu nee?"
-    },
-    "6": {
-      "manglish": "6. Ninnaayusenikkaai\nNee prathishtikkinney\nLokavum verukka\nModikka thaapaththil\nSarvavum veruththu\nRakshakan koodey vaa.\n\n\n(Translation: Rev. T. Koshy)\n\n\n\n\n\n\n\n\n\n\nParishudhdhaathmaavu"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each system carries two printed lyric lines."
 }

@@ -19,43 +19,471 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK193-page-1-system-1.png",
       "width": 910,
-      "height": 939.8034934497816,
-      "image": "../../choir/KK-0193-notation-1.jpg",
-      "lanes": []
+      "height": 496.72489082969435,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                50
+              ]
+            ],
+            "2": [
+              [
+                102,
+                148
+              ]
+            ],
+            "3": [
+              [
+                200,
+                252
+              ]
+            ],
+            "4": [
+              [
+                303,
+                345
+              ]
+            ],
+            "5": [
+              [
+                396,
+                449
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "വാസം ചെയ്കെന്നുള്ളിൽ ദേവാ പാപബോധം നൽക"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സത്യാത്മാവേ! വായെന്നുള്ളിൽ നിത്യവും നീ പാർക്ക"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "സ്നേഹാദിഫലങ്ങൾ എന്നിൽ ആവാനധികമായ്"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "താതസുത ശുദ്ധാത്മാവേ! നാഥാ! ത്രിയേകനേ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK193-page-1-system-2.png",
+      "width": 910,
+      "height": 319.89082969432314,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                97
+              ]
+            ],
+            "2": [
+              [
+                149,
+                195
+              ]
+            ],
+            "3": [
+              [
+                253,
+                298
+              ]
+            ],
+            "4": [
+              [
+                346,
+                391
+              ]
+            ],
+            "5": [
+              [
+                450,
+                500
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "നാശമായ്‌പോകായ്‌വാനെന്നെ പാലിച്ചീടേണമേ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ക്രിസ്തേശുവിൻ മുദ്ര എന്നിൽ പതിക്ക നീ ഇപ്പോൾ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "സ്നേഹവാനേ! തുണയ്ക്കണം ഹീനപാപിയെന്മേൽ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "താ നിൻ കൃപാവരങ്ങളെ നിൻ സേവ ചെയ്തീടാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 3,
+      "image": "../review-176-199/KK193-page-2-system-1.png",
       "width": 910,
-      "height": 1068.9519650655022,
-      "image": "../../choir/KK-0193-notation-2.jpg",
-      "lanes": []
+      "height": 451.0262008733624,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                37
+              ]
+            ],
+            "2": [
+              [
+                102,
+                133
+              ]
+            ],
+            "3": [
+              [
+                200,
+                233
+              ]
+            ],
+            "4": [
+              [
+                303,
+                331
+              ]
+            ],
+            "5": [
+              [
+                396,
+                431
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                880,
+                "വാസം ചെയ്കെന്നുള്ളിൽ ദേവാ പാ"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                880,
+                "സത്യാത്മാവേ! വായെന്നുള്ളിൽ നി"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                880,
+                "സ്നേഹാദിഫലങ്ങൾ എന്നിൽ ആ"
+              ]
+            ],
+            "5": [
+              [
+                130,
+                880,
+                "താതസുത ശുദ്ധാത്മാവേ! നാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 4,
+      "image": "../review-176-199/KK193-page-2-system-2.png",
+      "width": 910,
+      "height": 251.34279475982532,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              546
+            ],
+            [
+              568,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                37,
+                50
+              ],
+              [
+                51,
+                70
+              ]
+            ],
+            "2": [
+              [
+                133,
+                148
+              ],
+              [
+                149,
+                166
+              ]
+            ],
+            "3": [
+              [
+                233,
+                252
+              ],
+              [
+                253,
+                272
+              ]
+            ],
+            "4": [
+              [
+                331,
+                345
+              ],
+              [
+                346,
+                366
+              ]
+            ],
+            "5": [
+              [
+                431,
+                449
+              ],
+              [
+                450,
+                470
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                120,
+                546,
+                "പബോധം നൽക"
+              ],
+              [
+                568,
+                887,
+                "നാശമായ്‌പോകാ"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                546,
+                "ത്യവും നീ പാർക്ക"
+              ],
+              [
+                568,
+                887,
+                "ക്രിസ്തേശുവിൻ മുദ്ര"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                546,
+                "വാനധികമായ്"
+              ],
+              [
+                568,
+                887,
+                "സ്നേഹവാനേ! തുണയ്"
+              ]
+            ],
+            "5": [
+              [
+                120,
+                546,
+                "ഥാ! ത്രിയേകനേ!"
+              ],
+              [
+                568,
+                887,
+                "താ നിൻ കൃപാവര"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 5,
+      "image": "../review-176-199/KK193-page-2-system-3.png",
+      "width": 910,
+      "height": 251.34279475982532,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                70,
+                97
+              ]
+            ],
+            "2": [
+              [
+                166,
+                195
+              ]
+            ],
+            "3": [
+              [
+                273,
+                298
+              ]
+            ],
+            "4": [
+              [
+                366,
+                391
+              ]
+            ],
+            "5": [
+              [
+                470,
+                500
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                887,
+                "യ്‌വാനെന്നെ പാലിച്ചീടേണമേ"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                887,
+                "എന്നിൽ പതിക്ക നീ ഇപ്പോൾ"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                887,
+                "ക്കണം ഹീനപാപിയെന്മേൽ"
+              ]
+            ],
+            "5": [
+              [
+                116,
+                887,
+                "ങ്ങളെ നിൻ സേവ ചെയ്തീടാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0193-malayalam-1.jpg",
-    "../../choir/KK-0193-malayalam-2.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Shuddha shuddha Karthaa! Dèva! Jeeva daayakaney\nChiththa shuddhi nalki Enney rakshikkinneramey"
-    },
-    "2": {
-      "manglish": "2. Vaasam cheikennulhil Dèvaa! paapa bôdham nalka\nNaashamaai ppokaaivaanenney paalichchidenhamey"
-    },
-    "3": {
-      "manglish": "3. Sathyaathmaavey! Vaayennullhil nithyavum nee paarkka\nKristheshuvin mudra ennil pathikka nee ippolh"
-    },
-    "4": {
-      "manglish": "4. Snehaadi phalangalh ennil aavaa nadikamaai\nSnehavaaney! Thunhaikkenham heena paapiyenmel"
-    },
-    "5": {
-      "manglish": "5. Thaatha sutha shuddhaathmaavey! Naatha! Threeyekaney!\nThaa nin kripaa varangalhey nin seva cheitheedaan.\n\n\n          (T.K. Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "In Tune 2 the repeat begins midway through system 2. Check the later-stanza word breaks across both system changes."
 }

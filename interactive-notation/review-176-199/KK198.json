@@ -18,40 +18,396 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK198-page-1-system-1.png",
       "width": 910,
-      "height": 886.1050328227572,
-      "image": "../../choir/KK-0198-notation-1.jpg",
-      "lanes": []
+      "height": 487.85557986870896,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                54
+              ]
+            ],
+            "2": [
+              [
+                107,
+                150
+              ]
+            ],
+            "3": [
+              [
+                208,
+                255
+              ]
+            ],
+            "4": [
+              [
+                311,
+                359
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "അന്ധകാരരാജനെന്റെ ചിന്ത കലക്കാതെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സത്യവചനത്തിൽ നിന്നു നിത്യജീവവാക്യം"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "വിശ്വാസത്തോടെന്നുള്ളിൽ നിൻ നിശ്വാസമൊഴികൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK198-page-1-system-2.png",
+      "width": 910,
+      "height": 340.5032822757112,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                55,
+                102
+              ]
+            ],
+            "2": [
+              [
+                151,
+                203
+              ]
+            ],
+            "3": [
+              [
+                256,
+                306
+              ]
+            ],
+            "4": [
+              [
+                360,
+                410
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കാന്താ നിൻ ചിന്തയെന്നിൽ തന്നാദ്യന്തം പാലിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ചിത്തേ പതിപ്പിച്ചീടുക ശുദ്ധാത്മനായകാ!"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നിശ്ചയമായ് കലർന്നെനി- ക്കാശ്വാസമുണ്ടാവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 3,
+      "image": "../review-176-199/KK198-page-2-system-1.png",
       "width": 910,
-      "height": 997.6148796498906,
-      "image": "../../choir/KK-0198-notation-2.jpg",
-      "lanes": []
+      "height": 436.08315098468273,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                34
+              ]
+            ],
+            "2": [
+              [
+                107,
+                134
+              ]
+            ],
+            "3": [
+              [
+                208,
+                237
+              ]
+            ],
+            "4": [
+              [
+                311,
+                342
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                880,
+                "അന്ധകാരരാജനെന്റെ ചി"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                880,
+                "സത്യവചനത്തിൽ നിന്നു നി"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                880,
+                "വിശ്വാസത്തോടെന്നുള്ളിൽ നിൻ നി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 4,
+      "image": "../review-176-199/KK198-page-2-system-2.png",
+      "width": 910,
+      "height": 246.91466083150985,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              546
+            ],
+            [
+              568,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                54
+              ],
+              [
+                55,
+                72
+              ]
+            ],
+            "2": [
+              [
+                134,
+                150
+              ],
+              [
+                151,
+                168
+              ]
+            ],
+            "3": [
+              [
+                237,
+                255
+              ],
+              [
+                256,
+                271
+              ]
+            ],
+            "4": [
+              [
+                342,
+                359
+              ],
+              [
+                360,
+                376
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                120,
+                546,
+                "ന്ത കലക്കാതെ"
+              ],
+              [
+                568,
+                887,
+                "കാന്താ നിൻ ചി"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                546,
+                "ത്യജീവവാക്യം"
+              ],
+              [
+                568,
+                887,
+                "ചിത്തേ പതി"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                546,
+                "ശ്വാസമൊഴികൾ"
+              ],
+              [
+                568,
+                887,
+                "നിശ്ചയമായ് ക"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 5,
+      "image": "../review-176-199/KK198-page-2-system-3.png",
+      "width": 910,
+      "height": 269.8140043763676,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                72,
+                102
+              ]
+            ],
+            "2": [
+              [
+                168,
+                203
+              ]
+            ],
+            "3": [
+              [
+                271,
+                306
+              ]
+            ],
+            "4": [
+              [
+                376,
+                410
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                887,
+                "ന്തയെന്നിൽ തന്നാദ്യന്തം പാലിക്ക"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                887,
+                "പ്പിച്ചീടുക ശുദ്ധാത്മനായകാ!"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                887,
+                "ലർന്നെനി- ക്കാശ്വാസമുണ്ടാവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0198-malayalam-1.jpg",
-    "../../choir/KK-0198-malayalam-2.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Nin Thiru vachanaththil ni-\nnnathbhutha kaaryangalh\nChanthamaai grahippathinnu\nNinthunha nalkeeshô!"
-    },
-    "2": {
-      "manglish": "2. Andhakaara raajanentey\nChintha kalakkaathey\nKaanthaa nin chinthayenniltha-\nnnaadyantham paalikka"
-    },
-    "3": {
-      "manglish": "3. Sathya vachanaththil ninnu\nNithya jeeva vaakyam\nChiththey pathippichcheeduka\nShudhdhaathma Naayaka"
-    },
-    "4": {
-      "manglish": "4. Vishwaasaththodennullhil nin\nNishwaasa mozhikalh\nNishchayamaai kalarnney ni-\nkkaashwaasa mundaavaan\n\n\n\n\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Tune 2 repeats from halfway through system 2. Check the later-stanza word breaks across systems."
 }
