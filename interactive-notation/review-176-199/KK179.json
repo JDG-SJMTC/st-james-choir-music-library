@@ -4,15 +4,12 @@
   "malTitle": "ലോകശോകസാഗരേ നീ",
   "source": "When upon life’s billows\n- J. Oatman Jr.\n\n\n1. Loka shoka saagarey nee mungumbolh\nAakula paathravaanaai nee theerumbolh\nKarthan varshippikkum anugrahangalh\nEthra ennu chinthichettam modikka\n\nÈthra modamundinnèrathil\n\nDaivaththin karunhayorkumbolh\n\nUllasikka bhaaravaahiye\n\nEeshan èttam karuthunnu ninakkaai\n\n2. Praapanchika chinthayaal valayunno\nKrooshuvahippaanèttam prayaasamo\nSandeham vènda nee kaanhum aashwaasam\nInnèram rakshakan paadam chèrneedil\n-ethra…\n\n3. Nashwaramaam dhanaththey nee\nkaanhumbolh\nLèsham vishaadam asooyayum vènda\nShaashwatham nin swargaththiley nikshepam\nYeshu vaagdaththam cheithallo ninakkaai\n-ethra…\n\n4. Kallolathulyamaam allal vanneedil\nThellum bheethivèndallo manathaaril\nKarthan nalkum aashissukalh ôrththèvam\nSwargam chèrum nèram varey modikka\n-ethra…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,571 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK179-page-1-system-1.png",
       "width": 910,
-      "height": 1327.331154684096,
-      "image": "../../choir/KK-0179-notation-1.jpg",
-      "lanes": []
+      "height": 453.0174291938998,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              155,
+              679
+            ],
+            [
+              686,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                80
+              ],
+              [
+                81,
+                91
+              ]
+            ],
+            "2": [
+              [
+                310,
+                344
+              ],
+              [
+                345,
+                356
+              ]
+            ],
+            "3": [
+              [
+                464,
+                504
+              ],
+              [
+                505,
+                517
+              ]
+            ],
+            "4": [
+              [
+                632,
+                665
+              ],
+              [
+                666,
+                681
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                155,
+                679,
+                "പ്രാപഞ്ചിക ചിന്തയാൽ വലയുന്നോ"
+              ],
+              [
+                686,
+                879,
+                "ക്രൂശു വഹി"
+              ]
+            ],
+            "3": [
+              [
+                155,
+                679,
+                "നശ്വരമാം ധനത്തെ നീ കാണുമ്പോൾ"
+              ],
+              [
+                686,
+                879,
+                "ലേശം വിഷാ"
+              ]
+            ],
+            "4": [
+              [
+                155,
+                679,
+                "കല്ലോലതുല്യമാം അല്ലൽ വന്നീടിൽ"
+              ],
+              [
+                686,
+                879,
+                "തെല്ലും ഭീതി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK179-page-1-system-2.png",
+      "width": 910,
+      "height": 265.6644880174292,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              424
+            ],
+            [
+              431,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                118
+              ],
+              [
+                119,
+                154
+              ]
+            ],
+            "2": [
+              [
+                356,
+                377
+              ],
+              [
+                378,
+                415
+              ]
+            ],
+            "3": [
+              [
+                517,
+                537
+              ],
+              [
+                538,
+                579
+              ]
+            ],
+            "4": [
+              [
+                681,
+                701
+              ],
+              [
+                702,
+                740
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                424,
+                "പ്പാനേറ്റം പ്രയാസമോ"
+              ],
+              [
+                431,
+                880,
+                "സന്ദേഹം വേണ്ട നീ കാണും ആശ്വാസം"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                424,
+                "ദം അസൂയയും വേണ്ട"
+              ],
+              [
+                431,
+                880,
+                "ശാശ്വതം നിൻ സ്വർഗ്ഗത്തിലെ നിക്ഷേപം"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                424,
+                "വേണ്ടല്ലോ മനതാരിൽ"
+              ],
+              [
+                431,
+                880,
+                "കർത്തൻ നൽകും ആശിസ്സുകൾ ഓർത്തേവം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK179-page-1-system-3.png",
+      "width": 910,
+      "height": 307.29847494553377,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              508
+            ],
+            [
+              515,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                155,
+                188
+              ],
+              [
+                190,
+                210
+              ]
+            ],
+            "2": [
+              [
+                416,
+                451
+              ],
+              [
+                190,
+                210
+              ]
+            ],
+            "3": [
+              [
+                580,
+                619
+              ],
+              [
+                190,
+                210
+              ]
+            ],
+            "4": [
+              [
+                741,
+                775
+              ],
+              [
+                190,
+                210
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                508,
+                "ഇന്നേരം രക്ഷകൻ പാദം ചേർന്നീടിൽ"
+              ],
+              [
+                515,
+                879,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                508,
+                "യേശു വാഗ്ദത്തം ചെയ്തല്ലോ നിനക്കായ്"
+              ],
+              [
+                515,
+                879,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                122,
+                508,
+                "സ്വർഗ്ഗം ചേരും നേരംവരെ മോദിക്ക"
+              ],
+              [
+                515,
+                879,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK179-page-1-system-4.png",
+      "width": 910,
+      "height": 301.35076252723314,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              202
+            ],
+            [
+              208,
+              737
+            ],
+            [
+              743,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                210,
+                214
+              ],
+              [
+                216,
+                245
+              ],
+              [
+                247,
+                256
+              ]
+            ],
+            "2": [
+              [
+                210,
+                214
+              ],
+              [
+                216,
+                245
+              ],
+              [
+                247,
+                256
+              ]
+            ],
+            "3": [
+              [
+                210,
+                214
+              ],
+              [
+                216,
+                245
+              ],
+              [
+                247,
+                256
+              ]
+            ],
+            "4": [
+              [
+                210,
+                214
+              ],
+              [
+                216,
+                245
+              ],
+              [
+                247,
+                256
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                202,
+                ""
+              ],
+              [
+                208,
+                737,
+                ""
+              ],
+              [
+                743,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                202,
+                ""
+              ],
+              [
+                208,
+                737,
+                ""
+              ],
+              [
+                743,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                202,
+                ""
+              ],
+              [
+                208,
+                737,
+                ""
+              ],
+              [
+                743,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK179-page-2-system-1.png",
       "width": 910,
-      "height": 399.68236582694414,
-      "image": "../../choir/KK-0179-notation-2.jpg",
-      "lanes": []
+      "height": 259.1456736035049,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              344
+            ],
+            [
+              351,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                257,
+                270
+              ],
+              [
+                272,
+                305
+              ]
+            ],
+            "2": [
+              [
+                257,
+                270
+              ],
+              [
+                272,
+                305
+              ]
+            ],
+            "3": [
+              [
+                257,
+                270
+              ],
+              [
+                272,
+                305
+              ]
+            ],
+            "4": [
+              [
+                257,
+                270
+              ],
+              [
+                272,
+                305
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                344,
+                ""
+              ],
+              [
+                351,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                122,
+                344,
+                ""
+              ],
+              [
+                351,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                122,
+                344,
+                ""
+              ],
+              [
+                351,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0179-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "When upon life’s billows\n- J. Oatman Jr."
-    },
-    "1": {
-      "manglish": "1. Loka shoka saagarey nee mungumbolh\nAakula paathravaanaai nee theerumbolh\nKarthan varshippikkum anugrahangalh\nEthra ennu chinthichettam modikka\n\nÈthra modamundinnèrathil\n\nDaivaththin karunhayorkumbolh\n\nUllasikka bhaaravaahiye\n\nEeshan èttam karuthunnu ninakkaai"
-    },
-    "2": {
-      "manglish": "2. Praapanchika chinthayaal valayunno\nKrooshuvahippaanèttam prayaasamo\nSandeham vènda nee kaanhum aashwaasam\nInnèram rakshakan paadam chèrneedil\n-ethra…"
-    },
-    "3": {
-      "manglish": "3. Nashwaramaam dhanaththey nee\nkaanhumbolh\nLèsham vishaadam asooyayum vènda\nShaashwatham nin swargaththiley nikshepam\nYeshu vaagdaththam cheithallo ninakkaai\n-ethra…"
-    },
-    "4": {
-      "manglish": "4. Kallolathulyamaam allal vanneedil\nThellum bheethivèndallo manathaaril\nKarthan nalkum aashissukalh ôrththèvam\nSwargam chèrum nèram varey modikka\n-ethra…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse crosses from system 1 into system 2. The chorus starts on system 3 and ends on page 2."
 }

@@ -4,16 +4,13 @@
   "malTitle": "ജീവനുണ്ടാം ഏക നോട്ടത്താൽ",
   "source": "There is life for a look\n\n-A.M. Hull\n\n\n1. Jeevanundaam èka nottaththaal krushinkal\nJeevanundaam ippolh ninakku\nPaapi nokki nee raksha praapikkuka\nJeevaney thannoru Yeshuvil\n\nNô-kki-jeevikka\nJeevanundaam èka nôttaththaal krushinkal\n\nJeevanundaam ippolh ninakku\n\n2. Yeshuthaan nin paapam vahichchittillaaikil\nEnthinupaapavaahakanaai\nThan mrithyu nin kadam veettaikilenthinu\nPaapanaasha rakthamozhukki\n\n\n-nokki...\n\n3. Prarthana kannheerum aathmaavey rakshikkaa\nRaktham thaan rakshikkum aathmaavey\nRakthaththey chinthiyoreshuvil nin paapam\nSaadaram vekkuka neemudaa\n\n\n-nokki...\n\n4. Cheyyendathaayini onnumillenneeshan\nChonnathaal samshayam neekkuka\nKaalaththikavinkal prathyakshanaayavan\nVèlaye poornhamaai thikachchu\n\n\n-nokki...\n\n5. Yeshuthaan nalkunna nithyamaam jeevaney\nAashu nee saamôdam vaanguka\nNinnudey neethiyaam Yeshu jeevikkayaal\nVannidaa mrithyu ennarika\n\n\n-nokki…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,565 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK180-page-1-system-1.png",
       "width": 910,
-      "height": 1445.235487404162,
-      "image": "../../choir/KK-0180-notation-1.jpg",
-      "lanes": []
+      "height": 465.46549835706463,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              148,
+              744
+            ],
+            [
+              752,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                82
+              ],
+              [
+                42,
+                47
+              ]
+            ],
+            "2": [
+              [
+                264,
+                306
+              ],
+              [
+                307,
+                312
+              ]
+            ],
+            "3": [
+              [
+                415,
+                457
+              ],
+              [
+                458,
+                465
+              ]
+            ],
+            "4": [
+              [
+                578,
+                613
+              ],
+              [
+                614,
+                620
+              ]
+            ],
+            "5": [
+              [
+                730,
+                769
+              ],
+              [
+                770,
+                775
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                148,
+                744,
+                "യേശുതാൻ നിൻപാപം വഹിച്ചിട്ടില്ലായ്കിൽ"
+              ],
+              [
+                752,
+                888,
+                "എന്തി"
+              ]
+            ],
+            "3": [
+              [
+                148,
+                744,
+                "പ്രാർത്ഥന കണ്ണീരും ആത്മാവെ രക്ഷിക്കാ"
+              ],
+              [
+                752,
+                888,
+                "രക്തം"
+              ]
+            ],
+            "4": [
+              [
+                148,
+                744,
+                "ചെയ്യേണ്ടതായിനി ഒന്നുമില്ലെന്നീശൻ"
+              ],
+              [
+                752,
+                888,
+                "ചൊന്ന"
+              ]
+            ],
+            "5": [
+              [
+                148,
+                744,
+                "യേശുതാൻ നൽകുന്ന നിത്യമാം ജീവനെ"
+              ],
+              [
+                752,
+                888,
+                "ആശു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK180-page-1-system-2.png",
+      "width": 910,
+      "height": 307.98466593647316,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              488
+            ],
+            [
+              495,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                88,
+                110
+              ],
+              [
+                111,
+                133
+              ]
+            ],
+            "2": [
+              [
+                312,
+                330
+              ],
+              [
+                331,
+                353
+              ]
+            ],
+            "3": [
+              [
+                466,
+                493
+              ],
+              [
+                494,
+                518
+              ]
+            ],
+            "4": [
+              [
+                620,
+                644
+              ],
+              [
+                645,
+                675
+              ]
+            ],
+            "5": [
+              [
+                776,
+                797
+              ],
+              [
+                798,
+                823
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                488,
+                "നു പാപവാഹകനായ്?"
+              ],
+              [
+                495,
+                887,
+                "തന്മൃത്യു നിൻ കടം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                488,
+                "താൻ രക്ഷിക്കും ആത്മാവെ"
+              ],
+              [
+                495,
+                887,
+                "രക്തത്തെ ചിന്തിയോരേ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                488,
+                "താൽ സംശയം നീക്കുക"
+              ],
+              [
+                495,
+                887,
+                "കാലത്തിക്കവിങ്കൽ പ്രത്യക്ഷ"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                488,
+                "നീ സാമോദം വാങ്ങുക"
+              ],
+              [
+                495,
+                887,
+                "നിന്നുടെ നീതിയാം യേശു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK180-page-1-system-3.png",
+      "width": 910,
+      "height": 298.0175246440307,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              555
+            ],
+            [
+              566,
+              788
+            ],
+            [
+              796,
+              890
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                134,
+                172
+              ],
+              [
+                174,
+                189
+              ],
+              [
+                42,
+                47
+              ]
+            ],
+            "2": [
+              [
+                354,
+                398
+              ],
+              [
+                174,
+                189
+              ],
+              [
+                42,
+                47
+              ]
+            ],
+            "3": [
+              [
+                518,
+                561
+              ],
+              [
+                174,
+                189
+              ],
+              [
+                42,
+                47
+              ]
+            ],
+            "4": [
+              [
+                675,
+                713
+              ],
+              [
+                174,
+                189
+              ],
+              [
+                42,
+                47
+              ]
+            ],
+            "5": [
+              [
+                824,
+                862
+              ],
+              [
+                174,
+                189
+              ],
+              [
+                42,
+                47
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                555,
+                "വീട്ടായ്കിലെന്തിനു പാപനാശരക്തമൊഴുക്കി?"
+              ],
+              [
+                566,
+                788,
+                ""
+              ],
+              [
+                796,
+                890,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                109,
+                555,
+                "ശുവിൽ നിൻപാപം സാദരംവെക്കുക നീ മുദാ"
+              ],
+              [
+                566,
+                788,
+                ""
+              ],
+              [
+                796,
+                890,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                109,
+                555,
+                "നായവൻ വേലയെ പൂർണ്ണമായ് തികച്ചു"
+              ],
+              [
+                566,
+                788,
+                ""
+              ],
+              [
+                796,
+                890,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                109,
+                555,
+                "ജീവിക്കയാൽ വന്നിടാ മൃത്യു എന്നറിക"
+              ],
+              [
+                566,
+                788,
+                ""
+              ],
+              [
+                796,
+                890,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK180-page-1-system-4.png",
+      "width": 910,
+      "height": 373.76779846659366,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              534
+            ],
+            [
+              542,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                195,
+                230
+              ],
+              [
+                83,
+                110
+              ]
+            ],
+            "2": [
+              [
+                195,
+                230
+              ],
+              [
+                83,
+                110
+              ]
+            ],
+            "3": [
+              [
+                195,
+                230
+              ],
+              [
+                83,
+                110
+              ]
+            ],
+            "4": [
+              [
+                195,
+                230
+              ],
+              [
+                83,
+                110
+              ]
+            ],
+            "5": [
+              [
+                195,
+                230
+              ],
+              [
+                83,
+                110
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                534,
+                ""
+              ],
+              [
+                542,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                534,
+                ""
+              ],
+              [
+                542,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                534,
+                ""
+              ],
+              [
+                542,
+                885,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                534,
+                ""
+              ],
+              [
+                542,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0180-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "There is life for a look\n\n-A.M. Hull"
-    },
-    "1": {
-      "manglish": "1. Jeevanundaam èka nottaththaal krushinkal\nJeevanundaam ippolh ninakku\nPaapi nokki nee raksha praapikkuka\nJeevaney thannoru Yeshuvil\n\nNô-kki-jeevikka\nJeevanundaam èka nôttaththaal krushinkal\n\nJeevanundaam ippolh ninakku"
-    },
-    "2": {
-      "manglish": "2. Yeshuthaan nin paapam vahichchittillaaikil\nEnthinupaapavaahakanaai\nThan mrithyu nin kadam veettaikilenthinu\nPaapanaasha rakthamozhukki\n\n\n-nokki..."
-    },
-    "3": {
-      "manglish": "3. Prarthana kannheerum aathmaavey rakshikkaa\nRaktham thaan rakshikkum aathmaavey\nRakthaththey chinthiyoreshuvil nin paapam\nSaadaram vekkuka neemudaa\n\n\n-nokki..."
-    },
-    "4": {
-      "manglish": "4. Cheyyendathaayini onnumillenneeshan\nChonnathaal samshayam neekkuka\nKaalaththikavinkal prathyakshanaayavan\nVèlaye poornhamaai thikachchu\n\n\n-nokki..."
-    },
-    "5": {
-      "manglish": "5. Yeshuthaan nalkunna nithyamaam jeevaney\nAashu nee saamôdam vaanguka\nNinnudey neethiyaam Yeshu jeevikkayaal\nVannidaa mrithyu ennarika\n\n\n-nokki…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The shared chorus starts midway through system 3. Check the later verse carryovers on either side of system 2."
 }

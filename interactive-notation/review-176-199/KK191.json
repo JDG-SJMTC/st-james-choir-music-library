@@ -4,7 +4,6 @@
   "malTitle": "മാ പരിശുദ്ധാത്മനെ",
   "source": "Maa parishudhaathmane! Shakthiyerhum daivame!\n\n\nVannu rakshikkenhame vegame\n\n1. Paapiyaamennil nyaangalh paalichunhartheeduka en\nPaapavazhikalh kaanhikkuka - vegame - paapavazhukalh…\n-maa…\n\n2. Paapabodham nalkuka nee neethinyaaya theerppineyum\nPakshamodingorma nalkuka - vegame - pakshamoding…\n-maa…\n\n3. Yeshuvodu cheruvaanum sathyam grahicheeduvaanum\nEnne aakarshichaduppikka - vegame - enne aakarshi…\n\n-maa…\n\n4. Nalla jeevashwasavum moksha bhaagya mudrayathum…\nNalkuka veendum jananavum - vegame - nalkuka veendum…\n-maa…\n\n5. Parishudhanaakkukenne - padippikka daivahitham\nParane! Vazhi nadathenne vegame - parane! Vazhi....\n\n-maa…\n\n6. Balaheenatha varumbolh thunhachaashwassippikkenne\nParalokaanandam kaattuka - vegame - paralokaanandam…\n-maa…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,557 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK191-page-1-system-1.png",
       "width": 910,
-      "height": 855.641592920354,
-      "image": "../../choir/KK-0191-notation-1.jpg",
-      "lanes": []
+      "height": 322.12389380530976,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              173,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                60
+              ]
+            ],
+            "2": [
+              [
+                0,
+                60
+              ]
+            ],
+            "3": [
+              [
+                0,
+                60
+              ]
+            ],
+            "4": [
+              [
+                0,
+                60
+              ]
+            ],
+            "5": [
+              [
+                0,
+                60
+              ]
+            ],
+            "6": [
+              [
+                0,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                173,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                173,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                173,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                173,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                173,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK191-page-1-system-2.png",
+      "width": 910,
+      "height": 139.92256637168143,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              490
+            ],
+            [
+              508,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                75
+              ],
+              [
+                80,
+                104
+              ]
+            ],
+            "2": [
+              [
+                60,
+                75
+              ],
+              [
+                193,
+                216
+              ]
+            ],
+            "3": [
+              [
+                60,
+                75
+              ],
+              [
+                304,
+                325
+              ]
+            ],
+            "4": [
+              [
+                60,
+                75
+              ],
+              [
+                414,
+                434
+              ]
+            ],
+            "5": [
+              [
+                60,
+                75
+              ],
+              [
+                527,
+                550
+              ]
+            ],
+            "6": [
+              [
+                60,
+                75
+              ],
+              [
+                637,
+                659
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                490,
+                ""
+              ],
+              [
+                508,
+                882,
+                "പാപബോധം നൽകുക നീ"
+              ]
+            ],
+            "3": [
+              [
+                143,
+                490,
+                ""
+              ],
+              [
+                508,
+                882,
+                "യേശുവോടു ചേരുവാനും"
+              ]
+            ],
+            "4": [
+              [
+                143,
+                490,
+                ""
+              ],
+              [
+                508,
+                882,
+                "നല്ല ജീവശ്വാസവും"
+              ]
+            ],
+            "5": [
+              [
+                143,
+                490,
+                ""
+              ],
+              [
+                508,
+                882,
+                "പരിശുദ്ധനാക്കുകെന്നെ"
+              ]
+            ],
+            "6": [
+              [
+                143,
+                490,
+                ""
+              ],
+              [
+                508,
+                882,
+                "ബലഹീനത വരുമ്പോൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK191-page-1-system-3.png",
+      "width": 910,
+      "height": 144.95575221238937,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              497
+            ],
+            [
+              503,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                105,
+                128
+              ],
+              [
+                129,
+                153
+              ]
+            ],
+            "2": [
+              [
+                217,
+                243
+              ],
+              [
+                244,
+                266
+              ]
+            ],
+            "3": [
+              [
+                326,
+                351
+              ],
+              [
+                352,
+                373
+              ]
+            ],
+            "4": [
+              [
+                435,
+                462
+              ],
+              [
+                463,
+                485
+              ]
+            ],
+            "5": [
+              [
+                551,
+                573
+              ],
+              [
+                574,
+                595
+              ]
+            ],
+            "6": [
+              [
+                660,
+                686
+              ],
+              [
+                687,
+                709
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                497,
+                "നീതിന്യായ തീർപ്പിനെയും"
+              ],
+              [
+                503,
+                884,
+                "പക്ഷമോടിങ്ങോർമ്മ നൽകു"
+              ]
+            ],
+            "3": [
+              [
+                138,
+                497,
+                "സത്യം ഗ്രഹിച്ചീടുവാനും"
+              ],
+              [
+                503,
+                884,
+                "എന്നെ ആകർഷിച്ചടുപ്പി"
+              ]
+            ],
+            "4": [
+              [
+                138,
+                497,
+                "മോക്ഷഭാഗ്യമുദ്രയതും"
+              ],
+              [
+                503,
+                884,
+                "നൽകുക വീണ്ടും ജനന"
+              ]
+            ],
+            "5": [
+              [
+                138,
+                497,
+                "പഠിപ്പിക്ക ദൈവഹിതം"
+              ],
+              [
+                503,
+                884,
+                "പരനേ! വഴിനടത്തെ"
+              ]
+            ],
+            "6": [
+              [
+                138,
+                497,
+                "തുണച്ചാശ്വസിപ്പിക്കെന്നെ"
+              ],
+              [
+                503,
+                884,
+                "പരലോകാനന്ദം കാട്ടു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK191-page-1-system-4.png",
+      "width": 910,
+      "height": 149.98893805309734,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              134,
+              349
+            ],
+            [
+              361,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                153,
+                164
+              ],
+              [
+                129,
+                155
+              ]
+            ],
+            "2": [
+              [
+                266,
+                277
+              ],
+              [
+                244,
+                268
+              ]
+            ],
+            "3": [
+              [
+                373,
+                385
+              ],
+              [
+                352,
+                376
+              ]
+            ],
+            "4": [
+              [
+                485,
+                497
+              ],
+              [
+                463,
+                488
+              ]
+            ],
+            "5": [
+              [
+                595,
+                605
+              ],
+              [
+                574,
+                598
+              ]
+            ],
+            "6": [
+              [
+                709,
+                720
+              ],
+              [
+                687,
+                711
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                134,
+                349,
+                "ക വേഗമേ"
+              ],
+              [
+                361,
+                884,
+                "പക്ഷമോടിങ്ങോർമ്മ നൽകുക"
+              ]
+            ],
+            "3": [
+              [
+                134,
+                349,
+                "ക്ക വേഗമേ"
+              ],
+              [
+                361,
+                884,
+                "എന്നെ ആകർഷിച്ചടുപ്പിക്ക"
+              ]
+            ],
+            "4": [
+              [
+                134,
+                349,
+                "വും വേഗമേ"
+              ],
+              [
+                361,
+                884,
+                "നൽകുക വീണ്ടും ജനനവും"
+              ]
+            ],
+            "5": [
+              [
+                134,
+                349,
+                "ന്നെ വേഗമേ"
+              ],
+              [
+                361,
+                884,
+                "പരനേ! വഴിനടത്തെന്നെ"
+              ]
+            ],
+            "6": [
+              [
+                134,
+                349,
+                "ക വേഗമേ"
+              ],
+              [
+                361,
+                884,
+                "പരലോകാനന്ദം കാട്ടുക"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0191-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Maa parishudhaathmane! Shakthiyerhum daivame!\n\n\nVannu rakshikkenhame vegame"
-    },
-    "1": {
-      "manglish": "1. Paapiyaamennil nyaangalh paalichunhartheeduka en\nPaapavazhikalh kaanhikkuka - vegame - paapavazhukalh…\n-maa…"
-    },
-    "2": {
-      "manglish": "2. Paapabodham nalkuka nee neethinyaaya theerppineyum\nPakshamodingorma nalkuka - vegame - pakshamoding…\n-maa…"
-    },
-    "3": {
-      "manglish": "3. Yeshuvodu cheruvaanum sathyam grahicheeduvaanum\nEnne aakarshichaduppikka - vegame - enne aakarshi…\n\n-maa…"
-    },
-    "4": {
-      "manglish": "4. Nalla jeevashwasavum moksha bhaagya mudrayathum…\nNalkuka veendum jananavum - vegame - nalkuka veendum…\n-maa…"
-    },
-    "5": {
-      "manglish": "5. Parishudhanaakkukenne - padippikka daivahitham\nParane! Vazhi nadathenne vegame - parane! Vazhi....\n\n-maa…"
-    },
-    "6": {
-      "manglish": "6. Balaheenatha varumbolh thunhachaashwassippikkenne\nParalokaanandam kaattuka - vegame - paralokaanandam…\n-maa…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts after Fine on system 2. System 4 closes the second line and repeats its main phrase, as in the printed score."
 }

@@ -4,15 +4,12 @@
   "malTitle": "ശുദ്ധിക്കായി നീ യേശു സമീപെ പോയോ",
   "source": "Have you been to Jesus\n\n- E.A. Hoffman\n\n1. Shuddhikaai nee Yeshu sameepay poyo?\nKulhicho kunjaattin rakthathil?\nPoornhaashrayam ee nimisham than kripa\nthannil vachcho shudhdhiyaayo nee?\nKulhicho kunjaattin\n\nAathmashudhdhi nalkum rakthathil?\n\nHimam pol nishkalankamo nin anki?\n\nKulhicho kunjaattin rakthathil?\n\n2. Anudinam rakshakan pakshaththo nee\nShudhdhiyaay nadannidunnathu?\nKrusheriya Karthanil ninakkundo?\nVishramam naazhika thorumey   -kulhicho...\n\n3. Karthan varavil nin anki shudhdhamo\nEttavum venhmayaay kaanhumo\nSwarpuraththil vaasam cheitheedaan yogya\nPaathramaay theerumo annalhil  -kulhicho...\n\n4. Paapakkara etti anki nee neekki\nKunjaattin rakthathil kulhikka\nJeevaneer ozhukunnu ashudhdharkaay\nKulhichu shudhiyaayiduka\n -kulhicho...\n\n  (Translation: Rev. T. Koshy)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,42 +17,571 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK176-page-1-system-1.png",
       "width": 910,
-      "height": 1404.1984732824428,
-      "image": "../../choir/KK-0176-notation-1.jpg",
-      "lanes": []
+      "height": 461.4503816793893,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              158,
+              456
+            ],
+            [
+              463,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                43,
+                79
+              ],
+              [
+                80,
+                106
+              ]
+            ],
+            "2": [
+              [
+                313,
+                347
+              ],
+              [
+                348,
+                372
+              ]
+            ],
+            "3": [
+              [
+                458,
+                493
+              ],
+              [
+                494,
+                518
+              ]
+            ],
+            "4": [
+              [
+                611,
+                642
+              ],
+              [
+                643,
+                670
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                158,
+                456,
+                "അനുദിനം രക്ഷകൻപക്ഷത്തോ നീ"
+              ],
+              [
+                463,
+                886,
+                "ശുദ്ധിയായ് നടന്നിടുന്ന"
+              ]
+            ],
+            "3": [
+              [
+                158,
+                456,
+                "കർത്തൻ വരവിൽ നിൻ അങ്കി ശുദ്ധമോ"
+              ],
+              [
+                463,
+                886,
+                "ഏറ്റവും വെണ്മയായ്ക്കാണു"
+              ]
+            ],
+            "4": [
+              [
+                158,
+                456,
+                "പാപക്കറ ഏറ്റ അങ്കി നീ നീക്കി"
+              ],
+              [
+                463,
+                886,
+                "കുഞ്ഞാട്ടിൻ രക്തത്തിൽ കുളി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK176-page-1-system-2.png",
+      "width": 910,
+      "height": 266.9465648854962,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              148,
+              243
+            ],
+            [
+              250,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                106,
+                111
+              ],
+              [
+                112,
+                158
+              ]
+            ],
+            "2": [
+              [
+                372,
+                377
+              ],
+              [
+                378,
+                410
+              ]
+            ],
+            "3": [
+              [
+                518,
+                521
+              ],
+              [
+                522,
+                562
+              ]
+            ],
+            "4": [
+              [
+                616,
+                619
+              ],
+              [
+                674,
+                708
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                148,
+                243,
+                "തു?"
+              ],
+              [
+                250,
+                887,
+                "ക്രൂശേറിയ കർത്തനിൽ നിനക്കുണ്ടോ"
+              ]
+            ],
+            "3": [
+              [
+                148,
+                243,
+                "മോ"
+              ],
+              [
+                250,
+                887,
+                "സ്വർപുരത്തിൽ വാസം ചെയ്തിടാൻ യോഗ്യ-"
+              ]
+            ],
+            "4": [
+              [
+                148,
+                243,
+                "ക്ക"
+              ],
+              [
+                250,
+                887,
+                "ജീവനീർ ഒഴുകുന്നു അശുദ്ധർക്കായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK176-page-1-system-3.png",
+      "width": 910,
+      "height": 313.587786259542,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              391
+            ],
+            [
+              396,
+              783
+            ],
+            [
+              789,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                159,
+                185
+              ],
+              [
+                80,
+                99
+              ],
+              [
+                207,
+                213
+              ]
+            ],
+            "2": [
+              [
+                411,
+                438
+              ],
+              [
+                80,
+                99
+              ],
+              [
+                207,
+                213
+              ]
+            ],
+            "3": [
+              [
+                563,
+                592
+              ],
+              [
+                80,
+                99
+              ],
+              [
+                207,
+                213
+              ]
+            ],
+            "4": [
+              [
+                709,
+                733
+              ],
+              [
+                80,
+                99
+              ],
+              [
+                207,
+                213
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                391,
+                "വിശ്രമം നാഴികതോറുമേ?"
+              ],
+              [
+                396,
+                783,
+                ""
+              ],
+              [
+                789,
+                889,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                140,
+                391,
+                "പാത്രമായ് തീരുമോ അന്നാളിൽ"
+              ],
+              [
+                396,
+                783,
+                ""
+              ],
+              [
+                789,
+                889,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                140,
+                391,
+                "കുളിച്ചു ശുദ്ധിയായിടുക"
+              ],
+              [
+                396,
+                783,
+                ""
+              ],
+              [
+                789,
+                889,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK176-page-1-system-4.png",
+      "width": 910,
+      "height": 362.21374045801525,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              136,
+              498
+            ],
+            [
+              505,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                213,
+                240
+              ],
+              [
+                242,
+                265
+              ]
+            ],
+            "2": [
+              [
+                213,
+                240
+              ],
+              [
+                242,
+                265
+              ]
+            ],
+            "3": [
+              [
+                213,
+                240
+              ],
+              [
+                242,
+                265
+              ]
+            ],
+            "4": [
+              [
+                213,
+                240
+              ],
+              [
+                242,
+                265
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                136,
+                498,
+                ""
+              ],
+              [
+                505,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                136,
+                498,
+                ""
+              ],
+              [
+                505,
+                885,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                136,
+                498,
+                ""
+              ],
+              [
+                505,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK176-page-2-system-1.png",
       "width": 910,
-      "height": 368.7842278203724,
-      "image": "../../choir/KK-0176-notation-2.jpg",
-      "lanes": []
+      "height": 264.1292442497262,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              128,
+              305
+            ],
+            [
+              313,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                266,
+                275
+              ],
+              [
+                80,
+                111
+              ]
+            ],
+            "2": [
+              [
+                266,
+                275
+              ],
+              [
+                80,
+                111
+              ]
+            ],
+            "3": [
+              [
+                266,
+                275
+              ],
+              [
+                80,
+                111
+              ]
+            ],
+            "4": [
+              [
+                266,
+                275
+              ],
+              [
+                80,
+                111
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                128,
+                305,
+                ""
+              ],
+              [
+                313,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                128,
+                305,
+                ""
+              ],
+              [
+                313,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                128,
+                305,
+                ""
+              ],
+              [
+                313,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0176-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Have you been to Jesus\n\n- E.A. Hoffman"
-    },
-    "1": {
-      "manglish": "1. Shuddhikaai nee Yeshu sameepay poyo?\nKulhicho kunjaattin rakthathil?\nPoornhaashrayam ee nimisham than kripa\nthannil vachcho shudhdhiyaayo nee?\nKulhicho kunjaattin\n\nAathmashudhdhi nalkum rakthathil?\n\nHimam pol nishkalankamo nin anki?\n\nKulhicho kunjaattin rakthathil?"
-    },
-    "2": {
-      "manglish": "2. Anudinam rakshakan pakshaththo nee\nShudhdhiyaay nadannidunnathu?\nKrusheriya Karthanil ninakkundo?\nVishramam naazhika thorumey   -kulhicho..."
-    },
-    "3": {
-      "manglish": "3. Karthan varavil nin anki shudhdhamo\nEttavum venhmayaay kaanhumo\nSwarpuraththil vaasam cheitheedaan yogya\nPaathramaay theerumo annalhil  -kulhicho..."
-    },
-    "4": {
-      "manglish": "4. Paapakkara etti anki nee neekki\nKunjaattin rakthathil kulhikka\nJeevaneer ozhukunnu ashudhdharkaay\nKulhichu shudhiyaayiduka\n -kulhicho...\n\n  (Translation: Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The chorus begins during system 3 and continues on page 2. Check the verse carryover from system 1 to system 2."
 }
