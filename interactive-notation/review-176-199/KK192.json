@@ -4,14 +4,18 @@
   "malTitle": "പെന്തിക്കോസ്തിൻ വല്ലഭനെ",
   "source": "Penthikosthin Vallabhaney Ezhunnarulhka\n\nNin daanam yaachikkunna Nin daasarinnullhaththil\n\n\nChinthum theejwaalayoththa Thiru prasannathayôdey\n-penthikosthin…\n\n1. Vishwaasam sneham aashayum agathikalhkku\nMèlil ninnayakkenhamey\nNin shwaasam illa enkil nirjeeva roopam njangalh\nNee thaamasichcheedalley shakthi pakarnneeduvaan\n-penthikosthin...\n\n2. Pèrallaathonnumillayyo! Nilakalhellaam\nPizhachcha pamaanamaayayyo\nOro manassukalhum oro nilathirinju\nOru mana menna shakthi ozhinjupôyallo Swamee!\n-penthikosthin...\n\n3. Kallaaya nenchukalhellaamurukki mana\nkkaadellaam vettikalhaka\nEllaa vanchanakalhum illaathey aakkenhamey\nÈvarkkum anuthaapam anugrahaththôdarulhka\n\n-penthikosthin...\n\n4. Paapaththinnuravakalhey adachchennullham\nPaavanamaakkeedenhamey\nThaathpparyaththodey njangalh Yeshuvey pinthudaraan\nSathya kristhavaraayi kaakkanham adiyaarey\n\n-penthikosthin…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,345 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK192-page-1-system-1.png",
       "width": 910,
-      "height": 777.5633958103639,
-      "image": "../../choir/KK-0192-notation-1.jpg",
-      "lanes": []
+      "height": 327.07828004410146,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                162,
+                202
+              ]
+            ],
+            "2": [
+              [
+                346,
+                384
+              ]
+            ],
+            "3": [
+              [
+                515,
+                551
+              ]
+            ],
+            "4": [
+              [
+                685,
+                725
+              ]
+            ],
+            "9": [
+              [
+                0,
+                39
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "വിശ്വാസം സ്നേഹം ആശയും അഗതികൾക്കു"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പേരല്ലാതൊന്നുമില്ലയ്യോ! നിലകളെല്ലാം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "കല്ലായ നെഞ്ചുകളെല്ലാം ഉരുക്കി മന-"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പാപത്തിന്നുറവകളെ അടച്ചെന്നുള്ളം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK192-page-1-system-2.png",
+      "width": 910,
+      "height": 140.4630650496141,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                203,
+                225
+              ]
+            ],
+            "2": [
+              [
+                385,
+                411
+              ]
+            ],
+            "3": [
+              [
+                552,
+                576
+              ]
+            ],
+            "4": [
+              [
+                726,
+                748
+              ]
+            ],
+            "9": [
+              [
+                0,
+                25
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "മേലിൽ നിന്നയയ്ക്കേണമേ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പിഴച്ചപമാനമായയ്യോ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ക്കാടെല്ലാം വെട്ടിക്കളക"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പാവനമാക്കീടേണമേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK192-page-1-system-3.png",
+      "width": 910,
+      "height": 142.4696802646086,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                226,
+                274
+              ]
+            ],
+            "2": [
+              [
+                412,
+                446
+              ]
+            ],
+            "3": [
+              [
+                577,
+                619
+              ]
+            ],
+            "4": [
+              [
+                749,
+                800
+              ]
+            ],
+            "9": [
+              [
+                41,
+                89
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "നിൻ ശ്വാസം ഇല്ല എങ്കിൽ നിർജ്ജീവ രൂപം ഞങ്ങൾ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ഓരോ മനസ്സുകളും ഓരോ നില തിരിഞ്ഞു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "എല്ലാ വഞ്ചനകളും ഇല്ലാതെയാക്കേണമേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "താല്പര്യത്തോടെ ഞങ്ങൾ യേശുവെ പിന്തുടരാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK192-page-1-system-4.png",
+      "width": 910,
+      "height": 167.5523704520397,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                275,
+                323
+              ]
+            ],
+            "2": [
+              [
+                447,
+                492
+              ]
+            ],
+            "3": [
+              [
+                620,
+                661
+              ]
+            ],
+            "4": [
+              [
+                801,
+                843
+              ]
+            ],
+            "9": [
+              [
+                92,
+                141
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "നീ താമസിച്ചീടല്ലേ ശക്തി പകർന്നീടുവാൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ഒരു മനമെന്ന ശക്തി ഒഴിഞ്ഞുപോയല്ലോ സ്വാമി"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഏവർക്കും അനുതാപം അനുഗ്രഹത്തോടരുളുക"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "സത്യക്രിസ്തവരായി കാക്കേണമടിയാരെ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0192-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Penthikosthin Vallabhaney Ezhunnarulhka\n\nNin daanam yaachikkunna Nin daasarinnullhaththil\n\n\nChinthum theejwaalayoththa Thiru prasannathayôdey\n-penthikosthin…"
-    },
-    "1": {
-      "manglish": "1. Vishwaasam sneham aashayum agathikalhkku\nMèlil ninnayakkenhamey\nNin shwaasam illa enkil nirjeeva roopam njangalh\nNee thaamasichcheedalley shakthi pakarnneeduvaan\n-penthikosthin..."
-    },
-    "2": {
-      "manglish": "2. Pèrallaathonnumillayyo! Nilakalhellaam\nPizhachcha pamaanamaayayyo\nOro manassukalhum oro nilathirinju\nOru mana menna shakthi ozhinjupôyallo Swamee!\n-penthikosthin..."
-    },
-    "3": {
-      "manglish": "3. Kallaaya nenchukalhellaamurukki mana\nkkaadellaam vettikalhaka\nEllaa vanchanakalhum illaathey aakkenhamey\nÈvarkkum anuthaapam anugrahaththôdarulhka\n\n-penthikosthin..."
-    },
-    "4": {
-      "manglish": "4. Paapaththinnuravakalhey adachchennullham\nPaavanamaakkeedenhamey\nThaathpparyaththodey njangalh Yeshuvey pinthudaraan\nSathya kristhavaraayi kaakkanham adiyaarey\n\n-penthikosthin…\n\n\n\n\n\n\n\n\n\n\n\n       (Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the refrain. After the verse, return to the opening and sing through Fine on system 2."
 }

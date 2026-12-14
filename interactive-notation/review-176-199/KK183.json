@@ -16,28 +16,455 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK183-page-1-system-1.png",
       "width": 910,
-      "height": 1027.3869900771774,
-      "image": "../../choir/KK-0183-notation-1.jpg",
-      "lanes": []
+      "height": 325.07166482910696,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              590
+            ],
+            [
+              595,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                32
+              ],
+              [
+                33,
+                54
+              ]
+            ],
+            "2": [
+              [
+                282,
+                316
+              ],
+              [
+                317,
+                333
+              ]
+            ],
+            "3": [
+              [
+                425,
+                464
+              ],
+              [
+                465,
+                490
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                590,
+                "വിശാലവാതിൽ നാശത്തിൻ പാത"
+              ],
+              [
+                595,
+                886,
+                "ജീവന്റെ മാർഗ്ഗം"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                590,
+                "നീതിയിൻ പാതയിൽ ഗമനം ചെയ്തീടിൽ"
+              ],
+              [
+                595,
+                886,
+                "ന്യായത്തിൻ വാക്കുകൾ നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK183-page-1-system-2.png",
+      "width": 910,
+      "height": 137.45314222712238,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              354
+            ],
+            [
+              362,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                55,
+                68
+              ],
+              [
+                69,
+                97
+              ]
+            ],
+            "2": [
+              [
+                334,
+                351
+              ],
+              [
+                352,
+                381
+              ]
+            ],
+            "3": [
+              [
+                491,
+                507
+              ],
+              [
+                508,
+                541
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                354,
+                "ഞെരുക്കമുള്ളത്"
+              ],
+              [
+                362,
+                888,
+                "കടന്നു പോയിടാം നായകൻ പിൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                354,
+                "നാവിൽ വന്നീടും"
+              ],
+              [
+                362,
+                888,
+                "ഉച്ചരിച്ചീടുവാൻ ധൈര്യം പകർന്നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK183-page-1-system-3.png",
+      "width": 910,
+      "height": 140.4630650496141,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              604
+            ],
+            [
+              612,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                97,
+                130
+              ],
+              [
+                133,
+                150
+              ]
+            ],
+            "2": [
+              [
+                381,
+                412
+              ],
+              [
+                133,
+                150
+              ]
+            ],
+            "3": [
+              [
+                541,
+                575
+              ],
+              [
+                133,
+                150
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                604,
+                "പേ എത്തിടുമേ വാഗ്ദത്തനാടതിൽ"
+              ],
+              [
+                612,
+                888,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                109,
+                604,
+                "ടും ഉദ്ധരിക്ക സ്നേഹത്തിൻ ആത്മാവാൽ"
+              ],
+              [
+                612,
+                888,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK183-page-1-system-4.png",
+      "width": 910,
+      "height": 140.4630650496141,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              379
+            ],
+            [
+              386,
+              889
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                151,
+                166
+              ],
+              [
+                169,
+                204
+              ]
+            ],
+            "2": [
+              [
+                151,
+                166
+              ],
+              [
+                169,
+                204
+              ]
+            ],
+            "3": [
+              [
+                151,
+                166
+              ],
+              [
+                169,
+                204
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                379,
+                ""
+              ],
+              [
+                386,
+                889,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                379,
+                ""
+              ],
+              [
+                386,
+                889,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK183-page-1-system-5.png",
+      "width": 910,
+      "height": 135.4465270121279,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                207,
+                239
+              ]
+            ],
+            "2": [
+              [
+                207,
+                239
+              ]
+            ],
+            "3": [
+              [
+                207,
+                239
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                887,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                887,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-176-199/KK183-page-1-system-6.png",
+      "width": 910,
+      "height": 148.48952590959206,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                242,
+                277
+              ]
+            ],
+            "2": [
+              [
+                242,
+                277
+              ]
+            ],
+            "3": [
+              [
+                242,
+                277
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                887,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                887,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0183-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Jeevithapaatha engottennorkka\nJeevante naayakan nin koode undallo\nAlanju pokuvaan anuvadikkayilla\nNallidayan aalayil cherthidum\n\n\nNin vazhikalh nee bharamelpichidu\n\n\nPokendum paatha kaanhikkum sarvadaa\n\n\nSathyavum jeevanum maargavumonne\n\n\nIdarhaathe poka vishwaasa paathayil"
-    },
-    "2": {
-      "manglish": "2. Vishaala vaathil naashathin paatha\nJeevante maargam njerukkamullhathu\nKadannu poyidaam naayakan pinpe\nEthidume vaagdatha naadathil\n\n\n-nin…"
-    },
-    "3": {
-      "manglish": "3. Neethiyin paathayil gamanam cheytheedil\nNyaayathin vaakkukalh nin naavil vanneedum\nUcharicheeduvaan dairyam pakarneedum\nUdharikka snehathin aathmaaval\n\n\n-nin…\n\nRakshithaavinte Vilhi"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The chorus starts partway through system 3. Check later-stanza word breaks on both sides of system 2."
 }

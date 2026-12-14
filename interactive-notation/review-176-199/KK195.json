@@ -4,14 +4,11 @@
   "malTitle": "പാവനാത്മദാനം പകർന്നിടേണം",
   "source": "Paavanaathma daanam parkarnneedènham Dèva\nDaasaril nanney niravôdeedinamathil\nAathma daanam divya vaagdaththadaanam\nArulhuka kripayôdey paraaparaney\n\n1. Saakshikalhaayi rakshakan naamam\nPakshamôdennum kondaadeeduvaan\n\n-paavana...\n\n2. Peedakalh vannaal aadalkoodaathey\nMôdiyodèshuvey paadiduvaan\n\n\n-paavana...\n\n3. Pattinhi, daaham, nagnatha, ninda\nÈthinum shaktharaai mèviduvaan\n\n\n-paavana...\n\n\n\n\n\n\n\n\n\n(K.C. Elias)",
   "stanzas": [
-    0,
     1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -19,31 +16,317 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK195-page-1-system-1.png",
       "width": 910,
-      "height": 796.1240310077519,
-      "image": "../../choir/KK-0195-notation-1.jpg",
-      "lanes": []
+      "height": 328.52713178294573,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              133,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                57
+              ]
+            ],
+            "2": [
+              [
+                0,
+                57
+              ]
+            ],
+            "3": [
+              [
+                0,
+                57
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                133,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                133,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK195-page-1-system-2.png",
+      "width": 910,
+      "height": 143.10077519379846,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              102,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                58,
+                115
+              ]
+            ],
+            "2": [
+              [
+                58,
+                115
+              ]
+            ],
+            "3": [
+              [
+                58,
+                115
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                102,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                102,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK195-page-1-system-3.png",
+      "width": 910,
+      "height": 147.13178294573643,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              100,
+              581
+            ],
+            [
+              592,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                116,
+                148
+              ],
+              [
+                153,
+                168
+              ]
+            ],
+            "2": [
+              [
+                116,
+                148
+              ],
+              [
+                234,
+                251
+              ]
+            ],
+            "3": [
+              [
+                116,
+                148
+              ],
+              [
+                313,
+                330
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                100,
+                581,
+                ""
+              ],
+              [
+                592,
+                884,
+                "പീഡകൾ വന്നാൽ"
+              ]
+            ],
+            "3": [
+              [
+                100,
+                581,
+                ""
+              ],
+              [
+                592,
+                884,
+                "പട്ടിണി, ദാഹം,"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK195-page-1-system-4.png",
+      "width": 910,
+      "height": 177.36434108527132,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              296
+            ],
+            [
+              303,
+              798
+            ],
+            [
+              805,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                169,
+                185
+              ],
+              [
+                186,
+                216
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "2": [
+              [
+                252,
+                267
+              ],
+              [
+                268,
+                294
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "3": [
+              [
+                331,
+                346
+              ],
+              [
+                347,
+                377
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                296,
+                "ആടൽകൂടാതെ"
+              ],
+              [
+                303,
+                798,
+                "മോടിയോടേശുവെ പാടിടുവാൻ"
+              ],
+              [
+                805,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                105,
+                296,
+                "നഗ്നത, നിന്ദ"
+              ],
+              [
+                303,
+                798,
+                "ഏതിനും ശക്തരായ് മേവിടുവാൻ"
+              ],
+              [
+                805,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0195-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paavanaathma daanam parkarnneedènham Dèva\nDaasaril nanney niravôdeedinamathil\nAathma daanam divya vaagdaththadaanam\nArulhuka kripayôdey paraaparaney"
-    },
-    "1": {
-      "manglish": "1. Saakshikalhaayi rakshakan naamam\nPakshamôdennum kondaadeeduvaan\n\n-paavana..."
-    },
-    "2": {
-      "manglish": "2. Peedakalh vannaal aadalkoodaathey\nMôdiyodèshuvey paadiduvaan\n\n\n-paavana..."
-    },
-    "3": {
-      "manglish": "3. Pattinhi, daaham, nagnatha, ninda\nÈthinum shaktharaai mèviduvaan\n\n\n-paavana...\n\n\n\n\n\n\n\n\n\n(K.C. Elias)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Begin the verse after Fine on system 3. On system 4, sing the Paava pickup before returning to the sign."
 }

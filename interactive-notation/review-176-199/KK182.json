@@ -4,14 +4,11 @@
   "malTitle": "ജീവിതയാത്രക്കാരാ",
   "source": "Jeevitha yaathrakkaara Kaaladikalh engottu\n\nNaashaththin paathayo Jeevantey maargamo\n\nLakshyam nin munpil enthu?\n\n1. Anpin roopi Yeshu Naathan ninney vilhikkunnilley\nPôkalley nee andhanaayi loka soubhaagyam thèdi\nPonnin chiraku ninakku meethey\nKarththan virichathu kaanhunnilley\nSooryanin thaapamo ghôramaam maariyo\nNinney alattaa en ponmakaney\n\n\n\n-jeevitha….\n\n2. Vaishamyamaam mèdukalhil enganey nee kadakkum\nEnganey nee Yôrdaanintey akkarey chennu chèrum\nNin thônhiyil Karthan Yeshuvundo\nNin naavil prarthanaa gaanamundo\nPuththan gaanaalaapam paadi sthuthikkuvaan\nHriththidey swargeeya shaanthiyundo\n\n\n-jeevitha….\n\n3. Vishwaasaththin thônhi thannil pôkunna yaathrakkaaraa\nPaaraakkettil thattaathey nee akkarey chenneedumo\nOlhangalh erunna saagaraththil\nJeevitha thônhi alanjaadumbolh\nAarundu kaithaangaai aaru sahaayikkum\nKappiththaan Yeshu allaathey ninney\n\n\n-jeevitha….\n\n\n\n\n\n\n\n\n\n\n\n(O.C. Alexander)",
   "stanzas": [
-    0,
     1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -19,31 +16,399 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-176-199/KK182-page-1-system-1.png",
       "width": 910,
-      "height": 892.924944812362,
-      "image": "../../choir/KK-0182-notation-1.jpg",
-      "lanes": []
+      "height": 331.4569536423841,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                65
+              ]
+            ],
+            "2": [
+              [
+                0,
+                65
+              ]
+            ],
+            "3": [
+              [
+                0,
+                65
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                886,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                139,
+                886,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-176-199/KK182-page-1-system-2.png",
+      "width": 910,
+      "height": 147.64900662251657,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              662
+            ],
+            [
+              670,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                66,
+                112
+              ],
+              [
+                117,
+                128
+              ]
+            ],
+            "2": [
+              [
+                66,
+                112
+              ],
+              [
+                364,
+                377
+              ]
+            ],
+            "3": [
+              [
+                66,
+                112
+              ],
+              [
+                620,
+                635
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                662,
+                ""
+              ],
+              [
+                670,
+                885,
+                "വൈഷമ്യമാം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                662,
+                ""
+              ],
+              [
+                670,
+                885,
+                "വിശ്വാസത്തിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-176-199/KK182-page-1-system-3.png",
+      "width": 910,
+      "height": 133.58719646799116,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              558
+            ],
+            [
+              567,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                129,
+                165
+              ],
+              [
+                166,
+                189
+              ]
+            ],
+            "2": [
+              [
+                378,
+                409
+              ],
+              [
+                410,
+                434
+              ]
+            ],
+            "3": [
+              [
+                636,
+                673
+              ],
+              [
+                674,
+                703
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                558,
+                "മേടുകളിൽ എങ്ങനെ നീ കടക്കും?"
+              ],
+              [
+                567,
+                884,
+                "എങ്ങനെ നീ യോർദ്ദാനിന്റെ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                558,
+                "തോണി തന്നിൽ പോകുന്ന യാത്രക്കാരാ"
+              ],
+              [
+                567,
+                884,
+                "പാറക്കെട്ടിൽ തട്ടാതെ നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-176-199/KK182-page-1-system-4.png",
+      "width": 910,
+      "height": 126.55629139072848,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              377
+            ],
+            [
+              387,
+              887
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                190,
+                212
+              ],
+              [
+                213,
+                264
+              ]
+            ],
+            "2": [
+              [
+                435,
+                456
+              ],
+              [
+                457,
+                511
+              ]
+            ],
+            "3": [
+              [
+                704,
+                723
+              ],
+              [
+                724,
+                770
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                377,
+                "അക്കരെ ചെന്നുചേരും?"
+              ],
+              [
+                387,
+                887,
+                "നിന്തോണിയിൽ കർത്തനേശു ഉണ്ടോ? നിൻ നാവിൽ പ്രാർത്ഥനാ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                377,
+                "അക്കരെ ചെന്നീടുമോ?"
+              ],
+              [
+                387,
+                887,
+                "ഓളങ്ങൾ ഏറുന്ന സാഗരത്തിൽ ജീവിതത്തോണി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-176-199/KK182-page-1-system-5.png",
+      "width": 910,
+      "height": 153.67549668874173,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              352
+            ],
+            [
+              360,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                265,
+                278
+              ],
+              [
+                279,
+                344
+              ]
+            ],
+            "2": [
+              [
+                512,
+                522
+              ],
+              [
+                523,
+                601
+              ]
+            ],
+            "3": [
+              [
+                771,
+                785
+              ],
+              [
+                786,
+                859
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                352,
+                "ഗാനമുണ്ടോ?"
+              ],
+              [
+                360,
+                885,
+                "പുത്തൻ ഗാനാലാപം പാടി സ്തുതിക്കുവാൻ ഹൃത്തിടെ സ്വർഗ്ഗീയ ശാന്തിയുണ്ടോ?"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                352,
+                "അലഞ്ഞാടുമ്പോൾ"
+              ],
+              [
+                360,
+                885,
+                "ആരു കൈത്താങ്ങായ് ആരു സഹായിക്കും കപ്പിത്താൻ യേശു അല്ലാതെ നിന്നെ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0182-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Jeevitha yaathrakkaara Kaaladikalh engottu\n\nNaashaththin paathayo Jeevantey maargamo\n\nLakshyam nin munpil enthu?"
-    },
-    "1": {
-      "manglish": "1. Anpin roopi Yeshu Naathan ninney vilhikkunnilley\nPôkalley nee andhanaayi loka soubhaagyam thèdi\nPonnin chiraku ninakku meethey\nKarththan virichathu kaanhunnilley\nSooryanin thaapamo ghôramaam maariyo\nNinney alattaa en ponmakaney\n\n\n\n-jeevitha…."
-    },
-    "2": {
-      "manglish": "2. Vaishamyamaam mèdukalhil enganey nee kadakkum\nEnganey nee Yôrdaanintey akkarey chennu chèrum\nNin thônhiyil Karthan Yeshuvundo\nNin naavil prarthanaa gaanamundo\nPuththan gaanaalaapam paadi sthuthikkuvaan\nHriththidey swargeeya shaanthiyundo\n\n\n-jeevitha…."
-    },
-    "3": {
-      "manglish": "3. Vishwaasaththin thônhi thannil pôkunna yaathrakkaaraa\nPaaraakkettil thattaathey nee akkarey chenneedumo\nOlhangalh erunna saagaraththil\nJeevitha thônhi alanjaadumbolh\nAarundu kaithaangaai aaru sahaayikkum\nKappiththaan Yeshu allaathey ninney\n\n\n-jeevitha….\n\n\n\n\n\n\n\n\n\n\n\n(O.C. Alexander)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts after Fine on system 2. Check the later-stanza word breaks through system 5."
 }
