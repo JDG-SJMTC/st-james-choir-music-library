@@ -4,16 +4,13 @@
   "malTitle": "ദേവദേവനു മംഗളം",
   "source": "Deva devanu mangalham\n\nMahonnathanam\n\nDeva devanu mangalham\n1. Devadootharaakaashe\nDivyageethangal paadi\nKevalaanandathode-\nMevi sthuthi cheyunne\n-deva…\n\n2. Sakala lokangalhile\nSarvaganhangalheyum\nSukhamudane chamachu\nSakala naalhum paalikkum\n-deva…\n\n3. Naraganhangalinnathi-\nDurithamozhippaanayi-\nThirumakane naranaai\nDharanhiyinkal ayacha\n-deva…\n\n4. Paapabodham varuththi\nPaapiye shudhamaakkaan\nPaavanaathmaave nalkum\njeevajalaashayamaam\n-deva…\n\n5. Aadaravodu thante\nVedavelhivu manu-\njaathikalhkkarulhiya -\naadinaadhanaakunna\n-deva…\n\n\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -22,46 +19,969 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK82-page-1-system-1.png",
       "width": 910,
-      "height": 1029.2621145374449,
-      "image": "../../choir/KK-0082-notation-1.jpg",
-      "lanes": []
+      "height": 324.7136563876652,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              408
+            ],
+            [
+              427,
+              650
+            ],
+            [
+              662,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                21
+              ],
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                36
+              ]
+            ],
+            "2": [
+              [
+                0,
+                21
+              ],
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                36
+              ]
+            ],
+            "3": [
+              [
+                0,
+                21
+              ],
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                36
+              ]
+            ],
+            "4": [
+              [
+                0,
+                21
+              ],
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                36
+              ]
+            ],
+            "5": [
+              [
+                0,
+                21
+              ],
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                36
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK82-page-1-system-2.png",
+      "width": 910,
+      "height": 110.24229074889868,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              93,
+              318
+            ],
+            [
+              334,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                57
+              ]
+            ],
+            "2": [
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                57
+              ]
+            ],
+            "3": [
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                57
+              ]
+            ],
+            "4": [
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                57
+              ]
+            ],
+            "5": [
+              [
+                0,
+                19
+              ],
+              [
+                19,
+                57
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK82-page-1-system-3.png",
+      "width": 910,
+      "height": 136.29955947136563,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              94,
+              605
+            ],
+            [
+              620,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                19,
+                59
+              ],
+              [
+                63,
+                82
+              ]
+            ],
+            "2": [
+              [
+                19,
+                59
+              ],
+              [
+                157,
+                176
+              ]
+            ],
+            "3": [
+              [
+                19,
+                59
+              ],
+              [
+                254,
+                275
+              ]
+            ],
+            "4": [
+              [
+                19,
+                59
+              ],
+              [
+                352,
+                373
+              ]
+            ],
+            "5": [
+              [
+                19,
+                59
+              ],
+              [
+                451,
+                468
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                94,
+                605,
+                ""
+              ],
+              [
+                620,
+                880,
+                "സകലലോകങ്ങളിലെ"
+              ]
+            ],
+            "3": [
+              [
+                94,
+                605,
+                ""
+              ],
+              [
+                620,
+                880,
+                "നരഗണങ്ങളിന്നതി"
+              ]
+            ],
+            "4": [
+              [
+                94,
+                605,
+                ""
+              ],
+              [
+                620,
+                880,
+                "പാപബോധം വരുത്തി"
+              ]
+            ],
+            "5": [
+              [
+                94,
+                605,
+                ""
+              ],
+              [
+                620,
+                880,
+                "ആദരവോടു തന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK82-page-1-system-4.png",
+      "width": 910,
+      "height": 130.2863436123348,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              95,
+              309
+            ],
+            [
+              334,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                83,
+                104
+              ],
+              [
+                63,
+                104
+              ]
+            ],
+            "2": [
+              [
+                177,
+                196
+              ],
+              [
+                157,
+                196
+              ]
+            ],
+            "3": [
+              [
+                276,
+                297
+              ],
+              [
+                254,
+                297
+              ]
+            ],
+            "4": [
+              [
+                374,
+                396
+              ],
+              [
+                352,
+                396
+              ]
+            ],
+            "5": [
+              [
+                469,
+                486
+              ],
+              [
+                451,
+                486
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                95,
+                309,
+                "സർവ്വഗണങ്ങളേയും"
+              ],
+              [
+                334,
+                881,
+                "സകലലോകങ്ങളിലെ സർവ്വഗണങ്ങളേയും"
+              ]
+            ],
+            "3": [
+              [
+                95,
+                309,
+                "ദുരിതമൊഴിപ്പാനായി"
+              ],
+              [
+                334,
+                881,
+                "നരഗണങ്ങളിന്നതി ദുരിതമൊഴിപ്പാനായി"
+              ]
+            ],
+            "4": [
+              [
+                95,
+                309,
+                "പാപിയെ ശുദ്ധമാക്കാൻ"
+              ],
+              [
+                334,
+                881,
+                "പാപബോധം വരുത്തി പാപിയെ ശുദ്ധമാക്കാൻ"
+              ]
+            ],
+            "5": [
+              [
+                95,
+                309,
+                "വേദവെളിവു മനു-"
+              ],
+              [
+                334,
+                881,
+                "ആദരവോടു തന്റെ വേദവെളിവു മനു-"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-76-100/KK82-page-1-system-5.png",
+      "width": 910,
+      "height": 139.30616740088107,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              96,
+              586
+            ],
+            [
+              600,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                63,
+                104
+              ],
+              [
+                105,
+                123
+              ]
+            ],
+            "2": [
+              [
+                157,
+                196
+              ],
+              [
+                197,
+                217
+              ]
+            ],
+            "3": [
+              [
+                254,
+                297
+              ],
+              [
+                298,
+                318
+              ]
+            ],
+            "4": [
+              [
+                352,
+                396
+              ],
+              [
+                397,
+                419
+              ]
+            ],
+            "5": [
+              [
+                451,
+                486
+              ],
+              [
+                487,
+                509
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                96,
+                586,
+                "സകലലോകങ്ങളിലെ സർവ്വഗണങ്ങളേയും"
+              ],
+              [
+                600,
+                881,
+                "സുഖമുടനെ ചമച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                96,
+                586,
+                "നരഗണങ്ങളിന്നതി ദുരിതമൊഴിപ്പാനായി"
+              ],
+              [
+                600,
+                881,
+                "തിരുമകനെ നരനായ്"
+              ]
+            ],
+            "4": [
+              [
+                96,
+                586,
+                "പാപബോധം വരുത്തി പാപിയെ ശുദ്ധമാക്കാൻ"
+              ],
+              [
+                600,
+                881,
+                "പാവനാത്മാവെ നൽകും"
+              ]
+            ],
+            "5": [
+              [
+                96,
+                586,
+                "ആദരവോടു തന്റെ വേദവെളിവു മനു-"
+              ],
+              [
+                600,
+                881,
+                "ജാതികൾക്കരുളിയ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-76-100/KK82-page-1-system-6.png",
+      "width": 910,
+      "height": 188.41409691629957,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              95,
+              366
+            ],
+            [
+              382,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                124,
+                145
+              ],
+              [
+                105,
+                145
+              ]
+            ],
+            "2": [
+              [
+                218,
+                242
+              ],
+              [
+                197,
+                242
+              ]
+            ],
+            "3": [
+              [
+                319,
+                340
+              ],
+              [
+                298,
+                340
+              ]
+            ],
+            "4": [
+              [
+                420,
+                439
+              ],
+              [
+                397,
+                439
+              ]
+            ],
+            "5": [
+              [
+                510,
+                528
+              ],
+              [
+                487,
+                528
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                95,
+                366,
+                "സകലനാളും പാലിക്കും"
+              ],
+              [
+                382,
+                881,
+                "സുഖമുടനെ ചമച്ചു സകലനാളും പാലിക്കും"
+              ]
+            ],
+            "3": [
+              [
+                95,
+                366,
+                "ധരണിയിങ്കലയച്ച"
+              ],
+              [
+                382,
+                881,
+                "തിരുമകനെ നരനായ് ധരണിയിങ്കലയച്ച"
+              ]
+            ],
+            "4": [
+              [
+                95,
+                366,
+                "ജീവജലാശയമാം"
+              ],
+              [
+                382,
+                881,
+                "പാവനാത്മാവെ നൽകും ജീവജലാശയമാം"
+              ]
+            ],
+            "5": [
+              [
+                95,
+                366,
+                "ആദിനാഥനാകുന്ന"
+              ],
+              [
+                382,
+                881,
+                "ജാതികൾക്കരുളിയ ആദിനാഥനാകുന്ന"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 7,
+      "image": "../review-76-100/KK82-page-2-system-1.png",
       "width": 910,
-      "height": 818.4972375690608,
-      "image": "../../choir/KK-0082-notation-2.jpg",
-      "lanes": []
+      "height": 337.8563535911602,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                36
+              ]
+            ],
+            "2": [
+              [
+                0,
+                36
+              ]
+            ],
+            "3": [
+              [
+                0,
+                36
+              ]
+            ],
+            "4": [
+              [
+                0,
+                36
+              ]
+            ],
+            "5": [
+              [
+                0,
+                36
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-76-100/KK82-page-2-system-2.png",
+      "width": 910,
+      "height": 138.76243093922653,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                21
+              ]
+            ],
+            "2": [
+              [
+                0,
+                21
+              ]
+            ],
+            "3": [
+              [
+                0,
+                21
+              ]
+            ],
+            "4": [
+              [
+                0,
+                21
+              ]
+            ],
+            "5": [
+              [
+                0,
+                21
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 9,
+      "image": "../review-76-100/KK82-page-2-system-3.png",
+      "width": 910,
+      "height": 131.72375690607734,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                63,
+                104
+              ]
+            ],
+            "2": [
+              [
+                157,
+                196
+              ]
+            ],
+            "3": [
+              [
+                254,
+                297
+              ]
+            ],
+            "4": [
+              [
+                352,
+                396
+              ]
+            ],
+            "5": [
+              [
+                451,
+                486
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "സകലലോകങ്ങളിലെ സർവ്വഗണങ്ങളേയും"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "നരഗണങ്ങളിന്നതി ദുരിതമൊഴിപ്പാനായി"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പാപബോധം വരുത്തി പാപിയെ ശുദ്ധമാക്കാൻ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ആദരവോടു തന്റെ വേദവെളിവു മനു-"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 10,
+      "image": "../review-76-100/KK82-page-2-system-4.png",
+      "width": 910,
+      "height": 210.15469613259668,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                105,
+                145
+              ]
+            ],
+            "2": [
+              [
+                197,
+                242
+              ]
+            ],
+            "3": [
+              [
+                298,
+                340
+              ]
+            ],
+            "4": [
+              [
+                397,
+                439
+              ]
+            ],
+            "5": [
+              [
+                487,
+                528
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "സുഖമുടനെ ചമച്ചു സകലനാളും പാലിക്കും"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "തിരുമകനെ നരനായ് ധരണിയിങ്കലയച്ച"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പാവനാത്മാവെ നൽകും ജീവജലാശയമാം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ജാതികൾക്കരുളിയ ആദിനാഥനാകുന്ന"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0082-malayalam-1.jpg",
-    "../../choir/KK-0082-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Deva devanu mangalham\n\nMahonnathanam\n\nDeva devanu mangalham"
-    },
-    "1": {
-      "manglish": "1. Devadootharaakaashe\nDivyageethangal paadi\nKevalaanandathode-\nMevi sthuthi cheyunne\n-deva…"
-    },
-    "2": {
-      "manglish": "2. Sakala lokangalhile\nSarvaganhangalheyum\nSukhamudane chamachu\nSakala naalhum paalikkum\n-deva…"
-    },
-    "3": {
-      "manglish": "3. Naraganhangalinnathi-\nDurithamozhippaanayi-\nThirumakane naranaai\nDharanhiyinkal ayacha\n-deva…"
-    },
-    "4": {
-      "manglish": "4. Paapabodham varuththi\nPaapiye shudhamaakkaan\nPaavanaathmaave nalkum\njeevajalaashayamaam\n-deva…"
-    },
-    "5": {
-      "manglish": "5. Aadaravodu thante\nVedavelhivu manu-\njaathikalhkkarulhiya -\naadinaadhanaakunna\n-deva…\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 19,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Tune 1 follows the written repeats and carries some lines across systems. Tune 2 pairs the four verse lines across systems 3 and 4. Check both tunes against the printed score."
 }

@@ -4,16 +4,13 @@
   "malTitle": "എല്ലാരും യേശുനാമത്തെ",
   "source": "All hail the power of Jesus name\n- Edward Perronet\n1. Ellarum yeshunaamathe\nEnnekkum vaazhtheedin\nMannanai vaazhippin, doothar\n\n\nNaam vaazhtheen, vaazhtheen,\n\nVazhtheen, Vazhtheen, yeshuve!\n\n2. Yaagapeedathin keezhullha\nThan raktha saakshikalh\nPukazhtheeshaayin mulhaye\n-Naam vaazhtheen…\n\n3. Veendedutha yisrayelin\nSheshichor janame!\nVaazhtheedin rakshithaavine\n-Naam vaazhtheen…\n4. Bhoojaathi gothram aevarum\nBhoopane keerthippin!\nBahulaprabhaavan thanne\n-Naam vaazhtheen…\n5. Swarga sainyathodonnai naam\nSaashtaangam veenhidaam!\nNithya geethathil yojichu\n-Naam vaazhtheen…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -22,54 +19,909 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK90-page-1-system-1.png",
       "width": 910,
-      "height": 1191.761487964989,
-      "image": "../../choir/KK-0090-notation-1.jpg",
-      "lanes": []
+      "height": 473.91684901531727,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              162,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                54,
+                84
+              ]
+            ],
+            "2": [
+              [
+                194,
+                231
+              ]
+            ],
+            "3": [
+              [
+                292,
+                325
+              ]
+            ],
+            "4": [
+              [
+                383,
+                418
+              ]
+            ],
+            "5": [
+              [
+                477,
+                517
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                162,
+                880,
+                "യാഗപീഠത്തിൻ കീഴുള്ള തൻ രക്ത"
+              ]
+            ],
+            "3": [
+              [
+                162,
+                880,
+                "വീണ്ടെടുത്ത യിസ്രായേലിൻ ശേഷിച്ചോർ"
+              ]
+            ],
+            "4": [
+              [
+                162,
+                880,
+                "ഭൂജാതി ഗോത്രം ഏവരും ഭൂപനെ"
+              ]
+            ],
+            "5": [
+              [
+                162,
+                880,
+                "സ്വർഗ്ഗസൈന്യത്തോടൊന്നായ് നാം സാഷ്ടാംഗം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK90-page-1-system-2.png",
+      "width": 910,
+      "height": 299.6827133479212,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              128,
+              664
+            ],
+            [
+              678,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                126
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "2": [
+              [
+                232,
+                269
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "3": [
+              [
+                326,
+                361
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "4": [
+              [
+                419,
+                455
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "5": [
+              [
+                518,
+                555
+              ],
+              [
+                129,
+                145
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                128,
+                664,
+                "സാക്ഷികൾ പുകഴ്ത്തീശായിൽ മുളയെ"
+              ],
+              [
+                678,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                128,
+                664,
+                "ജനമേ! വാഴ്ത്തിടിൻ രക്ഷിതാവിനെ"
+              ],
+              [
+                678,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                128,
+                664,
+                "കീർത്തിപ്പിൻ! ബഹുലപ്രഭാവൻ തന്നെ"
+              ],
+              [
+                678,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                128,
+                664,
+                "വീണിടാം നിത്യഗീതത്തിൽ യോജിച്ചു"
+              ],
+              [
+                678,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK90-page-1-system-3.png",
+      "width": 910,
+      "height": 312.6258205689278,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                146,
+                189
+              ]
+            ],
+            "2": [
+              [
+                146,
+                189
+              ]
+            ],
+            "3": [
+              [
+                146,
+                189
+              ]
+            ],
+            "4": [
+              [
+                146,
+                189
+              ]
+            ],
+            "5": [
+              [
+                146,
+                189
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK90-page-1-system-4.png",
+      "width": 910,
+      "height": 116.48796498905908,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 5,
+      "image": "../review-76-100/KK90-page-2-system-1.png",
       "width": 910,
-      "height": 1386.9037199124728,
-      "image": "../../choir/KK-0090-notation-2.jpg",
-      "lanes": []
+      "height": 453.00875273522973,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              153,
+              762
+            ],
+            [
+              772,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                54,
+                75
+              ],
+              [
+                76,
+                78
+              ]
+            ],
+            "2": [
+              [
+                194,
+                219
+              ],
+              [
+                220,
+                224
+              ]
+            ],
+            "3": [
+              [
+                292,
+                314
+              ],
+              [
+                315,
+                318
+              ]
+            ],
+            "4": [
+              [
+                383,
+                409
+              ],
+              [
+                383,
+                387
+              ]
+            ],
+            "5": [
+              [
+                477,
+                504
+              ],
+              [
+                505,
+                508
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                153,
+                762,
+                "യാഗപീഠത്തിൻ കീഴുള്ള"
+              ],
+              [
+                772,
+                880,
+                "തൻ"
+              ]
+            ],
+            "3": [
+              [
+                153,
+                762,
+                "വീണ്ടെടുത്ത യിസ്രായേലിൻ"
+              ],
+              [
+                772,
+                880,
+                "ശേ"
+              ]
+            ],
+            "4": [
+              [
+                153,
+                762,
+                "ഭൂജാതി ഗോത്രം ഏവരും"
+              ],
+              [
+                772,
+                880,
+                "ഭൂ"
+              ]
+            ],
+            "5": [
+              [
+                153,
+                762,
+                "സ്വർഗ്ഗസൈന്യത്തോടൊന്നായ് നാം"
+              ],
+              [
+                772,
+                880,
+                "സാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-76-100/KK90-page-2-system-2.png",
+      "width": 910,
+      "height": 280.76586433260394,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              454
+            ],
+            [
+              470,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                78,
+                97
+              ],
+              [
+                76,
+                90
+              ]
+            ],
+            "2": [
+              [
+                225,
+                243
+              ],
+              [
+                220,
+                235
+              ]
+            ],
+            "3": [
+              [
+                318,
+                333
+              ],
+              [
+                315,
+                330
+              ]
+            ],
+            "4": [
+              [
+                414,
+                431
+              ],
+              [
+                410,
+                426
+              ]
+            ],
+            "5": [
+              [
+                508,
+                529
+              ],
+              [
+                505,
+                524
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                454,
+                "രക്ത സാക്ഷികൾ"
+              ],
+              [
+                470,
+                879,
+                "തൻ രക്ത സാ"
+              ]
+            ],
+            "3": [
+              [
+                118,
+                454,
+                "ഷിച്ചോർ ജനമേ!"
+              ],
+              [
+                470,
+                879,
+                "ശേഷിച്ചോർ ജന"
+              ]
+            ],
+            "4": [
+              [
+                118,
+                454,
+                "പനെ കീർത്തിപ്പിൻ!"
+              ],
+              [
+                470,
+                879,
+                "ഭൂപനെ കീർത്തി"
+              ]
+            ],
+            "5": [
+              [
+                118,
+                454,
+                "ഷ്ടാംഗം വീണിടാം"
+              ],
+              [
+                470,
+                879,
+                "സാഷ്ടാംഗം വീണി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-76-100/KK90-page-2-system-3.png",
+      "width": 910,
+      "height": 270.8096280087527,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                90,
+                113
+              ]
+            ],
+            "2": [
+              [
+                235,
+                264
+              ]
+            ],
+            "3": [
+              [
+                330,
+                353
+              ]
+            ],
+            "4": [
+              [
+                426,
+                445
+              ]
+            ],
+            "5": [
+              [
+                524,
+                552
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                881,
+                "ക്ഷികൾ പുകഴ്ത്തീശായിൽ മു"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                881,
+                "മേ! വാഴ്ത്തിടിൻ രക്ഷി"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                881,
+                "പ്പിൻ! ബഹുലപ്രഭാ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                881,
+                "ടാം നിത്യഗീതത്തിൽ യോജി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-76-100/KK90-page-2-system-4.png",
+      "width": 910,
+      "height": 382.31947483588624,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              419
+            ],
+            [
+              435,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                113,
+                126
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "2": [
+              [
+                264,
+                269
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "3": [
+              [
+                353,
+                361
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "4": [
+              [
+                445,
+                455
+              ],
+              [
+                129,
+                145
+              ]
+            ],
+            "5": [
+              [
+                552,
+                555
+              ],
+              [
+                129,
+                145
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                419,
+                "ളയെ"
+              ],
+              [
+                435,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                419,
+                "താവിനെ"
+              ],
+              [
+                435,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                419,
+                "വൻ തന്നെ"
+              ],
+              [
+                435,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                419,
+                "ച്ചു"
+              ],
+              [
+                435,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 3,
       "tune": 2,
+      "system": 9,
+      "image": "../review-76-100/KK90-page-3-system-1.png",
       "width": 910,
-      "height": 663.3551912568306,
-      "image": "../../choir/KK-0090-notation-3.jpg",
-      "lanes": []
+      "height": 322.2295081967213,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                146,
+                169
+              ]
+            ],
+            "2": [
+              [
+                146,
+                169
+              ]
+            ],
+            "3": [
+              [
+                146,
+                169
+              ]
+            ],
+            "4": [
+              [
+                146,
+                169
+              ]
+            ],
+            "5": [
+              [
+                146,
+                169
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 10,
+      "image": "../review-76-100/KK90-page-3-system-2.png",
+      "width": 910,
+      "height": 341.1256830601093,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              374
+            ],
+            [
+              387,
+              674
+            ],
+            [
+              689,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                159,
+                169
+              ],
+              [
+                129,
+                145
+              ],
+              [
+                181,
+                189
+              ]
+            ],
+            "2": [
+              [
+                159,
+                169
+              ],
+              [
+                129,
+                145
+              ],
+              [
+                181,
+                189
+              ]
+            ],
+            "3": [
+              [
+                159,
+                169
+              ],
+              [
+                129,
+                145
+              ],
+              [
+                181,
+                189
+              ]
+            ],
+            "4": [
+              [
+                159,
+                169
+              ],
+              [
+                129,
+                145
+              ],
+              [
+                181,
+                189
+              ]
+            ],
+            "5": [
+              [
+                159,
+                169
+              ],
+              [
+                129,
+                145
+              ],
+              [
+                181,
+                189
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0090-malayalam-1.jpg",
-    "../../choir/KK-0090-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "All hail the power of Jesus name\n- Edward Perronet"
-    },
-    "1": {
-      "manglish": "1. Ellarum yeshunaamathe\nEnnekkum vaazhtheedin\nMannanai vaazhippin, doothar\n\n\nNaam vaazhtheen, vaazhtheen,\n\nVazhtheen, Vazhtheen, yeshuve!"
-    },
-    "2": {
-      "manglish": "2. Yaagapeedathin keezhullha\nThan raktha saakshikalh\nPukazhtheeshaayin mulhaye\n-Naam vaazhtheen…"
-    },
-    "3": {
-      "manglish": "3. Veendedutha yisrayelin\nSheshichor janame!\nVaazhtheedin rakshithaavine\n-Naam vaazhtheen…"
-    },
-    "4": {
-      "manglish": "4. Bhoojaathi gothram aevarum\nBhoopane keerthippin!\nBahulaprabhaavan thanne\n-Naam vaazhtheen…"
-    },
-    "5": {
-      "manglish": "5. Swarga sainyathodonnai naam\nSaashtaangam veenhidaam!\nNithya geethathil yojichu\n-Naam vaazhtheen…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Tune 1 begins the chorus on system 2. Tune 2 repeats the second verse line and continues the chorus onto page 2. Check the carryovers in both tunes."
 }
