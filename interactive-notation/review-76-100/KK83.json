@@ -4,7 +4,6 @@
   "malTitle": "പാപത്തിൻ വൻ വിഷത്തെ",
   "source": "Tune: Glory to His name\n\n1. Paapaththin van vishaththey ozhippaan\nSaaththaan thannudey bela mazhippaan\nRakshakan eekshithiyil vannaal Yeshuvinu mahaththwam!\n\nYeshuvinu mahathwam! Mahathwam Yeshuvinu mahathwam\n\nKurishilavan marichen pèrkkaai - Yeshuvinu mahathwam\n\n2. Aashayatten sthithi thaanarinju\nEesha kôpaagniyil veenherinju\nVishudhdha ninham viyarppaai thirinju\n\n-Yeshuvinu mahathwam!\n\n3. Than mukha pankaja mathiladichchu\nMulhmudi thalayil vechchaanjadichchu\nMuthukine uzhuthathupol thakarththu\n\n-Yeshuvinu mahathwam!\n\n4. Krooshil kaikaalkalhey thaan virichchu\nKrooranmaar aanhi kalhathil tharachchu\nKodiya vèdana yenikkaai sahichchu\n\n-Yeshuvinu mahathwam!\n\n5. Chorinju than thiru ninham en beliyaai\nNurungi en paapaththaaleshuvin mei\nThakarnnu than hridayam en pèrkkaai\n\n-Yeshuvinu mahathwam!\n\n6. Yeshuvin sneha vishèsha mathin\nAashayam harichchaal enikkathu thèn\nShaashwatha bhaagyamenikkathinaal\n\n-Yeshuvinu mahathwam!\n\n7. Jeevaney Yeshuvinarppichchen\nSarvvavu mavannaayèlpichchen\nPaavanajeevitha maakanhamen\n\n\n-Yeshuvinu mahathwam!\n\n8. Maranham nèridumalhavil thaan\nSharanham thannudey maarvil njaan\nViravodanhayum kripayaaley\n\n\n-Yeshuvinu mahathwam!",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -14,9 +13,7 @@
     7,
     8
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -24,46 +21,404 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK83-page-1-system-1.png",
       "width": 910,
-      "height": 1418.7636761487965,
-      "image": "../../choir/KK-0083-notation-1.jpg",
-      "lanes": []
+      "height": 463.9606126914661,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              159,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                28,
+                86
+              ]
+            ],
+            "2": [
+              [
+                267,
+                316
+              ]
+            ],
+            "3": [
+              [
+                394,
+                445
+              ]
+            ],
+            "4": [
+              [
+                528,
+                584
+              ]
+            ],
+            "5": [
+              [
+                667,
+                716
+              ]
+            ],
+            "6": [
+              [
+                804,
+                855
+              ]
+            ],
+            "7": [
+              [
+                932,
+                979
+              ]
+            ],
+            "8": [
+              [
+                1046,
+                1095
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                159,
+                882,
+                "ആശയറ്റെൻ സ്ഥിതി താനറിഞ്ഞു ഈശകോപാഗ്നിയിൽ"
+              ]
+            ],
+            "3": [
+              [
+                159,
+                882,
+                "തൻ മുഖപങ്കജമതിലടിച്ചു മുൾമുടി തലയിൽ"
+              ]
+            ],
+            "4": [
+              [
+                159,
+                882,
+                "ക്രൂശിൽ കൈകാൽകളെ താൻ വിരിച്ചു ക്രൂരന്മാർ ആണി"
+              ]
+            ],
+            "5": [
+              [
+                159,
+                882,
+                "ചൊരിഞ്ഞു തൻ തിരുനിണം എൻ ബലിയായ് നുറുങ്ങിയെൻ"
+              ]
+            ],
+            "6": [
+              [
+                159,
+                882,
+                "യേശുവിൻ സ്നേഹവിശേഷമതിൻ ആശയം ഹരിച്ചാൽ"
+              ]
+            ],
+            "7": [
+              [
+                159,
+                882,
+                "ജീവനെ യേശുവിനർപ്പിച്ചേൻ സർവ്വവുമവന്നായ്"
+              ]
+            ],
+            "8": [
+              [
+                159,
+                882,
+                "മരണം നേരിടുമളവിൽതാൻ ശരണം തന്നുടെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK83-page-1-system-2.png",
+      "width": 910,
+      "height": 293.7089715536105,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                87,
+                156
+              ]
+            ],
+            "2": [
+              [
+                317,
+                389
+              ]
+            ],
+            "3": [
+              [
+                446,
+                523
+              ]
+            ],
+            "4": [
+              [
+                585,
+                662
+              ]
+            ],
+            "5": [
+              [
+                717,
+                799
+              ]
+            ],
+            "6": [
+              [
+                856,
+                927
+              ]
+            ],
+            "7": [
+              [
+                979,
+                1041
+              ]
+            ],
+            "8": [
+              [
+                1096,
+                1160
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                882,
+                "വീണെരിഞ്ഞു വിശുദ്ധ നിണം വിയർപ്പായ് തിരിഞ്ഞു യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                882,
+                "വെച്ചാഞ്ഞടിച്ചു മുതുകിനെ ഉഴുതതുപോൽ തകർത്തു യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                882,
+                "കളത്തിൽ തറച്ചു കൊടിയ വേദനയെനിക്കായ് സഹിച്ചു യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "5": [
+              [
+                125,
+                882,
+                "പാപത്താലേശുവിൻ മെയ് തകർന്നു തൻഹൃദയം എൻ പേർക്കായ് യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "6": [
+              [
+                125,
+                882,
+                "എനിക്കതു തേൻ ശാശ്വത ഭാഗ്യമെനിക്കതിനാൽ യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "7": [
+              [
+                125,
+                882,
+                "ഏല്പിച്ചേൻ പാവനജീവിതമാകണമെൻ യേശുവിനു മഹത്വം!"
+              ]
+            ],
+            "8": [
+              [
+                125,
+                882,
+                "മാർവ്വിൽ ഞാൻ വിരവോടണയും കൃപയാലെ യേശുവിനു മഹത്വം!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK83-page-1-system-3.png",
+      "width": 910,
+      "height": 283.7527352297593,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                158,
+                208
+              ]
+            ],
+            "2": [
+              [
+                158,
+                208
+              ]
+            ],
+            "3": [
+              [
+                158,
+                208
+              ]
+            ],
+            "4": [
+              [
+                158,
+                208
+              ]
+            ],
+            "5": [
+              [
+                158,
+                208
+              ]
+            ],
+            "6": [
+              [
+                158,
+                208
+              ]
+            ],
+            "7": [
+              [
+                158,
+                208
+              ]
+            ],
+            "8": [
+              [
+                158,
+                208
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK83-page-1-system-4.png",
+      "width": 910,
+      "height": 377.3413566739606,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                210,
+                262
+              ]
+            ],
+            "2": [
+              [
+                210,
+                262
+              ]
+            ],
+            "3": [
+              [
+                210,
+                262
+              ]
+            ],
+            "4": [
+              [
+                210,
+                262
+              ]
+            ],
+            "5": [
+              [
+                210,
+                262
+              ]
+            ],
+            "6": [
+              [
+                210,
+                262
+              ]
+            ],
+            "7": [
+              [
+                210,
+                262
+              ]
+            ],
+            "8": [
+              [
+                210,
+                262
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0083-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Tune: Glory to His name"
-    },
-    "1": {
-      "manglish": "1. Paapaththin van vishaththey ozhippaan\nSaaththaan thannudey bela mazhippaan\nRakshakan eekshithiyil vannaal Yeshuvinu mahaththwam!\n\nYeshuvinu mahathwam! Mahathwam Yeshuvinu mahathwam\n\nKurishilavan marichen pèrkkaai - Yeshuvinu mahathwam"
-    },
-    "2": {
-      "manglish": "2. Aashayatten sthithi thaanarinju\nEesha kôpaagniyil veenherinju\nVishudhdha ninham viyarppaai thirinju\n\n-Yeshuvinu mahathwam!"
-    },
-    "3": {
-      "manglish": "3. Than mukha pankaja mathiladichchu\nMulhmudi thalayil vechchaanjadichchu\nMuthukine uzhuthathupol thakarththu\n\n-Yeshuvinu mahathwam!"
-    },
-    "4": {
-      "manglish": "4. Krooshil kaikaalkalhey thaan virichchu\nKrooranmaar aanhi kalhathil tharachchu\nKodiya vèdana yenikkaai sahichchu\n\n-Yeshuvinu mahathwam!"
-    },
-    "5": {
-      "manglish": "5. Chorinju than thiru ninham en beliyaai\nNurungi en paapaththaaleshuvin mei\nThakarnnu than hridayam en pèrkkaai\n\n-Yeshuvinu mahathwam!"
-    },
-    "6": {
-      "manglish": "6. Yeshuvin sneha vishèsha mathin\nAashayam harichchaal enikkathu thèn\nShaashwatha bhaagyamenikkathinaal\n\n-Yeshuvinu mahathwam!"
-    },
-    "7": {
-      "manglish": "7. Jeevaney Yeshuvinarppichchen\nSarvvavu mavannaayèlpichchen\nPaavanajeevitha maakanhamen\n\n\n-Yeshuvinu mahathwam!"
-    },
-    "8": {
-      "manglish": "8. Maranham nèridumalhavil thaan\nSharanham thannudey maarvil njaan\nViravodanhayum kripayaaley\n\n\n-Yeshuvinu mahathwam!"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse uses the first two systems. The last two systems carry the shared chorus. Check the later-verse carryovers."
 }

@@ -4,16 +4,13 @@
   "malTitle": "പാടും ഞാൻ പരമേശനു സതതം",
   "source": "Paadum njan parameshanu sathatham - ente\n\n\nPaapamellaam pokkiyathaal - paadum\n\n1. Athrayumallasheervaadam okkeyum labhicheeduvaan\nAarthipoondu kaathirunna kaalamathinkal\nAarthiye theerthavane njan aarthughoshicheeduvaanen\nAarthiyarhinjavan thante vaarthayenikkekiyathaal\n\n\n-paadum…\n\n2. Dootharkkum koodavakaasham labhyamaakathullha raksha-\nDootharhiyichidaan bhagyam labhichenikku\nDoothaganham kaavalai thannanudinamenikkavan\nNoothanamaam doothukalhum oonamenye nalkeedunnu\n-paadum…\n\n3. Kashtathayo pattinhi-yupadravamo nagnathayo\nKashtametten-teshuvepolaakkeedunenne\nOttanekam sidhanmaarodothu chernnu ninnu sthuthi-\nChaarthiduvaanenne yogyanaakki theerthathorthu\n\n-paadum…\n\n4. Kaathirikkunnavane njan kandeeduvanente kanhkalh\nKothicheedunnadhikamai kuthukamode\nKaalamerhe chellum munpe kaahalha naadam kelhkuvaan\nKaathukalhum kothikunnu karunya vaaridhe! deva\n\n-paadum…\n\n5. Vaattavum maalinyavume ottumeshidaatheyullho-\nRuthamamaamavakaasham labhyamaakuvaan\nThittamaayittavanenne cherthidum manhiyarhayil\nPaattu paadum koottarumai kodi kodi yugam vaazhaan\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n(K.M. Scaria)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,488 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK97-page-1-system-1.png",
       "width": 910,
-      "height": 1017.4724061810155,
-      "image": "../../choir/KK-0097-notation-1.jpg",
-      "lanes": []
+      "height": 327.439293598234,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                68
+              ]
+            ],
+            "2": [
+              [
+                0,
+                68
+              ]
+            ],
+            "3": [
+              [
+                0,
+                68
+              ]
+            ],
+            "4": [
+              [
+                0,
+                68
+              ]
+            ],
+            "5": [
+              [
+                0,
+                68
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                149,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                149,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                149,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK97-page-1-system-2.png",
+      "width": 910,
+      "height": 143.63134657836645,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              601
+            ],
+            [
+              613,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                33
+              ],
+              [
+                82,
+                105
+              ]
+            ],
+            "2": [
+              [
+                0,
+                33
+              ],
+              [
+                286,
+                312
+              ]
+            ],
+            "3": [
+              [
+                0,
+                33
+              ],
+              [
+                487,
+                519
+              ]
+            ],
+            "4": [
+              [
+                0,
+                33
+              ],
+              [
+                679,
+                702
+              ]
+            ],
+            "5": [
+              [
+                0,
+                33
+              ],
+              [
+                876,
+                898
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                601,
+                ""
+              ],
+              [
+                613,
+                884,
+                "ദൂതർക്കും കൂടവകാശം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                601,
+                ""
+              ],
+              [
+                613,
+                884,
+                "കഷ്ടതയോ പട്ടിണിയുപദ്രവമോ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                601,
+                ""
+              ],
+              [
+                613,
+                884,
+                "കാത്തിരിക്കുന്നവനെ ഞാൻ"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                601,
+                ""
+              ],
+              [
+                613,
+                884,
+                "വാട്ടവും മാലിന്യവുമേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK97-page-1-system-3.png",
+      "width": 910,
+      "height": 140.61810154525386,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                106,
+                154
+              ]
+            ],
+            "2": [
+              [
+                313,
+                358
+              ]
+            ],
+            "3": [
+              [
+                520,
+                560
+              ]
+            ],
+            "4": [
+              [
+                703,
+                750
+              ]
+            ],
+            "5": [
+              [
+                899,
+                943
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                879,
+                "ലഭ്യമാകാത്തുള്ള രക്ഷാ- ദൂതറിയിച്ചീടാൻ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                879,
+                "നഗ്നതയോ കഷ്ടമെന്റെ യേശുവേപോലാക്കീ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                879,
+                "കണ്ടീടുവാനെന്റെ കൺകൾ കൊതിച്ചീടുന്നധികമായ്"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                879,
+                "ഒട്ടുമേശിടാതെയുള്ളോ- രുത്തമമാമവകാശം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK97-page-1-system-4.png",
+      "width": 910,
+      "height": 135.59602649006624,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                155,
+                221
+              ]
+            ],
+            "2": [
+              [
+                359,
+                425
+              ]
+            ],
+            "3": [
+              [
+                560,
+                617
+              ]
+            ],
+            "4": [
+              [
+                751,
+                814
+              ]
+            ],
+            "5": [
+              [
+                944,
+                1006
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                879,
+                "ഭാഗ്യം ലഭിച്ചെനിക്ക് ദൂതഗണം കാവലായ് തന്നനുദിനമെനിക്കവൻ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                879,
+                "ടുന്നെന്നെ ഒട്ടനേകം സിദ്ധന്മാരോടൊത്തു ചേർന്നു നിന്നു സ്തുതി-"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                879,
+                "കുതുകമോടെ കാലമേറെ ചെല്ലും മുമ്പേ കാഹളനാദം കേൾക്കുവാൻ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                879,
+                "ലഭ്യമാകുവാൻ തിട്ടമായിട്ടവനെന്നെ ചേർത്തിടും മണിയറയിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-76-100/KK97-page-1-system-5.png",
+      "width": 910,
+      "height": 139.61368653421633,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                222,
+                270
+              ]
+            ],
+            "2": [
+              [
+                426,
+                473
+              ]
+            ],
+            "3": [
+              [
+                618,
+                664
+              ]
+            ],
+            "4": [
+              [
+                815,
+                861
+              ]
+            ],
+            "5": [
+              [
+                1007,
+                1057
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                879,
+                "നൂതനമാം ദൂതുകളും ഊനമെന്യേ നൽകീടുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                879,
+                "ചാർത്തിടുവാനെന്നെ യോഗ്യനാക്കി തീർത്തതോർത്തു"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                879,
+                "കാതുകളും കൊതിക്കുന്നു കാരുണ്യവാരിധേ! ദേവാ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                879,
+                "പാട്ടു പാടും കൂട്ടരുമായ് കോടികോടി യുഗം വാഴാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-76-100/KK97-page-1-system-6.png",
+      "width": 910,
+      "height": 130.57395143487858,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0097-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paadum njan parameshanu sathatham - ente\n\n\nPaapamellaam pokkiyathaal - paadum"
-    },
-    "1": {
-      "manglish": "1. Athrayumallasheervaadam okkeyum labhicheeduvaan\nAarthipoondu kaathirunna kaalamathinkal\nAarthiye theerthavane njan aarthughoshicheeduvaanen\nAarthiyarhinjavan thante vaarthayenikkekiyathaal\n\n\n-paadum…"
-    },
-    "2": {
-      "manglish": "2. Dootharkkum koodavakaasham labhyamaakathullha raksha-\nDootharhiyichidaan bhagyam labhichenikku\nDoothaganham kaavalai thannanudinamenikkavan\nNoothanamaam doothukalhum oonamenye nalkeedunnu\n-paadum…"
-    },
-    "3": {
-      "manglish": "3. Kashtathayo pattinhi-yupadravamo nagnathayo\nKashtametten-teshuvepolaakkeedunenne\nOttanekam sidhanmaarodothu chernnu ninnu sthuthi-\nChaarthiduvaanenne yogyanaakki theerthathorthu\n\n-paadum…"
-    },
-    "4": {
-      "manglish": "4. Kaathirikkunnavane njan kandeeduvanente kanhkalh\nKothicheedunnadhikamai kuthukamode\nKaalamerhe chellum munpe kaahalha naadam kelhkuvaan\nKaathukalhum kothikunnu karunya vaaridhe! deva\n\n-paadum…"
-    },
-    "5": {
-      "manglish": "5. Vaattavum maalinyavume ottumeshidaatheyullho-\nRuthamamaamavakaasham labhyamaakuvaan\nThittamaayittavanenne cherthidum manhiyarhayil\nPaattu paadum koottarumai kodi kodi yugam vaazhaan\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n(K.M. Scaria)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins after Fine midway through system 2. Check its line breaks across systems 3 and 4."
 }
