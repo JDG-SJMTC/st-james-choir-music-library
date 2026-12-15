@@ -4,16 +4,13 @@
   "malTitle": "സ്തോത്രമെന്നേശുപരാ",
   "source": "Sthothram enneshu paraa!\nNin naamathe\nMaathram  pukazhthunnu njaan\n\n1.Aarthikalh theerthenne\ncherthiduvaanayi\nPaarthalam thannil vanna Karthavine -\nMaathram pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n2. Jeevane nee eni-\nkkai vedinjennude\nJeevane veendathine ninachu –\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n3. Paavanaloke en\njeevaneyum kondu\nRaappakal vaanhidunna Sarvesha!\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n4. Jeevane neeyennil\nraappakal nalki nin\nAaviyaal kaathidunna Kripaalo\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n5. Thaatha suthaathmana-\nnaarathavum sthuthi\nneethiyin suryane! Nee\nprakaashamai vaanhidukennil sadaa\n\n\n-sthothram...\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,515 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK60-page-1-system-1.png",
       "width": 910,
-      "height": 923.0718232044198,
-      "image": "../../choir/KK-0060-notation-1.jpg",
-      "lanes": []
+      "height": 325.7900552486188,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                60
+              ]
+            ],
+            "2": [
+              [
+                0,
+                60
+              ]
+            ],
+            "3": [
+              [
+                0,
+                60
+              ]
+            ],
+            "4": [
+              [
+                0,
+                60
+              ]
+            ],
+            "5": [
+              [
+                0,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                878,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                139,
+                878,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                139,
+                878,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                139,
+                878,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK60-page-1-system-2.png",
+      "width": 910,
+      "height": 142.78453038674033,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              189
+            ],
+            [
+              196,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                66
+              ],
+              [
+                25,
+                66
+              ]
+            ],
+            "2": [
+              [
+                61,
+                66
+              ],
+              [
+                25,
+                66
+              ]
+            ],
+            "3": [
+              [
+                61,
+                66
+              ],
+              [
+                25,
+                66
+              ]
+            ],
+            "4": [
+              [
+                61,
+                66
+              ],
+              [
+                25,
+                66
+              ]
+            ],
+            "5": [
+              [
+                61,
+                66
+              ],
+              [
+                25,
+                66
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                189,
+                ""
+              ],
+              [
+                196,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                189,
+                ""
+              ],
+              [
+                196,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                189,
+                ""
+              ],
+              [
+                196,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                111,
+                189,
+                ""
+              ],
+              [
+                196,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK60-page-1-system-3.png",
+      "width": 910,
+      "height": 142.78453038674033,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                70,
+                109
+              ]
+            ],
+            "2": [
+              [
+                195,
+                229
+              ]
+            ],
+            "3": [
+              [
+                309,
+                340
+              ]
+            ],
+            "4": [
+              [
+                422,
+                459
+              ]
+            ],
+            "5": [
+              [
+                539,
+                580
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                880,
+                "ജീവനേ നീ എനി-ക്കായ് വെടിഞ്ഞെന്നുടെ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                880,
+                "പാവനലോകമതിലെൻ ജീവനെയുംകൊണ്ടു"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                880,
+                "ജീവനെ നീയെന്നിൽ രാപ്പകൽ നൽകി നിൻ"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                880,
+                "താതസുതാത്മനാ-നാരതവും സ്തുതി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK60-page-1-system-4.png",
+      "width": 910,
+      "height": 145.8011049723757,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                110,
+                169
+              ]
+            ],
+            "2": [
+              [
+                230,
+                283
+              ]
+            ],
+            "3": [
+              [
+                341,
+                396
+              ]
+            ],
+            "4": [
+              [
+                460,
+                513
+              ]
+            ],
+            "5": [
+              [
+                581,
+                631
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                880,
+                "ജീവനെ വീണ്ടതിനെ നിനച്ചു നിൻ നാമം പുകഴ്ത്തുന്നു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                880,
+                "രാപ്പകൽ വാണിടുന്ന സർവ്വേശ നിൻ നാമം പുകഴ്ത്തുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                880,
+                "ആവിയാൽ കാത്തിടുന്ന കൃപാലോ നിൻ നാമം പുകഴ്ത്തുന്നു"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                880,
+                "നീതിയിൻ സൂര്യനേ നീ പ്രകാശമായ് വാണിടുകെന്നിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-51-75/KK60-page-1-system-5.png",
+      "width": 910,
+      "height": 165.91160220994476,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              189
+            ],
+            [
+              196,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                170,
+                174
+              ],
+              [
+                135,
+                174
+              ]
+            ],
+            "2": [
+              [
+                284,
+                288
+              ],
+              [
+                250,
+                288
+              ]
+            ],
+            "3": [
+              [
+                397,
+                401
+              ],
+              [
+                363,
+                401
+              ]
+            ],
+            "4": [
+              [
+                514,
+                518
+              ],
+              [
+                481,
+                518
+              ]
+            ],
+            "5": [
+              [
+                632,
+                637
+              ],
+              [
+                600,
+                637
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                189,
+                "ഞാൻ"
+              ],
+              [
+                196,
+                880,
+                "നിനച്ചു നിൻ നാമം പുകഴ്ത്തുന്നു ഞാൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                189,
+                "ഞാൻ"
+              ],
+              [
+                196,
+                880,
+                "സർവ്വേശ നിൻ നാമം പുകഴ്ത്തുന്നു ഞാൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                189,
+                "ഞാൻ"
+              ],
+              [
+                196,
+                880,
+                "കൃപാലോ നിൻ നാമം പുകഴ്ത്തുന്നു ഞാൻ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                189,
+                "സദാ"
+              ],
+              [
+                196,
+                880,
+                "നീ പ്രകാശമായ് വാണിടുകെന്നിൽ സദാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0060-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Sthothram enneshu paraa!\nNin naamathe\nMaathram  pukazhthunnu njaan"
-    },
-    "1": {
-      "manglish": "1.Aarthikalh theerthenne\ncherthiduvaanayi\nPaarthalam thannil vanna Karthavine -\nMaathram pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
-    },
-    "2": {
-      "manglish": "2. Jeevane nee eni-\nkkai vedinjennude\nJeevane veendathine ninachu –\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
-    },
-    "3": {
-      "manglish": "3. Paavanaloke en\njeevaneyum kondu\nRaappakal vaanhidunna Sarvesha!\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
-    },
-    "4": {
-      "manglish": "4. Jeevane neeyennil\nraappakal nalki nin\nAaviyaal kaathidunna Kripaalo\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
-    },
-    "5": {
-      "manglish": "5. Thaatha suthaathmana-\nnaarathavum sthuthi\nneethiyin suryane! Nee\nprakaashamai vaanhidukennil sadaa\n\n\n-sthothram...\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts on system 3. Check how the closing phrase carries into system 5 and repeats."
 }

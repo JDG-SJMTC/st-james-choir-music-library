@@ -23,49 +23,462 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK75-page-1-system-1.png",
       "width": 910,
-      "height": 561.0828729281768,
-      "image": "../../choir/KK-0075-notation-1.jpg",
-      "lanes": []
+      "height": 372.04419889502765,
+      "lanes": [
+        {
+          "name": "Verse lyrics",
+          "phraseRegions": [
+            [
+              157,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                52
+              ]
+            ],
+            "2": [
+              [
+                198,
+                243
+              ]
+            ],
+            "3": [
+              [
+                316,
+                364
+              ]
+            ],
+            "4": [
+              [
+                436,
+                482
+              ]
+            ],
+            "5": [
+              [
+                549,
+                596
+              ]
+            ],
+            "6": [
+              [
+                663,
+                708
+              ]
+            ],
+            "7": [
+              [
+                781,
+                822
+              ]
+            ],
+            "8": [
+              [
+                905,
+                951
+              ]
+            ],
+            "9": [
+              [
+                1021,
+                1068
+              ]
+            ],
+            "10": [
+              [
+                1142,
+                1187
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                157,
+                884,
+                "എണ്ണമില്ലാ ദൂതസംഘം വാഴ്ത്തിടുന്ന ദേവാ!"
+              ]
+            ],
+            "3": [
+              [
+                157,
+                884,
+                "വാനം ഭൂമി സൂര്യചന്ദ്രനക്ഷത്രാദികളെ"
+              ]
+            ],
+            "4": [
+              [
+                157,
+                884,
+                "ജീവനുള്ള സർവ്വത്തിനും ഭക്ഷണം നൽകുന്ന"
+              ]
+            ],
+            "5": [
+              [
+                157,
+                884,
+                "വൃക്ഷസസ്യാദികൾക്കെല്ലാം ഭംഗിയെ നൽകുന്ന"
+              ]
+            ],
+            "6": [
+              [
+                157,
+                884,
+                "ഗംഭീരധ്വാനം മുഴക്കും വൻപിച്ച സമുദ്രം"
+              ]
+            ],
+            "7": [
+              [
+                157,
+                884,
+                "ഊറ്റമായടിക്കും കൊടുങ്കാറ്റിനെയും തന്റെ"
+              ]
+            ],
+            "8": [
+              [
+                157,
+                884,
+                "ദുഷ്ടരാകും ജനങ്ങൾക്കും നീതിയുള്ളവർക്കും"
+              ]
+            ],
+            "9": [
+              [
+                157,
+                884,
+                "സ്വർഗ്ഗത്തിലും ഭൂമിയിലും സർവ്വലോകങ്ങളിലും"
+              ]
+            ],
+            "10": [
+              [
+                157,
+                884,
+                "മൂവുലകം നിന്റെ പാദം തന്നിൽ വണങ്ങീടും"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Chorus lyrics",
+          "phraseRegions": [
+            [
+              157,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                103,
+                148
+              ]
+            ],
+            "2": [
+              [
+                103,
+                148
+              ]
+            ],
+            "3": [
+              [
+                103,
+                148
+              ]
+            ],
+            "4": [
+              [
+                103,
+                148
+              ]
+            ],
+            "5": [
+              [
+                103,
+                148
+              ]
+            ],
+            "6": [
+              [
+                103,
+                148
+              ]
+            ],
+            "7": [
+              [
+                103,
+                148
+              ]
+            ],
+            "8": [
+              [
+                103,
+                148
+              ]
+            ],
+            "9": [
+              [
+                103,
+                148
+              ]
+            ],
+            "10": [
+              [
+                103,
+                148
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK75-page-1-system-2.png",
+      "width": 910,
+      "height": 189.03867403314916,
+      "lanes": [
+        {
+          "name": "Verse lyrics",
+          "phraseRegions": [
+            [
+              107,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                101
+              ]
+            ],
+            "2": [
+              [
+                244,
+                291
+              ]
+            ],
+            "3": [
+              [
+                365,
+                411
+              ]
+            ],
+            "4": [
+              [
+                483,
+                525
+              ]
+            ],
+            "5": [
+              [
+                597,
+                638
+              ]
+            ],
+            "6": [
+              [
+                709,
+                757
+              ]
+            ],
+            "7": [
+              [
+                823,
+                869
+              ]
+            ],
+            "8": [
+              [
+                952,
+                996
+              ]
+            ],
+            "9": [
+              [
+                1069,
+                1116
+              ]
+            ],
+            "10": [
+              [
+                1188,
+                1231
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                880,
+                "ഖെർബികളും സ്രാഫികളും പുകഴ്ത്തും മഹേശാ!"
+              ]
+            ],
+            "3": [
+              [
+                107,
+                880,
+                "മാനമായ് ചമച്ച ദേവാ! നാഥനേ! മഹേശാ!"
+              ]
+            ],
+            "4": [
+              [
+                107,
+                880,
+                "ജീവനാഥാ ദേവദേവ! പാഹിമാം മഹേശാ!"
+              ]
+            ],
+            "5": [
+              [
+                107,
+                880,
+                "അക്ഷയനാം ദേവദേവ പാഹിമാം മഹേശാ!"
+              ]
+            ],
+            "6": [
+              [
+                107,
+                880,
+                "സാമ്പ്രതം നിൻവാക്കിനങ്ങു കീഴ്പ്പെടും മഹേശാ!"
+              ]
+            ],
+            "7": [
+              [
+                107,
+                880,
+                "ശ്രേഷ്ഠകരം തന്നിൽ വഹിച്ചിടുന്ന മഹേശാ!"
+              ]
+            ],
+            "8": [
+              [
+                107,
+                880,
+                "വൃഷ്ടിയും വെയിലും നൽകും ഉന്നതാ! മഹേശാ!"
+              ]
+            ],
+            "9": [
+              [
+                107,
+                880,
+                "സ്തോത്രത്തിനു യോഗ്യനായ കീർത്തിമാൻ മഹേശാ!"
+              ]
+            ],
+            "10": [
+              [
+                107,
+                880,
+                "നിൻ മഹത്വം വെളിപ്പെടും ആ ദിനം മഹേശാ!"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Chorus lyrics",
+          "phraseRegions": [
+            [
+              107,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                193
+              ]
+            ],
+            "2": [
+              [
+                149,
+                193
+              ]
+            ],
+            "3": [
+              [
+                149,
+                193
+              ]
+            ],
+            "4": [
+              [
+                149,
+                193
+              ]
+            ],
+            "5": [
+              [
+                149,
+                193
+              ]
+            ],
+            "6": [
+              [
+                149,
+                193
+              ]
+            ],
+            "7": [
+              [
+                149,
+                193
+              ]
+            ],
+            "8": [
+              [
+                149,
+                193
+              ]
+            ],
+            "9": [
+              [
+                149,
+                193
+              ]
+            ],
+            "10": [
+              [
+                149,
+                193
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0075-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Sarva loka srishtaavaakum sarvvaththinum Naathaa!\nSarva srishtikalhum vaazhthi vandikkum Maheshaa!\n\nVaazhththidunnu vaazhthidunnu nanniyodadiyaar\nKeerthikkunnu ghoshikkunnu aarththumôdamodey"
-    },
-    "2": {
-      "manglish": "2. Ennhamillaa doothasangham vaazhthidunna Devaa\nKherbikalhum sraafikalhum pukazhththum Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "3": {
-      "manglish": "3. Vaanam bhoomi soorya Chandra nakshathraadikalhey\nMaanamaai chamachcha Deva! Naathaney! Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "4": {
-      "manglish": "4. Jeevanullha sarvaththinum bhakshanham nalkunna\nJeevanaathaa Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "5": {
-      "manglish": "5. Vriksha sasyaadikalhkkellaam bhangiyey nalkunna\nAkshayanaam Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "6": {
-      "manglish": "6. Gambheeradhwanam muzhukum vanpichcha samudram\nSaambratham Nin vaakkinangu keezhppedum Mahesha!\n-vaazhththidunnu…"
-    },
-    "7": {
-      "manglish": "7. Oottamaayadikkum kodunkaattineyum Thantey\nShreshta karam thannil vahichchidunna Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "8": {
-      "manglish": "8. Dushtaraakum janangalhkkum neethiyullhavarkkum\nVrishtiyum veyilum nalkum unnathaa! Mahesha!\n\n\n-vaazhththidunnu…"
-    },
-    "9": {
-      "manglish": "9. Swargaththilum bhoomiyilum sarvva lokangalhilum\nSthothraththinu yogyanaaya keerthimaan Mahesha!\n\n-vaazhththidunnu…"
-    },
-    "10": {
-      "manglish": "10. Moovulakam Nintey paadam thannil vanhangeedum\nNin mahathwam velhippedum aa dinam Mahesha!\n\n-vaazhththidunnu…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Sing the selected verse across both systems, then sing the shared chorus across the same systems."
 }

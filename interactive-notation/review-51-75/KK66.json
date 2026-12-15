@@ -4,14 +4,18 @@
   "malTitle": "ജീവനെ എൻ ജീവനെ നമോ നമോ",
   "source": "Tune: When Johnny comes marching home again\n\nJeevaney en jeevaney namo namo (2)\nPaapikalhkkamithaananda\nPradanaam kripaakara! - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n1. Paapa naasha kaaranha namo namo (2)\nPaarithil naranaayudichu  Paraa paraporulhey! Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n2. Sarvaloka naayaka namo namo (2)\nJeevanatavaril kaninja-Niramaya varada - nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n3. Jeeva jaala paalaka namo namo (2)\nDivya kaanthiyil shobhichandhatha Maattum bhaaskara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n4. Mannavendra saadaram namo namo (2)\nManu kulaththi neevaliya rakshanalkiya daayapara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,433 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK66-page-1-system-1.png",
       "width": 910,
-      "height": 779.137168141593,
-      "image": "../../choir/KK-0066-notation-1.jpg",
-      "lanes": []
+      "height": 329.17035398230087,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              120,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                188,
+                219
+              ]
+            ],
+            "2": [
+              [
+                330,
+                357
+              ]
+            ],
+            "3": [
+              [
+                463,
+                492
+              ]
+            ],
+            "4": [
+              [
+                611,
+                641
+              ]
+            ],
+            "9": [
+              [
+                45,
+                75
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                120,
+                882,
+                "പാപനാശകാരണാ! നമോ നമോ"
+              ]
+            ],
+            "2": [
+              [
+                120,
+                882,
+                "സർവ്വലോകനായകാ നമോ നമോ"
+              ]
+            ],
+            "3": [
+              [
+                120,
+                882,
+                "ജീവജാലപാലകാ നമോ നമോ"
+              ]
+            ],
+            "4": [
+              [
+                120,
+                882,
+                "മന്നവേന്ദ്ര! സാദരം നമോ നമോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK66-page-1-system-2.png",
+      "width": 910,
+      "height": 142.94247787610618,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                188,
+                219
+              ]
+            ],
+            "2": [
+              [
+                330,
+                357
+              ]
+            ],
+            "3": [
+              [
+                463,
+                492
+              ]
+            ],
+            "4": [
+              [
+                611,
+                641
+              ]
+            ],
+            "9": [
+              [
+                45,
+                75
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                111,
+                882,
+                "പാപനാശകാരണാ! നമോ നമോ"
+              ]
+            ],
+            "2": [
+              [
+                111,
+                882,
+                "സർവ്വലോകനായകാ നമോ നമോ"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                882,
+                "ജീവജാലപാലകാ നമോ നമോ"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                882,
+                "മന്നവേന്ദ്ര! സാദരം നമോ നമോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK66-page-1-system-3.png",
+      "width": 910,
+      "height": 137.90929203539824,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                224,
+                273
+              ]
+            ],
+            "2": [
+              [
+                362,
+                406
+              ]
+            ],
+            "3": [
+              [
+                497,
+                554
+              ]
+            ],
+            "4": [
+              [
+                646,
+                700
+              ]
+            ],
+            "9": [
+              [
+                80,
+                131
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                881,
+                "പാരിതിൽ നരനായുദിച്ച പരാപരപൊരുളേ! നീ"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                881,
+                "ജീവനറ്റവരിൽ കനിഞ്ഞ നിറാമയാ വരദാ നീ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                881,
+                "ദിവ്യകാന്തിയിൽ ശോഭിച്ചന്ധത മാറ്റും ഭാസ്കരാ നീ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                881,
+                "മനുകുലത്തിന്നീ വലിയ രക്ഷ നൽകിയ ദയാപരാ നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK66-page-1-system-4.png",
+      "width": 910,
+      "height": 169.1150442477876,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              126,
+              566
+            ],
+            [
+              579,
+              743
+            ],
+            [
+              759,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                274,
+                304
+              ],
+              [
+                304,
+                319
+              ],
+              [
+                304,
+                306
+              ]
+            ],
+            "2": [
+              [
+                407,
+                437
+              ],
+              [
+                437,
+                452
+              ],
+              [
+                437,
+                439
+              ]
+            ],
+            "3": [
+              [
+                555,
+                585
+              ],
+              [
+                585,
+                600
+              ],
+              [
+                585,
+                587
+              ]
+            ],
+            "4": [
+              [
+                701,
+                731
+              ],
+              [
+                731,
+                746
+              ],
+              [
+                731,
+                733
+              ]
+            ],
+            "9": [
+              [
+                132,
+                162
+              ],
+              [
+                162,
+                177
+              ],
+              [
+                162,
+                164
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                126,
+                566,
+                ""
+              ],
+              [
+                579,
+                743,
+                ""
+              ],
+              [
+                759,
+                880,
+                ""
+              ]
+            ],
+            "2": [
+              [
+                126,
+                566,
+                ""
+              ],
+              [
+                579,
+                743,
+                ""
+              ],
+              [
+                759,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                126,
+                566,
+                ""
+              ],
+              [
+                579,
+                743,
+                ""
+              ],
+              [
+                759,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                126,
+                566,
+                ""
+              ],
+              [
+                579,
+                743,
+                ""
+              ],
+              [
+                759,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0066-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Tune: When Johnny comes marching home again\n\nJeevaney en jeevaney namo namo (2)\nPaapikalhkkamithaananda\nPradanaam kripaakara! - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
-    },
-    "1": {
-      "manglish": "1. Paapa naasha kaaranha namo namo (2)\nPaarithil naranaayudichu  Paraa paraporulhey! Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
-    },
-    "2": {
-      "manglish": "2. Sarvaloka naayaka namo namo (2)\nJeevanatavaril kaninja-Niramaya varada - nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
-    },
-    "3": {
-      "manglish": "3. Jeeva jaala paalaka namo namo (2)\nDivya kaanthiyil shobhichandhatha Maattum bhaaskara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
-    },
-    "4": {
-      "manglish": "4. Mannavendra saadaram namo namo (2)\nManu kulaththi neevaliya rakshanalkiya daayapara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. The first line is written twice. On system 4, take ending 1 before repeating and ending 2 to finish."
 }
