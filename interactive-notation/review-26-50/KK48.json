@@ -4,7 +4,6 @@
   "malTitle": "യേശുദേവാ യേശുനായകാ",
   "source": "Yeshudevaa! Yeshunaayakaa! Shreeyeshu naadhaa!\n\n\nYeshudevaa! Yeshunaayaka!\n\n1. Daasarinnazhalozhichulhil - aanandamekum\nYeshuve! Kripayinnazhake!\nNaasha lokaththil manushyanaayudhicha meyvelicham\nVeeshumathi shobhayulloru - velhichamathin\nEeshane! Yeshu naayakane!\n\n\n\n-yeshu...\n\n2. Aayiramaayiram vaanavar - vanhangum pathi-\nNaayiram periluththamane!\nKaayameduthaatham paapamettathine maatuvaanai\nMaayamattullhoru kunjaadai mannhithil vanna\nmannavane ! yeshu naadhane!\n\n\n\n-yeshu…\n\n3. Paapanellanozhippathinai - pithaavil ninnum\nThaapamattorranhayinaale\nShobhanamai mudrayittullhoru padachatta neette-\n-ttappanishtam cheyvathinayi vannoru yeshu\nKristhane! Mahaa purohithaa!\n\n\n\n-yeshu\n\n4. Paathakanaakunna saathaane - jayippathinnu\nYoodakulashekharanaayi\nBethelemennoorathil daaveedinillam thannillullha\nKannimeri thannudarathil - vannupirhanna\nYeshumahaa raajaraajane!\n\n\n\n-yeshu\n\n5. Gnaanamattullhoru lokathi-nnirulhakatti\nVaanaraajyathin rahasyangalh\nMaanavarinnulhillakki deenamokke bhedamaakki\nHeenare cherthu suvishesham elhiyavarkku\nThanna yeshuve! Pravaachakaa!\n\n\n\n-yeshu\n\n6. Elhiya shishyarkkamalanaathmave - nalkuvaan swarga-\nSthalapithaavin valamamarnnone!\nPuzhuvathaayoradiyanu nin kazhalinhaththaarabhayamaanhe\nKaralhalinju kripayil nadaththi - nee varunneram\nKanakalokam cherthu kollhuka\n\n\n\n-yeshu\n\n(Yusthus Youseph)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,694 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK48-page-1-system-1.png",
       "width": 910,
-      "height": 1202.0,
-      "image": "../../choir/KK-0048-notation-1.jpg",
-      "lanes": []
+      "height": 332.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              150,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                60
+              ]
+            ],
+            "2": [
+              [
+                0,
+                60
+              ]
+            ],
+            "3": [
+              [
+                0,
+                60
+              ]
+            ],
+            "4": [
+              [
+                0,
+                60
+              ]
+            ],
+            "5": [
+              [
+                0,
+                60
+              ]
+            ],
+            "6": [
+              [
+                0,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                150,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                150,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                150,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                150,
+                884,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                150,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK48-page-1-system-2.png",
+      "width": 910,
+      "height": 165.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              488
+            ],
+            [
+              510,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                74
+              ],
+              [
+                79,
+                99
+              ]
+            ],
+            "2": [
+              [
+                61,
+                74
+              ],
+              [
+                282,
+                307
+              ]
+            ],
+            "3": [
+              [
+                61,
+                74
+              ],
+              [
+                484,
+                510
+              ]
+            ],
+            "4": [
+              [
+                61,
+                74
+              ],
+              [
+                687,
+                715
+              ]
+            ],
+            "5": [
+              [
+                61,
+                74
+              ],
+              [
+                882,
+                908
+              ]
+            ],
+            "6": [
+              [
+                61,
+                74
+              ],
+              [
+                1081,
+                1114
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                488,
+                ""
+              ],
+              [
+                510,
+                885,
+                "ആയിരമായിരം വാനവർ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                488,
+                ""
+              ],
+              [
+                510,
+                885,
+                "പാപമെല്ലാമൊഴിപ്പതിനായ്"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                488,
+                ""
+              ],
+              [
+                510,
+                885,
+                "പാതകനാകുന്ന സാത്താനെ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                488,
+                ""
+              ],
+              [
+                510,
+                885,
+                "ജ്ഞാനമറ്റുള്ളോരു ലോകത്തി"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                488,
+                ""
+              ],
+              [
+                510,
+                885,
+                "എളിയ ശിഷ്യർക്കമലനാത്മാവെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK48-page-1-system-3.png",
+      "width": 910,
+      "height": 179.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                142
+              ]
+            ],
+            "2": [
+              [
+                308,
+                345
+              ]
+            ],
+            "3": [
+              [
+                511,
+                547
+              ]
+            ],
+            "4": [
+              [
+                716,
+                747
+              ]
+            ],
+            "5": [
+              [
+                908,
+                948
+              ]
+            ],
+            "6": [
+              [
+                1115,
+                1155
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                884,
+                "വണങ്ങും പതി- നായിരം പേരിലുത്ത"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                884,
+                "പിതാവിൽനിന്നും താപമറ്റൊരാണയി"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                884,
+                "ജയിപ്പതിന്നു യുദകുലശേഖര"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                884,
+                "ന്നിരുളകറ്റി വാനരാജ്യത്തിൻ രഹസ്യങ്ങ"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                884,
+                "നൽകുവാൻ സ്വർഗ്ഗ- സ്ഥലപിതാവിൻ വലമ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK48-page-1-system-4.png",
+      "width": 910,
+      "height": 174.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              350
+            ],
+            [
+              370,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                142,
+                145
+              ],
+              [
+                146,
+                172
+              ]
+            ],
+            "2": [
+              [
+                345,
+                350
+              ],
+              [
+                351,
+                384
+              ]
+            ],
+            "3": [
+              [
+                547,
+                552
+              ],
+              [
+                553,
+                581
+              ]
+            ],
+            "4": [
+              [
+                747,
+                752
+              ],
+              [
+                753,
+                787
+              ]
+            ],
+            "5": [
+              [
+                894,
+                896
+              ],
+              [
+                951,
+                972
+              ]
+            ],
+            "6": [
+              [
+                1155,
+                1164
+              ],
+              [
+                1165,
+                1190
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                350,
+                "മനേ!"
+              ],
+              [
+                370,
+                884,
+                "കായമെടുത്താതം പാപമേറ്റതിനെ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                350,
+                "നാലെ"
+              ],
+              [
+                370,
+                884,
+                "ശോഭനമായ് മുദ്രയിട്ടുള്ളൊരു"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                350,
+                "നായി"
+              ],
+              [
+                370,
+                884,
+                "ബെതലേമെന്നൂരതിൽ ദാവീദിനില്ലം"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                350,
+                "ൾ"
+              ],
+              [
+                370,
+                884,
+                "മാനവരിന്നുള്ളിലാക്കി"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                350,
+                "മർന്നോനേ!"
+              ],
+              [
+                370,
+                884,
+                "പുഴുവതായോരടിയനു നിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-26-50/KK48-page-1-system-5.png",
+      "width": 910,
+      "height": 175.0,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                172,
+                226
+              ]
+            ],
+            "2": [
+              [
+                385,
+                434
+              ]
+            ],
+            "3": [
+              [
+                582,
+                637
+              ]
+            ],
+            "4": [
+              [
+                788,
+                834
+              ]
+            ],
+            "5": [
+              [
+                973,
+                1023
+              ]
+            ],
+            "6": [
+              [
+                1191,
+                1254
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                884,
+                "മാറ്റുവാനായ് മായമറ്റുള്ളൊരു കുഞ്ഞാടായ് മണ്ണിതിൽ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                884,
+                "പടച്ചട്ടനീട്ടേ- ട്ടപ്പനിഷ്ടം ചെയ്‌വതിനായി വന്നൊരു"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                884,
+                "തന്നിലുള്ള കന്നിമേരി തന്നുദരത്തിൽ വന്നു"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                884,
+                "ദീനമൊക്കെ ഭേദമാക്കി ഹീനരെ ചേർത്തു സുവിശേഷം"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                884,
+                "കഴലിണത്താരഭയമാണേ കരളലിഞ്ഞു കൃപയിൽ നടത്തി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-26-50/KK48-page-1-system-6.png",
+      "width": 910,
+      "height": 177.0,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                226,
+                264
+              ]
+            ],
+            "2": [
+              [
+                435,
+                468
+              ]
+            ],
+            "3": [
+              [
+                638,
+                672
+              ]
+            ],
+            "4": [
+              [
+                834,
+                867
+              ]
+            ],
+            "5": [
+              [
+                1024,
+                1066
+              ]
+            ],
+            "6": [
+              [
+                1255,
+                1298
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                884,
+                "വന്ന മന്നവനേ! യേശുനാഥനേ!"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                884,
+                "യേശു ക്രിസ്തനേ! മഹാപുരോഹിതാ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                884,
+                "പിറന്ന യേശുമഹാരാജരാജനേ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                884,
+                "എളിയവർക്ക് തന്ന യേശുവേ! പ്രവാചകാ!"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                884,
+                "നീ വരുന്നേരം കനകലോകം ചേർത്തുകൊള്ളുക"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0048-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshudevaa! Yeshunaayakaa! Shreeyeshu naadhaa!\n\n\nYeshudevaa! Yeshunaayaka!"
-    },
-    "1": {
-      "manglish": "1. Daasarinnazhalozhichulhil - aanandamekum\nYeshuve! Kripayinnazhake!\nNaasha lokaththil manushyanaayudhicha meyvelicham\nVeeshumathi shobhayulloru - velhichamathin\nEeshane! Yeshu naayakane!\n\n\n\n-yeshu..."
-    },
-    "2": {
-      "manglish": "2. Aayiramaayiram vaanavar - vanhangum pathi-\nNaayiram periluththamane!\nKaayameduthaatham paapamettathine maatuvaanai\nMaayamattullhoru kunjaadai mannhithil vanna\nmannavane ! yeshu naadhane!\n\n\n\n-yeshu…"
-    },
-    "3": {
-      "manglish": "3. Paapanellanozhippathinai - pithaavil ninnum\nThaapamattorranhayinaale\nShobhanamai mudrayittullhoru padachatta neette-\n-ttappanishtam cheyvathinayi vannoru yeshu\nKristhane! Mahaa purohithaa!\n\n\n\n-yeshu"
-    },
-    "4": {
-      "manglish": "4. Paathakanaakunna saathaane - jayippathinnu\nYoodakulashekharanaayi\nBethelemennoorathil daaveedinillam thannillullha\nKannimeri thannudarathil - vannupirhanna\nYeshumahaa raajaraajane!\n\n\n\n-yeshu"
-    },
-    "5": {
-      "manglish": "5. Gnaanamattullhoru lokathi-nnirulhakatti\nVaanaraajyathin rahasyangalh\nMaanavarinnulhillakki deenamokke bhedamaakki\nHeenare cherthu suvishesham elhiyavarkku\nThanna yeshuve! Pravaachakaa!\n\n\n\n-yeshu"
-    },
-    "6": {
-      "manglish": "6. Elhiya shishyarkkamalanaathmave - nalkuvaan swarga-\nSthalapithaavin valamamarnnone!\nPuzhuvathaayoradiyanu nin kazhalinhaththaarabhayamaanhe\nKaralhalinju kripayil nadaththi - nee varunneram\nKanakalokam cherthu kollhuka\n\n\n\n-yeshu\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Fine divides the opening and verse on system 2. Check the later-verse carryovers through the remaining systems."
 }

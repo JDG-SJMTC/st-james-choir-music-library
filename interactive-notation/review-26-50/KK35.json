@@ -4,16 +4,13 @@
   "malTitle": "യേശുവേ ഈ സഭമേൽ ആശു",
   "source": "Yeshuvey ee sabhamel aashuvannaashisham thaa\nBahu aashayôdi daasar cheyyum yaachana kelhkenhamey\n1. Ninthiru vaakyamengum nalvelhivu kaattidunnu\nSanthatham kelhppavarkkum samrakshanhavumathaai pinney\nEnthu kondu paapa sheelam njangalhil neekkamilla?\n\n\n-yeshuve...\n\n2. Ninnudey paadukalhey nee ninachchenghalhudey\nMannava kèdukalhey maayichcharulenhamey thrikkanh\nOnnukoodey nôkkidukil uyirgunharaam njangalh\n\n\n\n-yeshuve...\n\n3. Paapamo alla nintey beliyathuthaan valippam\nKôpamo alla nintey gunham kripathaan valippam! mana-\nsthaapamullha rakshaakaraa thallharuthenghalhey nee\n\n\n-yeshuve...\n\n4. Thaathanum njanghalhudey thaathayum neeyallayo\nVèdavum njangalhudey bodhavum anganey thaan ippolh-\nMôdamaai nee thaathan munbil vaadichcharulh tharika\n\n\n-yeshuve...\n\n5. Makkalhaam njangalhinnu maduramodey paadi\nThakkamèninnu nintey sharanham thèdukayaal ini-\nIkkarey ninnakkarayil eththuvôlham thunhaikka\n\n\n\n-yeshuve...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1,
     2
@@ -22,46 +19,1089 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK35-page-1-system-1.png",
       "width": 910,
-      "height": 1002.4061810154525,
-      "image": "../../choir/KK-0035-notation-1.jpg",
-      "lanes": []
+      "height": 326.43487858719647,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              740
+            ],
+            [
+              755,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "5": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK35-page-1-system-2.png",
+      "width": 910,
+      "height": 125.55187637969095,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                96
+              ]
+            ],
+            "2": [
+              [
+                50,
+                96
+              ]
+            ],
+            "3": [
+              [
+                50,
+                96
+              ]
+            ],
+            "4": [
+              [
+                50,
+                96
+              ]
+            ],
+            "5": [
+              [
+                50,
+                96
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK35-page-1-system-3.png",
+      "width": 910,
+      "height": 140.61810154525386,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ]
+            ],
+            "5": [
+              [
+                0,
+                44
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK35-page-1-system-4.png",
+      "width": 910,
+      "height": 127.560706401766,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                100,
+                144
+              ]
+            ],
+            "2": [
+              [
+                268,
+                312
+              ]
+            ],
+            "3": [
+              [
+                427,
+                470
+              ]
+            ],
+            "4": [
+              [
+                594,
+                640
+              ]
+            ],
+            "5": [
+              [
+                763,
+                804
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "നിന്നുടെ പാടുകളെ നീ നിനച്ചെങ്ങളുടെ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "പാപമോ അല്ല നിന്റെ ബലിയതു താൻ വലിപ്പം!"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "താതനും ഞങ്ങളുടെ താതയും നീയല്ലയോ?"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "മക്കളാം ഞങ്ങളിന്നു മധുരമോടെ പാടി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-26-50/KK35-page-1-system-5.png",
+      "width": 910,
+      "height": 128.56512141280353,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                145,
+                199
+              ]
+            ],
+            "2": [
+              [
+                313,
+                362
+              ]
+            ],
+            "3": [
+              [
+                471,
+                523
+              ]
+            ],
+            "4": [
+              [
+                641,
+                692
+              ]
+            ],
+            "5": [
+              [
+                805,
+                852
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "മന്നവ കെടുകളെ മായിച്ചരുളേണമേ തൃക്കൺ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "കോപമോ അല്ല നിന്റെ ഗുണം കൃപതാൻ വലിപ്പം! മന-"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "വേദവും ഞങ്ങളുടെ ബോധവും അങ്ങനെ താൻ ഇപ്പോൾ"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "തക്കമേ നിന്നു നിന്റെ ശരണം തേടുകയാൽ ഇനി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-26-50/KK35-page-1-system-6.png",
+      "width": 910,
+      "height": 153.67549668874173,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                200,
+                249
+              ]
+            ],
+            "2": [
+              [
+                363,
+                407
+              ]
+            ],
+            "3": [
+              [
+                524,
+                575
+              ]
+            ],
+            "4": [
+              [
+                693,
+                744
+              ]
+            ],
+            "5": [
+              [
+                853,
+                898
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "ഒന്നുകൂടെ നോക്കിടുകിൽ ഉയിർഗുണരാം ഞങ്ങൾ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "സ്താപമുള്ള രക്ഷാകരാ തള്ളരുതെങ്ങളെ നീ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "മോദമായ് നീ താതൻ മുമ്പിൽ വാദിച്ചരുൾ തരിക"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "ഇക്കരെ നിന്നക്കരയിലെത്തുവോളം തുണയ്ക്ക"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 7,
+      "image": "../review-26-50/KK35-page-2-system-1.png",
       "width": 910,
-      "height": 1045.5960264900662,
-      "image": "../../choir/KK-0035-notation-2.jpg",
-      "lanes": []
+      "height": 330.45253863134656,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              740
+            ],
+            [
+              755,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ],
+            "5": [
+              [
+                0,
+                44
+              ],
+              [
+                45,
+                49
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                740,
+                ""
+              ],
+              [
+                755,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 8,
+      "image": "../review-26-50/KK35-page-2-system-2.png",
+      "width": 910,
+      "height": 128.56512141280353,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                50,
+                96
+              ]
+            ],
+            "2": [
+              [
+                50,
+                96
+              ]
+            ],
+            "3": [
+              [
+                50,
+                96
+              ]
+            ],
+            "4": [
+              [
+                50,
+                96
+              ]
+            ],
+            "5": [
+              [
+                50,
+                96
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 9,
+      "image": "../review-26-50/KK35-page-2-system-3.png",
+      "width": 910,
+      "height": 152.6710816777042,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ]
+            ],
+            "5": [
+              [
+                0,
+                44
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 10,
+      "image": "../review-26-50/KK35-page-2-system-4.png",
+      "width": 910,
+      "height": 142.6269315673289,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                100,
+                144
+              ]
+            ],
+            "2": [
+              [
+                268,
+                312
+              ]
+            ],
+            "3": [
+              [
+                427,
+                470
+              ]
+            ],
+            "4": [
+              [
+                594,
+                640
+              ]
+            ],
+            "5": [
+              [
+                763,
+                804
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "നിന്നുടെ പാടുകളെ നീ നിനച്ചെങ്ങളുടെ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "പാപമോ അല്ല നിന്റെ ബലിയതു താൻ വലിപ്പം!"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "താതനും ഞങ്ങളുടെ താതയും നീയല്ലയോ?"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "മക്കളാം ഞങ്ങളിന്നു മധുരമോടെ പാടി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 11,
+      "image": "../review-26-50/KK35-page-2-system-5.png",
+      "width": 910,
+      "height": 139.61368653421633,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                145,
+                199
+              ]
+            ],
+            "2": [
+              [
+                313,
+                362
+              ]
+            ],
+            "3": [
+              [
+                471,
+                523
+              ]
+            ],
+            "4": [
+              [
+                641,
+                692
+              ]
+            ],
+            "5": [
+              [
+                805,
+                852
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "മന്നവ കെടുകളെ മായിച്ചരുളേണമേ തൃക്കൺ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "കോപമോ അല്ല നിന്റെ ഗുണം കൃപതാൻ വലിപ്പം! മന-"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "വേദവും ഞങ്ങളുടെ ബോധവും അങ്ങനെ താൻ ഇപ്പോൾ"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "തക്കമേ നിന്നു നിന്റെ ശരണം തേടുകയാൽ ഇനി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 12,
+      "image": "../review-26-50/KK35-page-2-system-6.png",
+      "width": 910,
+      "height": 151.66666666666666,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                200,
+                249
+              ]
+            ],
+            "2": [
+              [
+                363,
+                407
+              ]
+            ],
+            "3": [
+              [
+                524,
+                575
+              ]
+            ],
+            "4": [
+              [
+                693,
+                744
+              ]
+            ],
+            "5": [
+              [
+                853,
+                898
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                "ഒന്നുകൂടെ നോക്കിടുകിൽ ഉയിർഗുണരാം ഞങ്ങൾ"
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                "സ്താപമുള്ള രക്ഷാകരാ തള്ളരുതെങ്ങളെ നീ"
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                "മോദമായ് നീ താതൻ മുമ്പിൽ വാദിച്ചരുൾ തരിക"
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                "ഇക്കരെ നിന്നക്കരയിലെത്തുവോളം തുണയ്ക്ക"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0035-malayalam-1.jpg",
-    "../../choir/KK-0035-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshuvey ee sabhamel aashuvannaashisham thaa\nBahu aashayôdi daasar cheyyum yaachana kelhkenhamey"
-    },
-    "1": {
-      "manglish": "1. Ninthiru vaakyamengum nalvelhivu kaattidunnu\nSanthatham kelhppavarkkum samrakshanhavumathaai pinney\nEnthu kondu paapa sheelam njangalhil neekkamilla?\n\n\n-yeshuve..."
-    },
-    "2": {
-      "manglish": "2. Ninnudey paadukalhey nee ninachchenghalhudey\nMannava kèdukalhey maayichcharulenhamey thrikkanh\nOnnukoodey nôkkidukil uyirgunharaam njangalh\n\n\n\n-yeshuve..."
-    },
-    "3": {
-      "manglish": "3. Paapamo alla nintey beliyathuthaan valippam\nKôpamo alla nintey gunham kripathaan valippam! mana-\nsthaapamullha rakshaakaraa thallharuthenghalhey nee\n\n\n-yeshuve..."
-    },
-    "4": {
-      "manglish": "4. Thaathanum njanghalhudey thaathayum neeyallayo\nVèdavum njangalhudey bodhavum anganey thaan ippolh-\nMôdamaai nee thaathan munbil vaadichcharulh tharika\n\n\n-yeshuve..."
-    },
-    "5": {
-      "manglish": "5. Makkalhaam njangalhinnu maduramodey paadi\nThakkamèninnu nintey sharanham thèdukayaal ini-\nIkkarey ninnakkarayil eththuvôlham thunhaikka\n\n\n\n-yeshuve..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Both tunes use the same stanza text. The first three systems carry the opening and the verse follows. Return to the sign and sing through Fine."
 }
