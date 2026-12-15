@@ -4,7 +4,6 @@
   "malTitle": "മാനസമേ ശ്രീയേശുവെ ഭജ നീ",
   "source": "Maanasamey shree Yeshuvey bhaja nee\nmathikettupôkaathey\n1. Mannava mannava-nunnatha naayaka\nNandananaam manu-vèlaney ennum\n\n\n-maana...\n\n2. Bèthalèm puriyathi – loru pashu shaaley\nYoodajayaayoru-naariyil janichchon\n\n\n-maana...\n\n3. Paaridarudey para-maadhikalh theerppaan\nKroorathayèriya vèdana-sahichchon\n\n\n-maana...\n\n4. Yarushalam nagariyi-luyiru vedinju\nOru kurishathila-angèri marichchôn\n\n\n-maana...\n\n5. Narakaarishtatha- theertthudaney mun-\nArulh pol moonnaam divasamuyirththôn\n\n\n-maana...\n\n6. Nararipu varaney-jayichchathighosham\nParamandalamathilèri-yiripp aan\n\n\n\n-maana...\n\n\n\n\n\n\n\n\n\n\n(K.M.Varughese)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,409 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK41-page-1-system-1.png",
       "width": 910,
-      "height": 629.4585635359116,
-      "image": "../../choir/KK-0041-notation-1.jpg",
-      "lanes": []
+      "height": 329.8121546961326,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                48
+              ]
+            ],
+            "2": [
+              [
+                0,
+                48
+              ]
+            ],
+            "3": [
+              [
+                0,
+                48
+              ]
+            ],
+            "4": [
+              [
+                0,
+                48
+              ]
+            ],
+            "5": [
+              [
+                0,
+                48
+              ]
+            ],
+            "6": [
+              [
+                0,
+                48
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                883,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                145,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK41-page-1-system-2.png",
+      "width": 910,
+      "height": 141.77900552486187,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              348
+            ],
+            [
+              357,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                48,
+                55
+              ],
+              [
+                59,
+                91
+              ]
+            ],
+            "2": [
+              [
+                48,
+                55
+              ],
+              [
+                139,
+                178
+              ]
+            ],
+            "3": [
+              [
+                48,
+                55
+              ],
+              [
+                230,
+                269
+              ]
+            ],
+            "4": [
+              [
+                48,
+                55
+              ],
+              [
+                320,
+                354
+              ]
+            ],
+            "5": [
+              [
+                48,
+                55
+              ],
+              [
+                406,
+                443
+              ]
+            ],
+            "6": [
+              [
+                48,
+                55
+              ],
+              [
+                497,
+                533
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                348,
+                ""
+              ],
+              [
+                357,
+                885,
+                "ബേതലേം പുരിയത്തിലൊരു പശുശാലേ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                348,
+                ""
+              ],
+              [
+                357,
+                885,
+                "പാരിടരുടെ പരമാധികൾ തീർപ്പാൻ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                348,
+                ""
+              ],
+              [
+                357,
+                885,
+                "യെരുശലേം നഗരിയിലുയിരു വെടിഞ്ഞു"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                348,
+                ""
+              ],
+              [
+                357,
+                885,
+                "നരകാരിഷ്ടത തീർത്തുടനെ മുൻ-"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                348,
+                ""
+              ],
+              [
+                357,
+                885,
+                "നരരിപുവരനെ ജയിച്ചിതിഘോഷം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK41-page-1-system-3.png",
+      "width": 910,
+      "height": 157.86740331491714,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              491
+            ],
+            [
+              498,
+              888
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                92,
+                122
+              ],
+              [
+                59,
+                91
+              ]
+            ],
+            "2": [
+              [
+                179,
+                213
+              ],
+              [
+                139,
+                178
+              ]
+            ],
+            "3": [
+              [
+                270,
+                303
+              ],
+              [
+                230,
+                269
+              ]
+            ],
+            "4": [
+              [
+                355,
+                389
+              ],
+              [
+                320,
+                354
+              ]
+            ],
+            "5": [
+              [
+                444,
+                480
+              ],
+              [
+                406,
+                443
+              ]
+            ],
+            "6": [
+              [
+                534,
+                565
+              ],
+              [
+                497,
+                533
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                491,
+                "യൂദജയായൊരു നാരിയിൽ ജനിച്ചോൻ"
+              ],
+              [
+                498,
+                888,
+                "യൂദജയായൊരു നാരിയിൽ ജനിച്ചോൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                491,
+                "ക്രൂരതയേറിയ വേദന സഹിച്ചോൻ"
+              ],
+              [
+                498,
+                888,
+                "ക്രൂരതയേറിയ വേദന സഹിച്ചോൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                491,
+                "ഒരു കുരിശത്തിലങ്ങേറി മരിച്ചോൻ"
+              ],
+              [
+                498,
+                888,
+                "ഒരു കുരിശത്തിലങ്ങേറി മരിച്ചോൻ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                491,
+                "അരുൾപോൽ മൂന്നാംദിവസമുയിർത്തോൻ"
+              ],
+              [
+                498,
+                888,
+                "അരുൾപോൽ മൂന്നാംദിവസമുയിർത്തോൻ"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                491,
+                "പരമണ്ഡലത്തിലേറിയിരിപ്പാൻ"
+              ],
+              [
+                498,
+                888,
+                "പരമണ്ഡലത്തിലേറിയിരിപ്പാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0041-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Maanasamey shree Yeshuvey bhaja nee\nmathikettupôkaathey"
-    },
-    "1": {
-      "manglish": "1. Mannava mannava-nunnatha naayaka\nNandananaam manu-vèlaney ennum\n\n\n-maana..."
-    },
-    "2": {
-      "manglish": "2. Bèthalèm puriyathi – loru pashu shaaley\nYoodajayaayoru-naariyil janichchon\n\n\n-maana..."
-    },
-    "3": {
-      "manglish": "3. Paaridarudey para-maadhikalh theerppaan\nKroorathayèriya vèdana-sahichchon\n\n\n-maana..."
-    },
-    "4": {
-      "manglish": "4. Yarushalam nagariyi-luyiru vedinju\nOru kurishathila-angèri marichchôn\n\n\n-maana..."
-    },
-    "5": {
-      "manglish": "5. Narakaarishtatha- theertthudaney mun-\nArulh pol moonnaam divasamuyirththôn\n\n\n-maana..."
-    },
-    "6": {
-      "manglish": "6. Nararipu varaney-jayichchathighosham\nParamandalamathilèri-yiripp aan\n\n\n\n-maana...\n\n\n\n\n\n\n\n\n\n\n(K.M.Varughese)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts after Fine on system 2. The second line is written twice on system 3."
 }

@@ -4,7 +4,6 @@
   "malTitle": "യേശുവിൻ നാമം മധുരിമനാമം",
   "source": "Yeshuvin naamam madhurima naamam\nInhayillaa naamam imbanaamam\n\n1. Paapaththin bhaaravum shaapavum neekkum\nParama santhosham ekidum naamam (2)\n\n\n\n-yeshu...\n\n2. Parimala thailampol Yeshuvin naamam\nPaarengum vaasana veeshidum naamam (2)\n\n\n-yeshu...\n\n3. Vaanilum bhoovilum melaaya naamam\nVaanavar vaazhthidum Yeshuvin naamam (2)\n\n\n-yeshu...\n\n4. Vaagdaththa makhilavum nalkeedum naamam\nAashritharkkaalamba daayaka naamam (2)\n\n\n-yeshu...\n\n\n\n\n\n\n\n\n\n\n\n5. Muzhankaalukalh ellaam madangeedum naamam\nEvarum orupol vanhangeedum naamam (2)\n\n\n-yeshu...\n\n6. Ethra mahaathbhutham Yeshuvin naamam\nParishudhdhan parishudhdhan parishudhdha naamam (2)\n-yeshu...\n\nSthothrageethangalh",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,261 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK44-page-1-system-1.png",
       "width": 910,
-      "height": 487.7519379844961,
-      "image": "../../choir/KK-0044-notation-1.jpg",
-      "lanes": []
+      "height": 328.52713178294573,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              143,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                61
+              ]
+            ],
+            "2": [
+              [
+                0,
+                61
+              ]
+            ],
+            "3": [
+              [
+                0,
+                61
+              ]
+            ],
+            "4": [
+              [
+                0,
+                61
+              ]
+            ],
+            "5": [
+              [
+                0,
+                61
+              ]
+            ],
+            "6": [
+              [
+                0,
+                61
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                143,
+                886,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                143,
+                886,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                143,
+                886,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                143,
+                886,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                143,
+                886,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK44-page-1-system-2.png",
+      "width": 910,
+      "height": 159.2248062015504,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              134,
+              510
+            ],
+            [
+              518,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                66,
+                105
+              ],
+              [
+                106,
+                137
+              ]
+            ],
+            "2": [
+              [
+                159,
+                194
+              ],
+              [
+                195,
+                229
+              ]
+            ],
+            "3": [
+              [
+                250,
+                283
+              ],
+              [
+                284,
+                320
+              ]
+            ],
+            "4": [
+              [
+                341,
+                380
+              ],
+              [
+                381,
+                415
+              ]
+            ],
+            "5": [
+              [
+                446,
+                487
+              ],
+              [
+                488,
+                521
+              ]
+            ],
+            "6": [
+              [
+                542,
+                578
+              ],
+              [
+                579,
+                626
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                134,
+                510,
+                "പരിമള തൈലംപോൽ യേശുവിൻ നാമം"
+              ],
+              [
+                518,
+                886,
+                "പാരെങ്ങും വാസന വീശിടും നാമം"
+              ]
+            ],
+            "3": [
+              [
+                134,
+                510,
+                "വാനിലും ഭൂവിലും മേലായ നാമം"
+              ],
+              [
+                518,
+                886,
+                "വാനവർ വാഴ്ത്തിടും യേശുവിൻ നാമം"
+              ]
+            ],
+            "4": [
+              [
+                134,
+                510,
+                "വാഗ്ദത്തമഖിലവും നൽകീടും നാമം"
+              ],
+              [
+                518,
+                886,
+                "ആശ്രിതർക്കാലംബദായകനാമം"
+              ]
+            ],
+            "5": [
+              [
+                134,
+                510,
+                "മുഴങ്കാലുകൾ എല്ലാം മടങ്ങിടും നാമം"
+              ],
+              [
+                518,
+                886,
+                "എവരും ഒരുപോൽ വണങ്ങിടും നാമം"
+              ]
+            ],
+            "6": [
+              [
+                134,
+                510,
+                "എത്ര മഹാത്ഭുതം യേശുവിൻ നാമം"
+              ],
+              [
+                518,
+                886,
+                "പരിശുദ്ധൻ പരിശുദ്ധൻ പരിശുദ്ധനാമം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0044-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshuvin naamam madhurima naamam\nInhayillaa naamam imbanaamam"
-    },
-    "1": {
-      "manglish": "1. Paapaththin bhaaravum shaapavum neekkum\nParama santhosham ekidum naamam (2)\n\n\n\n-yeshu..."
-    },
-    "2": {
-      "manglish": "2. Parimala thailampol Yeshuvin naamam\nPaarengum vaasana veeshidum naamam (2)\n\n\n-yeshu..."
-    },
-    "3": {
-      "manglish": "3. Vaanilum bhoovilum melaaya naamam\nVaanavar vaazhthidum Yeshuvin naamam (2)\n\n\n-yeshu..."
-    },
-    "4": {
-      "manglish": "4. Vaagdaththa makhilavum nalkeedum naamam\nAashritharkkaalamba daayaka naamam (2)\n\n\n-yeshu..."
-    },
-    "5": {
-      "manglish": "5. Muzhankaalukalh ellaam madangeedum naamam\nEvarum orupol vanhangeedum naamam (2)\n\n\n-yeshu..."
-    },
-    "6": {
-      "manglish": "6. Ethra mahaathbhutham Yeshuvin naamam\nParishudhdhan parishudhdhan parishudhdha naamam (2)\n-yeshu...\n\nSthothrageethangalh"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Sing the selected verse twice between the repeat bars on system 2, then return to the opening through Fine."
 }
