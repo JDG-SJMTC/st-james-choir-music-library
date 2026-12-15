@@ -426,6 +426,8 @@ if (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || secondBatch || thirdBat
 }
 const fromLibrary = params.get('from') === 'library';
 if (fromLibrary) {
+  document.getElementById('status').hidden = true;
+  document.getElementById('guides').disabled = true;
   const libraryLink = document.querySelector('.back');
   libraryLink.href = '../../index.html';
   libraryLink.textContent = '‹ Library';
@@ -441,7 +443,7 @@ const printed = byId('printed');
 printed.hidden = !data.printed.length;
 byId('full-source').hidden = !data.awaitingAlignment;
 byId('full-source-text').textContent = data.source;
-byId('guides').closest('label').hidden = data.awaitingAlignment;
+byId('guides').closest('label').hidden = fromLibrary || data.awaitingAlignment;
 for (const src of data.printed) {
   const image = new Image();
   image.src = src;
@@ -624,7 +626,7 @@ function appendLane(parent, width, lane) {
     edges.get(line).add(left);
     edges.get(line).add(right);
   }
-  if (byId('guides').checked) {
+  if (fromLibrary || byId('guides').checked) {
     for (const [line, boundaries] of edges) {
       const top = line * lineHeight;
       for (const x of boundaries) row.append(svgElement('line',{
