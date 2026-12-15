@@ -4,14 +4,11 @@
   "malTitle": "പാടും പരമരക്ഷകനേശുവേ",
   "source": "Paa-dum parama rakshakaneshuve! - daasan\n\nNinakku sathatham sthuthi - paa-dum\n\nVaadum paapiyamenne thedi vannavanekkond-\nAadi sthuthichu nrithamaadikkond-imbamode\n\n-paadum…\n\n1. Sankadangal akhilavum ninkalettu kondu\nShankakoodathe nee mama pankashokam theerppaan\nChankile choraye chinthi ninkalanhachu kondenne\nPon karathinaal thazhumen kanhavane njan ennum\n-paadum…\n\n2. Andhakaaralokathil ninn-andhanamenne nin\nAnthike anhachen manasanthaapam akatti\nChantham chinthunna ninnude swantharoopamaakkeeduvaan\n\nNin thiru jeevan pakarnnu santhatham nadathukayaal\n-paadum…\n\n3. Unnathan valamamarum mannavane! Ninnil\nNinnuyarum divyakaanthi ennil koode loke\nNanne shobhipathinaayi mannilenne vechathorthu\nNanniyalulham niranju sannahamode ninakku\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
   "stanzas": [
-    0,
     1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -19,31 +16,459 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK73-page-1-system-1.png",
       "width": 910,
-      "height": 1153.0,
-      "image": "../../choir/KK-0073-notation-1.jpg",
-      "lanes": []
+      "height": 327.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              129,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                40
+              ]
+            ],
+            "2": [
+              [
+                0,
+                40
+              ]
+            ],
+            "3": [
+              [
+                0,
+                40
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                129,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                129,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK73-page-1-system-2.png",
+      "width": 910,
+      "height": 137.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              480
+            ],
+            [
+              488,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                77
+              ],
+              [
+                8,
+                31
+              ]
+            ],
+            "2": [
+              [
+                42,
+                77
+              ],
+              [
+                8,
+                31
+              ]
+            ],
+            "3": [
+              [
+                42,
+                77
+              ],
+              [
+                8,
+                31
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                480,
+                ""
+              ],
+              [
+                488,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                116,
+                480,
+                ""
+              ],
+              [
+                488,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK73-page-1-system-3.png",
+      "width": 910,
+      "height": 130.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                79,
+                143
+              ]
+            ],
+            "2": [
+              [
+                79,
+                143
+              ]
+            ],
+            "3": [
+              [
+                79,
+                143
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK73-page-1-system-4.png",
+      "width": 910,
+      "height": 132.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              412
+            ],
+            [
+              419,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                162
+              ],
+              [
+                0,
+                31
+              ]
+            ],
+            "2": [
+              [
+                143,
+                162
+              ],
+              [
+                0,
+                31
+              ]
+            ],
+            "3": [
+              [
+                143,
+                162
+              ],
+              [
+                0,
+                31
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                412,
+                ""
+              ],
+              [
+                419,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                412,
+                ""
+              ],
+              [
+                419,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-51-75/KK73-page-1-system-5.png",
+      "width": 910,
+      "height": 129.0,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                177,
+                239
+              ]
+            ],
+            "2": [
+              [
+                371,
+                428
+              ]
+            ],
+            "3": [
+              [
+                570,
+                632
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                883,
+                "അന്ധകാരലോകത്തിൽ നിന്നന്ധനാമെന്നെ നിൻ അന്തികെ അണച്ചെൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                883,
+                "ഉന്നതൻ വലമമരും മന്നവനേ! നിന്നിൽ നിന്നുയരും ദിവ്യകാന്തി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-51-75/KK73-page-1-system-6.png",
+      "width": 910,
+      "height": 129.0,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              114,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                240,
+                310
+              ]
+            ],
+            "2": [
+              [
+                429,
+                504
+              ]
+            ],
+            "3": [
+              [
+                633,
+                696
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                114,
+                883,
+                "മനസ്സന്താപം അകറ്റി ചന്തം ചിന്തുന്ന നിന്നുടെ സ്വന്തരൂപമാക്കീടുവാൻ"
+              ]
+            ],
+            "3": [
+              [
+                114,
+                883,
+                "എന്നിൽ കൂടെ ലോകെ നന്നേ ശോഭിപ്പതിനായി മന്നിലെന്നെ വെച്ചതോർത്തു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-51-75/KK73-page-1-system-7.png",
+      "width": 910,
+      "height": 169.0,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                311,
+                357
+              ]
+            ],
+            "2": [
+              [
+                506,
+                556
+              ]
+            ],
+            "3": [
+              [
+                697,
+                738
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                884,
+                "നിൻ തിരുജീവൻ പകർന്നു സന്തതം നടത്തുകയാൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                884,
+                "നന്ദിയാലുള്ളം നിറഞ്ഞു സന്നാഹമോടെ നിനക്കു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0073-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paa-dum parama rakshakaneshuve! - daasan\n\nNinakku sathatham sthuthi - paa-dum\n\nVaadum paapiyamenne thedi vannavanekkond-\nAadi sthuthichu nrithamaadikkond-imbamode\n\n-paadum…"
-    },
-    "1": {
-      "manglish": "1. Sankadangal akhilavum ninkalettu kondu\nShankakoodathe nee mama pankashokam theerppaan\nChankile choraye chinthi ninkalanhachu kondenne\nPon karathinaal thazhumen kanhavane njan ennum\n-paadum…"
-    },
-    "2": {
-      "manglish": "2. Andhakaaralokathil ninn-andhanamenne nin\nAnthike anhachen manasanthaapam akatti\nChantham chinthunna ninnude swantharoopamaakkeeduvaan\n\nNin thiru jeevan pakarnnu santhatham nadathukayaal\n-paadum…"
-    },
-    "3": {
-      "manglish": "3. Unnathan valamamarum mannavane! Ninnil\nNinnuyarum divyakaanthi ennil koode loke\nNanne shobhipathinaayi mannilenne vechathorthu\nNanniyalulham niranju sannahamode ninakku\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The selected verse starts on system 5. Check how the middle lines carry across systems 5 and 6. On the return, sing through Fine."
 }

@@ -4,7 +4,7 @@
   "malTitle": "യേശുനാഥാ നിൻ കൃപയ്ക്കായ്",
   "source": "Yeshunaadha! Nin Kripaykkai Sthothramennekkum\n\n\n\n\nEeshane nin naamamente kleshamakattum\n - yeshu…\n1. Naashamayanayorennil\nJeevanarulhaan - van\nKrooshine vahichapa-\nMaanam sahicho...ru\n-yeshu…\n\n2. Paavanamaam neethiyil njaa-\nNennumirippan - ninte\nJeevaniloramshameni-\nKkekiyathaal\n\n-yeshu…\n\n3. Nin hridayam thannilenne\nMunkurhichappolh\nEn jananam thanneyum njaa-\nnennarhinjille\n\n-yeshu…\n\n4. Than jadashareeramaranham\nNimitham nee\nNin pithaavodennenira-\nppichathumoolam\n\n-yeshu…\n\n5. Ethrakaalam ninkripaye\nVyardhamaakki njaan\nAthra naalhumandhakaaram\nThannilirunnen\n\n-yeshu…\n\n6. Jeevalathayaaya ninnil\nNjan nilanilpaan - ninte\nJeevarasam ennilennum\nThannu paalikka\n\n-yeshu…\n\n7. Vishrama deshaththilee njaa-\nneththum vareykkum - ninte\nVishrutha kripakalhenne\nPinthudarenham\n\n-yeshu…\n\n(K.V. Simon)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -14,7 +14,14 @@
     7
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 7",
+    "2": "Stanza 2 of 7",
+    "3": "Stanza 3 of 7",
+    "4": "Stanza 4 of 7",
+    "5": "Stanza 5 of 7",
+    "6": "Stanza 6 of 7",
+    "7": "Stanza 7 of 7"
   },
   "tunes": [
     1,
@@ -24,52 +31,504 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK62-page-1-system-1.png",
       "width": 910,
-      "height": 480.64088397790056,
-      "image": "../../choir/KK-0062-notation-1.jpg",
-      "lanes": []
+      "height": 321.76795580110496,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                101,
+                142
+              ]
+            ],
+            "2": [
+              [
+                196,
+                245
+              ]
+            ],
+            "3": [
+              [
+                293,
+                334
+              ]
+            ],
+            "4": [
+              [
+                390,
+                428
+              ]
+            ],
+            "5": [
+              [
+                481,
+                523
+              ]
+            ],
+            "6": [
+              [
+                577,
+                624
+              ]
+            ],
+            "7": [
+              [
+                676,
+                731
+              ]
+            ],
+            "9": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "നാശമയനായോരെന്നിൽ ജീവനരുളാൻ വൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പാവനമാം നീതിയിൽ ഞാ-നെന്നുമിരിപ്പാൻ നിന്റെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "നിൻ ഹൃദയം തന്നിലെന്നെ മുൻകുറിച്ചപ്പോൾ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "തൻ ജഡശരീരമരണം നിമിത്തം നീ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എത്രകാലം നിൻ കൃപയെ വ്യർത്ഥമാക്കി ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ജീവലതയായ നിന്നിൽ ഞാൻ നിലനിൽപ്പാൻ നിന്റെ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "വിശ്രമദേശത്തിലീ ഞാ-നെത്തും വരേയ്ക്കും നിന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK62-page-1-system-2.png",
+      "width": 910,
+      "height": 158.87292817679557,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                183
+              ]
+            ],
+            "2": [
+              [
+                246,
+                279
+              ]
+            ],
+            "3": [
+              [
+                335,
+                376
+              ]
+            ],
+            "4": [
+              [
+                429,
+                467
+              ]
+            ],
+            "5": [
+              [
+                524,
+                563
+              ]
+            ],
+            "6": [
+              [
+                625,
+                662
+              ]
+            ],
+            "7": [
+              [
+                732,
+                770
+              ]
+            ],
+            "9": [
+              [
+                50,
+                87
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ക്രൂശിനെ വഹിച്ചപ-മാനം സഹിച്ചോരു"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ജീവനിലൊരംശമെനി-ക്കേകിയതിനാൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "എൻ ജനനം തന്നെയും ഞാ-നന്നറിഞ്ഞില്ലേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നിൻ പിതാവോടെന്റെ നിര-പ്പിച്ചതുമൂലം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "അത്രനാളുമന്ധകാരം തന്നിലിരുന്നേൻ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ജീവരസമെന്നിലെന്നും തന്നു പാലിക്ക"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "വിശ്രുത കൃപകളെന്നെ പിന്തുടരേണം"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 2,
+      "system": 3,
+      "image": "../review-51-75/KK62-page-2-system-1.png",
       "width": 910,
-      "height": 481.1725663716814,
-      "image": "../../choir/KK-0062-notation-2.jpg",
-      "lanes": []
+      "height": 322.12389380530976,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                101,
+                142
+              ]
+            ],
+            "2": [
+              [
+                196,
+                245
+              ]
+            ],
+            "3": [
+              [
+                293,
+                334
+              ]
+            ],
+            "4": [
+              [
+                390,
+                428
+              ]
+            ],
+            "5": [
+              [
+                481,
+                523
+              ]
+            ],
+            "6": [
+              [
+                577,
+                624
+              ]
+            ],
+            "7": [
+              [
+                676,
+                731
+              ]
+            ],
+            "9": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "നാശമയനായോരെന്നിൽ ജീവനരുളാൻ വൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "പാവനമാം നീതിയിൽ ഞാ-നെന്നുമിരിപ്പാൻ നിന്റെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "നിൻ ഹൃദയം തന്നിലെന്നെ മുൻകുറിച്ചപ്പോൾ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "തൻ ജഡശരീരമരണം നിമിത്തം നീ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എത്രകാലം നിൻ കൃപയെ വ്യർത്ഥമാക്കി ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ജീവലതയായ നിന്നിൽ ഞാൻ നിലനിൽപ്പാൻ നിന്റെ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "വിശ്രമദേശത്തിലീ ഞാ-നെത്തും വരേയ്ക്കും നിന്റെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "system": 4,
+      "image": "../review-51-75/KK62-page-2-system-2.png",
+      "width": 910,
+      "height": 159.0486725663717,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                183
+              ]
+            ],
+            "2": [
+              [
+                246,
+                279
+              ]
+            ],
+            "3": [
+              [
+                335,
+                376
+              ]
+            ],
+            "4": [
+              [
+                429,
+                467
+              ]
+            ],
+            "5": [
+              [
+                524,
+                563
+              ]
+            ],
+            "6": [
+              [
+                625,
+                662
+              ]
+            ],
+            "7": [
+              [
+                732,
+                770
+              ]
+            ],
+            "9": [
+              [
+                50,
+                87
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ക്രൂശിനെ വഹിച്ചപ-മാനം സഹിച്ചോരു"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ജീവനിലൊരംശമെനി-ക്കേകിയതിനാൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "എൻ ജനനം തന്നെയും ഞാ-നന്നറിഞ്ഞില്ലേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നിൻ പിതാവോടെന്റെ നിര-പ്പിച്ചതുമൂലം"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "അത്രനാളുമന്ധകാരം തന്നിലിരുന്നേൻ"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ജീവരസമെന്നിലെന്നും തന്നു പാലിക്ക"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "വിശ്രുത കൃപകളെന്നെ പിന്തുടരേണം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0062-malayalam-1.jpg",
-    "../../choir/KK-0062-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshunaadha! Nin Kripaykkai Sthothramennekkum\n\n\n\n\nEeshane nin naamamente kleshamakattum\n - yeshu…"
-    },
-    "1": {
-      "manglish": "1. Naashamayanayorennil\nJeevanarulhaan - van\nKrooshine vahichapa-\nMaanam sahicho...ru\n-yeshu…"
-    },
-    "2": {
-      "manglish": "2. Paavanamaam neethiyil njaa-\nNennumirippan - ninte\nJeevaniloramshameni-\nKkekiyathaal\n\n-yeshu…"
-    },
-    "3": {
-      "manglish": "3. Nin hridayam thannilenne\nMunkurhichappolh\nEn jananam thanneyum njaa-\nnennarhinjille\n\n-yeshu…"
-    },
-    "4": {
-      "manglish": "4. Than jadashareeramaranham\nNimitham nee\nNin pithaavodennenira-\nppichathumoolam\n\n-yeshu…"
-    },
-    "5": {
-      "manglish": "5. Ethrakaalam ninkripaye\nVyardhamaakki njaan\nAthra naalhumandhakaaram\nThannilirunnen\n\n-yeshu…"
-    },
-    "6": {
-      "manglish": "6. Jeevalathayaaya ninnil\nNjan nilanilpaan - ninte\nJeevarasam ennilennum\nThannu paalikka\n\n-yeshu…"
-    },
-    "7": {
-      "manglish": "7. Vishrama deshaththilee njaa-\nneththum vareykkum - ninte\nVishrutha kripakalhenne\nPinthudarenham\n\n-yeshu…\n\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. Both tunes use the two written systems for each verse. On the return, sing through Fine."
 }

@@ -21,51 +21,756 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK54-page-1-system-1.png",
       "width": 910,
-      "height": 1350.4198895027625,
-      "image": "../../choir/KK-0054-notation-1.jpg",
-      "lanes": []
+      "height": 327.8011049723757,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                43
+              ]
+            ],
+            "3": [
+              [
+                416,
+                458
+              ]
+            ],
+            "4": [
+              [
+                624,
+                664
+              ]
+            ],
+            "5": [
+              [
+                808,
+                853
+              ]
+            ],
+            "6": [
+              [
+                1023,
+                1074
+              ]
+            ],
+            "7": [
+              [
+                1223,
+                1266
+              ]
+            ],
+            "8": [
+              [
+                1431,
+                1470
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                113,
+                875,
+                "ധരണിയിതിലെളിയൊരു നരനായി ബേതലേം-"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "കുഷ്ഠരോഗങ്ങളെയും പൊട്ടിയ കൺകളെയും"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ഘനപീഡ പൂണ്ടവനു കാൽവരിയിൽ മരിച്ചവനു"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "കാഹളങ്ങൾ ധ്വനിച്ചിടവെ മേഘാഗ്നിജ്വലിച്ചിടവെ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ശത്രുവാം സാത്താനെ കെട്ടിവരിഞ്ഞാഴത്തിൽ"
+              ]
+            ],
+            "8": [
+              [
+                113,
+                875,
+                "പരമസുതരായോർക്കും പാരിടമടക്കിയും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK54-page-1-system-2.png",
+      "width": 910,
+      "height": 121.66850828729282,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                76
+              ]
+            ],
+            "3": [
+              [
+                459,
+                495
+              ]
+            ],
+            "4": [
+              [
+                665,
+                691
+              ]
+            ],
+            "5": [
+              [
+                854,
+                892
+              ]
+            ],
+            "6": [
+              [
+                1075,
+                1109
+              ]
+            ],
+            "7": [
+              [
+                1267,
+                1301
+              ]
+            ],
+            "8": [
+              [
+                1471,
+                1509
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                113,
+                875,
+                "പുരിയിൽ തിരുവവതാരം ചെയ്തവനു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മറ്റു പല ദീനമുള്ളോരെയും"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ദിനമൂന്നിലുയിർത്തേഴുന്നു വന്ന പരനു"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "വേഗമോടു ദൂതഗണം പാഞ്ഞുവരവെ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ഇട്ടടച്ചു മുദ്രയതു വെയ്ക്കുന്നവനു"
+              ]
+            ],
+            "8": [
+              [
+                113,
+                875,
+                "പരമശാലേംപുരി പാരിതിലിറക്കിയും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK54-page-1-system-3.png",
+      "width": 910,
+      "height": 130.71823204419888,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                77,
+                115
+              ]
+            ],
+            "3": [
+              [
+                496,
+                539
+              ]
+            ],
+            "4": [
+              [
+                692,
+                732
+              ]
+            ],
+            "5": [
+              [
+                893,
+                945
+              ]
+            ],
+            "6": [
+              [
+                1110,
+                1146
+              ]
+            ],
+            "7": [
+              [
+                1302,
+                1350
+              ]
+            ],
+            "8": [
+              [
+                1510,
+                1554
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                113,
+                875,
+                "പരിചോടു പന്തിരുവരോടു യൂദനഗരികളിൽ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മുറ്റും സുഖമാക്കി മൃത്യുവന്നോർക്കളെയും"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "കനകതലമെഴുന്നു പിതൃവലമമർന്നു മദ്ധ്യസ്ഥത"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "ലോകാവസാനമതിൽ മേഘങ്ങളിൽ"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ഇദ്ധരയെ പുതുതാക്കി ഭക്തരോടിങ്ങായിരമാ-"
+              ]
+            ],
+            "8": [
+              [
+                113,
+                875,
+                "പരമസന്തോഷങ്ങൾ പാരിതിൽ വരുത്തിയും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK54-page-1-system-4.png",
+      "width": 910,
+      "height": 125.69060773480663,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                116,
+                148
+              ]
+            ],
+            "3": [
+              [
+                540,
+                577
+              ]
+            ],
+            "4": [
+              [
+                733,
+                761
+              ]
+            ],
+            "5": [
+              [
+                946,
+                976
+              ]
+            ],
+            "6": [
+              [
+                1147,
+                1176
+              ]
+            ],
+            "7": [
+              [
+                1351,
+                1384
+              ]
+            ],
+            "8": [
+              [
+                1555,
+                1587
+              ]
+            ]
+          },
+          "malayalam": {
+            "3": [
+              [
+                113,
+                875,
+                "തിരുമൊഴികൾ പൊഴിഞ്ഞൊരു മനുവേലനു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "പെട്ടെന്നുയിർപ്പിച്ച മനുവേലനു"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "കനിവിനോടു ചെയ്യുന്ന മനുവേലനു"
+              ]
+            ],
+            "6": [
+              [
+                113,
+                875,
+                "കോടിസൂര്യനെപ്പോലെ വരും മനുവേലനു"
+              ]
+            ],
+            "7": [
+              [
+                113,
+                875,
+                "ണ്ടുത്തമമായ് വാഴുന്ന മനുവേലനു"
+              ]
+            ],
+            "8": [
+              [
+                113,
+                875,
+                "പരിചോടു വാഴുന്ന മനുവേലനു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-51-75/KK54-page-1-system-5.png",
+      "width": 910,
+      "height": 124.68508287292818,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                186
+              ]
+            ],
+            "3": [
+              [
+                578,
+                615
+              ]
+            ],
+            "4": [
+              [
+                762,
+                799
+              ]
+            ],
+            "5": [
+              [
+                977,
+                1014
+              ]
+            ],
+            "6": [
+              [
+                1177,
+                1214
+              ]
+            ],
+            "7": [
+              [
+                1385,
+                1422
+              ]
+            ],
+            "8": [
+              [
+                1588,
+                1625
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-51-75/KK54-page-1-system-6.png",
+      "width": 910,
+      "height": 125.69060773480663,
+      "lanes": [
+        {
+          "name": "System 6 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                186
+              ]
+            ],
+            "3": [
+              [
+                578,
+                615
+              ]
+            ],
+            "4": [
+              [
+                762,
+                799
+              ]
+            ],
+            "5": [
+              [
+                977,
+                1014
+              ]
+            ],
+            "6": [
+              [
+                1177,
+                1214
+              ]
+            ],
+            "7": [
+              [
+                1385,
+                1422
+              ]
+            ],
+            "8": [
+              [
+                1588,
+                1625
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 7,
+      "image": "../review-51-75/KK54-page-1-system-7.png",
+      "width": 910,
+      "height": 124.68508287292818,
+      "lanes": [
+        {
+          "name": "System 7 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                195,
+                240
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 8,
+      "image": "../review-51-75/KK54-page-1-system-8.png",
+      "width": 910,
+      "height": 131.72375690607734,
+      "lanes": [
+        {
+          "name": "System 8 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                241,
+                275
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 9,
+      "image": "../review-51-75/KK54-page-1-system-9.png",
+      "width": 910,
+      "height": 137.75690607734808,
+      "lanes": [
+        {
+          "name": "System 9 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                276,
+                326
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 10,
+      "image": "../review-51-75/KK54-page-2-system-1.png",
       "width": 910,
-      "height": 408.6946902654867,
-      "image": "../../choir/KK-0054-notation-2.jpg",
-      "lanes": []
+      "height": 140.92920353982302,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                327,
+                359
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 11,
+      "image": "../review-51-75/KK54-page-2-system-2.png",
+      "width": 910,
+      "height": 118.78318584070796,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                360,
+                397
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 12,
+      "image": "../review-51-75/KK54-page-2-system-3.png",
+      "width": 910,
+      "height": 148.98230088495575,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "2": [
+              [
+                360,
+                397
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0054-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Akhilesha nandananu akhilaanda naayakanu\nAkhila gunhamudayoru parameshanu\nIhalokamathil manujamakanayi vannavanu\nSakalaadhikaaramullha manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "2": {
-      "manglish": "2. Durithaazhiyathil veenhu parithaapamoduzhalum\nNararodu peruthaaya karunha poondu\nKaralhalinju kanakathalamathil maruvin thaathanude\nThirumaarvu vittoru - manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "3": {
-      "manglish": "3. Dharanhiyithilelhiyoru naranaayi - bethlem\nPuriyil thiruvavathaaram cheythavanu\nParichodu panthiruvarodu yooda nagarikalhil\nThirumozhikal pozhinjoru - manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "4": {
-      "manglish": "4. Kushtarogangalheyum pottiya kanhkalheyum\nMattu pala deenamulhoreyum\nMuttum sukhamaakki mrithyuvannorkalheyum\nPettennuyirppicha manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "5": {
-      "manglish": "5. Ghanapeedapoondavanu kaalvarhiyil marichavanu\nDinammunnil uyirthezhunnu vanna paranu\nKanakathalamezhunnu pithruvalamamarnnu madhyasthatha\nKanivodu cheyunna - manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "6": {
-      "manglish": "6. Kaahalhangal dhwanicheedave meghaagni jwalicheedave\nVegamodu doothaganham paanjuvarave\nLokaavasaanamathil meghangalhil kodi\nSooryanepollevarum manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "7": {
-      "manglish": "7. Shathruvaam saathane kettivarinjaazhaththil\nIttadachu mudrayathu veukkunnavanu\nIdharaye puthuthaakki bhaktharodingaayiramaandu-\nUththamamaai vaazhunna manuvelanu\nJayamangalham nithya shubha mangalham (2)"
-    },
-    "8": {
-      "manglish": "8. Paramasutharaayorkkum paaridamadakkiyum\nParama shaalempuri paarithilirhakkiyum\nParama santhoshangalh paarithil varuththiyum\nParichodu vaazhunna - manuvelanu\nJayamangalham nithya shubha mangalham (2)\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Stanza 2 follows its own printed systems, starting near the bottom of page 1. The other stanzas use the first six systems. The closing response is sung twice."
 }
