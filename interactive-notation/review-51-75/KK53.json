@@ -4,7 +4,7 @@
   "malTitle": "ശ്രീയേശുദേവാ സ്തുതി നിനക്കു",
   "source": "Shreeyeshu devaa! Sthuthi ninakku - athi-\n\n\nPreethiyodanudinam cheytheeduven\n1. Nithyavum doothaganhaadikalhaal bahu\nBhakthipoorvam sthuthi labhicheedunna\n\n-shree…\n\n2. Maanava vesham vannu dharichu apa-\nMaanam enikkayi sahichavanaam\n\n\n-shree…\n\n3. En duritham nimitham ninthiru ninham\nChinthi vanduritham ettavanaam\n\n\n-shree…\n\n4. Mrithyuve jayichathi-ghoshaththode - swarge\nShakthiyodakam pookku vasichcheedunna\n-shree…\n\n5. Annavasthraadikalh nalki enum - enne\nNanne sookshichu paripaalikkunna\n\n-shree…\n\n6. Rakshakaa! Thirunaamam keerthichidaan - enmel\nPakshamodarulka aashissukalh\n\n\n-shree...\n\n\n\n\n\n\n\n\n\n\n(Daveed Issahak)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -13,7 +13,13 @@
     6
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 6",
+    "2": "Stanza 2 of 6",
+    "3": "Stanza 3 of 6",
+    "4": "Stanza 4 of 6",
+    "5": "Stanza 5 of 6",
+    "6": "Stanza 6 of 6"
   },
   "tunes": [
     1
@@ -22,40 +28,297 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK53-page-1-system-1.png",
       "width": 910,
-      "height": 489.22566371681415,
-      "image": "../../choir/KK-0053-notation-1.jpg",
-      "lanes": []
+      "height": 332.19026548672565,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                80,
+                139
+              ]
+            ],
+            "2": [
+              [
+                168,
+                218
+              ]
+            ],
+            "3": [
+              [
+                247,
+                303
+              ]
+            ],
+            "4": [
+              [
+                329,
+                394
+              ]
+            ],
+            "5": [
+              [
+                423,
+                476
+              ]
+            ],
+            "6": [
+              [
+                506,
+                567
+              ]
+            ],
+            "9": [
+              [
+                0,
+                62
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                108,
+                884,
+                "നിത്യവും ദൂതഗണാദികളാൽ ബഹു-ഭക്തിപൂർവ്വം സ്തുതി"
+              ]
+            ],
+            "2": [
+              [
+                108,
+                884,
+                "മാനവവേഷം വന്നു ധരിച്ചു അപ-മാനം എനിക്കായി"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                884,
+                "എൻ ദുരിതം നിമിത്തം നിൻതിരു നിണം ചിന്തി വൻ ദുരിതം"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                884,
+                "മൃത്യുവെ ജയിച്ചതിഘോഷത്തോടെ സ്വർഗ്ഗേ ശക്തിയോടകം പൂക്കു"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                884,
+                "അന്നവസ്ത്രാദികൾ നൽകി എന്നും എന്നെ നന്നേ സൂക്ഷിച്ചു"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                884,
+                "രക്ഷകാ തിരുനാമം കീർത്തിച്ചിടാൻ എന്മേൽ പക്ഷമോടരുളുക"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK53-page-1-system-2.png",
+      "width": 910,
+      "height": 157.0353982300885,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              94,
+              347
+            ],
+            [
+              352,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                140,
+                154
+              ],
+              [
+                112,
+                154
+              ]
+            ],
+            "2": [
+              [
+                219,
+                232
+              ],
+              [
+                198,
+                232
+              ]
+            ],
+            "3": [
+              [
+                304,
+                314
+              ],
+              [
+                277,
+                314
+              ]
+            ],
+            "4": [
+              [
+                395,
+                410
+              ],
+              [
+                366,
+                410
+              ]
+            ],
+            "5": [
+              [
+                477,
+                492
+              ],
+              [
+                455,
+                492
+              ]
+            ],
+            "6": [
+              [
+                568,
+                580
+              ],
+              [
+                546,
+                580
+              ]
+            ],
+            "9": [
+              [
+                63,
+                76
+              ],
+              [
+                36,
+                76
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                94,
+                347,
+                "ലഭിച്ചിടുന്ന"
+              ],
+              [
+                352,
+                886,
+                "ബഹു-ഭക്തിപൂർവ്വം സ്തുതി ലഭിച്ചിടുന്ന"
+              ]
+            ],
+            "2": [
+              [
+                94,
+                347,
+                "സഹിച്ചവനാം"
+              ],
+              [
+                352,
+                886,
+                "അപ-മാനം എനിക്കായി സഹിച്ചവനാം"
+              ]
+            ],
+            "3": [
+              [
+                94,
+                347,
+                "ഏറ്റവനാം"
+              ],
+              [
+                352,
+                886,
+                "നിണം ചിന്തി വൻ ദുരിതം ഏറ്റവനാം"
+              ]
+            ],
+            "4": [
+              [
+                94,
+                347,
+                "വസിച്ചിടുന്ന"
+              ],
+              [
+                352,
+                886,
+                "സ്വർഗ്ഗേ ശക്തിയോടകം പൂക്കു വസിച്ചിടുന്ന"
+              ]
+            ],
+            "5": [
+              [
+                94,
+                347,
+                "പരിപാലിക്കുന്ന"
+              ],
+              [
+                352,
+                886,
+                "എന്നെ നന്നേ സൂക്ഷിച്ചു പരിപാലിക്കുന്ന"
+              ]
+            ],
+            "6": [
+              [
+                94,
+                347,
+                "ആശിസ്സുകൾ"
+              ],
+              [
+                352,
+                886,
+                "എന്മേൽ പക്ഷമോടരുളുക ആശിസ്സുകൾ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0053-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Shreeyeshu devaa! Sthuthi ninakku - athi-\n\n\nPreethiyodanudinam cheytheeduven"
-    },
-    "1": {
-      "manglish": "1. Nithyavum doothaganhaadikalhaal bahu\nBhakthipoorvam sthuthi labhicheedunna\n\n-shree…"
-    },
-    "2": {
-      "manglish": "2. Maanava vesham vannu dharichu apa-\nMaanam enikkayi sahichavanaam\n\n\n-shree…"
-    },
-    "3": {
-      "manglish": "3. En duritham nimitham ninthiru ninham\nChinthi vanduritham ettavanaam\n\n\n-shree…"
-    },
-    "4": {
-      "manglish": "4. Mrithyuve jayichathi-ghoshaththode - swarge\nShakthiyodakam pookku vasichcheedunna\n-shree…"
-    },
-    "5": {
-      "manglish": "5. Annavasthraadikalh nalki enum - enne\nNanne sookshichu paripaalikkunna\n\n-shree…"
-    },
-    "6": {
-      "manglish": "6. Rakshakaa! Thirunaamam keerthichidaan - enmel\nPakshamodarulka aashissukalh\n\n\n-shree...\n\n\n\n\n\n\n\n\n\n\n(Daveed Issahak)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. Check where the numbered verse carries into system 2 and repeats the closing phrase."
 }

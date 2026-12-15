@@ -4,16 +4,13 @@
   "malTitle": "വന്ദനം വന്ദനം നാഥാ",
   "source": "Vandanam Vandanam naadha!\nNinte rakhshaykai\n\n- vandanam\n\n1. Unnathathil ninnum enne prathi\nMannil vanna naadhane\n-vandanam…\n\n2. Nanniyode innu ninte daasan\nVannikunne mannane\n-vandanam…\n\n3. Shathruvaaya enneyorthu ninte\nPuthranaakki theerthathaal  -vandanam…\n\n4. Ente naamam jeevapusthakathil\nCherthathine orthitha\n-vandanam…\n\n5. Enthumodam ente andarange\nSanthatham vilaseedunnu\n-vandanam...\n\n\n\n\n(P.V. Thommi)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,406 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK71-page-1-system-1.png",
       "width": 910,
-      "height": 887.8539823008849,
-      "image": "../../choir/KK-0071-notation-1.jpg",
-      "lanes": []
+      "height": 328.1637168141593,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                31
+              ]
+            ],
+            "2": [
+              [
+                0,
+                31
+              ]
+            ],
+            "3": [
+              [
+                0,
+                31
+              ]
+            ],
+            "4": [
+              [
+                0,
+                31
+              ]
+            ],
+            "5": [
+              [
+                0,
+                31
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                107,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK71-page-1-system-2.png",
+      "width": 910,
+      "height": 139.92256637168143,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              100,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                32,
+                55
+              ]
+            ],
+            "2": [
+              [
+                32,
+                55
+              ]
+            ],
+            "3": [
+              [
+                32,
+                55
+              ]
+            ],
+            "4": [
+              [
+                32,
+                55
+              ]
+            ],
+            "5": [
+              [
+                32,
+                55
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                100,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                100,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                100,
+                884,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                100,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK71-page-1-system-3.png",
+      "width": 910,
+      "height": 135.89601769911505,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                90
+              ]
+            ],
+            "2": [
+              [
+                128,
+                155
+              ]
+            ],
+            "3": [
+              [
+                190,
+                219
+              ]
+            ],
+            "4": [
+              [
+                263,
+                292
+              ]
+            ],
+            "5": [
+              [
+                330,
+                355
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                884,
+                "നന്ദിയോടെ ഇന്നു നിന്റെ ദാസൻ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                884,
+                "ശത്രുവായ എന്നെയോർത്തു നിന്റെ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                884,
+                "എന്റെ നാമം ജീവപുസ്തകത്തിൽ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                884,
+                "എന്തുമോദം എന്റെ അന്തരംഗേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK71-page-1-system-4.png",
+      "width": 910,
+      "height": 146.96902654867256,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              650
+            ],
+            [
+              660,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                112
+              ],
+              [
+                47,
+                55
+              ]
+            ],
+            "2": [
+              [
+                156,
+                174
+              ],
+              [
+                47,
+                55
+              ]
+            ],
+            "3": [
+              [
+                220,
+                258
+              ],
+              [
+                47,
+                55
+              ]
+            ],
+            "4": [
+              [
+                293,
+                314
+              ],
+              [
+                47,
+                55
+              ]
+            ],
+            "5": [
+              [
+                356,
+                379
+              ],
+              [
+                47,
+                55
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                650,
+                "വന്ദിക്കുന്നേ മന്നനേ"
+              ],
+              [
+                660,
+                877,
+                "വന്ദനം"
+              ]
+            ],
+            "3": [
+              [
+                111,
+                650,
+                "പുത്രനാക്കിത്തീർത്തതാൽ"
+              ],
+              [
+                660,
+                877,
+                "വന്ദനം"
+              ]
+            ],
+            "4": [
+              [
+                111,
+                650,
+                "ചേർത്തതിനെ ഓർത്തിതാ"
+              ],
+              [
+                660,
+                877,
+                "വന്ദനം"
+              ]
+            ],
+            "5": [
+              [
+                111,
+                650,
+                "സന്തതം വിലസീടുന്നു"
+              ],
+              [
+                660,
+                877,
+                "വന്ദനം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-51-75/KK71-page-1-system-5.png",
+      "width": 910,
+      "height": 136.90265486725664,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0071-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vandanam Vandanam naadha!\nNinte rakhshaykai\n\n- vandanam"
-    },
-    "1": {
-      "manglish": "1. Unnathathil ninnum enne prathi\nMannil vanna naadhane\n-vandanam…"
-    },
-    "2": {
-      "manglish": "2. Nanniyode innu ninte daasan\nVannikunne mannane\n-vandanam…"
-    },
-    "3": {
-      "manglish": "3. Shathruvaaya enneyorthu ninte\nPuthranaakki theerthathaal  -vandanam…"
-    },
-    "4": {
-      "manglish": "4. Ente naamam jeevapusthakathil\nCherthathine orthitha\n-vandanam…"
-    },
-    "5": {
-      "manglish": "5. Enthumodam ente andarange\nSanthatham vilaseedunnu\n-vandanam...\n\n\n\n\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first verse line repeats between the repeat bars on system 3. System 4 closes with Vandanam."
 }
