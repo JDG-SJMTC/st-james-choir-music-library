@@ -1,0 +1,61 @@
+{
+  "song": "KK-0087",
+  "title": "Rakshakane Ninakku Keerthanam",
+  "malTitle": "രക്ഷകനേ നിനക്കു കീർത്തനം",
+  "source": "Rakshakane ninakku keerthanam anantham\n1. Thiruraktham chorichu thinmapetta enne nee\nParanu veendedutha maa pakshakripakalkkume!\n\n-raksha…\n\n2. Marichu njaan kidannen naarhi uruvazhinjen\nThrichuyirh shakthisukham thanna priyan yeshuve!\n-raksha…\n\n3. Kurudanai irunnen thottu kaazhcha thannu nee\nNiranja kushtapaapathe neekki shudhi nalki nee!\n\n-raksha…\n\n4. Neethi shudhibodham ninthiru nalroopam\nChethassil kalpichu thanna divya kripakkadalaam\n-raksha…\n\n5. Thirurakthathaalen thinma kuttam maayichu\nParajeeva pusthakathil ezhuthiyen naamam nee\n\n-raksha…\n\n6. Ini pizhakkathe ennum nadannee-daan\nKaninju ninnavi nithyam koode vasicheedanham\n\n-raksha…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 651.2942477876106,
+      "image": "../../choir/KK-0087-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0087-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Rakshakane ninakku keerthanam anantham"
+    },
+    "1": {
+      "manglish": "1. Thiruraktham chorichu thinmapetta enne nee\nParanu veendedutha maa pakshakripakalkkume!\n\n-raksha…"
+    },
+    "2": {
+      "manglish": "2. Marichu njaan kidannen naarhi uruvazhinjen\nThrichuyirh shakthisukham thanna priyan yeshuve!\n-raksha…"
+    },
+    "3": {
+      "manglish": "3. Kurudanai irunnen thottu kaazhcha thannu nee\nNiranja kushtapaapathe neekki shudhi nalki nee!\n\n-raksha…"
+    },
+    "4": {
+      "manglish": "4. Neethi shudhibodham ninthiru nalroopam\nChethassil kalpichu thanna divya kripakkadalaam\n-raksha…"
+    },
+    "5": {
+      "manglish": "5. Thirurakthathaalen thinma kuttam maayichu\nParajeeva pusthakathil ezhuthiyen naamam nee\n\n-raksha…"
+    },
+    "6": {
+      "manglish": "6. Ini pizhakkathe ennum nadannee-daan\nKaninju ninnavi nithyam koode vasicheedanham\n\n-raksha…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

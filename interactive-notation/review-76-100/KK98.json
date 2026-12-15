@@ -1,0 +1,53 @@
+{
+  "song": "KK-0098",
+  "title": "Vaazhthidume Vaazhthidume",
+  "malTitle": "വാഴ്ത്തിടുമേ വാഴ്ത്തിടുമേ",
+  "source": "Vazhtheedumey Vazhtheedumey\nImmaanuvèley - En jeevakaalam\nEe kshonhithaley\n\n-Vazhthe...\n\n1. Doothar sthuthikkum naakavallabhan\nPirannu gôshaalayil\nBandhamazhichchu andhanenneyum\nBandhuvaakkiyathaal\nInnum- ennum- nannaai sthuthikkum\nNaathan Yeshuvey njaanee dharayil\n\n\n\n\n-Vazhthe...\n\n2. Paapakkadalil shaapakuzhiyil\nPidanjuneenthidavey\nPaapamakatti shaapam neekki\nMaarvilanhachchavaney\nKashtam- nashtam- sarvam èttu nin\nPinpey nin daasan nadanneedaamey\n\n\n\n\n-Vazhthe...\n\n3. Shathru thannudey agnisharangalh\nTheduththuvitteedukil\nNin aayudhangalh kaaththeedumenney\nPonnu naayakaney\nRaksha- sathyam- neethi chaarththu nee\nShakthanaakkidum sènaa naayaka\n\n\n\n\n-Vazhthe...\n\n4. Vaanamukilil dootha sanghamaai\nNaathan varumalhavil\nLôkam viraikkum lôkar bhramikkum\nNjaanannaarththeedumey\nNokki- nokki- kanhkalh mangunney\nIppolh vanneedum en praanhapriya\n\n\n\n\n-Vazhthe...\n\n(P.D. John)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 875.849889624724,
+      "image": "../../choir/KK-0098-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0098-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vazhtheedumey Vazhtheedumey\nImmaanuvèley - En jeevakaalam\nEe kshonhithaley\n\n-Vazhthe..."
+    },
+    "1": {
+      "manglish": "1. Doothar sthuthikkum naakavallabhan\nPirannu gôshaalayil\nBandhamazhichchu andhanenneyum\nBandhuvaakkiyathaal\nInnum- ennum- nannaai sthuthikkum\nNaathan Yeshuvey njaanee dharayil\n\n\n\n\n-Vazhthe..."
+    },
+    "2": {
+      "manglish": "2. Paapakkadalil shaapakuzhiyil\nPidanjuneenthidavey\nPaapamakatti shaapam neekki\nMaarvilanhachchavaney\nKashtam- nashtam- sarvam èttu nin\nPinpey nin daasan nadanneedaamey\n\n\n\n\n-Vazhthe..."
+    },
+    "3": {
+      "manglish": "3. Shathru thannudey agnisharangalh\nTheduththuvitteedukil\nNin aayudhangalh kaaththeedumenney\nPonnu naayakaney\nRaksha- sathyam- neethi chaarththu nee\nShakthanaakkidum sènaa naayaka\n\n\n\n\n-Vazhthe..."
+    },
+    "4": {
+      "manglish": "4. Vaanamukilil dootha sanghamaai\nNaathan varumalhavil\nLôkam viraikkum lôkar bhramikkum\nNjaanannaarththeedumey\nNokki- nokki- kanhkalh mangunney\nIppolh vanneedum en praanhapriya\n\n\n\n\n-Vazhthe...\n\n(P.D. John)"
+    }
+  }
+}

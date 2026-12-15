@@ -1,0 +1,53 @@
+{
+  "song": "KK-0095",
+  "title": "Paaduvin Sahajare",
+  "malTitle": "പാടുവിൻ സഹജരേ",
+  "source": "Paaduvin sahajare! Koodovin kuthukarai\nTheduvin puthiya sangeethangale\n\n1. Paaduvin ponveenhakalheduthu\nSangeethangalh thudangeeduvin\nPaarilillithupoloru rakshakan\nPaapikalkk-aashrayamai\n\n\n\n\n\n-paaduvin…\n\n2. Desham deshamai thejassin suvishesha\nKaahalham muzhkkeeduvin\nYeshuraajan jayikkatte yeriho\nMathilukalh veenhidatte\n\n\n\n\n\n-paaduvin…\n\n3. Omanaputhupulariyil naam ini\nCherum than sannidhiyil\nKomalhamaam thirumukhakaanthiyil\nTheerum santhaapamellaam\n\n\n\n\n-paaduvin…\n\n4. Ee daivam innumennekkum\nNammude daivamallo\nJeevakaalam muzhuvan namme\nNalvazhiyil nadathum\n\n\n\n\n\n-paaduvin…\n\n\n\n\n(M.E. Cherian)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 777.4172185430464,
+      "image": "../../choir/KK-0095-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0095-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paaduvin sahajare! Koodovin kuthukarai\nTheduvin puthiya sangeethangale"
+    },
+    "1": {
+      "manglish": "1. Paaduvin ponveenhakalheduthu\nSangeethangalh thudangeeduvin\nPaarilillithupoloru rakshakan\nPaapikalkk-aashrayamai\n\n\n\n\n\n-paaduvin…"
+    },
+    "2": {
+      "manglish": "2. Desham deshamai thejassin suvishesha\nKaahalham muzhkkeeduvin\nYeshuraajan jayikkatte yeriho\nMathilukalh veenhidatte\n\n\n\n\n\n-paaduvin…"
+    },
+    "3": {
+      "manglish": "3. Omanaputhupulariyil naam ini\nCherum than sannidhiyil\nKomalhamaam thirumukhakaanthiyil\nTheerum santhaapamellaam\n\n\n\n\n-paaduvin…"
+    },
+    "4": {
+      "manglish": "4. Ee daivam innumennekkum\nNammude daivamallo\nJeevakaalam muzhuvan namme\nNalvazhiyil nadathum\n\n\n\n\n\n-paaduvin…\n\n\n\n\n(M.E. Cherian)"
+    }
+  }
+}

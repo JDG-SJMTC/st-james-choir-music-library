@@ -1,0 +1,57 @@
+{
+  "song": "KK-0088",
+  "title": "Paadam Vandikkunnen Thirukrupa",
+  "malTitle": "പാദം വന്ദിക്കുന്നേൻ തിരുകൃപ",
+  "source": "Paadam vannikkunnen - thirukripa\n\nPaapikku dhaname!\n\n1. Paarithil thiruvedam\nArulhi bharikkum athbuthane!\nDaivasuthane! Kripaakarane!\nKristho! Thiru\n\n-paadam…\n\n2. Vaakkinnullhadangaatha\nMahathwa maalhunna mannavane!\nShakthimaane! Dayavaane!\nKristho! Thiru\n\n-paadam…\n\n3. Maanusharkkuyir nalkiya\nRakshakaa! Nayasheela!\nManuvelaa! Anukoola!\nKristho! Thiru\n\n-paadam…\n\n4. Paapam neekki shuddhaaviyaal\nUpadeshikkunnone!\nPunhyavaane! Gunhavaane!\nKristho! Thiru\n\n-paadam…\n\n5. Paadathil panhivore\nNithyavum paalikkunnone!\nSathyavaane! Nithyavaane!\nKristho! Thiru\n\n-paadam…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 619.4033149171271,
+      "image": "../../choir/KK-0088-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0088-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paadam vannikkunnen - thirukripa\n\nPaapikku dhaname!"
+    },
+    "1": {
+      "manglish": "1. Paarithil thiruvedam\nArulhi bharikkum athbuthane!\nDaivasuthane! Kripaakarane!\nKristho! Thiru\n\n-paadam…"
+    },
+    "2": {
+      "manglish": "2. Vaakkinnullhadangaatha\nMahathwa maalhunna mannavane!\nShakthimaane! Dayavaane!\nKristho! Thiru\n\n-paadam…"
+    },
+    "3": {
+      "manglish": "3. Maanusharkkuyir nalkiya\nRakshakaa! Nayasheela!\nManuvelaa! Anukoola!\nKristho! Thiru\n\n-paadam…"
+    },
+    "4": {
+      "manglish": "4. Paapam neekki shuddhaaviyaal\nUpadeshikkunnone!\nPunhyavaane! Gunhavaane!\nKristho! Thiru\n\n-paadam…"
+    },
+    "5": {
+      "manglish": "5. Paadathil panhivore\nNithyavum paalikkunnone!\nSathyavaane! Nithyavaane!\nKristho! Thiru\n\n-paadam…"
+    }
+  }
+}

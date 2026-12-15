@@ -1,0 +1,79 @@
+{
+  "song": "KK-0081",
+  "title": "Daivathinu Sthothram",
+  "malTitle": "ദൈവത്തിനു സ്തോത്രം",
+  "source": "1. Daivaththinu sthothram Daivaththinu sthrothram\nDaivaththinu sthrothram Innum ennekum\n\n-entey...\n\n2. Kaalvari malayil krushil marichchoru\nRakshakanu sthothram innum ennekum\n\n-entey...\n\n3. Paapa bhaarathil ninnenney rakshichchoru\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n4. Aathma shakthiyaaley ullham nirachchoru\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n5. Rogashayyayilen koodey irikkunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n6. Kshaamakaalaththenné Kshemamaay potunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n7. Drishti entemel vechchishtamaai nokunna\nDaivaththinu sthothram innum ennekum\n\n-entey…\n\n8. Oro naalhum entey bhaaram chumakkunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n9. Shathrukalh munbaakey mesheyorukkunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n10. Vankripayilenney inneyolham kaaththa\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n11. Ellaaroganghalkum nalla vaidyanaaya\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n12. Kannhuneer thoogumbol manasaliyunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n\n\n\n\n\n\n\n\n(A.K. Kurien)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 630.4640883977901,
+      "image": "../../choir/KK-0081-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0081-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Daivaththinu sthothram Daivaththinu sthrothram\nDaivaththinu sthrothram Innum ennekum\n\n-entey..."
+    },
+    "2": {
+      "manglish": "2. Kaalvari malayil krushil marichchoru\nRakshakanu sthothram innum ennekum\n\n-entey..."
+    },
+    "3": {
+      "manglish": "3. Paapa bhaarathil ninnenney rakshichchoru\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "4": {
+      "manglish": "4. Aathma shakthiyaaley ullham nirachchoru\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "5": {
+      "manglish": "5. Rogashayyayilen koodey irikkunna\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "6": {
+      "manglish": "6. Kshaamakaalaththenné Kshemamaay potunna\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "7": {
+      "manglish": "7. Drishti entemel vechchishtamaai nokunna\nDaivaththinu sthothram innum ennekum\n\n-entey…"
+    },
+    "8": {
+      "manglish": "8. Oro naalhum entey bhaaram chumakkunna\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "9": {
+      "manglish": "9. Shathrukalh munbaakey mesheyorukkunna\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "10": {
+      "manglish": "10. Vankripayilenney inneyolham kaaththa\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "11": {
+      "manglish": "11. Ellaaroganghalkum nalla vaidyanaaya\nDaivaththinu sthothram innum ennekum\n\n-entey..."
+    },
+    "12": {
+      "manglish": "12. Kannhuneer thoogumbol manasaliyunna\nDaivaththinu sthothram innum ennekum\n\n-entey...\n\n\n\n\n\n\n\n\n\n(A.K. Kurien)"
+    }
+  }
+}

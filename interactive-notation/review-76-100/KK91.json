@@ -1,0 +1,57 @@
+{
+  "song": "KK-0091",
+  "title": "Vaazhthin Vaazhthin",
+  "malTitle": "വാഴ്ത്തിൻ വാഴ്ത്തിൻ",
+  "source": "Praise Him Praise Him\n- Fanny J. Crosby\n\n1. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaadin thantey athbhutha snehaththey!\nAarththeedunnu mahathwa Daivadoothanmaar\nkeerththippin than vishudhdha naamaththey\nThan makkalhey idayanpoley kaakkum\nthan kaikalhil vahikkunnu sadaa\n\nVaazhthin, vaazhthin, karththan maa mahathwam vaazhthin\nKeerthippin than vishudhdha naamaththey\n\n2. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaapikalhkaai paadèttu marichchu\nKarththan paara nithya rakshayin prathyaasha\nkrushèriya Yeshuvey vaazhthideen\nKlèshamellaam sahichchathorthu sthothram,\ncheiveen, thantey athbhutha snehavum\n\n\n-vaazhthin...\n\n3. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nVaanôr vaazhthin, hoshanna paaduvin\nVaazhunneshu rakshakan ennumennekum\nVaazhikka purohitha raajanaai\nLokaththeyum jayichchu varunneshu\nmaanam shakthi karththanullhathallo\n\n\n-vaazhthin...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1318.6527929901424,
+      "image": "../../choir/KK-0091-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 589.4091903719913,
+      "image": "../../choir/KK-0091-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0091-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Praise Him Praise Him\n- Fanny J. Crosby"
+    },
+    "1": {
+      "manglish": "1. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaadin thantey athbhutha snehaththey!\nAarththeedunnu mahathwa Daivadoothanmaar\nkeerththippin than vishudhdha naamaththey\nThan makkalhey idayanpoley kaakkum\nthan kaikalhil vahikkunnu sadaa\n\nVaazhthin, vaazhthin, karththan maa mahathwam vaazhthin\nKeerthippin than vishudhdha naamaththey"
+    },
+    "2": {
+      "manglish": "2. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaapikalhkaai paadèttu marichchu\nKarththan paara nithya rakshayin prathyaasha\nkrushèriya Yeshuvey vaazhthideen\nKlèshamellaam sahichchathorthu sthothram,\ncheiveen, thantey athbhutha snehavum\n\n\n-vaazhthin..."
+    },
+    "3": {
+      "manglish": "3. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nVaanôr vaazhthin, hoshanna paaduvin\nVaazhunneshu rakshakan ennumennekum\nVaazhikka purohitha raajanaai\nLokaththeyum jayichchu varunneshu\nmaanam shakthi karththanullhathallo\n\n\n-vaazhthin..."
+    }
+  }
+}

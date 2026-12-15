@@ -1,0 +1,69 @@
+{
+  "song": "KK-0083",
+  "title": "Paapathin Van Vishathe",
+  "malTitle": "പാപത്തിൻ വൻ വിഷത്തെ",
+  "source": "Tune: Glory to His name\n\n1. Paapaththin van vishaththey ozhippaan\nSaaththaan thannudey bela mazhippaan\nRakshakan eekshithiyil vannaal Yeshuvinu mahaththwam!\n\nYeshuvinu mahathwam! Mahathwam Yeshuvinu mahathwam\n\nKurishilavan marichen pèrkkaai - Yeshuvinu mahathwam\n\n2. Aashayatten sthithi thaanarinju\nEesha kôpaagniyil veenherinju\nVishudhdha ninham viyarppaai thirinju\n\n-Yeshuvinu mahathwam!\n\n3. Than mukha pankaja mathiladichchu\nMulhmudi thalayil vechchaanjadichchu\nMuthukine uzhuthathupol thakarththu\n\n-Yeshuvinu mahathwam!\n\n4. Krooshil kaikaalkalhey thaan virichchu\nKrooranmaar aanhi kalhathil tharachchu\nKodiya vèdana yenikkaai sahichchu\n\n-Yeshuvinu mahathwam!\n\n5. Chorinju than thiru ninham en beliyaai\nNurungi en paapaththaaleshuvin mei\nThakarnnu than hridayam en pèrkkaai\n\n-Yeshuvinu mahathwam!\n\n6. Yeshuvin sneha vishèsha mathin\nAashayam harichchaal enikkathu thèn\nShaashwatha bhaagyamenikkathinaal\n\n-Yeshuvinu mahathwam!\n\n7. Jeevaney Yeshuvinarppichchen\nSarvvavu mavannaayèlpichchen\nPaavanajeevitha maakanhamen\n\n\n-Yeshuvinu mahathwam!\n\n8. Maranham nèridumalhavil thaan\nSharanham thannudey maarvil njaan\nViravodanhayum kripayaaley\n\n\n-Yeshuvinu mahathwam!",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1418.7636761487965,
+      "image": "../../choir/KK-0083-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0083-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Tune: Glory to His name"
+    },
+    "1": {
+      "manglish": "1. Paapaththin van vishaththey ozhippaan\nSaaththaan thannudey bela mazhippaan\nRakshakan eekshithiyil vannaal Yeshuvinu mahaththwam!\n\nYeshuvinu mahathwam! Mahathwam Yeshuvinu mahathwam\n\nKurishilavan marichen pèrkkaai - Yeshuvinu mahathwam"
+    },
+    "2": {
+      "manglish": "2. Aashayatten sthithi thaanarinju\nEesha kôpaagniyil veenherinju\nVishudhdha ninham viyarppaai thirinju\n\n-Yeshuvinu mahathwam!"
+    },
+    "3": {
+      "manglish": "3. Than mukha pankaja mathiladichchu\nMulhmudi thalayil vechchaanjadichchu\nMuthukine uzhuthathupol thakarththu\n\n-Yeshuvinu mahathwam!"
+    },
+    "4": {
+      "manglish": "4. Krooshil kaikaalkalhey thaan virichchu\nKrooranmaar aanhi kalhathil tharachchu\nKodiya vèdana yenikkaai sahichchu\n\n-Yeshuvinu mahathwam!"
+    },
+    "5": {
+      "manglish": "5. Chorinju than thiru ninham en beliyaai\nNurungi en paapaththaaleshuvin mei\nThakarnnu than hridayam en pèrkkaai\n\n-Yeshuvinu mahathwam!"
+    },
+    "6": {
+      "manglish": "6. Yeshuvin sneha vishèsha mathin\nAashayam harichchaal enikkathu thèn\nShaashwatha bhaagyamenikkathinaal\n\n-Yeshuvinu mahathwam!"
+    },
+    "7": {
+      "manglish": "7. Jeevaney Yeshuvinarppichchen\nSarvvavu mavannaayèlpichchen\nPaavanajeevitha maakanhamen\n\n\n-Yeshuvinu mahathwam!"
+    },
+    "8": {
+      "manglish": "8. Maranham nèridumalhavil thaan\nSharanham thannudey maarvil njaan\nViravodanhayum kripayaaley\n\n\n-Yeshuvinu mahathwam!"
+    }
+  }
+}

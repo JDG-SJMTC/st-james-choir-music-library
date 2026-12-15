@@ -1,0 +1,75 @@
+{
+  "song": "KK-0090",
+  "title": "Ellaarum Yeshunaamathe",
+  "malTitle": "എല്ലാരും യേശുനാമത്തെ",
+  "source": "All hail the power of Jesus name\n- Edward Perronet\n1. Ellarum yeshunaamathe\nEnnekkum vaazhtheedin\nMannanai vaazhippin, doothar\n\n\nNaam vaazhtheen, vaazhtheen,\n\nVazhtheen, Vazhtheen, yeshuve!\n\n2. Yaagapeedathin keezhullha\nThan raktha saakshikalh\nPukazhtheeshaayin mulhaye\n-Naam vaazhtheen…\n\n3. Veendedutha yisrayelin\nSheshichor janame!\nVaazhtheedin rakshithaavine\n-Naam vaazhtheen…\n4. Bhoojaathi gothram aevarum\nBhoopane keerthippin!\nBahulaprabhaavan thanne\n-Naam vaazhtheen…\n5. Swarga sainyathodonnai naam\nSaashtaangam veenhidaam!\nNithya geethathil yojichu\n-Naam vaazhtheen…",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1191.761487964989,
+      "image": "../../choir/KK-0090-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 1386.9037199124728,
+      "image": "../../choir/KK-0090-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 663.3551912568306,
+      "image": "../../choir/KK-0090-notation-3.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0090-malayalam-1.jpg",
+    "../../choir/KK-0090-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "All hail the power of Jesus name\n- Edward Perronet"
+    },
+    "1": {
+      "manglish": "1. Ellarum yeshunaamathe\nEnnekkum vaazhtheedin\nMannanai vaazhippin, doothar\n\n\nNaam vaazhtheen, vaazhtheen,\n\nVazhtheen, Vazhtheen, yeshuve!"
+    },
+    "2": {
+      "manglish": "2. Yaagapeedathin keezhullha\nThan raktha saakshikalh\nPukazhtheeshaayin mulhaye\n-Naam vaazhtheen…"
+    },
+    "3": {
+      "manglish": "3. Veendedutha yisrayelin\nSheshichor janame!\nVaazhtheedin rakshithaavine\n-Naam vaazhtheen…"
+    },
+    "4": {
+      "manglish": "4. Bhoojaathi gothram aevarum\nBhoopane keerthippin!\nBahulaprabhaavan thanne\n-Naam vaazhtheen…"
+    },
+    "5": {
+      "manglish": "5. Swarga sainyathodonnai naam\nSaashtaangam veenhidaam!\nNithya geethathil yojichu\n-Naam vaazhtheen…"
+    }
+  }
+}

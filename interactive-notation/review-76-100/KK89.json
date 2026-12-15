@@ -1,0 +1,53 @@
+{
+  "song": "KK-0089",
+  "title": "Manuvelin Sthuthiye Paadiduvaan",
+  "malTitle": "മാനുവേലിൻ സ്തുതിയെ പാടിടുവാൻ",
+  "source": "Maanuvelin Sthuthiye paadiduvaan\n\nNaanhikkolaa maname -\n\n\nMaanuvel thanthiru maanase ettavum\n\n\nMaanahaani ninkkai sahichallo!\n\n-maanu…\n1. Senadootharkkavan thaan - sainyaadhipan vaanalokaadhipan thaan\nBhaanupolaakaashathinnu mel lokathil\nThaane shobhichavan thaanhu ninneprathi\n\n-maanu…\n\n2. Lokaalokangalhil thaan - vyaapichavan shokamillatha paran\nDaaham Dhukhangalhum - aere sahichu than\nDeham jeevan bali - cheythu ninne prathi\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n\n3. Deepam jeevan vazhi thaan - sambaadyavum bhaavukavum avan thaan\nThaapam pareekshayum shaapam maashikshayum\nSarva vipathum sahichu ninne prathi\n\n\n-maanu…\n\n4. Anyarude sthuthi nee - chonnalapamaanamallo maname!\nThannethanne ninakkayi thannone nee\nEnnu bhakthya sthuthi cholkayallo neethi\n\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 756.1546961325967,
+      "image": "../../choir/KK-0089-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0089-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Maanuvelin Sthuthiye paadiduvaan\n\nNaanhikkolaa maname -\n\n\nMaanuvel thanthiru maanase ettavum\n\n\nMaanahaani ninkkai sahichallo!\n\n-maanu…"
+    },
+    "1": {
+      "manglish": "1. Senadootharkkavan thaan - sainyaadhipan vaanalokaadhipan thaan\nBhaanupolaakaashathinnu mel lokathil\nThaane shobhichavan thaanhu ninneprathi\n\n-maanu…"
+    },
+    "2": {
+      "manglish": "2. Lokaalokangalhil thaan - vyaapichavan shokamillatha paran\nDaaham Dhukhangalhum - aere sahichu than\nDeham jeevan bali - cheythu ninne prathi\n\n-maanu…"
+    },
+    "3": {
+      "manglish": "3. Deepam jeevan vazhi thaan - sambaadyavum bhaavukavum avan thaan\nThaapam pareekshayum shaapam maashikshayum\nSarva vipathum sahichu ninne prathi\n\n\n-maanu…"
+    },
+    "4": {
+      "manglish": "4. Anyarude sthuthi nee - chonnalapamaanamallo maname!\nThannethanne ninakkayi thannone nee\nEnnu bhakthya sthuthi cholkayallo neethi\n\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

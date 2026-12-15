@@ -1,0 +1,53 @@
+{
+  "song": "KK-0093",
+  "title": "Maname Pukazhthidu Nee",
+  "malTitle": "മനമേ പുകഴ്ത്തിടു നീ",
+  "source": "Manamey! Pukazhththeedu nee\nMahônnathan than mahima\n\n1. Marakkurishathil marippaanaai\nNara janmameduththu vanna than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n2. Behu vipaththukalhezhum bhoovil\nSnehakkaikalh neetteeyenne\nThaangum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n3. Palakuravukalh vannaalum\nEnney thallhaathey kripayaal kaakkum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n4. Oru nimishavum thalharaathey\nThiru maarvil vishramam thèdu than naamam manohoram\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n(M.E. Cherian)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 781.7180616740088,
+      "image": "../../choir/KK-0093-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0093-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Manamey! Pukazhththeedu nee\nMahônnathan than mahima"
+    },
+    "1": {
+      "manglish": "1. Marakkurishathil marippaanaai\nNara janmameduththu vanna than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
+    },
+    "2": {
+      "manglish": "2. Behu vipaththukalhezhum bhoovil\nSnehakkaikalh neetteeyenne\nThaangum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
+    },
+    "3": {
+      "manglish": "3. Palakuravukalh vannaalum\nEnney thallhaathey kripayaal kaakkum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
+    },
+    "4": {
+      "manglish": "4. Oru nimishavum thalharaathey\nThiru maarvil vishramam thèdu than naamam manohoram\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n(M.E. Cherian)"
+    }
+  }
+}

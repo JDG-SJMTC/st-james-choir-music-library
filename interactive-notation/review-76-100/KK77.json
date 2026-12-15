@@ -1,0 +1,377 @@
+{
+  "song": "KK-0077",
+  "title": "Devanu Sadaa Jayamangalam Shubham",
+  "malTitle": "ദേവനു സദാ ജയമംഗളം ശുഭം",
+  "source": "Devanu sadaa jaya mangalam shubham\n\nDevanu sadaa bhavathu mangalam…\n\n1. Vaanavum-ihalokavum-athilullhathakhilavum\nOonamenye srishticha thaathanam\n\n-devanu…\n\n2. Paapathimira neethimihiranaayanu saranham\nPoorthiyaakkuvaan vanna puthranaam\n\n-devanu…\n\n3. Paapavazhiye vittozhivathinai naranu sadaa\nPaapabodham nalkunnoraathmavam\n\n-devanu…\n\n4. Naakabhavanathinkal-akhilamarthyaranhayuvaan\nNannayichchikkum ekathrayiyaam\n\n-devanu…",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK77-page-1-system-1.png",
+      "width": 910,
+      "height": 323.0,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                34
+              ]
+            ],
+            "2": [
+              [
+                0,
+                34
+              ]
+            ],
+            "3": [
+              [
+                0,
+                34
+              ]
+            ],
+            "4": [
+              [
+                0,
+                34
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK77-page-1-system-2.png",
+      "width": 910,
+      "height": 142.0,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                36,
+                67
+              ]
+            ],
+            "2": [
+              [
+                36,
+                67
+              ]
+            ],
+            "3": [
+              [
+                36,
+                67
+              ]
+            ],
+            "4": [
+              [
+                36,
+                67
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                108,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                108,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK77-page-1-system-3.png",
+      "width": 910,
+      "height": 140.0,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                72,
+                113
+              ]
+            ],
+            "2": [
+              [
+                160,
+                201
+              ]
+            ],
+            "3": [
+              [
+                251,
+                293
+              ]
+            ],
+            "4": [
+              [
+                339,
+                383
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                881,
+                "പാപതിമിര നീതിമിഹിരനായനുസരണം"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                881,
+                "പാപവഴിയെ വിട്ടൊഴിവതിനായ് നരനു സദാ"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                881,
+                "നാകഭവനത്തിങ്കലഖിലമർത്യരണയുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK77-page-1-system-4.png",
+      "width": 910,
+      "height": 149.0,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              106,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                72,
+                113
+              ]
+            ],
+            "2": [
+              [
+                160,
+                201
+              ]
+            ],
+            "3": [
+              [
+                251,
+                293
+              ]
+            ],
+            "4": [
+              [
+                339,
+                383
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                106,
+                881,
+                "പാപതിമിര നീതിമിഹിരനായനുസരണം"
+              ]
+            ],
+            "3": [
+              [
+                106,
+                881,
+                "പാപവഴിയെ വിട്ടൊഴിവതിനായ് നരനു സദാ"
+              ]
+            ],
+            "4": [
+              [
+                106,
+                881,
+                "നാകഭവനത്തിങ്കലഖിലമർത്യരുണയുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-76-100/KK77-page-1-system-5.png",
+      "width": 910,
+      "height": 164.0,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                114,
+                145
+              ]
+            ],
+            "2": [
+              [
+                202,
+                236
+              ]
+            ],
+            "3": [
+              [
+                294,
+                324
+              ]
+            ],
+            "4": [
+              [
+                384,
+                414
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                881,
+                "പൂർത്തിയാക്കുവാൻ വന്ന പുത്രനാം"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                881,
+                "പാപബോധം നൽകുന്നോരാത്മാവാം"
+              ]
+            ],
+            "4": [
+              [
+                105,
+                881,
+                "നന്നായിച്ചിക്കും ഏകത്രയിയാം"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Systems 3 and 4 sing the first verse line twice. System 5 carries the second line before the return through Fine."
+}

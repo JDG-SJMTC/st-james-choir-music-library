@@ -1,0 +1,57 @@
+{
+  "song": "KK-0084",
+  "title": "Ennaalum Sthuthikkanam Naam",
+  "malTitle": "എന്നാളും സ്തുതിക്കണം നാം",
+  "source": "Ennalhum sthuthikanham naam naadhane\n\n\nEnnalhum sthuthikkanham naam…\n\n\nVandanam paadi mannam munkoodi\n\nMandathayakannu thirumunnilabhayamirunnu-\n\n1. Modamai koodukanaam paranu bahu modamai paaduak naam\nGeethaganham thedi naadhanu naam paadi\nNaadhanamavante thunaamame geethiyayi naadi-\n\nEnnalum…\n\n2. Shreshtathayin naayakanavan ninaykkil shishtagunhanaayakan\nSpashtam thirudaasarkkishtamarulhuvon\nKashtathayil ninnavare drishtanaayudharippavan-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n3. Thanne sthuthicheedunna janangal patham thannil pathichidunnu\nMannavamannanmar saamodam vaazhthunnu\nNanniyodavarevarumunnathane vanhangunnu\n\n\nEnnalum…\n\n4. Jeevikalhin naadhane! Jayam perukum devakalhin thaathane!\nJeevannurhavayaam jeevalokeshane!\nJeevaniyaluvaan swantha soonuve nalkiyavane!-\n\n\nEnnalum…\n\n5. Than naamakeerthanam naam thudarnnhu cheythillennum divyanandamaam\nUnnathan thannude sannidhou ninnu naam\nMannavane puthugaana vandanangalodanisham-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 654.5966850828729,
+      "image": "../../choir/KK-0084-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0084-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Ennalhum sthuthikanham naam naadhane\n\n\nEnnalhum sthuthikkanham naam…\n\n\nVandanam paadi mannam munkoodi\n\nMandathayakannu thirumunnilabhayamirunnu-"
+    },
+    "1": {
+      "manglish": "1. Modamai koodukanaam paranu bahu modamai paaduak naam\nGeethaganham thedi naadhanu naam paadi\nNaadhanamavante thunaamame geethiyayi naadi-\n\nEnnalum…"
+    },
+    "2": {
+      "manglish": "2. Shreshtathayin naayakanavan ninaykkil shishtagunhanaayakan\nSpashtam thirudaasarkkishtamarulhuvon\nKashtathayil ninnavare drishtanaayudharippavan-\n\nEnnalum..."
+    },
+    "3": {
+      "manglish": "3. Thanne sthuthicheedunna janangal patham thannil pathichidunnu\nMannavamannanmar saamodam vaazhthunnu\nNanniyodavarevarumunnathane vanhangunnu\n\n\nEnnalum…"
+    },
+    "4": {
+      "manglish": "4. Jeevikalhin naadhane! Jayam perukum devakalhin thaathane!\nJeevannurhavayaam jeevalokeshane!\nJeevaniyaluvaan swantha soonuve nalkiyavane!-\n\n\nEnnalum…"
+    },
+    "5": {
+      "manglish": "5. Than naamakeerthanam naam thudarnnhu cheythillennum divyanandamaam\nUnnathan thannude sannidhou ninnu naam\nMannavane puthugaana vandanangalodanisham-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)"
+    }
+  }
+}

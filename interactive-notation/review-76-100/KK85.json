@@ -1,0 +1,51 @@
+{
+  "song": "KK-0085",
+  "title": "Parishuddhaparane Nirantharam Sthuthippin",
+  "malTitle": "പരിശുദ്ധപരനെ നിരന്തരം സ്തുതിപ്പിൻ",
+  "source": "1. Parishudhdha Paraney Nirantharam sthuthippin\nPaadi than naamaam kondaadi kkumbiduvin\nThiru janangalhey! Unhareen than daasar\nThirumunbil vanhangeeduvin\n\n- enne..kum\n\n2. Naathanum namukku Thaathanum aayullha\nNalla Yahovaye ellaarum sthuthippin\nÈthum aayaasamenyey thanveettil\nÈkaney pukazhththeeduvin\n\n- enne..kum\n\n3. Nanmakkadaliney-chemmey naam sthuthichchaal\nNamukkathu mahima yennarinju kumbiduveen\nImmahaa padaviye naam ellaarum\nIshtaththodaacharikkaam\n\n\n-enne..kum\n\n4. Vaanavum paarum thaanathrey chamachchu\nVallabhan nallavan ellaariluyarnnon\nGnaanaththodey sthuthippin than pèril\nNalla keerththikalh koduppin\n\n-enne..kum\n\n5. Daiva Pithaavey! Divya Kumaara!\nDaiva Shudhaathma! Thriyèka Dèvèshaa\nSarvvakaalavum pukazhcha bhavaanu\nBhavikkenham! Halleluyya – Aa..mèn!\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 776.4128035320089,
+      "image": "../../choir/KK-0085-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0085-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Parishudhdha Paraney Nirantharam sthuthippin\nPaadi than naamaam kondaadi kkumbiduvin\nThiru janangalhey! Unhareen than daasar\nThirumunbil vanhangeeduvin\n\n- enne..kum"
+    },
+    "2": {
+      "manglish": "2. Naathanum namukku Thaathanum aayullha\nNalla Yahovaye ellaarum sthuthippin\nÈthum aayaasamenyey thanveettil\nÈkaney pukazhththeeduvin\n\n- enne..kum"
+    },
+    "3": {
+      "manglish": "3. Nanmakkadaliney-chemmey naam sthuthichchaal\nNamukkathu mahima yennarinju kumbiduveen\nImmahaa padaviye naam ellaarum\nIshtaththodaacharikkaam\n\n\n-enne..kum"
+    },
+    "4": {
+      "manglish": "4. Vaanavum paarum thaanathrey chamachchu\nVallabhan nallavan ellaariluyarnnon\nGnaanaththodey sthuthippin than pèril\nNalla keerththikalh koduppin\n\n-enne..kum"
+    },
+    "5": {
+      "manglish": "5. Daiva Pithaavey! Divya Kumaara!\nDaiva Shudhaathma! Thriyèka Dèvèshaa\nSarvvakaalavum pukazhcha bhavaanu\nBhavikkenham! Halleluyya – Aa..mèn!\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

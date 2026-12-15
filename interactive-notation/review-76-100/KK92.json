@@ -1,0 +1,51 @@
+{
+  "song": "KK-0092",
+  "title": "Sthuthi Chey Maname Nithyavum",
+  "malTitle": "സ്തുതി ചെയ് മനമേ നിത്യവും",
+  "source": "1. Sthuthi cheimanamey nithyavum nin jeeva naathaneshuvey\nIthupol swajeevan thannoraathma snehithan vèraarini\n\n-sthuthi...\n\n2. Maranhaadikaari aayirunna ghoranaam pishaachiney\nMaranhaththinaaley neekki mrithyu bheethi theertha naathaney\n-sthuthi...\n\n3. Bahumaanyanaam aachaaryanaayi vaanilavan vaazhkayaal\nBelaheenathayil kaividaathey cherthukollhum aakayaal\n\n-sthuthi...\n\n4. Dinavum manamey thathsamayam vankripakalh praapippaan\nAthi dhairyamaai kripaasanaththin anthikaththil chennu nee\n-sthuthi...\n\n5. Bahudootharuchcha naadamodey vaazhthidunna naathaney\nBelavum dhanavum gnaanamellaam sweekarippaan yogyaney\n-sthuthi...\n\n\n\n\n\n\n\n\n\n\n\n(M.E. Cherian)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 598.9491150442478,
+      "image": "../../choir/KK-0092-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0092-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Sthuthi cheimanamey nithyavum nin jeeva naathaneshuvey\nIthupol swajeevan thannoraathma snehithan vèraarini\n\n-sthuthi..."
+    },
+    "2": {
+      "manglish": "2. Maranhaadikaari aayirunna ghoranaam pishaachiney\nMaranhaththinaaley neekki mrithyu bheethi theertha naathaney\n-sthuthi..."
+    },
+    "3": {
+      "manglish": "3. Bahumaanyanaam aachaaryanaayi vaanilavan vaazhkayaal\nBelaheenathayil kaividaathey cherthukollhum aakayaal\n\n-sthuthi..."
+    },
+    "4": {
+      "manglish": "4. Dinavum manamey thathsamayam vankripakalh praapippaan\nAthi dhairyamaai kripaasanaththin anthikaththil chennu nee\n-sthuthi..."
+    },
+    "5": {
+      "manglish": "5. Bahudootharuchcha naadamodey vaazhthidunna naathaney\nBelavum dhanavum gnaanamellaam sweekarippaan yogyaney\n-sthuthi...\n\n\n\n\n\n\n\n\n\n\n\n(M.E. Cherian)"
+    }
+  }
+}

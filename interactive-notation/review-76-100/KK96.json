@@ -1,0 +1,57 @@
+{
+  "song": "KK-0096",
+  "title": "Paadum Njaan Yeshuvinu",
+  "malTitle": "പാടും ഞാൻ യേശുവിനു",
+  "source": "Paadum njaan yeshuvinu - jeevan povolham nanniyode\n\n1. Paadum njanennakathaaril anidinam vaazhum shreeyeshuvinu - oru\nKedum koodathenne paalikkum naadhane - paadisthuthikkumennum\n\n-paadum…\n\n2. Swanthajanamaaya yoodanmaare thallhi andathayil kidannu - bahu\nSanthaapathoduzhaneedum purhajaathi santhathiye veendone!\n\n\n-paadum…\n\n3. Kaattolivin shaakhayaayirunna ennil nallaphalam nirappam - avan\nVettiyinhachennenallorolivin tharu-vodanhachathu chinthichennum\n\n-paadum…\n\n4. Kanhmanhi polenne bhadramai nithyavum kaaval cheytheedamennum thante\nKannhu kondenne nadatheedaamennathum - orthadimodamode\n\n-paadum…\n\n5. Kaanthanivanathi modamode meghavaahanathil kayari - thante\nKaanthayod-ullasichaananthippanezhu-nellhunnathorthu kondum\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 907.9867256637168,
+      "image": "../../choir/KK-0096-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0096-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paadum njaan yeshuvinu - jeevan povolham nanniyode"
+    },
+    "1": {
+      "manglish": "1. Paadum njanennakathaaril anidinam vaazhum shreeyeshuvinu - oru\nKedum koodathenne paalikkum naadhane - paadisthuthikkumennum\n\n-paadum…"
+    },
+    "2": {
+      "manglish": "2. Swanthajanamaaya yoodanmaare thallhi andathayil kidannu - bahu\nSanthaapathoduzhaneedum purhajaathi santhathiye veendone!\n\n\n-paadum…"
+    },
+    "3": {
+      "manglish": "3. Kaattolivin shaakhayaayirunna ennil nallaphalam nirappam - avan\nVettiyinhachennenallorolivin tharu-vodanhachathu chinthichennum\n\n-paadum…"
+    },
+    "4": {
+      "manglish": "4. Kanhmanhi polenne bhadramai nithyavum kaaval cheytheedamennum thante\nKannhu kondenne nadatheedaamennathum - orthadimodamode\n\n-paadum…"
+    },
+    "5": {
+      "manglish": "5. Kaanthanivanathi modamode meghavaahanathil kayari - thante\nKaanthayod-ullasichaananthippanezhu-nellhunnathorthu kondum\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
+    }
+  }
+}

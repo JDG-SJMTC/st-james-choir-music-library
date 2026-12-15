@@ -1,0 +1,61 @@
+{
+  "song": "KK-0094",
+  "title": "Vandanam Cheythiduvin Sreeyeshuve",
+  "malTitle": "വന്ദനം ചെയ്തിടുവിൻ ശ്രീയേശുവേ",
+  "source": "Vandanam cheytheeduvin - Shree yeshuve\n\nVandanam cheytheeduvin - Nirantharam vadhanam\n\n1. Santhatham sakalarum santhosha dhwaniyil\nSthothra sangeetham paadi\n\n\n- shreeyeshu…\n\n2. Raajitha mahassezhum maamanusuthane\nRaaja sammanithane\n\n\n\n- shreeyeshu…\n\n\n\n\n\n\n\n\n\n\n\n3. Kallarha thurhannu van vairiye thakarthu\nVallabhanaayavane\n\n\n\n- shreeyeshu…\n\n4. Nithyavum namukkullha bhaarangalhakhilam\nTheerthu tharunnavane\n\n\n\n- shreeyeshu…\n\n5. Bheethiyaam koorirulhakhilavum neekkum\nNeethiyin sooryanaakum\n\n\n\n- shreeyeshu…\n\n6. Paapamillatha than parishudha naamam\nPaadi sthuthicheeduvin\n\n\n\n- shreeyeshu…\n(M.E. Cherian)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 892.924944812362,
+      "image": "../../choir/KK-0094-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0094-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vandanam cheytheeduvin - Shree yeshuve\n\nVandanam cheytheeduvin - Nirantharam vadhanam"
+    },
+    "1": {
+      "manglish": "1. Santhatham sakalarum santhosha dhwaniyil\nSthothra sangeetham paadi\n\n\n- shreeyeshu…"
+    },
+    "2": {
+      "manglish": "2. Raajitha mahassezhum maamanusuthane\nRaaja sammanithane\n\n\n\n- shreeyeshu…"
+    },
+    "3": {
+      "manglish": "3. Kallarha thurhannu van vairiye thakarthu\nVallabhanaayavane\n\n\n\n- shreeyeshu…"
+    },
+    "4": {
+      "manglish": "4. Nithyavum namukkullha bhaarangalhakhilam\nTheerthu tharunnavane\n\n\n\n- shreeyeshu…"
+    },
+    "5": {
+      "manglish": "5. Bheethiyaam koorirulhakhilavum neekkum\nNeethiyin sooryanaakum\n\n\n\n- shreeyeshu…"
+    },
+    "6": {
+      "manglish": "6. Paapamillatha than parishudha naamam\nPaadi sthuthicheeduvin\n\n\n\n- shreeyeshu…\n(M.E. Cherian)"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "song": "KK-0097",
+  "title": "Paadum Njaan Parameshanu Sathatham",
+  "malTitle": "പാടും ഞാൻ പരമേശനു സതതം",
+  "source": "Paadum njan parameshanu sathatham - ente\n\n\nPaapamellaam pokkiyathaal - paadum\n\n1. Athrayumallasheervaadam okkeyum labhicheeduvaan\nAarthipoondu kaathirunna kaalamathinkal\nAarthiye theerthavane njan aarthughoshicheeduvaanen\nAarthiyarhinjavan thante vaarthayenikkekiyathaal\n\n\n-paadum…\n\n2. Dootharkkum koodavakaasham labhyamaakathullha raksha-\nDootharhiyichidaan bhagyam labhichenikku\nDoothaganham kaavalai thannanudinamenikkavan\nNoothanamaam doothukalhum oonamenye nalkeedunnu\n-paadum…\n\n3. Kashtathayo pattinhi-yupadravamo nagnathayo\nKashtametten-teshuvepolaakkeedunenne\nOttanekam sidhanmaarodothu chernnu ninnu sthuthi-\nChaarthiduvaanenne yogyanaakki theerthathorthu\n\n-paadum…\n\n4. Kaathirikkunnavane njan kandeeduvanente kanhkalh\nKothicheedunnadhikamai kuthukamode\nKaalamerhe chellum munpe kaahalha naadam kelhkuvaan\nKaathukalhum kothikunnu karunya vaaridhe! deva\n\n-paadum…\n\n5. Vaattavum maalinyavume ottumeshidaatheyullho-\nRuthamamaamavakaasham labhyamaakuvaan\nThittamaayittavanenne cherthidum manhiyarhayil\nPaattu paadum koottarumai kodi kodi yugam vaazhaan\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n(K.M. Scaria)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1017.4724061810155,
+      "image": "../../choir/KK-0097-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0097-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paadum njan parameshanu sathatham - ente\n\n\nPaapamellaam pokkiyathaal - paadum"
+    },
+    "1": {
+      "manglish": "1. Athrayumallasheervaadam okkeyum labhicheeduvaan\nAarthipoondu kaathirunna kaalamathinkal\nAarthiye theerthavane njan aarthughoshicheeduvaanen\nAarthiyarhinjavan thante vaarthayenikkekiyathaal\n\n\n-paadum…"
+    },
+    "2": {
+      "manglish": "2. Dootharkkum koodavakaasham labhyamaakathullha raksha-\nDootharhiyichidaan bhagyam labhichenikku\nDoothaganham kaavalai thannanudinamenikkavan\nNoothanamaam doothukalhum oonamenye nalkeedunnu\n-paadum…"
+    },
+    "3": {
+      "manglish": "3. Kashtathayo pattinhi-yupadravamo nagnathayo\nKashtametten-teshuvepolaakkeedunenne\nOttanekam sidhanmaarodothu chernnu ninnu sthuthi-\nChaarthiduvaanenne yogyanaakki theerthathorthu\n\n-paadum…"
+    },
+    "4": {
+      "manglish": "4. Kaathirikkunnavane njan kandeeduvanente kanhkalh\nKothicheedunnadhikamai kuthukamode\nKaalamerhe chellum munpe kaahalha naadam kelhkuvaan\nKaathukalhum kothikunnu karunya vaaridhe! deva\n\n-paadum…"
+    },
+    "5": {
+      "manglish": "5. Vaattavum maalinyavume ottumeshidaatheyullho-\nRuthamamaamavakaasham labhyamaakuvaan\nThittamaayittavanenne cherthidum manhiyarhayil\nPaattu paadum koottarumai kodi kodi yugam vaazhaan\n\n-paadum…\n\n\n\n\n\n\n\n\n\n\n\n(K.M. Scaria)"
+    }
+  }
+}

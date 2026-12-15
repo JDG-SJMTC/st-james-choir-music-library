@@ -1,0 +1,75 @@
+{
+  "song": "KK-0086",
+  "title": "Sthuthi Sthuthi Ninakke",
+  "malTitle": "സ്തുതി സ്തുതി നിനക്കേ",
+  "source": "Sthuthi sthuthi Ninakke - ennum\ncholleeduvaan\nDoshachumadozhichu raksha thannavaney\nSthuthi sthuthi Ninakku\n\n1. Aathmavichaaram-illaathey kidannen\nArulhi unharcha bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n2. Shaantham illaathey baadhichamanassil\nThannu santhosham bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n3. Bhramichu njaan kidannen kripayodu neeye\nParashaanthi kalpichchu\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n4. Nanni santhosham, lajja, vismayam\nNanney nirayunnullhil\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n5. Erey pizhachu njaan Erey mochichu nee\nEnnum nin adima njaan\nHaaleluiah! Haaleluiah!\n-sthuthi...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 651.0077519379845,
+      "image": "../../choir/KK-0086-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "width": 910,
+      "height": 1384.3934426229507,
+      "image": "../../choir/KK-0086-notation-2.jpg",
+      "lanes": []
+    },
+    {
+      "page": 4,
+      "tune": 2,
+      "width": 910,
+      "height": 752.0414847161572,
+      "image": "../../choir/KK-0086-notation-3.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0086-malayalam-1.jpg",
+    "../../choir/KK-0086-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthuthi sthuthi Ninakke - ennum\ncholleeduvaan\nDoshachumadozhichu raksha thannavaney\nSthuthi sthuthi Ninakku"
+    },
+    "1": {
+      "manglish": "1. Aathmavichaaram-illaathey kidannen\nArulhi unharcha bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
+    },
+    "2": {
+      "manglish": "2. Shaantham illaathey baadhichamanassil\nThannu santhosham bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
+    },
+    "3": {
+      "manglish": "3. Bhramichu njaan kidannen kripayodu neeye\nParashaanthi kalpichchu\nHaaleluiah! Haaleluiah!\n-sthuthi..."
+    },
+    "4": {
+      "manglish": "4. Nanni santhosham, lajja, vismayam\nNanney nirayunnullhil\nHaaleluiah! Haaleluiah!\n-sthuthi..."
+    },
+    "5": {
+      "manglish": "5. Erey pizhachu njaan Erey mochichu nee\nEnnum nin adima njaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
+    }
+  }
+}

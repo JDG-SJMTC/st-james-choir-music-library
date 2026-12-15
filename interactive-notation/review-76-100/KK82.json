@@ -1,0 +1,67 @@
+{
+  "song": "KK-0082",
+  "title": "Devadevanum Mangalam",
+  "malTitle": "ദേവദേവനു മംഗളം",
+  "source": "Deva devanu mangalham\n\nMahonnathanam\n\nDeva devanu mangalham\n1. Devadootharaakaashe\nDivyageethangal paadi\nKevalaanandathode-\nMevi sthuthi cheyunne\n-deva…\n\n2. Sakala lokangalhile\nSarvaganhangalheyum\nSukhamudane chamachu\nSakala naalhum paalikkum\n-deva…\n\n3. Naraganhangalinnathi-\nDurithamozhippaanayi-\nThirumakane naranaai\nDharanhiyinkal ayacha\n-deva…\n\n4. Paapabodham varuththi\nPaapiye shudhamaakkaan\nPaavanaathmaave nalkum\njeevajalaashayamaam\n-deva…\n\n5. Aadaravodu thante\nVedavelhivu manu-\njaathikalhkkarulhiya -\naadinaadhanaakunna\n-deva…\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 1029.2621145374449,
+      "image": "../../choir/KK-0082-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 818.4972375690608,
+      "image": "../../choir/KK-0082-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0082-malayalam-1.jpg",
+    "../../choir/KK-0082-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Deva devanu mangalham\n\nMahonnathanam\n\nDeva devanu mangalham"
+    },
+    "1": {
+      "manglish": "1. Devadootharaakaashe\nDivyageethangal paadi\nKevalaanandathode-\nMevi sthuthi cheyunne\n-deva…"
+    },
+    "2": {
+      "manglish": "2. Sakala lokangalhile\nSarvaganhangalheyum\nSukhamudane chamachu\nSakala naalhum paalikkum\n-deva…"
+    },
+    "3": {
+      "manglish": "3. Naraganhangalinnathi-\nDurithamozhippaanayi-\nThirumakane naranaai\nDharanhiyinkal ayacha\n-deva…"
+    },
+    "4": {
+      "manglish": "4. Paapabodham varuththi\nPaapiye shudhamaakkaan\nPaavanaathmaave nalkum\njeevajalaashayamaam\n-deva…"
+    },
+    "5": {
+      "manglish": "5. Aadaravodu thante\nVedavelhivu manu-\njaathikalhkkarulhiya -\naadinaadhanaakunna\n-deva…\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

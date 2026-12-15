@@ -1,0 +1,59 @@
+{
+  "song": "KK-0080",
+  "title": "Yeshunaayaka Sreesha Namo Namo",
+  "malTitle": "യേശുനായക ശ്രീശ നമോ നമോ",
+  "source": "1. Yeshunaayaka! Shreeshaa! Namo namo\nNaashavaaranhe! Swamin namo namo\nMoshapoojitha roopa! Namo namo\nMahee paatha!...\n2. Maanuvelane! Paahi namo namo\nMaanavasuthavarya! Namo namo\nDeenavalsala! Kristho namo namo\nDinamaake…\n3. Kushtaroga vinaasha! Namo namo\nThushti nalkumenneesha namo namo\nShishtapaalaka! Vande! Namo namo\nDivyapeeda…\n4. Panchapoopa pradaana! Namo namo\nSanjithaadhikapoonhyaa namo namo\n\nAnjithaananayuktha namo namo\nParameede....\n5. Aazhimel nadannone namo namo\nSheshiyattavarkkeesha! Namo namo\nOozhimel varum naadha! Namo namo\nThozhukaiyaay...\n6. Pesaha bhujichone! Namo namo\nChora neerviyarththone namo namo\nMeryaalabhishiktha namo namo\nMathimaane…\n7. Swasthikaavidhadehaa namo namo\nDustharakshana sheelaa namo namo\nShasthamasthuthe nithyam namo\n          Namo bahubhooyaal...\n(K.V. Simon)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 650.0,
+      "image": "../../choir/KK-0080-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0080-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Yeshunaayaka! Shreeshaa! Namo namo\nNaashavaaranhe! Swamin namo namo\nMoshapoojitha roopa! Namo namo\nMahee paatha!..."
+    },
+    "2": {
+      "manglish": "2. Maanuvelane! Paahi namo namo\nMaanavasuthavarya! Namo namo\nDeenavalsala! Kristho namo namo\nDinamaake…"
+    },
+    "3": {
+      "manglish": "3. Kushtaroga vinaasha! Namo namo\nThushti nalkumenneesha namo namo\nShishtapaalaka! Vande! Namo namo\nDivyapeeda…"
+    },
+    "4": {
+      "manglish": "4. Panchapoopa pradaana! Namo namo\nSanjithaadhikapoonhyaa namo namo\n\nAnjithaananayuktha namo namo\nParameede...."
+    },
+    "5": {
+      "manglish": "5. Aazhimel nadannone namo namo\nSheshiyattavarkkeesha! Namo namo\nOozhimel varum naadha! Namo namo\nThozhukaiyaay..."
+    },
+    "6": {
+      "manglish": "6. Pesaha bhujichone! Namo namo\nChora neerviyarththone namo namo\nMeryaalabhishiktha namo namo\nMathimaane…"
+    },
+    "7": {
+      "manglish": "7. Swasthikaavidhadehaa namo namo\nDustharakshana sheelaa namo namo\nShasthamasthuthe nithyam namo\n          Namo bahubhooyaal...\n(K.V. Simon)"
+    }
+  }
+}

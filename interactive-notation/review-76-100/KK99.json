@@ -1,0 +1,53 @@
+{
+  "song": "KK-0099",
+  "title": "Pukazhthin Yeshuve",
+  "malTitle": "പുകഴ്ത്തിൻ യേശുവേ",
+  "source": "Pukazhthin yeshuve pukazhtheen\n\nNaam raksha-kane ennum vazhthin\n\nPukazhtheen, pukazhtheen, pukazhtheen,\nVazhthi pukazhtheen\n\n\n\n\n\n-pukazhthin...\n\n1. Yeshuvin raa-jathvam nithyame, aadhipathyam santhathamaame\nSevikku-meyoru santhathi-varnhikkume-yavar-nin-neethi\nVarnhikkum, heenanum yeshuvin nanmayin ormaye\n\n\n-pukazhthin…\n\n2. Kripayum deerkha kshamayum mahaadayayum karunhayumullhon\nNallavan avan ellaavarkkum than pravrithikalhodum ellaam\nVanneedin vannippin yeshuvin snehamaam paade naam\n\n-pukazhthin…\n\n3. Aadyanum anthyanum vannyanum-aadijaatha-num ennum ananyanum\nSathyavum jeevanum maargavum nithyapithaavum ennude durgavum\nVilichon, vishwasthan veendum varunnava-navane\n\n\n-pukazhthin…\n\n4. Paapavum yaathoru shaapavum illini “aaye-rushalemil”\n“Shubhramaam jeevajalanadi-jayikkunnnor pankaam-jeeva vriksham”\nJayippin, irippin, kunjaattin swargasimhaasane\n\n\n\n-pukazhthin...",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 796.1240310077519,
+      "image": "../../choir/KK-0099-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0099-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Pukazhthin yeshuve pukazhtheen\n\nNaam raksha-kane ennum vazhthin\n\nPukazhtheen, pukazhtheen, pukazhtheen,\nVazhthi pukazhtheen\n\n\n\n\n\n-pukazhthin..."
+    },
+    "1": {
+      "manglish": "1. Yeshuvin raa-jathvam nithyame, aadhipathyam santhathamaame\nSevikku-meyoru santhathi-varnhikkume-yavar-nin-neethi\nVarnhikkum, heenanum yeshuvin nanmayin ormaye\n\n\n-pukazhthin…"
+    },
+    "2": {
+      "manglish": "2. Kripayum deerkha kshamayum mahaadayayum karunhayumullhon\nNallavan avan ellaavarkkum than pravrithikalhodum ellaam\nVanneedin vannippin yeshuvin snehamaam paade naam\n\n-pukazhthin…"
+    },
+    "3": {
+      "manglish": "3. Aadyanum anthyanum vannyanum-aadijaatha-num ennum ananyanum\nSathyavum jeevanum maargavum nithyapithaavum ennude durgavum\nVilichon, vishwasthan veendum varunnava-navane\n\n\n-pukazhthin…"
+    },
+    "4": {
+      "manglish": "4. Paapavum yaathoru shaapavum illini “aaye-rushalemil”\n“Shubhramaam jeevajalanadi-jayikkunnnor pankaam-jeeva vriksham”\nJayippin, irippin, kunjaattin swargasimhaasane\n\n\n\n-pukazhthin..."
+    }
+  }
+}
