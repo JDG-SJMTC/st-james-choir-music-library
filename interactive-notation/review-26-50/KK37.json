@@ -4,7 +4,6 @@
   "malTitle": "യേശുമഹേശനെ ഞാൻ ചിന്തിപ്പതെൻ",
   "source": "Yeshumaheshaney njaan chinthippathen\nullhaththin aanandamey\n\n1. Eeshanudey thirusannidhi chernnini\nVishramam cheithu thantey thirumukham\nKaanhmath athyaanandamey\n\n\n\n-yeshu...\n\n2. Vaana sainyangalhkkum maanusha jaathikkum\nOonamillaathey ninney varnhikkuvaan\nsaadhyamathaakayilla\n\n\n\n\n-yeshu...\n\n3. Maanusha rakshakaa! Ninnudey naamam pol\nVaanilum bhoomiyilum illey oru\nNaamam ninappathinu\n\n\n\n\n-yeshu...\n\n4. Ullham nurungiyorkkullha prathyaashayum\nNalla prasaadavum nee sarveshwaraa!\nsoumyathayullhavarkey\n\n\n\n\n-yeshu...\n\n5. Ethradayaaparan veezhunnavarkkeshu\nEthra nallagunhavaan thedidunna\nMarthya ganhangalhkku thaan\n\n\n\n-yeshu...\n\n6. Kandeedum maanavark enthoraahlaadam nee\nUndonaavum penayum varnnhikkuvaan\nAa nalla sandarbhaththey\n\n\n\n\n-yeshu...\n\n7. Yeshuvin sneham athenthennu cholluvaan\nAaswadichhorkkallaathey mattaarkkum a-\nsaadhyamaarinjeeduvaan\n\n\n\n\n-yeshu...\n\n(Rev. T. Koshy)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -13,9 +12,7 @@
     6,
     7
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -23,43 +20,683 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK37-page-1-system-1.png",
       "width": 910,
-      "height": 885.973597359736,
-      "image": "../../choir/KK-0037-notation-1.jpg",
-      "lanes": []
+      "height": 325.35753575357535,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                56
+              ]
+            ],
+            "2": [
+              [
+                0,
+                56
+              ]
+            ],
+            "3": [
+              [
+                0,
+                56
+              ]
+            ],
+            "4": [
+              [
+                0,
+                56
+              ]
+            ],
+            "5": [
+              [
+                0,
+                56
+              ]
+            ],
+            "6": [
+              [
+                0,
+                56
+              ]
+            ],
+            "7": [
+              [
+                0,
+                56
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                115,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK37-page-1-system-2.png",
+      "width": 910,
+      "height": 139.15291529152915,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              181
+            ],
+            [
+              187,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "2": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "3": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "4": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "5": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "6": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ],
+            "7": [
+              [
+                56,
+                59
+              ],
+              [
+                22,
+                59
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                109,
+                181,
+                ""
+              ],
+              [
+                187,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK37-page-1-system-3.png",
+      "width": 910,
+      "height": 140.15401540154016,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                64,
+                121
+              ]
+            ],
+            "2": [
+              [
+                179,
+                242
+              ]
+            ],
+            "3": [
+              [
+                296,
+                356
+              ]
+            ],
+            "4": [
+              [
+                405,
+                466
+              ]
+            ],
+            "5": [
+              [
+                521,
+                576
+              ]
+            ],
+            "6": [
+              [
+                633,
+                691
+              ]
+            ],
+            "7": [
+              [
+                750,
+                812
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                882,
+                "വാനസൈന്യങ്ങൾക്കും മാനുഷജാതിക്കും ഊനമില്ലാതെ നിന്നെ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                882,
+                "മാനുഷരക്ഷകാ നിന്നുടെ നാമംപോൽ വാനിലും ഭൂമിയിലും"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                882,
+                "ഉള്ളം നുറുങ്ങിയോർക്കുള്ള പ്രത്യാശയും നല്ല പ്രസാദവും നീ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                882,
+                "എത്ര ദയാപരൻ വീഴുന്നവർക്കേശു എത്ര നല്ല ഗുണവാൻ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                882,
+                "കിട്ടും മാനവർക്കെന്തൊരാഹ്ലാദം നീ ഉടോ നാവും പേനയും"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                882,
+                "യേശുവിൻ സ്നേഹമതെന്തെന്നു ചൊല്ലുവാൻ ആസ്വദിച്ചോർക്കല്ലാതെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK37-page-1-system-4.png",
+      "width": 910,
+      "height": 129.14191419141915,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                121,
+                158
+              ]
+            ],
+            "2": [
+              [
+                243,
+                275
+              ]
+            ],
+            "3": [
+              [
+                357,
+                384
+              ]
+            ],
+            "4": [
+              [
+                467,
+                499
+              ]
+            ],
+            "5": [
+              [
+                577,
+                609
+              ]
+            ],
+            "6": [
+              [
+                692,
+                725
+              ]
+            ],
+            "7": [
+              [
+                813,
+                846
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                882,
+                "വർണ്ണിക്കുവാൻ സാദ്ധ്യമതാകയി"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                882,
+                "ഇല്ലേ ഒരു നാമം നിനപ്പതി"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                882,
+                "സർവ്വേശ്വരാ സൗമ്യതയുള്ളവർ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                882,
+                "തേടിടുന്ന മർത്യഗണങ്ങൾക്കു"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                882,
+                "വർണ്ണിക്കുവാൻ ആ നല്ല സന്ദർഭ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                882,
+                "മറ്റാർക്കുമ- സാദ്ധ്യമറിഞ്ഞിടു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-26-50/KK37-page-1-system-5.png",
+      "width": 910,
+      "height": 152.16721672167216,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              181
+            ],
+            [
+              187,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                158,
+                161
+              ],
+              [
+                125,
+                161
+              ]
+            ],
+            "2": [
+              [
+                228,
+                230
+              ],
+              [
+                243,
+                277
+              ]
+            ],
+            "3": [
+              [
+                299,
+                301
+              ],
+              [
+                357,
+                386
+              ]
+            ],
+            "4": [
+              [
+                499,
+                502
+              ],
+              [
+                467,
+                502
+              ]
+            ],
+            "5": [
+              [
+                610,
+                615
+              ],
+              [
+                577,
+                615
+              ]
+            ],
+            "6": [
+              [
+                725,
+                731
+              ],
+              [
+                692,
+                731
+              ]
+            ],
+            "7": [
+              [
+                784,
+                788
+              ],
+              [
+                813,
+                850
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                181,
+                "ല്ല"
+              ],
+              [
+                187,
+                881,
+                "വർണ്ണിക്കുവാൻ സാദ്ധ്യമതാകയില്ല"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                181,
+                "നു"
+              ],
+              [
+                187,
+                881,
+                "ഇല്ലേ ഒരു നാമം നിനപ്പതിനു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                181,
+                "ക്കേ"
+              ],
+              [
+                187,
+                881,
+                "സർവ്വേശ്വരാ സൗമ്യതയുള്ളവർക്കേ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                181,
+                "താൻ"
+              ],
+              [
+                187,
+                881,
+                "തേടിടുന്ന മർത്യഗണങ്ങൾക്കു താൻ"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                181,
+                "ത്തെ"
+              ],
+              [
+                187,
+                881,
+                "വർണ്ണിക്കുവാൻ ആ നല്ല സന്ദർഭത്തെ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                181,
+                "വാൻ"
+              ],
+              [
+                187,
+                881,
+                "മറ്റാർക്കുമ- സാദ്ധ്യമറിഞ്ഞിടുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0037-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshumaheshaney njaan chinthippathen\nullhaththin aanandamey"
-    },
-    "1": {
-      "manglish": "1. Eeshanudey thirusannidhi chernnini\nVishramam cheithu thantey thirumukham\nKaanhmath athyaanandamey\n\n\n\n-yeshu..."
-    },
-    "2": {
-      "manglish": "2. Vaana sainyangalhkkum maanusha jaathikkum\nOonamillaathey ninney varnhikkuvaan\nsaadhyamathaakayilla\n\n\n\n\n-yeshu..."
-    },
-    "3": {
-      "manglish": "3. Maanusha rakshakaa! Ninnudey naamam pol\nVaanilum bhoomiyilum illey oru\nNaamam ninappathinu\n\n\n\n\n-yeshu..."
-    },
-    "4": {
-      "manglish": "4. Ullham nurungiyorkkullha prathyaashayum\nNalla prasaadavum nee sarveshwaraa!\nsoumyathayullhavarkey\n\n\n\n\n-yeshu..."
-    },
-    "5": {
-      "manglish": "5. Ethradayaaparan veezhunnavarkkeshu\nEthra nallagunhavaan thedidunna\nMarthya ganhangalhkku thaan\n\n\n\n-yeshu..."
-    },
-    "6": {
-      "manglish": "6. Kandeedum maanavark enthoraahlaadam nee\nUndonaavum penayum varnnhikkuvaan\nAa nalla sandarbhaththey\n\n\n\n\n-yeshu..."
-    },
-    "7": {
-      "manglish": "7. Yeshuvin sneham athenthennu cholluvaan\nAaswadichhorkkallaathey mattaarkkum a-\nsaadhyamaarinjeeduvaan\n\n\n\n\n-yeshu...\n\n(Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The opening ends at Fine on system 2. Check the later verses where the last phrase carries into system 5 and repeats."
 }

@@ -4,14 +4,11 @@
   "malTitle": "നാഥാ ചൊരിയണമേ നിൻ കൃപ",
   "source": "Naadhaa choriyenhamey - Nin kripa daasarinmel\nÈkidenham aashishamaari - Ezhakalhin naduvil\n\n1. Paadipukazhththidaan paapikalh njangalh\nPaavanamaam Nin parishudhdhanaamam\nVaanilum bhoovilum melaayanaamam (2)\nUnnathaneshu naamam\n\n-naadhaa...\n\n\n\n\n\n\n\n\n\n\n2. Praarthanacheivaan praapthiyé nalkaan\nKaaththirunneedaan kaazhchayekuka\nVishwasippaan aashrayippan (2)\nShakthi nalkeeduka\n\n-naadhaa...\n\n3. Unnatha Deva nin vachanangalh\nUllhiley kanhkalh ullhapol kaanhmaan\nUllhangalhey unharththeedanhey (2)\nSarva vallabhaney\n\n\n-naadhaa...\n\n\n\n\n\n\n\n\n(John Philip, Ayathil)",
   "stanzas": [
-    0,
     1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -19,31 +16,373 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK42-page-1-system-1.png",
       "width": 910,
-      "height": 921.0242290748898,
-      "image": "../../choir/KK-0042-notation-1.jpg",
-      "lanes": []
+      "height": 324.7136563876652,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              138,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                45
+              ]
+            ],
+            "2": [
+              [
+                0,
+                45
+              ]
+            ],
+            "3": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                138,
+                885,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                138,
+                885,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK42-page-1-system-2.png",
+      "width": 910,
+      "height": 144.31718061674007,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              124,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                90
+              ]
+            ],
+            "2": [
+              [
+                46,
+                90
+              ]
+            ],
+            "3": [
+              [
+                46,
+                90
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                124,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                124,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK42-page-1-system-3.png",
+      "width": 910,
+      "height": 147.3237885462555,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              122,
+              673
+            ],
+            [
+              682,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                95,
+                134
+              ],
+              [
+                135,
+                146
+              ]
+            ],
+            "2": [
+              [
+                253,
+                290
+              ],
+              [
+                291,
+                309
+              ]
+            ],
+            "3": [
+              [
+                392,
+                421
+              ],
+              [
+                422,
+                439
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                122,
+                673,
+                "പ്രാർത്ഥനചെയ്‌വാൻ പ്രാപ്തിയെ നൽക"
+              ],
+              [
+                682,
+                881,
+                "കാത്തിരുന്നീടാൻ"
+              ]
+            ],
+            "3": [
+              [
+                122,
+                673,
+                "ഉന്നതദേവാ നിൻ വചനങ്ങൾ"
+              ],
+              [
+                682,
+                881,
+                "ഉള്ളിലെ കൺകൾ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK42-page-1-system-4.png",
+      "width": 910,
+      "height": 150.33039647577093,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              624
+            ],
+            [
+              650,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                169
+              ],
+              [
+                170,
+                188
+              ]
+            ],
+            "2": [
+              [
+                310,
+                324
+              ],
+              [
+                325,
+                338
+              ]
+            ],
+            "3": [
+              [
+                440,
+                458
+              ],
+              [
+                459,
+                471
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                624,
+                "കാഴ്ചയേകുക"
+              ],
+              [
+                650,
+                883,
+                "വിശ്വസിപ്പാൻ"
+              ]
+            ],
+            "3": [
+              [
+                123,
+                624,
+                "ഉള്ളപോൽ കാണ്മാൻ"
+              ],
+              [
+                650,
+                883,
+                "ഉള്ളങ്ങളെ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-26-50/KK42-page-1-system-5.png",
+      "width": 910,
+      "height": 154.33920704845815,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              123,
+              431
+            ],
+            [
+              453,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                189,
+                202
+              ],
+              [
+                207,
+                226
+              ]
+            ],
+            "2": [
+              [
+                339,
+                351
+              ],
+              [
+                356,
+                374
+              ]
+            ],
+            "3": [
+              [
+                472,
+                489
+              ],
+              [
+                494,
+                511
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                123,
+                431,
+                "ആശ്രയിപ്പാൻ"
+              ],
+              [
+                453,
+                883,
+                "ശക്തി നൽകിടുക"
+              ]
+            ],
+            "3": [
+              [
+                123,
+                431,
+                "ഉണർത്തിടണേ"
+              ],
+              [
+                453,
+                883,
+                "സർവ്വവല്ലഭനേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0042-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Naadhaa choriyenhamey - Nin kripa daasarinmel\nÈkidenham aashishamaari - Ezhakalhin naduvil"
-    },
-    "1": {
-      "manglish": "1. Paadipukazhththidaan paapikalh njangalh\nPaavanamaam Nin parishudhdhanaamam\nVaanilum bhoovilum melaayanaamam (2)\nUnnathaneshu naamam\n\n-naadhaa..."
-    },
-    "2": {
-      "manglish": "2. Praarthanacheivaan praapthiyé nalkaan\nKaaththirunneedaan kaazhchayekuka\nVishwasippaan aashrayippan (2)\nShakthi nalkeeduka\n\n-naadhaa..."
-    },
-    "3": {
-      "manglish": "3. Unnatha Deva nin vachanangalh\nUllhiley kanhkalh ullhapol kaanhmaan\nUllhangalhey unharththeedanhey (2)\nSarva vallabhaney\n\n\n-naadhaa...\n\n\n\n\n\n\n\n\n(John Philip, Ayathil)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse repeat crosses systems 4 and 5. The closing phrase follows the repeat bar on system 5."
 }
