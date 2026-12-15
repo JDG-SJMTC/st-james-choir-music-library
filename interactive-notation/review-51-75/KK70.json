@@ -4,13 +4,16 @@
   "malTitle": "പാടി സ്തുതി മനമേ പരനെ",
   "source": "Paadi sthuthimaname! Paranekondaadi sthuthidinavum - parane\n\n\n\nAadukalhkkai thirujeevan vedinjoru\n\n\nKedilla devakunjaadine vaazhthi nee\n\n-paadi…\n\n1. Anthmilla dayavaan avanude santhathikalkku modaal\nChinthiyathaam thirurakthathinaalavan\nSanthaapam neekki santhosham nalkunnathinu\n\n\n-paadi…\n\n2. Mrithyuvine jayicha - nisthulyanaam karthaadhi karthanavan\nMarthyarkkamarthyatha nalki pramodamai\nSathyaathma daanam cheythoru dayaaluve!\n\n\n-paadi…\n\n3. Swargeeya gaathradharan - nararkku sanmaargam thuranna paran\nDukhangalhaake neekkidum sarveshwaran\nSwargamee bhoomiyillakkiya naadhanu\n\n\n\n-paadi…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 3",
+    "2": "Stanza 2 of 3",
+    "3": "Stanza 3 of 3"
   },
   "tunes": [
     1
@@ -19,31 +22,292 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK70-page-1-system-1.png",
       "width": 910,
-      "height": 758.1657458563536,
-      "image": "../../choir/KK-0070-notation-1.jpg",
-      "lanes": []
+      "height": 328.8066298342541,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                175
+              ]
+            ],
+            "2": [
+              [
+                294,
+                329
+              ]
+            ],
+            "3": [
+              [
+                446,
+                480
+              ]
+            ],
+            "9": [
+              [
+                0,
+                29
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "അന്തമില്ലാ ദയവാൻ അവനുടെ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മൃത്യുവിനെ ജയിച്ച നിസ്തുല്യനാം"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സ്വർഗ്ഗീയ ഗാത്രധരൻ നരർക്കു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK70-page-1-system-2.png",
+      "width": 910,
+      "height": 140.77348066298342,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                176,
+                198
+              ]
+            ],
+            "2": [
+              [
+                330,
+                352
+              ]
+            ],
+            "3": [
+              [
+                481,
+                506
+              ]
+            ],
+            "9": [
+              [
+                29,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "സന്തതികൾക്കു മോദാൽ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "കർത്താധികർത്തനവൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സന്മാർഗ്ഗം തുറന്ന പരൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK70-page-1-system-3.png",
+      "width": 910,
+      "height": 136.75138121546962,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                199,
+                236
+              ]
+            ],
+            "2": [
+              [
+                353,
+                391
+              ]
+            ],
+            "3": [
+              [
+                507,
+                544
+              ]
+            ],
+            "9": [
+              [
+                63,
+                97
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ചിന്തിയതാം തിരുരക്തത്തിനാലവൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "മർത്ത്യർക്കമർത്യത നൽകി പ്രമോദമായ്"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദുഃഖങ്ങളാകെ നീക്കിടും സർവ്വേശ്വരൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK70-page-1-system-4.png",
+      "width": 910,
+      "height": 151.8342541436464,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                237,
+                279
+              ]
+            ],
+            "2": [
+              [
+                392,
+                431
+              ]
+            ],
+            "3": [
+              [
+                545,
+                580
+              ]
+            ],
+            "9": [
+              [
+                100,
+                135
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "സന്താപം നീക്കി സന്തോഷം നൽകുന്നതിനു"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "സത്യാത്മദാനം ചെയ്തൊരു ദയാലുവേ!"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സ്വർഗ്ഗമീഭൂമിയിലാക്കിയ നാഥനു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0070-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paadi sthuthimaname! Paranekondaadi sthuthidinavum - parane\n\n\n\nAadukalhkkai thirujeevan vedinjoru\n\n\nKedilla devakunjaadine vaazhthi nee\n\n-paadi…"
-    },
-    "1": {
-      "manglish": "1. Anthmilla dayavaan avanude santhathikalkku modaal\nChinthiyathaam thirurakthathinaalavan\nSanthaapam neekki santhosham nalkunnathinu\n\n\n-paadi…"
-    },
-    "2": {
-      "manglish": "2. Mrithyuvine jayicha - nisthulyanaam karthaadhi karthanavan\nMarthyarkkamarthyatha nalki pramodamai\nSathyaathma daanam cheythoru dayaaluve!\n\n\n-paadi…"
-    },
-    "3": {
-      "manglish": "3. Swargeeya gaathradharan - nararkku sanmaargam thuranna paran\nDukhangalhaake neekkidum sarveshwaran\nSwargamee bhoomiyillakkiya naadhanu\n\n\n\n-paadi…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. The first verse line spans systems 1 and 2. Check that break in each numbered verse."
 }

@@ -21,43 +21,525 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK74-page-1-system-1.png",
       "width": 910,
-      "height": 641.937984496124,
-      "image": "../../choir/KK-0074-notation-1.jpg",
-      "lanes": []
+      "height": 329.5348837209302,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              151,
+              807
+            ],
+            [
+              812,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                49
+              ],
+              [
+                50,
+                52
+              ]
+            ],
+            "2": [
+              [
+                100,
+                144
+              ],
+              [
+                145,
+                148
+              ]
+            ],
+            "3": [
+              [
+                198,
+                240
+              ],
+              [
+                198,
+                201
+              ]
+            ],
+            "4": [
+              [
+                292,
+                336
+              ],
+              [
+                337,
+                342
+              ]
+            ],
+            "5": [
+              [
+                395,
+                439
+              ],
+              [
+                440,
+                444
+              ]
+            ],
+            "6": [
+              [
+                489,
+                526
+              ],
+              [
+                527,
+                529
+              ]
+            ],
+            "7": [
+              [
+                578,
+                618
+              ],
+              [
+                619,
+                624
+              ]
+            ],
+            "8": [
+              [
+                667,
+                711
+              ],
+              [
+                712,
+                714
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                151,
+                807,
+                "മാട്ടിൻ തൊഴുത്തിൽ പിറന്ന മാന്യസുതനേ!"
+              ],
+              [
+                812,
+                881,
+                "ഹീ"
+              ]
+            ],
+            "3": [
+              [
+                151,
+                807,
+                "പാതകർക്കായ് നീതി വഴി ഓതിത്തന്നോനേ!"
+              ],
+              [
+                812,
+                881,
+                "പാ"
+              ]
+            ],
+            "4": [
+              [
+                151,
+                807,
+                "കുരിശെടുത്തു മലമുകളിൽ നടന്നു പോയോനേ!"
+              ],
+              [
+                812,
+                881,
+                "തൃ"
+              ]
+            ],
+            "5": [
+              [
+                151,
+                807,
+                "കുരിശിലേറി മരിച്ചുയിർത്തു സ്വർഗ്ഗേ പോയോനേ!"
+              ],
+              [
+                812,
+                881,
+                "നിത്"
+              ]
+            ],
+            "6": [
+              [
+                151,
+                807,
+                "ദൂതരുമായ് മേഘവാഹനേ വരുന്നോനേ!"
+              ],
+              [
+                812,
+                881,
+                "വേ"
+              ]
+            ],
+            "7": [
+              [
+                151,
+                807,
+                "നിൻ വരവിൽ മുന്നണിയിൽ നിന്നിടുമേ ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "വാഴ്"
+              ]
+            ],
+            "8": [
+              [
+                151,
+                807,
+                "എന്നുമേഘേ വന്നു കാണാം രക്ഷകനേ! ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "നോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK74-page-1-system-2.png",
+      "width": 910,
+      "height": 150.15503875968992,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              807
+            ],
+            [
+              812,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                95
+              ],
+              [
+                50,
+                52
+              ]
+            ],
+            "2": [
+              [
+                148,
+                193
+              ],
+              [
+                145,
+                148
+              ]
+            ],
+            "3": [
+              [
+                244,
+                287
+              ],
+              [
+                198,
+                201
+              ]
+            ],
+            "4": [
+              [
+                342,
+                390
+              ],
+              [
+                337,
+                342
+              ]
+            ],
+            "5": [
+              [
+                444,
+                484
+              ],
+              [
+                440,
+                444
+              ]
+            ],
+            "6": [
+              [
+                529,
+                573
+              ],
+              [
+                527,
+                529
+              ]
+            ],
+            "7": [
+              [
+                624,
+                662
+              ],
+              [
+                619,
+                624
+              ]
+            ],
+            "8": [
+              [
+                714,
+                753
+              ],
+              [
+                712,
+                714
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                807,
+                "നവേഷമെടുത്ത നിന്നെ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "ഹീ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                807,
+                "രിടത്തിൽ നിന്നെ ഓർത്തു വാഴ്ത്തിടുന്നു ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "പാ"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                807,
+                "പ്പാദം രണ്ടും ചുംബിച്ചിപ്പോൾ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "തൃ"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                807,
+                "യം ജീവിക്കുന്നവനെ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "നിത്"
+              ]
+            ],
+            "6": [
+              [
+                112,
+                807,
+                "ഗം നിന്നെ കാണ്മതിനായ് കാത്തിടുന്നു ഞാൻ"
+              ],
+              [
+                812,
+                881,
+                "വേ"
+              ]
+            ],
+            "7": [
+              [
+                112,
+                807,
+                "ത്തി വാഴ്ത്തി നിന്നിടുമേ നിൻ വരവിനായ്"
+              ],
+              [
+                812,
+                881,
+                "വാഴ്"
+              ]
+            ],
+            "8": [
+              [
+                112,
+                807,
+                "ക്കി നോക്കി കാത്തിടുന്നേ നിൻ വരവിനായ്"
+              ],
+              [
+                812,
+                881,
+                "നോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK74-page-1-system-3.png",
+      "width": 910,
+      "height": 162.24806201550388,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                95
+              ]
+            ],
+            "2": [
+              [
+                148,
+                193
+              ]
+            ],
+            "3": [
+              [
+                244,
+                287
+              ]
+            ],
+            "4": [
+              [
+                342,
+                390
+              ]
+            ],
+            "5": [
+              [
+                444,
+                484
+              ]
+            ],
+            "6": [
+              [
+                529,
+                573
+              ]
+            ],
+            "7": [
+              [
+                624,
+                662
+              ]
+            ],
+            "8": [
+              [
+                714,
+                753
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                881,
+                "നവേഷമെടുത്ത നിന്നെ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                881,
+                "രിടത്തിൽ നിന്നെ ഓർത്തു വാഴ്ത്തിടുന്നു ഞാൻ"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                881,
+                "പ്പാദം രണ്ടും ചുംബിച്ചിപ്പോൾ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                881,
+                "യം ജീവിക്കുന്നവനെ വാഴ്ത്തിടുന്നു ഞാൻ"
+              ]
+            ],
+            "6": [
+              [
+                112,
+                881,
+                "ഗം നിന്നെ കാണ്മതിനായ് കാത്തിടുന്നു ഞാൻ"
+              ]
+            ],
+            "7": [
+              [
+                112,
+                881,
+                "ത്തി വാഴ്ത്തി നിന്നിടുമേ നിൻ വരവിനായ്"
+              ]
+            ],
+            "8": [
+              [
+                112,
+                881,
+                "ക്കി നോക്കി കാത്തിടുന്നേ നിൻ വരവിനായ്"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0074-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Vaazhthidunnu vaazhthidunnu vazhthidunnu njaan\nEn rakshakaney nanniyodey vaazhthidunnu njaan"
-    },
-    "2": {
-      "manglish": "2. Maattin thozhuththil piranna maanya suthaney\nHeena vesham eduththa ninney vaazhthidunnu njaan"
-    },
-    "3": {
-      "manglish": "3. Paathakarkkaai neethi vazhi ôthi thannoney\nPaaridaththil ninney orthu vaazhthidunnu njaan"
-    },
-    "4": {
-      "manglish": "4. Kurisheduththu malamukhalhil nadannu poyoney\nThrippaadam randum chumbichippolh vaazhthidunnu njaan"
-    },
-    "5": {
-      "manglish": "5. Kurishilèri marichuyarththu swarggey poyoney\nNithyam jeevikkunnavaney vaazhthidunnu njaan"
-    },
-    "6": {
-      "manglish": "6. Dootharumaai meghavaahaney varunnoney\nVègam ninné kaanhmathinaai kaaththidunnu njaan"
-    },
-    "7": {
-      "manglish": "7. Nin varavil munnanhiyil ninnidumey njaan\nVaazhthi vaazhthi ninnidumey nin varavinaai"
-    },
-    "8": {
-      "manglish": "8. Ennu meghey vannu kaanhaam rakshakaney njaan\nNokki nokki kaaththidunney nin varavinaai"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second lyric line starts with a pickup at the end of system 1 and repeats from the end of system 2."
 }
