@@ -20,40 +20,467 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK80-page-1-system-1.png",
       "width": 910,
-      "height": 650.0,
-      "image": "../../choir/KK-0080-notation-1.jpg",
-      "lanes": []
+      "height": 328.52713178294573,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              142,
+              628
+            ],
+            [
+              635,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                37
+              ],
+              [
+                38,
+                53
+              ]
+            ],
+            "2": [
+              [
+                122,
+                150
+              ],
+              [
+                151,
+                169
+              ]
+            ],
+            "3": [
+              [
+                226,
+                256
+              ],
+              [
+                257,
+                279
+              ]
+            ],
+            "4": [
+              [
+                338,
+                369
+              ],
+              [
+                370,
+                382
+              ]
+            ],
+            "5": [
+              [
+                450,
+                478
+              ],
+              [
+                479,
+                501
+              ]
+            ],
+            "6": [
+              [
+                565,
+                593
+              ],
+              [
+                594,
+                616
+              ]
+            ],
+            "7": [
+              [
+                671,
+                701
+              ],
+              [
+                702,
+                724
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                142,
+                628,
+                "മാനുവേലനേ! പാഹി നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "മാനവസുതവര്യ!"
+              ]
+            ],
+            "3": [
+              [
+                142,
+                628,
+                "കുഷ്ഠരോഗ വിനാശ! നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "തുഷ്ടി നൽകുമെന്നീശ"
+              ]
+            ],
+            "4": [
+              [
+                142,
+                628,
+                "പഞ്ചപൂപപ്രദാന! നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "സഞ്ചിതാധി"
+              ]
+            ],
+            "5": [
+              [
+                142,
+                628,
+                "ആഴിമേൽ നടന്നോനേ നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "ശേഷിയറ്റവർക്കീശ!"
+              ]
+            ],
+            "6": [
+              [
+                142,
+                628,
+                "പെസഹാ ഭുജിച്ചോനേ! നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "ചോരനീർ വിയർത്തോനേ"
+              ]
+            ],
+            "7": [
+              [
+                142,
+                628,
+                "സ്വസ്തികാവിദ്ധദേഹ! നമോ നമോ"
+              ],
+              [
+                635,
+                884,
+                "ദുസ്തരക്ഷണശീല!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK80-page-1-system-2.png",
+      "width": 910,
+      "height": 154.1860465116279,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              537
+            ],
+            [
+              545,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                54,
+                70
+              ],
+              [
+                71,
+                84
+              ]
+            ],
+            "2": [
+              [
+                170,
+                179
+              ],
+              [
+                180,
+                193
+              ]
+            ],
+            "3": [
+              [
+                280,
+                289
+              ],
+              [
+                290,
+                305
+              ]
+            ],
+            "4": [
+              [
+                382,
+                402
+              ],
+              [
+                404,
+                416
+              ]
+            ],
+            "5": [
+              [
+                502,
+                511
+              ],
+              [
+                512,
+                526
+              ]
+            ],
+            "6": [
+              [
+                617,
+                626
+              ],
+              [
+                627,
+                635
+              ]
+            ],
+            "7": [
+              [
+                692,
+                701
+              ],
+              [
+                735,
+                759
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                537,
+                "നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "ദീനവത്സല!"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                537,
+                "നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "ശിഷ്ടപാലക!"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                537,
+                "കപുണ്യ! നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "അഞ്ചിതാനന"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                537,
+                "നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "ഊഴിമേൽ വരും"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                537,
+                "നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "മേര്യാല"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                537,
+                "നമോ നമോ"
+              ],
+              [
+                545,
+                883,
+                "ശസ്തമസ്തുതേ നിത്യം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK80-page-1-system-3.png",
+      "width": 910,
+      "height": 167.28682170542635,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                118
+              ]
+            ],
+            "2": [
+              [
+                194,
+                222
+              ]
+            ],
+            "3": [
+              [
+                306,
+                334
+              ]
+            ],
+            "4": [
+              [
+                416,
+                446
+              ]
+            ],
+            "5": [
+              [
+                527,
+                561
+              ]
+            ],
+            "6": [
+              [
+                635,
+                667
+              ]
+            ],
+            "7": [
+              [
+                760,
+                795
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                883,
+                "ക്രിസ്തോ നമോ നമോ ദിനമാകെ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                883,
+                "വന്ദേ! നമോ നമോ ദിവ്യപീഠ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                883,
+                "യുക്ത! നമോ നമോ പരമീടേ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                883,
+                "നാഥാ! നമോ നമോ തൊഴുകയ്യായ്"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                883,
+                "ഭിഷിക്ത നമോ നമോ മതിമാനേ"
+              ]
+            ],
+            "7": [
+              [
+                108,
+                883,
+                "നമോ നമോ ബഹുഭൂയാൽ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0080-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Yeshunaayaka! Shreeshaa! Namo namo\nNaashavaaranhe! Swamin namo namo\nMoshapoojitha roopa! Namo namo\nMahee paatha!..."
-    },
-    "2": {
-      "manglish": "2. Maanuvelane! Paahi namo namo\nMaanavasuthavarya! Namo namo\nDeenavalsala! Kristho namo namo\nDinamaake…"
-    },
-    "3": {
-      "manglish": "3. Kushtaroga vinaasha! Namo namo\nThushti nalkumenneesha namo namo\nShishtapaalaka! Vande! Namo namo\nDivyapeeda…"
-    },
-    "4": {
-      "manglish": "4. Panchapoopa pradaana! Namo namo\nSanjithaadhikapoonhyaa namo namo\n\nAnjithaananayuktha namo namo\nParameede...."
-    },
-    "5": {
-      "manglish": "5. Aazhimel nadannone namo namo\nSheshiyattavarkkeesha! Namo namo\nOozhimel varum naadha! Namo namo\nThozhukaiyaay..."
-    },
-    "6": {
-      "manglish": "6. Pesaha bhujichone! Namo namo\nChora neerviyarththone namo namo\nMeryaalabhishiktha namo namo\nMathimaane…"
-    },
-    "7": {
-      "manglish": "7. Swasthikaavidhadehaa namo namo\nDustharakshana sheelaa namo namo\nShasthamasthuthe nithyam namo\n          Namo bahubhooyaal...\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second and third lyric lines begin at the ends of systems 1 and 2. Check the carryovers in the later verses."
 }

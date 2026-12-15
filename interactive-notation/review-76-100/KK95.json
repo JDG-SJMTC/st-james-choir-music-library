@@ -4,15 +4,12 @@
   "malTitle": "പാടുവിൻ സഹജരേ",
   "source": "Paaduvin sahajare! Koodovin kuthukarai\nTheduvin puthiya sangeethangale\n\n1. Paaduvin ponveenhakalheduthu\nSangeethangalh thudangeeduvin\nPaarilillithupoloru rakshakan\nPaapikalkk-aashrayamai\n\n\n\n\n\n-paaduvin…\n\n2. Desham deshamai thejassin suvishesha\nKaahalham muzhkkeeduvin\nYeshuraajan jayikkatte yeriho\nMathilukalh veenhidatte\n\n\n\n\n\n-paaduvin…\n\n3. Omanaputhupulariyil naam ini\nCherum than sannidhiyil\nKomalhamaam thirumukhakaanthiyil\nTheerum santhaapamellaam\n\n\n\n\n-paaduvin…\n\n4. Ee daivam innumennekkum\nNammude daivamallo\nJeevakaalam muzhuvan namme\nNalvazhiyil nadathum\n\n\n\n\n\n-paaduvin…\n\n\n\n\n(M.E. Cherian)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,362 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK95-page-1-system-1.png",
       "width": 910,
-      "height": 777.4172185430464,
-      "image": "../../choir/KK-0095-notation-1.jpg",
-      "lanes": []
+      "height": 328.44370860927154,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              142,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                38
+              ]
+            ],
+            "2": [
+              [
+                0,
+                38
+              ]
+            ],
+            "3": [
+              [
+                0,
+                38
+              ]
+            ],
+            "4": [
+              [
+                0,
+                38
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                142,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                142,
+                882,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                142,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK95-page-1-system-2.png",
+      "width": 910,
+      "height": 140.61810154525386,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              606
+            ],
+            [
+              617,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                39,
+                70
+              ],
+              [
+                75,
+                87
+              ]
+            ],
+            "2": [
+              [
+                39,
+                70
+              ],
+              [
+                207,
+                222
+              ]
+            ],
+            "3": [
+              [
+                39,
+                70
+              ],
+              [
+                342,
+                352
+              ]
+            ],
+            "4": [
+              [
+                39,
+                70
+              ],
+              [
+                472,
+                481
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                606,
+                ""
+              ],
+              [
+                617,
+                883,
+                "ദേശം ദേശമായ്"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                606,
+                ""
+              ],
+              [
+                617,
+                883,
+                "ഓമനപുതു"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                606,
+                ""
+              ],
+              [
+                617,
+                883,
+                "ഈ ദൈവം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK95-page-1-system-3.png",
+      "width": 910,
+      "height": 143.63134657836645,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              670
+            ],
+            [
+              681,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                87,
+                133
+              ],
+              [
+                134,
+                147
+              ]
+            ],
+            "2": [
+              [
+                223,
+                267
+              ],
+              [
+                268,
+                290
+              ]
+            ],
+            "3": [
+              [
+                352,
+                394
+              ],
+              [
+                395,
+                406
+              ]
+            ],
+            "4": [
+              [
+                482,
+                514
+              ],
+              [
+                515,
+                526
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                670,
+                "തേജസ്സിൻ സുവിശേഷ കാഹളം മുഴക്കീടുവിൻ"
+              ],
+              [
+                681,
+                883,
+                "യേശുരാജൻ ജയിക്കട്ടെ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                670,
+                "പുലരിയിൽ നാമിനി ചേരും തൻസന്നിധിയിൽ"
+              ],
+              [
+                681,
+                883,
+                "കോമളമാം"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                670,
+                "ഇന്നുമെന്നേക്കും നമ്മുടെ ദൈവമല്ലോ"
+              ],
+              [
+                681,
+                883,
+                "ജീവകാലം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK95-page-1-system-4.png",
+      "width": 910,
+      "height": 164.72406181015452,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                186
+              ]
+            ],
+            "2": [
+              [
+                291,
+                321
+              ]
+            ],
+            "3": [
+              [
+                407,
+                452
+              ]
+            ],
+            "4": [
+              [
+                527,
+                562
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                882,
+                "യെരിഹോ-മതിലുകൾ വീണിടട്ടെ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                882,
+                "തിരുമുഖകാന്തിയിൽ തീരും സന്താപമെല്ലാം"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                882,
+                "മുഴുവനുമവൻ നമ്മെ നൽവഴിയിൽ നടത്തും"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0095-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paaduvin sahajare! Koodovin kuthukarai\nTheduvin puthiya sangeethangale"
-    },
-    "1": {
-      "manglish": "1. Paaduvin ponveenhakalheduthu\nSangeethangalh thudangeeduvin\nPaarilillithupoloru rakshakan\nPaapikalkk-aashrayamai\n\n\n\n\n\n-paaduvin…"
-    },
-    "2": {
-      "manglish": "2. Desham deshamai thejassin suvishesha\nKaahalham muzhkkeeduvin\nYeshuraajan jayikkatte yeriho\nMathilukalh veenhidatte\n\n\n\n\n\n-paaduvin…"
-    },
-    "3": {
-      "manglish": "3. Omanaputhupulariyil naam ini\nCherum than sannidhiyil\nKomalhamaam thirumukhakaanthiyil\nTheerum santhaapamellaam\n\n\n\n\n-paaduvin…"
-    },
-    "4": {
-      "manglish": "4. Ee daivam innumennekkum\nNammude daivamallo\nJeevakaalam muzhuvan namme\nNalvazhiyil nadathum\n\n\n\n\n\n-paaduvin…\n\n\n\n\n(M.E. Cherian)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Fine divides the opening and verse on system 2. Check the verse carryovers through systems 3 and 4."
 }

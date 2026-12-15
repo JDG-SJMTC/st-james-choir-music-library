@@ -4,15 +4,12 @@
   "malTitle": "പുകഴ്ത്തിൻ യേശുവേ",
   "source": "Pukazhthin yeshuve pukazhtheen\n\nNaam raksha-kane ennum vazhthin\n\nPukazhtheen, pukazhtheen, pukazhtheen,\nVazhthi pukazhtheen\n\n\n\n\n\n-pukazhthin...\n\n1. Yeshuvin raa-jathvam nithyame, aadhipathyam santhathamaame\nSevikku-meyoru santhathi-varnhikkume-yavar-nin-neethi\nVarnhikkum, heenanum yeshuvin nanmayin ormaye\n\n\n-pukazhthin…\n\n2. Kripayum deerkha kshamayum mahaadayayum karunhayumullhon\nNallavan avan ellaavarkkum than pravrithikalhodum ellaam\nVanneedin vannippin yeshuvin snehamaam paade naam\n\n-pukazhthin…\n\n3. Aadyanum anthyanum vannyanum-aadijaatha-num ennum ananyanum\nSathyavum jeevanum maargavum nithyapithaavum ennude durgavum\nVilichon, vishwasthan veendum varunnava-navane\n\n\n-pukazhthin…\n\n4. Paapavum yaathoru shaapavum illini “aaye-rushalemil”\n“Shubhramaam jeevajalanadi-jayikkunnnor pankaam-jeeva vriksham”\nJayippin, irippin, kunjaattin swargasimhaasane\n\n\n\n-pukazhthin...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,351 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK99-page-1-system-1.png",
       "width": 910,
-      "height": 796.1240310077519,
-      "image": "../../choir/KK-0099-notation-1.jpg",
-      "lanes": []
+      "height": 327.51937984496124,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                63
+              ]
+            ],
+            "2": [
+              [
+                0,
+                63
+              ]
+            ],
+            "3": [
+              [
+                0,
+                63
+              ]
+            ],
+            "4": [
+              [
+                0,
+                63
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                879,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                149,
+                879,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                149,
+                879,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK99-page-1-system-2.png",
+      "width": 910,
+      "height": 146.12403100775194,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              133,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                65,
+                123
+              ]
+            ],
+            "2": [
+              [
+                65,
+                123
+              ]
+            ],
+            "3": [
+              [
+                65,
+                123
+              ]
+            ],
+            "4": [
+              [
+                65,
+                123
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                133,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                133,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                133,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK99-page-1-system-3.png",
+      "width": 910,
+      "height": 162.24806201550388,
+      "lanes": [
+        {
+          "name": "First pass",
+          "phraseRegions": [
+            [
+              132,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                148,
+                206
+              ]
+            ],
+            "2": [
+              [
+                326,
+                382
+              ]
+            ],
+            "3": [
+              [
+                508,
+                567
+              ]
+            ],
+            "4": [
+              [
+                695,
+                747
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                132,
+                880,
+                "കൃപയും ദീർഘക്ഷമയും മഹാദയയും കരുണയുമുള്ളോൻ"
+              ]
+            ],
+            "3": [
+              [
+                132,
+                880,
+                "ആദ്യനും അന്ത്യനും വന്ദ്യനും ആദിജാതനും എന്നും അനന്യനും"
+              ]
+            ],
+            "4": [
+              [
+                132,
+                880,
+                "പാപവും യാതൊരു ശാപവും ഇല്ലിനി “ആ യെരുശലേമിൽ”"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second pass",
+          "phraseRegions": [
+            [
+              132,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                207,
+                260
+              ]
+            ],
+            "2": [
+              [
+                383,
+                439
+              ]
+            ],
+            "3": [
+              [
+                568,
+                628
+              ]
+            ],
+            "4": [
+              [
+                748,
+                811
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                132,
+                880,
+                "നല്ലവൻ അവൻ എല്ലാവർക്കും തൻപ്രവൃത്തികളോടും എല്ലാം"
+              ]
+            ],
+            "3": [
+              [
+                132,
+                880,
+                "സത്യവും ജീവനും മാർഗ്ഗവും നിത്യപിതാവും എന്നുടെ ദുർഗ്ഗവും"
+              ]
+            ],
+            "4": [
+              [
+                132,
+                880,
+                "“ശുഭ്രമാം ജീവജലനദി ജയിക്കുന്നോർ പങ്കാം ജീവവൃക്ഷം”"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK99-page-1-system-4.png",
+      "width": 910,
+      "height": 160.2325581395349,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              132,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                261,
+                306
+              ]
+            ],
+            "2": [
+              [
+                440,
+                489
+              ]
+            ],
+            "3": [
+              [
+                629,
+                675
+              ]
+            ],
+            "4": [
+              [
+                812,
+                858
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                132,
+                880,
+                "വന്നീടിൻ വന്നിപ്പിൻ യേശുവിൻ സ്നേഹമാം പാടേ നാം"
+              ]
+            ],
+            "3": [
+              [
+                132,
+                880,
+                "വിളിച്ചോൻ, വിശ്വസ്തൻ വീണ്ടും വരുന്നവനവനേ"
+              ]
+            ],
+            "4": [
+              [
+                132,
+                880,
+                "ജയിപ്പിൻ, ഇരിപ്പിൻ, കുഞ്ഞാട്ടിൻ സ്വർഗ്ഗസിംഹാസനേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0099-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Pukazhthin yeshuve pukazhtheen\n\nNaam raksha-kane ennum vazhthin\n\nPukazhtheen, pukazhtheen, pukazhtheen,\nVazhthi pukazhtheen\n\n\n\n\n\n-pukazhthin..."
-    },
-    "1": {
-      "manglish": "1. Yeshuvin raa-jathvam nithyame, aadhipathyam santhathamaame\nSevikku-meyoru santhathi-varnhikkume-yavar-nin-neethi\nVarnhikkum, heenanum yeshuvin nanmayin ormaye\n\n\n-pukazhthin…"
-    },
-    "2": {
-      "manglish": "2. Kripayum deerkha kshamayum mahaadayayum karunhayumullhon\nNallavan avan ellaavarkkum than pravrithikalhodum ellaam\nVanneedin vannippin yeshuvin snehamaam paade naam\n\n-pukazhthin…"
-    },
-    "3": {
-      "manglish": "3. Aadyanum anthyanum vannyanum-aadijaatha-num ennum ananyanum\nSathyavum jeevanum maargavum nithyapithaavum ennude durgavum\nVilichon, vishwasthan veendum varunnava-navane\n\n\n-pukazhthin…"
-    },
-    "4": {
-      "manglish": "4. Paapavum yaathoru shaapavum illini “aaye-rushalemil”\n“Shubhramaam jeevajalanadi-jayikkunnnor pankaam-jeeva vriksham”\nJayippin, irippin, kunjaattin swargasimhaasane\n\n\n\n-pukazhthin..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts on system 3. Sing its two lyric lines on successive passes, then follow system 4 as printed."
 }
