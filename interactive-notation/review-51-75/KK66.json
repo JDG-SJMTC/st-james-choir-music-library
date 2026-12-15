@@ -1,0 +1,53 @@
+{
+  "song": "KK-0066",
+  "title": "Jeevane En Jeevane Namo Namo",
+  "malTitle": "ജീവനെ എൻ ജീവനെ നമോ നമോ",
+  "source": "Tune: When Johnny comes marching home again\n\nJeevaney en jeevaney namo namo (2)\nPaapikalhkkamithaananda\nPradanaam kripaakara! - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n1. Paapa naasha kaaranha namo namo (2)\nPaarithil naranaayudichu  Paraa paraporulhey! Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n2. Sarvaloka naayaka namo namo (2)\nJeevanatavaril kaninja-Niramaya varada - nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n3. Jeeva jaala paalaka namo namo (2)\nDivya kaanthiyil shobhichandhatha Maattum bhaaskara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n4. Mannavendra saadaram namo namo (2)\nManu kulaththi neevaliya rakshanalkiya daayapara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 779.137168141593,
+      "image": "../../choir/KK-0066-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0066-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Tune: When Johnny comes marching home again\n\nJeevaney en jeevaney namo namo (2)\nPaapikalhkkamithaananda\nPradanaam kripaakara! - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
+    },
+    "1": {
+      "manglish": "1. Paapa naasha kaaranha namo namo (2)\nPaarithil naranaayudichu  Paraa paraporulhey! Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
+    },
+    "2": {
+      "manglish": "2. Sarvaloka naayaka namo namo (2)\nJeevanatavaril kaninja-Niramaya varada - nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
+    },
+    "3": {
+      "manglish": "3. Jeeva jaala paalaka namo namo (2)\nDivya kaanthiyil shobhichandhatha Maattum bhaaskara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa.."
+    },
+    "4": {
+      "manglish": "4. Mannavendra saadaram namo namo (2)\nManu kulaththi neevaliya rakshanalkiya daayapara - Nee\nVaa vaa vaanor vaazhthum naayaka – njangalhil vaa..\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

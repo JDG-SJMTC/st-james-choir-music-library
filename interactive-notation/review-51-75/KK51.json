@@ -1,0 +1,61 @@
+{
+  "song": "KK-0051",
+  "title": "Yeshuvine Sthuthi Nee",
+  "malTitle": "യേശുവിനെ സ്തുതി നീ",
+  "source": "Yeshuvine sthuthi nee en maname!\n\n\nYeshuvine sthuthi nee - kristhu\n\n1. Naashamilla swargavaasiyaam daiva\nNandananaam parameshwaranaaya\n\n-yeshu…\n\n2. Naakabhoo-naraka thriloka-srishtaanara\nDehikalhkkoru navalokamundaakkum\n\n-yeshu…\n\n3. Bethele janichu nasrethale valharnnu\nYerushalemarichchuyir-shreyassodu dharicha\n-yeshu…\n\n4. Paapikalkkarulh tharuvaaniha vasichu\nDeepavazhiye nararkaayiha thelhicha\n\n-yeshu…\n\n5. Bodhicha sakalavum saadhicheedanum\nModichu raksha sambaadicheedanum\n\n-yeshu…\n\n6. Vedavachanapporulh bodhamaavanum\nBaadhaka vairi nipaathanaavaanum\n\n-yeshu…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 916.0264900662252,
+      "image": "../../choir/KK-0051-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0051-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshuvine sthuthi nee en maname!\n\n\nYeshuvine sthuthi nee - kristhu"
+    },
+    "1": {
+      "manglish": "1. Naashamilla swargavaasiyaam daiva\nNandananaam parameshwaranaaya\n\n-yeshu…"
+    },
+    "2": {
+      "manglish": "2. Naakabhoo-naraka thriloka-srishtaanara\nDehikalhkkoru navalokamundaakkum\n\n-yeshu…"
+    },
+    "3": {
+      "manglish": "3. Bethele janichu nasrethale valharnnu\nYerushalemarichchuyir-shreyassodu dharicha\n-yeshu…"
+    },
+    "4": {
+      "manglish": "4. Paapikalkkarulh tharuvaaniha vasichu\nDeepavazhiye nararkaayiha thelhicha\n\n-yeshu…"
+    },
+    "5": {
+      "manglish": "5. Bodhicha sakalavum saadhicheedanum\nModichu raksha sambaadicheedanum\n\n-yeshu…"
+    },
+    "6": {
+      "manglish": "6. Vedavachanapporulh bodhamaavanum\nBaadhaka vairi nipaathanaavaanum\n\n-yeshu…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "song": "KK-0061",
+  "title": "Sthothram Yeshuve",
+  "malTitle": "സ്തോത്രം യേശുവേ",
+  "source": "Sthothram Yeshuvey! Sthothram Yeshuvey! Ninney -\nMaathram nanniyodey ennum Vaazhthi paadum njaan\n\n1. Daasanaamentey\nNaashamakattaan\nNara vèsham aayavatharichcha\nDaiva Jaathaney\n\n-stho...\n\n2. Paapaththinudey\nShaapa shikshayaam\nDaiva kôpatheeyil ventherinja\nJeeva naathaney\n\n-stho...\n\n3. Shathruvaam enney\nNin puthranaakkuvaan\nEnnil chèrththa nin kripaikkanantham\nSthothram Yeshuvey\n-stho...\n\n\n4. Aarththikalh theertha\nKarunhaa samudramey\nNinney sthothram cheivaanenney ennum\npaathranaakkuka\n\n-stho...\n\n5. Jeeva naathaney\nDeva nandana\nNintey jeevanennnil thannathinaai\nSthothram Yeshuvey!\n-stho...\n\n6. Naasha lokaththil\nDaasanaamenney\nSalpra – kaashamaainadaththeedènham\nYeshu naathaney\n\n-stho...\n\n(P.V. Thommi)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 489.22566371681415,
+      "image": "../../choir/KK-0061-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0061-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthothram Yeshuvey! Sthothram Yeshuvey! Ninney -\nMaathram nanniyodey ennum Vaazhthi paadum njaan"
+    },
+    "1": {
+      "manglish": "1. Daasanaamentey\nNaashamakattaan\nNara vèsham aayavatharichcha\nDaiva Jaathaney\n\n-stho..."
+    },
+    "2": {
+      "manglish": "2. Paapaththinudey\nShaapa shikshayaam\nDaiva kôpatheeyil ventherinja\nJeeva naathaney\n\n-stho..."
+    },
+    "3": {
+      "manglish": "3. Shathruvaam enney\nNin puthranaakkuvaan\nEnnil chèrththa nin kripaikkanantham\nSthothram Yeshuvey\n-stho..."
+    },
+    "4": {
+      "manglish": "4. Aarththikalh theertha\nKarunhaa samudramey\nNinney sthothram cheivaanenney ennum\npaathranaakkuka\n\n-stho..."
+    },
+    "5": {
+      "manglish": "5. Jeeva naathaney\nDeva nandana\nNintey jeevanennnil thannathinaai\nSthothram Yeshuvey!\n-stho..."
+    },
+    "6": {
+      "manglish": "6. Naasha lokaththil\nDaasanaamenney\nSalpra – kaashamaainadaththeedènham\nYeshu naathaney\n\n-stho...\n\n(P.V. Thommi)"
+    }
+  }
+}

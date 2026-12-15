@@ -1,0 +1,57 @@
+{
+  "song": "KK-0068",
+  "title": "Paramapithaave Vandanam",
+  "malTitle": "പരമപിതാവേ വന്ദനം",
+  "source": "Paramapithave! Vandanam - paahimaam deva\n\nParamapithaave! Vandanam…\n1. Suraloka senakalhaal - oru maathra ilhavenye\nThirunaamam vaazhtheedunnathorupollettiruneedum\n\n-parama…\n\n2. Sakaleshanaaya ninte - vilayerum vachanathaal\nAkhilam srishticha ninnil abhayam choleedunnaham\n\n-parama...\n\n3. Thiruveda velichamee - nararil prakaashipichu\nParipaalichirunidum - paramonnathanaakunna\n\n\n-parama…\n\n4. Durithavaaridhi neenthi - karakaanhaathuzhalunna\nNarare veendukolhvaanai - thirumakaneththunnoru\n\n-parama…\n\n5. Oruvanum nashikkathe - thirivinennallaippozhum\nArumayodarucheyvaan - paramaathmadaanam cheytha\n\n-parama…\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 779.137168141593,
+      "image": "../../choir/KK-0068-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0068-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paramapithave! Vandanam - paahimaam deva\n\nParamapithaave! Vandanam…"
+    },
+    "1": {
+      "manglish": "1. Suraloka senakalhaal - oru maathra ilhavenye\nThirunaamam vaazhtheedunnathorupollettiruneedum\n\n-parama…"
+    },
+    "2": {
+      "manglish": "2. Sakaleshanaaya ninte - vilayerum vachanathaal\nAkhilam srishticha ninnil abhayam choleedunnaham\n\n-parama..."
+    },
+    "3": {
+      "manglish": "3. Thiruveda velichamee - nararil prakaashipichu\nParipaalichirunidum - paramonnathanaakunna\n\n\n-parama…"
+    },
+    "4": {
+      "manglish": "4. Durithavaaridhi neenthi - karakaanhaathuzhalunna\nNarare veendukolhvaanai - thirumakaneththunnoru\n\n-parama…"
+    },
+    "5": {
+      "manglish": "5. Oruvanum nashikkathe - thirivinennallaippozhum\nArumayodarucheyvaan - paramaathmadaanam cheytha\n\n-parama…\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "song": "KK-0056",
+  "title": "Vandanam Yeshuparaa",
+  "malTitle": "വന്ദനം യേശുപരാ",
+  "source": "Vandanam Yeshu paraa Ninakkennum vandanam Yeshu para\nVandanam cheiyunnu ninnadiyaar thiru naamaththin aadaravaai\n\n1. Innu nin sannidhiyil\nAdiyaarkku vannucheruvathinaay\nThanna nin unnathamaam\nKripakkabhi vandanam cheitheedunney\n\n-vanda...\n\n2. Nin rudhiramathinaal\nPrathishtichcha jeeva puthuvazhiyaay\nNinnadiyaarku Pithaa\nVin sannidhou vannidaamey sathatham.\n\n-vanda...\n\n3. Ithra mahathwamullha\nPadaviyé ppuzhukalhkarulhaan\nPaathrathayethumilla\nNintey kripayethra vichithramaho\n\n\n-vanda...\n\n4. Vaanadootha ganhangal\nManohara gaanangalhaalsathatham\nOonamenyé pukazhthi\nSthuthikkunna vaanavaney ninakku\n\n-vanda...\n\n5. Mannaril mannavan nee\nManukoolaththinnu rakshaakaran nee\nMinnum prabhaavam ullhon\nPithaavinnu sannibhan neeyallayo\n\n\n-vanda...\n\n6. Neeyozhike njangalkku\nSuralokey aarullhu jeevanaadha\nNeeyozhike ihaththil\nMattarumillaagrahippaan paraney\n\n\n-vanda...\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK56-page-1-system-1.png",
+      "width": 910,
+      "height": 327.439293598234,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                52
+              ]
+            ],
+            "2": [
+              [
+                0,
+                52
+              ]
+            ],
+            "3": [
+              [
+                0,
+                52
+              ]
+            ],
+            "4": [
+              [
+                0,
+                52
+              ]
+            ],
+            "5": [
+              [
+                0,
+                52
+              ]
+            ],
+            "6": [
+              [
+                0,
+                52
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                130,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                130,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                130,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                130,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK56-page-1-system-2.png",
+      "width": 910,
+      "height": 148.65342163355407,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                53,
+                112
+              ]
+            ],
+            "2": [
+              [
+                53,
+                112
+              ]
+            ],
+            "3": [
+              [
+                53,
+                112
+              ]
+            ],
+            "4": [
+              [
+                53,
+                112
+              ]
+            ],
+            "5": [
+              [
+                53,
+                112
+              ]
+            ],
+            "6": [
+              [
+                53,
+                112
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                125,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                125,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                125,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                125,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK56-page-1-system-3.png",
+      "width": 910,
+      "height": 142.6269315673289,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                117,
+                168
+              ]
+            ],
+            "2": [
+              [
+                243,
+                300
+              ]
+            ],
+            "3": [
+              [
+                374,
+                423
+              ]
+            ],
+            "4": [
+              [
+                494,
+                547
+              ]
+            ],
+            "5": [
+              [
+                616,
+                672
+              ]
+            ],
+            "6": [
+              [
+                747,
+                799
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                881,
+                "നിൻ രുധിരമതിനാൽ പ്രതിഷ്ഠിച്ച ജീവപുതുവഴിയായ്"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                881,
+                "ഇത്ര മഹത്വമുള്ള പദവിയെ ഇപ്പുഴുക്കൾക്കരുളാൻ"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                881,
+                "വാനദൂതഗണങ്ങൾ മനോഹരഗാനങ്ങളാൽ സതതം"
+              ]
+            ],
+            "5": [
+              [
+                125,
+                881,
+                "മന്നരിൽ മന്നവൻ നീ മനുകുലത്തിന്നു രക്ഷാകരൻ നീ"
+              ]
+            ],
+            "6": [
+              [
+                125,
+                881,
+                "നീയൊഴികെ ഞങ്ങൾക്കു സുരലോകെയാരുള്ളു ജീവനാഥാ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK56-page-1-system-4.png",
+      "width": 910,
+      "height": 160.7064017660044,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              125,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                169,
+                227
+              ]
+            ],
+            "2": [
+              [
+                301,
+                358
+              ]
+            ],
+            "3": [
+              [
+                424,
+                477
+              ]
+            ],
+            "4": [
+              [
+                548,
+                600
+              ]
+            ],
+            "5": [
+              [
+                673,
+                730
+              ]
+            ],
+            "6": [
+              [
+                800,
+                852
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                125,
+                881,
+                "നിന്നടിയാർക്കു പിതാ- വിൻ സന്നിധൗ വന്നിടാമേ സതതം"
+              ]
+            ],
+            "3": [
+              [
+                125,
+                881,
+                "പാത്രതയേതുമില്ല നിന്റെ കൃപയെത്രവിചിത്രമഹോ"
+              ]
+            ],
+            "4": [
+              [
+                125,
+                881,
+                "ഊനമെന്യേ പുകഴ്ത്തി സ്തുതിക്കുന്ന വാനവനേ നിനക്കു"
+              ]
+            ],
+            "5": [
+              [
+                125,
+                881,
+                "മിന്നും പ്രഭാവമുള്ളോൻ പിതാവിനു സന്നിഭൻ നീയല്ലയോ"
+              ]
+            ],
+            "6": [
+              [
+                125,
+                881,
+                "നീയൊഴികെ ഇഹത്തിൽ മറ്റാരുമില്ലാഗ്രഹിപ്പാൻ പരനേ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first two systems carry the opening. The selected verse uses the last two systems."
+}

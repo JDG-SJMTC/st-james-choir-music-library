@@ -1,0 +1,57 @@
+{
+  "song": "KK-0052",
+  "title": "Sthothram Yeshunaathane Manuvelane",
+  "malTitle": "സ്തോത്രം യേശുനാഥനേ മനുവേലനേ",
+  "source": "Sthothram Yeshu naathaney Manuvèlaney! Manuvèlaney! (2)\n\n1. Paathraheena-naakumenney Paarththu nin kayyaalanhachchu\nChèrththukondentey duritham - Theerthu rakshikkenhamey\n-stho...\n\n2. Vinnhilumee - mannhilum nee-Ennapôlaarullhaho!\nUnnathanaakunna Yeshu-Mannavaril mannaney!\n\n\n-stho...\n\n3. Ponnulôkam thannil ninnuvanna jeeva-naathaney!\nEnnapèkshaikkinnu chevithannu kètteedenhamey-\n\n-stho...\n\n4. Paaramazha lôduzhalum Paapiyaamenney vedinju\nDooravey pôyidaruthey Daavidin kumaaraney!\n\n\n-stho...\n\n5. Thaathaney! Ennaathaney ee Paathakar sankèthamey\nNeethiyôdey bhoothalam Vaanhiduvaan varenhamey\n\n-stho...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 495.2654867256637,
+      "image": "../../choir/KK-0052-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0052-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthothram Yeshu naathaney Manuvèlaney! Manuvèlaney! (2)"
+    },
+    "1": {
+      "manglish": "1. Paathraheena-naakumenney Paarththu nin kayyaalanhachchu\nChèrththukondentey duritham - Theerthu rakshikkenhamey\n-stho..."
+    },
+    "2": {
+      "manglish": "2. Vinnhilumee - mannhilum nee-Ennapôlaarullhaho!\nUnnathanaakunna Yeshu-Mannavaril mannaney!\n\n\n-stho..."
+    },
+    "3": {
+      "manglish": "3. Ponnulôkam thannil ninnuvanna jeeva-naathaney!\nEnnapèkshaikkinnu chevithannu kètteedenhamey-\n\n-stho..."
+    },
+    "4": {
+      "manglish": "4. Paaramazha lôduzhalum Paapiyaamenney vedinju\nDooravey pôyidaruthey Daavidin kumaaraney!\n\n\n-stho..."
+    },
+    "5": {
+      "manglish": "5. Thaathaney! Ennaathaney ee Paathakar sankèthamey\nNeethiyôdey bhoothalam Vaanhiduvaan varenhamey\n\n-stho...\n\n\n\n\n\n\n\n\n\n\n\n(Yusthus Youseph)"
+    }
+  }
+}

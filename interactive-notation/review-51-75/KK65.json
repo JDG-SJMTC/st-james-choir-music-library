@@ -1,0 +1,57 @@
+{
+  "song": "KK-0065",
+  "title": "Paramadayaalo Paadam Vandaname",
+  "malTitle": "പരമദയാലോ പാദം വന്ദനമേ",
+  "source": "Paramadayaalo! Paadam vandaname\nPaalayadevaa! Paadam vandaname\n\n1. Paadaaravindame-parane! Gathiye\nPaalayamaam parameshakumaara!-\nPaalayadevaa! Paadam vandaname\n\n2. Lokarakshaakara! Shokanivaaranhaa!\nAakulamaakave pokkum sarveshaa\n\n\n\n\n-paalaya…\n3. Aadhaaramattavarkk-aalambaname!\nAananda daayakane! Manuvela!\n\n\n\n\n\n-paalaya…\n4. Neethiyin sooryane! Karunhaakarane\nAadiyanaadiyen thaathanum neeye\n\n\n\n\n-paalaya…\n5. Thaatha suthaathmane! Parikeerthaname\nPaathamathil panhiyunnaham aamen\n\n\n\n\n-paalaya...\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 788.5997794928335,
+      "image": "../../choir/KK-0065-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0065-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paramadayaalo! Paadam vandaname\nPaalayadevaa! Paadam vandaname"
+    },
+    "1": {
+      "manglish": "1. Paadaaravindame-parane! Gathiye\nPaalayamaam parameshakumaara!-\nPaalayadevaa! Paadam vandaname"
+    },
+    "2": {
+      "manglish": "2. Lokarakshaakara! Shokanivaaranhaa!\nAakulamaakave pokkum sarveshaa\n\n\n\n\n-paalaya…"
+    },
+    "3": {
+      "manglish": "3. Aadhaaramattavarkk-aalambaname!\nAananda daayakane! Manuvela!\n\n\n\n\n\n-paalaya…"
+    },
+    "4": {
+      "manglish": "4. Neethiyin sooryane! Karunhaakarane\nAadiyanaadiyen thaathanum neeye\n\n\n\n\n-paalaya…"
+    },
+    "5": {
+      "manglish": "5. Thaatha suthaathmane! Parikeerthaname\nPaathamathil panhiyunnaham aamen\n\n\n\n\n-paalaya...\n(T.J. Varkey)"
+    }
+  }
+}

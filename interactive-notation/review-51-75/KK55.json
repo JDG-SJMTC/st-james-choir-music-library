@@ -1,0 +1,391 @@
+{
+  "song": "KK-0055",
+  "title": "Yeshumahonnathane Ninakku",
+  "malTitle": "യേശുമഹോന്നതനേ നിനക്കു",
+  "source": "Yeshu mahonnathanay ninakku\nSthothramundaaka enneykkumaamen\n\n1. Neecharaam njangalhey veendiduvaan\nVaana lokam vedinjodivannu\nThaanhunaraakruthi poondathiney\nKaanhuvaan nee kripa cheiyyenhamey\n\n2. Vaanasènaadikalhin sthuthiyum\nAanandamaam swarggabhaagyamathum\nHeenaraayidumee njangalhudey\nOonamakattuvaanaay vedinju\n\n3. Bhoothalam chutti nee sancharichu\nPaapikalheyarikey vilhichu\nNeethiyin maarggamellaam urachu\nVèdana yettavum nee sahichu\n\n4. Paapanivaaranhanaaya ninmèl\nPaapamashevuméttu kondu\nPaapa belikku nin chorachinthi\nPaarinmadhye maraththi marichu\n\n5 Eeyupakaaramentey manassil\nRaappakalorthu ninnodanhanju\nLoka yimbangalhey thallhiduvaan\nNee kripacheika dinam prathimel\n  (T.J. Varkey)",
+  "stanzas": [
+    9,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "9": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK55-page-1-system-1.png",
+      "width": 910,
+      "height": 346.9060773480663,
+      "lanes": [
+        {
+          "name": "First verse pass",
+          "phraseRegions": [
+            [
+              146,
+              857
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                64,
+                98
+              ]
+            ],
+            "2": [
+              [
+                197,
+                226
+              ]
+            ],
+            "3": [
+              [
+                320,
+                353
+              ]
+            ],
+            "4": [
+              [
+                445,
+                472
+              ]
+            ],
+            "5": [
+              [
+                562,
+                588
+              ]
+            ],
+            "9": [
+              [
+                0,
+                27
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                146,
+                857,
+                "നീചരാം ഞങ്ങളെ വീണ്ടിടുവാൻ"
+              ]
+            ],
+            "2": [
+              [
+                146,
+                857,
+                "വാനസേനാദികളിൻ സ്തുതിയും"
+              ]
+            ],
+            "3": [
+              [
+                146,
+                857,
+                "ഭൂതലം ചുറ്റി നീ സഞ്ചരിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                146,
+                857,
+                "പാപനിവാരണനായ നിൻമേൽ"
+              ]
+            ],
+            "5": [
+              [
+                146,
+                857,
+                "ഈയുപകാരമെന്റെ മനസ്സിൽ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second verse pass",
+          "phraseRegions": [
+            [
+              146,
+              857
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                126,
+                157
+              ]
+            ],
+            "2": [
+              [
+                260,
+                288
+              ]
+            ],
+            "3": [
+              [
+                381,
+                412
+              ]
+            ],
+            "4": [
+              [
+                497,
+                527
+              ]
+            ],
+            "5": [
+              [
+                618,
+                649
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                146,
+                857,
+                "താണുനരാകൃതി പൂണ്ടതിനെ"
+              ]
+            ],
+            "2": [
+              [
+                146,
+                857,
+                "ഹീനരായിടുമീ ഞങ്ങളുടെ"
+              ]
+            ],
+            "3": [
+              [
+                146,
+                857,
+                "നീതിയിൻ മാർഗ്ഗമെല്ലാമുറച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                146,
+                857,
+                "പാപബലിക്കു നിൻ ചോര ചിന്തി"
+              ]
+            ],
+            "5": [
+              [
+                146,
+                857,
+                "ലോകയിമ്പങ്ങളെ തള്ളിടുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK55-page-1-system-2.png",
+      "width": 910,
+      "height": 157.86740331491714,
+      "lanes": [
+        {
+          "name": "First verse pass",
+          "phraseRegions": [
+            [
+              145,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                125
+              ]
+            ],
+            "2": [
+              [
+                227,
+                259
+              ]
+            ],
+            "3": [
+              [
+                354,
+                380
+              ]
+            ],
+            "4": [
+              [
+                473,
+                496
+              ]
+            ],
+            "5": [
+              [
+                589,
+                617
+              ]
+            ],
+            "9": [
+              [
+                28,
+                59
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                869,
+                "വാനലോകം വെടിഞ്ഞോടിവന്നു"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                869,
+                "ആനന്ദമാം സ്വർഗ്ഗഭാഗ്യമതും"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                869,
+                "പാപികളെയരികെ വിളിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                869,
+                "പാപമശേഷവുമേറ്റുകൊൺ"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                869,
+                "രാപ്പകലോർത്തു നിന്നോടണഞ്ഞു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Second verse pass",
+          "phraseRegions": [
+            [
+              145,
+              869
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                158,
+                192
+              ]
+            ],
+            "2": [
+              [
+                289,
+                315
+              ]
+            ],
+            "3": [
+              [
+                413,
+                440
+              ]
+            ],
+            "4": [
+              [
+                528,
+                558
+              ]
+            ],
+            "5": [
+              [
+                650,
+                681
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                145,
+                869,
+                "കാണുവാൻ നീ കൃപചെയ്യേണമേ"
+              ]
+            ],
+            "2": [
+              [
+                145,
+                869,
+                "ഊനമകറ്റുവാനായ് വെടിഞ്ഞോ"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                869,
+                "വേദനയേറ്റവും നീ സഹിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                869,
+                "പാരിൻമദ്ധ്യേ മരത്തിൽ മരിച്ചു"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                869,
+                "നീ കൃപ ചെയ്ക ദിനംപ്രതിമേൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. For each numbered verse, sing the upper lyric rows across the two systems, then the lower rows on the repeat."
+}

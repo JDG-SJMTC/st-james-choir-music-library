@@ -1,0 +1,63 @@
+{
+  "song": "KK-0074",
+  "title": "Vaazhthidunnu Vaazhthidunnu",
+  "malTitle": "വാഴ്ത്തിടുന്നു വാഴ്ത്തിടുന്നു",
+  "source": "1. Vaazhthidunnu vaazhthidunnu vazhthidunnu njaan\nEn rakshakaney nanniyodey vaazhthidunnu njaan\n\n2. Maattin thozhuththil piranna maanya suthaney\nHeena vesham eduththa ninney vaazhthidunnu njaan\n\n3. Paathakarkkaai neethi vazhi ôthi thannoney\nPaaridaththil ninney orthu vaazhthidunnu njaan\n\n4. Kurisheduththu malamukhalhil nadannu poyoney\nThrippaadam randum chumbichippolh vaazhthidunnu njaan\n\n5. Kurishilèri marichuyarththu swarggey poyoney\nNithyam jeevikkunnavaney vaazhthidunnu njaan\n\n6. Dootharumaai meghavaahaney varunnoney\nVègam ninné kaanhmathinaai kaaththidunnu njaan\n\n7. Nin varavil munnanhiyil ninnidumey njaan\nVaazhthi vaazhthi ninnidumey nin varavinaai\n\n8. Ennu meghey vannu kaanhaam rakshakaney njaan\nNokki nokki kaaththidunney nin varavinaai",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 641.937984496124,
+      "image": "../../choir/KK-0074-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0074-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Vaazhthidunnu vaazhthidunnu vazhthidunnu njaan\nEn rakshakaney nanniyodey vaazhthidunnu njaan"
+    },
+    "2": {
+      "manglish": "2. Maattin thozhuththil piranna maanya suthaney\nHeena vesham eduththa ninney vaazhthidunnu njaan"
+    },
+    "3": {
+      "manglish": "3. Paathakarkkaai neethi vazhi ôthi thannoney\nPaaridaththil ninney orthu vaazhthidunnu njaan"
+    },
+    "4": {
+      "manglish": "4. Kurisheduththu malamukhalhil nadannu poyoney\nThrippaadam randum chumbichippolh vaazhthidunnu njaan"
+    },
+    "5": {
+      "manglish": "5. Kurishilèri marichuyarththu swarggey poyoney\nNithyam jeevikkunnavaney vaazhthidunnu njaan"
+    },
+    "6": {
+      "manglish": "6. Dootharumaai meghavaahaney varunnoney\nVègam ninné kaanhmathinaai kaaththidunnu njaan"
+    },
+    "7": {
+      "manglish": "7. Nin varavil munnanhiyil ninnidumey njaan\nVaazhthi vaazhthi ninnidumey nin varavinaai"
+    },
+    "8": {
+      "manglish": "8. Ennu meghey vannu kaanhaam rakshakaney njaan\nNokki nokki kaaththidunney nin varavinaai"
+    }
+  }
+}

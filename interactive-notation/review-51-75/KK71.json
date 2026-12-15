@@ -1,0 +1,57 @@
+{
+  "song": "KK-0071",
+  "title": "Vandanam Vandanam Naathaa",
+  "malTitle": "വന്ദനം വന്ദനം നാഥാ",
+  "source": "Vandanam Vandanam naadha!\nNinte rakhshaykai\n\n- vandanam\n\n1. Unnathathil ninnum enne prathi\nMannil vanna naadhane\n-vandanam…\n\n2. Nanniyode innu ninte daasan\nVannikunne mannane\n-vandanam…\n\n3. Shathruvaaya enneyorthu ninte\nPuthranaakki theerthathaal  -vandanam…\n\n4. Ente naamam jeevapusthakathil\nCherthathine orthitha\n-vandanam…\n\n5. Enthumodam ente andarange\nSanthatham vilaseedunnu\n-vandanam...\n\n\n\n\n(P.V. Thommi)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 887.8539823008849,
+      "image": "../../choir/KK-0071-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0071-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Vandanam Vandanam naadha!\nNinte rakhshaykai\n\n- vandanam"
+    },
+    "1": {
+      "manglish": "1. Unnathathil ninnum enne prathi\nMannil vanna naadhane\n-vandanam…"
+    },
+    "2": {
+      "manglish": "2. Nanniyode innu ninte daasan\nVannikunne mannane\n-vandanam…"
+    },
+    "3": {
+      "manglish": "3. Shathruvaaya enneyorthu ninte\nPuthranaakki theerthathaal  -vandanam…"
+    },
+    "4": {
+      "manglish": "4. Ente naamam jeevapusthakathil\nCherthathine orthitha\n-vandanam…"
+    },
+    "5": {
+      "manglish": "5. Enthumodam ente andarange\nSanthatham vilaseedunnu\n-vandanam...\n\n\n\n\n(P.V. Thommi)"
+    }
+  }
+}

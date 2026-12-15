@@ -1,0 +1,63 @@
+{
+  "song": "KK-0067",
+  "title": "Ennodulla Nin Sarvva",
+  "malTitle": "എന്നോടുള്ള നിൻ സർവ്വ",
+  "source": "1. Ennodullha Nin sarvva Nanmakalhkaayi njaan\nEnthu cheyyendu Ninak Yeshuparaa - ippolh\nEnthu cheyyendu Ninak Yeshuparaa\n\n2. Nanni kondentey ullham Nanney nirayunna\nSannaahamodey sthuthi paadidunnen – Deva\nSannaahamodey sthuthi paadidunnen\n\n3. Paapaththil ninnu enney  kôriyeduppaanaai\nShaapa shikshakalhetta Dèvaathamaja – mahaa\nShaapa shikshakalhetta Dèvaathamaja\n\n4. Enney anpodu dinam Thorum nadaththunna\nPonnidayan anantham vandanamey – entey\nPonnidayan anantham vandanamey\n\n5. Anthyam vareyummenney Kaaval cheitheeduvaan\nAnthikeyullha mahal shakthi neeyé – Naatha\nAnthikeyullha mahal shakthi neeyé\n\n6. Thaathan sannidhiyilen  Pèrkku sadaa paksha\nVaadam cheyyunna mama jeevanaatha – paksha\nVaadam cheyyunna mama jeevanaatha\n\n7. Kuttam koodaathey enney Thejassin munbaakey\nMuttum niruththaankazhivullhavaney – enney\nMuttum niruththan kazhivullhavaney\n\n8. Mannidaththil adiyan Jeevikkum naalhennum\nVandanam cheyyun thiru naamaththinu – Devaa\nVandanam cheyyun Thiru naamaththinu\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 634.090407938258,
+      "image": "../../choir/KK-0067-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0067-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Ennodullha Nin sarvva Nanmakalhkaayi njaan\nEnthu cheyyendu Ninak Yeshuparaa - ippolh\nEnthu cheyyendu Ninak Yeshuparaa"
+    },
+    "2": {
+      "manglish": "2. Nanni kondentey ullham Nanney nirayunna\nSannaahamodey sthuthi paadidunnen – Deva\nSannaahamodey sthuthi paadidunnen"
+    },
+    "3": {
+      "manglish": "3. Paapaththil ninnu enney  kôriyeduppaanaai\nShaapa shikshakalhetta Dèvaathamaja – mahaa\nShaapa shikshakalhetta Dèvaathamaja"
+    },
+    "4": {
+      "manglish": "4. Enney anpodu dinam Thorum nadaththunna\nPonnidayan anantham vandanamey – entey\nPonnidayan anantham vandanamey"
+    },
+    "5": {
+      "manglish": "5. Anthyam vareyummenney Kaaval cheitheeduvaan\nAnthikeyullha mahal shakthi neeyé – Naatha\nAnthikeyullha mahal shakthi neeyé"
+    },
+    "6": {
+      "manglish": "6. Thaathan sannidhiyilen  Pèrkku sadaa paksha\nVaadam cheyyunna mama jeevanaatha – paksha\nVaadam cheyyunna mama jeevanaatha"
+    },
+    "7": {
+      "manglish": "7. Kuttam koodaathey enney Thejassin munbaakey\nMuttum niruththaankazhivullhavaney – enney\nMuttum niruththan kazhivullhavaney"
+    },
+    "8": {
+      "manglish": "8. Mannidaththil adiyan Jeevikkum naalhennum\nVandanam cheyyun thiru naamaththinu – Devaa\nVandanam cheyyun Thiru naamaththinu\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
+    }
+  }
+}

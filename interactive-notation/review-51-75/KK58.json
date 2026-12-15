@@ -1,0 +1,73 @@
+{
+  "song": "KK-0058",
+  "title": "Sthothram Sree Manuvelane",
+  "malTitle": "സ്തോത്രം ശ്രീ മനുവേലനേ",
+  "source": "Sthothram shree manuvelane!\n\nMama jeevane! Maheshane!\n\n1. Paarthalaththil - parishrayamaai\nPaaril vanna naadhane!\nMama jeevane! Maheshane!  -sthothram…\n\n2. Aadipithaa-vothiyathaam\nAadi veda naadame!\nMama jeevane! Maheshane!  -sthothram…\n\n3. Maanavasammanithane!\nMaananeeya roopane!\nMama jeevane! Maheshane!  -sthothram…\n\n4. Saadaramo - doothaganam\nGeetham paadi vaazhtheedum\nMama jeevane! Maheshane!  -sthothram…\n\n5. Jeevakrupaa - jalam choriyum\nJeevasaara meghame\nMama jeevane! Maheshane!  -sthothram…\n\n6. Swantha raktham chinthiyenne\nHantha veendeduththathaal\nMama jeevane! Maheshane!  -sthothram…\n\n7. Marthyajanaam bhrithyanu nin\nNithya jeevanekiya\nMama jeevane! Maheshane!  -sthothram…\n\n8. Raajasuthaa! Poojithane!\nRaaja raajaneshuve!\nMama jeevane! Maheshane!  -sthothram…\n\n9. Thaavakamaam - naamamaho\nBhaavaneeyamaam sadaa\nMama jeevane! Maheshane!  -sthothram…\n\n(K.V. Simon)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 632.1681415929204,
+      "image": "../../choir/KK-0058-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0058-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthothram shree manuvelane!\n\nMama jeevane! Maheshane!"
+    },
+    "1": {
+      "manglish": "1. Paarthalaththil - parishrayamaai\nPaaril vanna naadhane!\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "2": {
+      "manglish": "2. Aadipithaa-vothiyathaam\nAadi veda naadame!\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "3": {
+      "manglish": "3. Maanavasammanithane!\nMaananeeya roopane!\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "4": {
+      "manglish": "4. Saadaramo - doothaganam\nGeetham paadi vaazhtheedum\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "5": {
+      "manglish": "5. Jeevakrupaa - jalam choriyum\nJeevasaara meghame\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "6": {
+      "manglish": "6. Swantha raktham chinthiyenne\nHantha veendeduththathaal\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "7": {
+      "manglish": "7. Marthyajanaam bhrithyanu nin\nNithya jeevanekiya\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "8": {
+      "manglish": "8. Raajasuthaa! Poojithane!\nRaaja raajaneshuve!\nMama jeevane! Maheshane!  -sthothram…"
+    },
+    "9": {
+      "manglish": "9. Thaavakamaam - naamamaho\nBhaavaneeyamaam sadaa\nMama jeevane! Maheshane!  -sthothram…\n\n(K.V. Simon)"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "song": "KK-0059",
+  "title": "Sthothram Cheyyum Njaanennum",
+  "malTitle": "സ്തോത്രം ചെയ്യും ഞാനെന്നും",
+  "source": "Sthothram cheyyum njan ennum rakshithaave\nMaathram vaazhthum njaanennum\n\n\n\nPaathramallathulhlha chelhlhaamadiyane\nPaarthivane! Ninkal chertha kripakkayi\n-sthothram…\n\n1. Mannavan daaveedin suthane!\nVannudicha mannanaam maanuvelaa (3)\nSannaahamodennum Sannidhou paaduvaan\nUnnathane! Enne Ninnilai kaakkenham\n\n\n\n\n-sthothram…\n\n2. Athishayamulhlhavane!\nAthiratta anugraha vaaridhiye (3)\nAdhipanaam yeshuve! Akhilesha nandanaa!\nAkhilarh naayakane! Akhilaanda karthaave!\n\n\n\n\n\n-sthothram…\n\n3. Adiyaane veendavane!\nAdimaye modiyil theerthavane (3)\nJadathil kudikollhum  Adiyaane ninnude\nKodikkeezhil naalhthorhum jayathode kaakkenham\n\n\n\n\n\n-sthothram...\n\n\n                (Mullassheri John Easow)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 828.5524861878453,
+      "image": "../../choir/KK-0059-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 757.1602209944751,
+      "image": "../../choir/KK-0059-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0059-malayalam-1.jpg",
+    "../../choir/KK-0059-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthothram cheyyum njan ennum rakshithaave\nMaathram vaazhthum njaanennum\n\n\n\nPaathramallathulhlha chelhlhaamadiyane\nPaarthivane! Ninkal chertha kripakkayi\n-sthothram…"
+    },
+    "1": {
+      "manglish": "1. Mannavan daaveedin suthane!\nVannudicha mannanaam maanuvelaa (3)\nSannaahamodennum Sannidhou paaduvaan\nUnnathane! Enne Ninnilai kaakkenham\n\n\n\n\n-sthothram…"
+    },
+    "2": {
+      "manglish": "2. Athishayamulhlhavane!\nAthiratta anugraha vaaridhiye (3)\nAdhipanaam yeshuve! Akhilesha nandanaa!\nAkhilarh naayakane! Akhilaanda karthaave!\n\n\n\n\n\n-sthothram…"
+    },
+    "3": {
+      "manglish": "3. Adiyaane veendavane!\nAdimaye modiyil theerthavane (3)\nJadathil kudikollhum  Adiyaane ninnude\nKodikkeezhil naalhthorhum jayathode kaakkenham\n\n\n\n\n\n-sthothram...\n\n\n                (Mullassheri John Easow)"
+    }
+  }
+}

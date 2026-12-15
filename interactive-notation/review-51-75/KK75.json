@@ -1,0 +1,71 @@
+{
+  "song": "KK-0075",
+  "title": "Sarvvaloka Srushtaavaakum",
+  "malTitle": "സർവ്വലോക സൃഷ്ടാവാകും",
+  "source": "1. Sarva loka srishtaavaakum sarvvaththinum Naathaa!\nSarva srishtikalhum vaazhthi vandikkum Maheshaa!\n\nVaazhththidunnu vaazhthidunnu nanniyodadiyaar\nKeerthikkunnu ghoshikkunnu aarththumôdamodey\n\n2. Ennhamillaa doothasangham vaazhthidunna Devaa\nKherbikalhum sraafikalhum pukazhththum Mahesha!\n\n-vaazhththidunnu…\n\n\n3. Vaanam bhoomi soorya Chandra nakshathraadikalhey\nMaanamaai chamachcha Deva! Naathaney! Mahesha!\n\n-vaazhththidunnu…\n\n\n4. Jeevanullha sarvaththinum bhakshanham nalkunna\nJeevanaathaa Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…\n\n5. Vriksha sasyaadikalhkkellaam bhangiyey nalkunna\nAkshayanaam Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…\n\n\n6. Gambheeradhwanam muzhukum vanpichcha samudram\nSaambratham Nin vaakkinangu keezhppedum Mahesha!\n-vaazhththidunnu…\n\n\n7. Oottamaayadikkum kodunkaattineyum Thantey\nShreshta karam thannil vahichchidunna Mahesha!\n\n-vaazhththidunnu…\n\n\n\n\n\n\n\n\n\n\n\n\n\n8. Dushtaraakum janangalhkkum neethiyullhavarkkum\nVrishtiyum veyilum nalkum unnathaa! Mahesha!\n\n\n-vaazhththidunnu…\n\n9. Swargaththilum bhoomiyilum sarvva lokangalhilum\nSthothraththinu yogyanaaya keerthimaan Mahesha!\n\n-vaazhththidunnu…\n\n\n10. Moovulakam Nintey paadam thannil vanhangeedum\nNin mahathwam velhippedum aa dinam Mahesha!\n\n-vaazhththidunnu…",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 561.0828729281768,
+      "image": "../../choir/KK-0075-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0075-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Sarva loka srishtaavaakum sarvvaththinum Naathaa!\nSarva srishtikalhum vaazhthi vandikkum Maheshaa!\n\nVaazhththidunnu vaazhthidunnu nanniyodadiyaar\nKeerthikkunnu ghoshikkunnu aarththumôdamodey"
+    },
+    "2": {
+      "manglish": "2. Ennhamillaa doothasangham vaazhthidunna Devaa\nKherbikalhum sraafikalhum pukazhththum Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "3": {
+      "manglish": "3. Vaanam bhoomi soorya Chandra nakshathraadikalhey\nMaanamaai chamachcha Deva! Naathaney! Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "4": {
+      "manglish": "4. Jeevanullha sarvaththinum bhakshanham nalkunna\nJeevanaathaa Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "5": {
+      "manglish": "5. Vriksha sasyaadikalhkkellaam bhangiyey nalkunna\nAkshayanaam Deva Deva! Paahimaam Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "6": {
+      "manglish": "6. Gambheeradhwanam muzhukum vanpichcha samudram\nSaambratham Nin vaakkinangu keezhppedum Mahesha!\n-vaazhththidunnu…"
+    },
+    "7": {
+      "manglish": "7. Oottamaayadikkum kodunkaattineyum Thantey\nShreshta karam thannil vahichchidunna Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "8": {
+      "manglish": "8. Dushtaraakum janangalhkkum neethiyullhavarkkum\nVrishtiyum veyilum nalkum unnathaa! Mahesha!\n\n\n-vaazhththidunnu…"
+    },
+    "9": {
+      "manglish": "9. Swargaththilum bhoomiyilum sarvva lokangalhilum\nSthothraththinu yogyanaaya keerthimaan Mahesha!\n\n-vaazhththidunnu…"
+    },
+    "10": {
+      "manglish": "10. Moovulakam Nintey paadam thannil vanhangeedum\nNin mahathwam velhippedum aa dinam Mahesha!\n\n-vaazhththidunnu…"
+    }
+  }
+}

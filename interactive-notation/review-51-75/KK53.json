@@ -1,0 +1,61 @@
+{
+  "song": "KK-0053",
+  "title": "Sreeyeshudevaa Sthuthi Ninakku",
+  "malTitle": "ശ്രീയേശുദേവാ സ്തുതി നിനക്കു",
+  "source": "Shreeyeshu devaa! Sthuthi ninakku - athi-\n\n\nPreethiyodanudinam cheytheeduven\n1. Nithyavum doothaganhaadikalhaal bahu\nBhakthipoorvam sthuthi labhicheedunna\n\n-shree…\n\n2. Maanava vesham vannu dharichu apa-\nMaanam enikkayi sahichavanaam\n\n\n-shree…\n\n3. En duritham nimitham ninthiru ninham\nChinthi vanduritham ettavanaam\n\n\n-shree…\n\n4. Mrithyuve jayichathi-ghoshaththode - swarge\nShakthiyodakam pookku vasichcheedunna\n-shree…\n\n5. Annavasthraadikalh nalki enum - enne\nNanne sookshichu paripaalikkunna\n\n-shree…\n\n6. Rakshakaa! Thirunaamam keerthichidaan - enmel\nPakshamodarulka aashissukalh\n\n\n-shree...\n\n\n\n\n\n\n\n\n\n\n(Daveed Issahak)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 489.22566371681415,
+      "image": "../../choir/KK-0053-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0053-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Shreeyeshu devaa! Sthuthi ninakku - athi-\n\n\nPreethiyodanudinam cheytheeduven"
+    },
+    "1": {
+      "manglish": "1. Nithyavum doothaganhaadikalhaal bahu\nBhakthipoorvam sthuthi labhicheedunna\n\n-shree…"
+    },
+    "2": {
+      "manglish": "2. Maanava vesham vannu dharichu apa-\nMaanam enikkayi sahichavanaam\n\n\n-shree…"
+    },
+    "3": {
+      "manglish": "3. En duritham nimitham ninthiru ninham\nChinthi vanduritham ettavanaam\n\n\n-shree…"
+    },
+    "4": {
+      "manglish": "4. Mrithyuve jayichathi-ghoshaththode - swarge\nShakthiyodakam pookku vasichcheedunna\n-shree…"
+    },
+    "5": {
+      "manglish": "5. Annavasthraadikalh nalki enum - enne\nNanne sookshichu paripaalikkunna\n\n-shree…"
+    },
+    "6": {
+      "manglish": "6. Rakshakaa! Thirunaamam keerthichidaan - enmel\nPakshamodarulka aashissukalh\n\n\n-shree...\n\n\n\n\n\n\n\n\n\n\n(Daveed Issahak)"
+    }
+  }
+}

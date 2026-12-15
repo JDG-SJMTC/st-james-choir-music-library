@@ -1,0 +1,53 @@
+{
+  "song": "KK-0072",
+  "title": "Manuvelaa Ninakku Vandanam",
+  "malTitle": "മനുവേലാ നിനക്കു വന്ദനം",
+  "source": "Manuvelaa ninakku vandanam anantha keerthanam parane!\n\n\nKaninju nin manamurukienne nin kamaniyakkiyathorthu\n- manuvela…\n\n1. Orikkalum ninne pirinjirippathinenikku sangathiyaruthe ninte\nThirumukham kandenn-akamalaralinjeedunnu neethiyin kathire!\n\n-manuvela…\n\n2. Maranhavishathe ruchicha neeyenne maranhathilninnu vidarthi ninte\nParamaneethiyin avakaasham thannittamara lokathil kadathi\n\n-manuvela…\n\n3. Ethiriyin nukaththadiyodichenikathi swathanthratha nalki - ninte\nPuthu manassine dharichu santhatham vasippan vathichathorthu\n-manuvela…\n\n4. Karunha niranja karathaalenne nin karalhinodettamanhachu - nithyam\nAriganhangalhin sharanirakalhe akatti ashleshichidunnu\n\n\n-manuvela…\n\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 489.22566371681415,
+      "image": "../../choir/KK-0072-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0072-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Manuvelaa ninakku vandanam anantha keerthanam parane!\n\n\nKaninju nin manamurukienne nin kamaniyakkiyathorthu\n- manuvela…"
+    },
+    "1": {
+      "manglish": "1. Orikkalum ninne pirinjirippathinenikku sangathiyaruthe ninte\nThirumukham kandenn-akamalaralinjeedunnu neethiyin kathire!\n\n-manuvela…"
+    },
+    "2": {
+      "manglish": "2. Maranhavishathe ruchicha neeyenne maranhathilninnu vidarthi ninte\nParamaneethiyin avakaasham thannittamara lokathil kadathi\n\n-manuvela…"
+    },
+    "3": {
+      "manglish": "3. Ethiriyin nukaththadiyodichenikathi swathanthratha nalki - ninte\nPuthu manassine dharichu santhatham vasippan vathichathorthu\n-manuvela…"
+    },
+    "4": {
+      "manglish": "4. Karunha niranja karathaalenne nin karalhinodettamanhachu - nithyam\nAriganhangalhin sharanirakalhe akatti ashleshichidunnu\n\n\n-manuvela…\n\n\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

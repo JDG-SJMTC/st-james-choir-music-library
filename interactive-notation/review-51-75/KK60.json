@@ -1,0 +1,57 @@
+{
+  "song": "KK-0060",
+  "title": "Sthothramenneshupara",
+  "malTitle": "സ്തോത്രമെന്നേശുപരാ",
+  "source": "Sthothram enneshu paraa!\nNin naamathe\nMaathram  pukazhthunnu njaan\n\n1.Aarthikalh theerthenne\ncherthiduvaanayi\nPaarthalam thannil vanna Karthavine -\nMaathram pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n2. Jeevane nee eni-\nkkai vedinjennude\nJeevane veendathine ninachu –\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n3. Paavanaloke en\njeevaneyum kondu\nRaappakal vaanhidunna Sarvesha!\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n4. Jeevane neeyennil\nraappakal nalki nin\nAaviyaal kaathidunna Kripaalo\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…\n5. Thaatha suthaathmana-\nnaarathavum sthuthi\nneethiyin suryane! Nee\nprakaashamai vaanhidukennil sadaa\n\n\n-sthothram...\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 923.0718232044198,
+      "image": "../../choir/KK-0060-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0060-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Sthothram enneshu paraa!\nNin naamathe\nMaathram  pukazhthunnu njaan"
+    },
+    "1": {
+      "manglish": "1.Aarthikalh theerthenne\ncherthiduvaanayi\nPaarthalam thannil vanna Karthavine -\nMaathram pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
+    },
+    "2": {
+      "manglish": "2. Jeevane nee eni-\nkkai vedinjennude\nJeevane veendathine ninachu –\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
+    },
+    "3": {
+      "manglish": "3. Paavanaloke en\njeevaneyum kondu\nRaappakal vaanhidunna Sarvesha!\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
+    },
+    "4": {
+      "manglish": "4. Jeevane neeyennil\nraappakal nalki nin\nAaviyaal kaathidunna Kripaalo\nNin naamam pukazhthunnu njan\n\n\n\n\n\n-sthothram…"
+    },
+    "5": {
+      "manglish": "5. Thaatha suthaathmana-\nnaarathavum sthuthi\nneethiyin suryane! Nee\nprakaashamai vaanhidukennil sadaa\n\n\n-sthothram...\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

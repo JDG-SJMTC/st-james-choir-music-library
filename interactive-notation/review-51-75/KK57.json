@@ -1,0 +1,578 @@
+{
+  "song": "KK-0057",
+  "title": "Karthaavine Naam Sthuthikka",
+  "malTitle": "കർത്താവിനെ നാം സ്തുതിക്ക",
+  "source": "Tune: I feel like singing\n1. Karthaaviney naam sthuthikka\nHey! Daivamakkalhey\nSanthoshaththil naam arpikka\nSthothraththin beliyé\nNaam sthothram sthothram Sthothram kazhikka\nSthothram sthothram naam sthrothram kazhikka\n\n2. Vishuddha sneha bandhaththaal\nOrey shareeramaai\nNaam chèrkkappettath- aakayaal\nChèruvin sthuthikkaai\n\n\n\n-naam...\n\n3. Pithaavu èkajaathanay\nNamukku thannallo\nHaa snèhaththin agaathamey\nNinney aaraayamo?\n\n\n\n-naam...\n\n\n\n\n\n\n\n\n\n\n4. Naam priyapetta makkalhaai\nVilhichchapèkshippaan\nThan aathmaavey achchaaramaai\nNamukku nalki thaan\n\n\n\n-naam...\n\n5. Ethen thôttam polithaa ôr\nThan vachangalhaam\nVishishta phalam sarvvadaa\nIshtam pol bhakshikkaam\n\n\n\n-naam...\n\n6. Ee lokaththin chinthaakulam\nDaivaashritharkkilla\nThan paithangalhin aavashyam\nThaan karuthum sadaa\n\n\n\n-naam...\n\n7. Karththaavin naamam nimiththam\nAneka kashtavum\nNèridumbozhum dhanyar naam\nIlloru nashtavum\n\n\n\n\n-naam...\n\n8. Ee vithakkunna kaalam naam\nChilappolh karayum\nPithaavo kannhuneerellaam\nthudachchukalhayum\n\n\n\n-naam...\n\n9. Than nithya raajyam nalkuvaan\nPithaavi nishtamaai\nThan mukhaththin munbaakey thaan\nNirththum than sthuthikkaai\n\n\n-naam...\n\n\n\n\n\n\n\n\n\n(V. Nagal)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK57-page-1-system-1.png",
+      "width": 910,
+      "height": 456.99124726477027,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                29,
+                77
+              ]
+            ],
+            "2": [
+              [
+                222,
+                269
+              ]
+            ],
+            "3": [
+              [
+                339,
+                378
+              ]
+            ],
+            "4": [
+              [
+                449,
+                497
+              ]
+            ],
+            "5": [
+              [
+                564,
+                608
+              ]
+            ],
+            "6": [
+              [
+                676,
+                724
+              ]
+            ],
+            "7": [
+              [
+                791,
+                837
+              ]
+            ],
+            "8": [
+              [
+                899,
+                944
+              ]
+            ],
+            "9": [
+              [
+                1006,
+                1055
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                879,
+                "വിശുദ്ധ സ്നേഹബന്ധത്താൽ ഒരേശരീരമായ്"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                879,
+                "പിതാവു ഏകജാതനെ നമുക്കു തന്നല്ലോ"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                879,
+                "നാം പ്രിയപ്പെട്ട മക്കളായ് വിളിച്ചപേക്ഷിപ്പാൻ"
+              ]
+            ],
+            "5": [
+              [
+                116,
+                879,
+                "ഏദെൻ തോട്ടംപോലിതാ ഓർ തൻ വചനങ്ങളാം"
+              ]
+            ],
+            "6": [
+              [
+                116,
+                879,
+                "ഈലോകത്തിൻ ചിന്താകുലം ദൈവാശ്രിതർക്കില്ലാ"
+              ]
+            ],
+            "7": [
+              [
+                116,
+                879,
+                "കർത്താവിൻ നാമം നിമിത്തം അനേക കഷ്ടവും"
+              ]
+            ],
+            "8": [
+              [
+                116,
+                879,
+                "ഈ വിതയ്ക്കുന്ന കാലം നാം ചിലപ്പോൾ കരയും"
+              ]
+            ],
+            "9": [
+              [
+                116,
+                879,
+                "തൻ നിത്യരാജ്യം നൽകുവാൻ പിതാവിനിഷ്ടമായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK57-page-1-system-2.png",
+      "width": 910,
+      "height": 282.7571115973742,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              88,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                78,
+                128
+              ]
+            ],
+            "2": [
+              [
+                270,
+                322
+              ]
+            ],
+            "3": [
+              [
+                379,
+                423
+              ]
+            ],
+            "4": [
+              [
+                498,
+                547
+              ]
+            ],
+            "5": [
+              [
+                609,
+                659
+              ]
+            ],
+            "6": [
+              [
+                725,
+                774
+              ]
+            ],
+            "7": [
+              [
+                838,
+                881
+              ]
+            ],
+            "8": [
+              [
+                945,
+                989
+              ]
+            ],
+            "9": [
+              [
+                1056,
+                1116
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                88,
+                877,
+                "നാം ചേർക്കപ്പെട്ടതാകയാൽ ചേരുവിൻ സ്തുതിക്കായ്"
+              ]
+            ],
+            "3": [
+              [
+                88,
+                877,
+                "ഹാ സ്നേഹത്തിൻ അഗാധമേ! നിന്നെ ആരായാമോ?"
+              ]
+            ],
+            "4": [
+              [
+                88,
+                877,
+                "തൻ ആത്മാവെ അച്ചാരമായ് നമുക്കു നൽകി താൻ"
+              ]
+            ],
+            "5": [
+              [
+                88,
+                877,
+                "വിശിഷ്ട ഫലം സർവ്വദാ ഇഷ്ടംപോൽ ഭക്ഷിക്കാം"
+              ]
+            ],
+            "6": [
+              [
+                88,
+                877,
+                "തൻപൈതങ്ങളിൻ ആവശ്യം താൻ കരുതും സദാ"
+              ]
+            ],
+            "7": [
+              [
+                88,
+                877,
+                "നേരിടുമ്പോഴും ധന്യർ നാം ഇല്ലൊരു നഷ്ടവും"
+              ]
+            ],
+            "8": [
+              [
+                88,
+                877,
+                "പിതാവോ കണ്ണുനീരെല്ലാം തുടച്ചുകളയും"
+              ]
+            ],
+            "9": [
+              [
+                88,
+                877,
+                "തൻ മുഖത്തിൻ മുമ്പാകെ താൻ നിർത്തും തൻ സ്തുതിക്കായ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK57-page-1-system-3.png",
+      "width": 910,
+      "height": 322.582056892779,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              87,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                129,
+                172
+              ]
+            ],
+            "2": [
+              [
+                129,
+                172
+              ]
+            ],
+            "3": [
+              [
+                129,
+                172
+              ]
+            ],
+            "4": [
+              [
+                129,
+                172
+              ]
+            ],
+            "5": [
+              [
+                129,
+                172
+              ]
+            ],
+            "6": [
+              [
+                129,
+                172
+              ]
+            ],
+            "7": [
+              [
+                129,
+                172
+              ]
+            ],
+            "8": [
+              [
+                129,
+                172
+              ]
+            ],
+            "9": [
+              [
+                129,
+                172
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                87,
+                878,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK57-page-1-system-4.png",
+      "width": 910,
+      "height": 358.42450765864334,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              87,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                173,
+                217
+              ]
+            ],
+            "2": [
+              [
+                173,
+                217
+              ]
+            ],
+            "3": [
+              [
+                173,
+                217
+              ]
+            ],
+            "4": [
+              [
+                173,
+                217
+              ]
+            ],
+            "5": [
+              [
+                173,
+                217
+              ]
+            ],
+            "6": [
+              [
+                173,
+                217
+              ]
+            ],
+            "7": [
+              [
+                173,
+                217
+              ]
+            ],
+            "8": [
+              [
+                173,
+                217
+              ]
+            ],
+            "9": [
+              [
+                173,
+                217
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                87,
+                877,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first two systems carry the selected verse. The last two carry the shared chorus."
+}

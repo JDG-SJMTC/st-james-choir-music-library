@@ -1,0 +1,75 @@
+{
+  "song": "KK-0062",
+  "title": "Yeshunaathaa Nin Krupaykkaay",
+  "malTitle": "യേശുനാഥാ നിൻ കൃപയ്ക്കായ്",
+  "source": "Yeshunaadha! Nin Kripaykkai Sthothramennekkum\n\n\n\n\nEeshane nin naamamente kleshamakattum\n - yeshu…\n1. Naashamayanayorennil\nJeevanarulhaan - van\nKrooshine vahichapa-\nMaanam sahicho...ru\n-yeshu…\n\n2. Paavanamaam neethiyil njaa-\nNennumirippan - ninte\nJeevaniloramshameni-\nKkekiyathaal\n\n-yeshu…\n\n3. Nin hridayam thannilenne\nMunkurhichappolh\nEn jananam thanneyum njaa-\nnennarhinjille\n\n-yeshu…\n\n4. Than jadashareeramaranham\nNimitham nee\nNin pithaavodennenira-\nppichathumoolam\n\n-yeshu…\n\n5. Ethrakaalam ninkripaye\nVyardhamaakki njaan\nAthra naalhumandhakaaram\nThannilirunnen\n\n-yeshu…\n\n6. Jeevalathayaaya ninnil\nNjan nilanilpaan - ninte\nJeevarasam ennilennum\nThannu paalikka\n\n-yeshu…\n\n7. Vishrama deshaththilee njaa-\nneththum vareykkum - ninte\nVishrutha kripakalhenne\nPinthudarenham\n\n-yeshu…\n\n(K.V. Simon)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1,
+    2
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 480.64088397790056,
+      "image": "../../choir/KK-0062-notation-1.jpg",
+      "lanes": []
+    },
+    {
+      "page": 2,
+      "tune": 2,
+      "width": 910,
+      "height": 481.1725663716814,
+      "image": "../../choir/KK-0062-notation-2.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0062-malayalam-1.jpg",
+    "../../choir/KK-0062-malayalam-2.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Yeshunaadha! Nin Kripaykkai Sthothramennekkum\n\n\n\n\nEeshane nin naamamente kleshamakattum\n - yeshu…"
+    },
+    "1": {
+      "manglish": "1. Naashamayanayorennil\nJeevanarulhaan - van\nKrooshine vahichapa-\nMaanam sahicho...ru\n-yeshu…"
+    },
+    "2": {
+      "manglish": "2. Paavanamaam neethiyil njaa-\nNennumirippan - ninte\nJeevaniloramshameni-\nKkekiyathaal\n\n-yeshu…"
+    },
+    "3": {
+      "manglish": "3. Nin hridayam thannilenne\nMunkurhichappolh\nEn jananam thanneyum njaa-\nnennarhinjille\n\n-yeshu…"
+    },
+    "4": {
+      "manglish": "4. Than jadashareeramaranham\nNimitham nee\nNin pithaavodennenira-\nppichathumoolam\n\n-yeshu…"
+    },
+    "5": {
+      "manglish": "5. Ethrakaalam ninkripaye\nVyardhamaakki njaan\nAthra naalhumandhakaaram\nThannilirunnen\n\n-yeshu…"
+    },
+    "6": {
+      "manglish": "6. Jeevalathayaaya ninnil\nNjan nilanilpaan - ninte\nJeevarasam ennilennum\nThannu paalikka\n\n-yeshu…"
+    },
+    "7": {
+      "manglish": "7. Vishrama deshaththilee njaa-\nneththum vareykkum - ninte\nVishrutha kripakalhenne\nPinthudarenham\n\n-yeshu…\n\n(K.V. Simon)"
+    }
+  }
+}

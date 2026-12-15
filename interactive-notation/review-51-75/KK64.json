@@ -1,0 +1,51 @@
+{
+  "song": "KK-0064",
+  "title": "Aadukalkku Vendi Jeevane",
+  "malTitle": "ആടുകൾക്കു വേണ്ടി ജീവനെ",
+  "source": "1. Aadukalhkku vendi jeevane vedinjathaam\nDevaattinkuttiye! Ninakkanantha vandanam\n\n2. Kaaduneelhe odi aadaloduzhaneedum\nKunjaadukalkk-abhayamaam nin paadam vandanam\n\n3. Bheethi pokki aadukalkku mun-nadannu nee sam-\nPreethiyai nadatheedum kripakku vandanam\n\n4. Pachamechilum prashaanthathoyavum sadaa - nee\nVeezhchayenye tharunnathorthu vandanam\n\n5. Thaathaputhranaam thriyekadaivame - sar-\nvaathmanaa ninakkanantha keerthanam sadaa\n(T.J. Varkey)",
+  "stanzas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 635.4917127071823,
+      "image": "../../choir/KK-0064-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0064-malayalam-1.jpg"
+  ],
+  "pending": {
+    "1": {
+      "manglish": "1. Aadukalhkku vendi jeevane vedinjathaam\nDevaattinkuttiye! Ninakkanantha vandanam"
+    },
+    "2": {
+      "manglish": "2. Kaaduneelhe odi aadaloduzhaneedum\nKunjaadukalkk-abhayamaam nin paadam vandanam"
+    },
+    "3": {
+      "manglish": "3. Bheethi pokki aadukalkku mun-nadannu nee sam-\nPreethiyai nadatheedum kripakku vandanam"
+    },
+    "4": {
+      "manglish": "4. Pachamechilum prashaanthathoyavum sadaa - nee\nVeezhchayenye tharunnathorthu vandanam"
+    },
+    "5": {
+      "manglish": "5. Thaathaputhranaam thriyekadaivame - sar-\nvaathmanaa ninakkanantha keerthanam sadaa\n(T.J. Varkey)"
+    }
+  }
+}

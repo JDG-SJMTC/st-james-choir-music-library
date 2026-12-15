@@ -1,0 +1,53 @@
+{
+  "song": "KK-0063",
+  "title": "Parishuddhaparane Sthuthi Ninakku",
+  "malTitle": "പരിശുദ്ധപരനേ സ്തുതി നിനക്കു",
+  "source": "Parishudhdha paraney sthuthi ninakku – sura\nLokam vittavaney sthuthi ninakku\n\nThirumanassaalee dharayil vannoney\n\nKarunhakadaley - sthuthi ninakku\n\n1. Periya shathruvinaal naraganhamaakey\nKarakandeeduvathi-nnariyaa they\nThirinju vazhi vedinju nadannuvalanjeedunna-\ntharhinju than thiru manam kaninjoney\n\n2. Neethiyin sooryaa nikhileshaa\nNin thrippaadamallaathoru gathiyèthô\nBhoothaladurithangalhakhila vum shirasil nee-\nChumannozhichchathiney njaan maravèno?\n\n3. Paapiyin belamey manuvèlaa\nThannil chaaridunnavarodanukoola\nKôpaththeeyathil veenhu muzhukaathey enney\nKaaval cheitheeduka dinam thôrum\n\n4. Periya shathruvinaal narakaagni - kkida\nVaruvathinnidayaay vannidaathey\nArumarakshakaney thirukripayaalenney\nParishudhdhanaakki nin padam chèrkka\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 750.4740904079382,
+      "image": "../../choir/KK-0063-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0063-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Parishudhdha paraney sthuthi ninakku – sura\nLokam vittavaney sthuthi ninakku\n\nThirumanassaalee dharayil vannoney\n\nKarunhakadaley - sthuthi ninakku"
+    },
+    "1": {
+      "manglish": "1. Periya shathruvinaal naraganhamaakey\nKarakandeeduvathi-nnariyaa they\nThirinju vazhi vedinju nadannuvalanjeedunna-\ntharhinju than thiru manam kaninjoney"
+    },
+    "2": {
+      "manglish": "2. Neethiyin sooryaa nikhileshaa\nNin thrippaadamallaathoru gathiyèthô\nBhoothaladurithangalhakhila vum shirasil nee-\nChumannozhichchathiney njaan maravèno?"
+    },
+    "3": {
+      "manglish": "3. Paapiyin belamey manuvèlaa\nThannil chaaridunnavarodanukoola\nKôpaththeeyathil veenhu muzhukaathey enney\nKaaval cheitheeduka dinam thôrum"
+    },
+    "4": {
+      "manglish": "4. Periya shathruvinaal narakaagni - kkida\nVaruvathinnidayaay vannidaathey\nArumarakshakaney thirukripayaalenney\nParishudhdhanaakki nin padam chèrkka\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
+    }
+  }
+}

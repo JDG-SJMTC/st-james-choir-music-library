@@ -1,0 +1,49 @@
+{
+  "song": "KK-0070",
+  "title": "Paadi Sthuthi Maname Parane",
+  "malTitle": "പാടി സ്തുതി മനമേ പരനെ",
+  "source": "Paadi sthuthimaname! Paranekondaadi sthuthidinavum - parane\n\n\n\nAadukalhkkai thirujeevan vedinjoru\n\n\nKedilla devakunjaadine vaazhthi nee\n\n-paadi…\n\n1. Anthmilla dayavaan avanude santhathikalkku modaal\nChinthiyathaam thirurakthathinaalavan\nSanthaapam neekki santhosham nalkunnathinu\n\n\n-paadi…\n\n2. Mrithyuvine jayicha - nisthulyanaam karthaadhi karthanavan\nMarthyarkkamarthyatha nalki pramodamai\nSathyaathma daanam cheythoru dayaaluve!\n\n\n-paadi…\n\n3. Swargeeya gaathradharan - nararkku sanmaargam thuranna paran\nDukhangalhaake neekkidum sarveshwaran\nSwargamee bhoomiyillakkiya naadhanu\n\n\n\n-paadi…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)",
+  "stanzas": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "stanzaLabels": {
+    "0": "Opening source text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 758.1657458563536,
+      "image": "../../choir/KK-0070-notation-1.jpg",
+      "lanes": []
+    }
+  ],
+  "complete": [],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": true,
+  "printed": [
+    "../../choir/KK-0070-malayalam-1.jpg"
+  ],
+  "pending": {
+    "0": {
+      "manglish": "Paadi sthuthimaname! Paranekondaadi sthuthidinavum - parane\n\n\n\nAadukalhkkai thirujeevan vedinjoru\n\n\nKedilla devakunjaadine vaazhthi nee\n\n-paadi…"
+    },
+    "1": {
+      "manglish": "1. Anthmilla dayavaan avanude santhathikalkku modaal\nChinthiyathaam thirurakthathinaalavan\nSanthaapam neekki santhosham nalkunnathinu\n\n\n-paadi…"
+    },
+    "2": {
+      "manglish": "2. Mrithyuvine jayicha - nisthulyanaam karthaadhi karthanavan\nMarthyarkkamarthyatha nalki pramodamai\nSathyaathma daanam cheythoru dayaaluve!\n\n\n-paadi…"
+    },
+    "3": {
+      "manglish": "3. Swargeeya gaathradharan - nararkku sanmaargam thuranna paran\nDukhangalhaake neekkidum sarveshwaran\nSwargamee bhoomiyillakkiya naadhanu\n\n\n\n-paadi…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
+    }
+  }
+}

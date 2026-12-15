@@ -418,8 +418,9 @@ const songNumber = params.get('song');
 const songId = Number(songNumber);
 const firstBatch = songId >= 1 && songId <= 25 && ![1, 2, 3, 4, 5, 6, 8].includes(songId);
 const secondBatch = songId >= 26 && songId <= 50 && ![30, 36, 40].includes(songId);
+const thirdBatch = songId >= 51 && songId <= 75;
 const earlyBeta = songId >= 100 && songId <= 199 && songId !== 150;
-if (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || secondBatch || earlyBeta || (songId >= 252 && songId <= 299))) {
+if (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || secondBatch || thirdBatch || earlyBeta || (songId >= 252 && songId <= 299))) {
   throw new Error('Choose a song from the beta catalogue.');
 }
 const fromLibrary = params.get('from') === 'library';
@@ -428,9 +429,9 @@ if (fromLibrary) {
   libraryLink.href = '../../index.html';
   libraryLink.textContent = '‹ Library';
 }
-const edition = !firstBatch && !secondBatch && !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
-const directory = firstBatch ? "../review-1-25/" : secondBatch ? "../review-26-50/" : !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : songId <= 175 ? "../review-151-175/" : "../review-176-199/";
-const response = await fetch(`${directory}KK${(firstBatch || secondBatch) ? songId : songNumber}.json${edition}`);
+const edition = !firstBatch && !secondBatch && !thirdBatch && !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
+const directory = firstBatch ? "../review-1-25/" : secondBatch ? "../review-26-50/" : thirdBatch ? "../review-51-75/" : !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : songId <= 175 ? "../review-151-175/" : "../review-176-199/";
+const response = await fetch(`${directory}KK${(firstBatch || secondBatch || thirdBatch) ? songId : songNumber}.json${edition}`);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();
 const byId = id => document.getElementById(id);
