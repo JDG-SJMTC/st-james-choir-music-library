@@ -1,0 +1,157 @@
+{
+  "song": "DOX-005",
+  "label": "Doxology V",
+  "title": "Daivame Nin Snehaththodey Njangalhey Vittayakka",
+  "malTitle": "ദൈവമേ നിൻ സ്നേഹത്തോടെ",
+  "source": "1. Daivamey Nin snehaththodey njangalhey vittayakka\nNintey samaadhaanam thannu ippolh anugrahikkuka\nYaathrakaaraam (2) njangalhey thanhuppikka\n\n2. Suvishesha swaraththinaai\nNee mahathwappedattey\nNintey rakshayudey phalam njangalhil vardhdhikkattey\nEnnennekum (2) njangalhil Nee vasikka",
+  "stanzas": [
+    1,
+    2
+  ],
+  "stanzaLabels": {},
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 662,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 477.365028203062,
+      "image": "../review-doxologies/DOX-005-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                43
+              ]
+            ],
+            "2": [
+              [
+                147,
+                181
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 662,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 268.3803384367446,
+      "image": "../review-doxologies/DOX-005-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                43,
+                99
+              ]
+            ],
+            "2": [
+              [
+                181,
+                247
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 662,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 540.4270749395648,
+      "image": "../review-doxologies/DOX-005-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              350
+            ],
+            [
+              359,
+              552
+            ],
+            [
+              560,
+              767
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                100,
+                114
+              ],
+              [
+                100,
+                114
+              ],
+              [
+                119,
+                142
+              ]
+            ],
+            "2": [
+              [
+                248,
+                258
+              ],
+              [
+                248,
+                258
+              ],
+              [
+                263,
+                285
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1",
+    "2"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "The first line continues onto system 2. The opening phrase on system 3 is sung twice.",
+  "phraseFontSize": 21
+}

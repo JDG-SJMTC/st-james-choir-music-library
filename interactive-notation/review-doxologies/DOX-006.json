@@ -1,0 +1,162 @@
+{
+  "song": "DOX-006",
+  "label": "Doxology VI",
+  "title": "Daivame Ayaykka Nin Adiyaare",
+  "malTitle": "ദൈവമേ അയയ്ക്ക നിൻ അടിയാരെ",
+  "source": "Daivame ayaykka nin adiyaare\nAathma samadaanam ullhil niraykka\nNin sannidhaanaththil aasheervaadangalh\nNjangalhil chorika nin varangalhaal\nThaathane ninakkum priya puthranum\nShudhdha roohaaykkum sthothramennekkum",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 663,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 497.8968573730862,
+      "image": "../review-doxologies/DOX-006-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                28
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 2",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                63,
+                102
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 3",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                139,
+                173
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 663,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 788.2755842062852,
+      "image": "../review-doxologies/DOX-006-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                29,
+                62
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 2",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                103,
+                138
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 3",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                174,
+                212
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Sing across both systems on each pass. Start with the top row, then sing the middle and bottom rows.",
+  "phraseFontSize": 21
+}

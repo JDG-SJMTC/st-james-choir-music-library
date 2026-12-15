@@ -1,0 +1,160 @@
+{
+  "song": "DOX-007",
+  "label": "Doxology VII",
+  "title": "Yeshuvin Kripaa Kadaaksham Maa Pithaavin Snehavum",
+  "malTitle": "യേശുവിൻ കൃപാകടാക്ഷം",
+  "source": "Yeshuvin kripaa kadaaksham maa Pithaavin snehavum\nDaiva Aathmaavin samsarggam ennum ingundaakenham\nHalleluiah halleluiah aa amen",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 664,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 443.6341659951652,
+      "image": "../review-doxologies/DOX-007-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                46
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 664,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 228.7832393231265,
+      "image": "../review-doxologies/DOX-007-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                83
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 664,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 221.45044319097502,
+      "image": "../review-doxologies/DOX-007-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              168,
+              397
+            ],
+            [
+              410,
+              773
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                84,
+                98
+              ],
+              [
+                99,
+                123
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 664,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 392.3045930701048,
+      "image": "../review-doxologies/DOX-007-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              166,
+              221
+            ],
+            [
+              226,
+              772
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                125,
+                128
+              ],
+              [
+                99,
+                128
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "The final Halleluiah and Amen phrase is written twice, with the first Amen carrying into system 4.",
+  "phraseFontSize": 21
+}

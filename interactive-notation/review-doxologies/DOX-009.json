@@ -1,0 +1,144 @@
+{
+  "song": "DOX-009",
+  "label": "Doxology IX",
+  "title": "Pithruputhraathmanaam Thriyekante Aashissukalh",
+  "malTitle": "പിതൃപുത്രാത്മനാം ത്രിയേകന്റെ",
+  "source": "Pithruputhraathmanaam thriyekante aashissukalh\nUndaayidattinnee ellaa janam mel ennume\nSarvva shakthanaam daivam ningalhe\nPaalikkatte swar samaadhaanaththil",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 666,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 436.3013698630137,
+      "image": "../review-doxologies/DOX-009-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                46
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 666,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 217.05076551168412,
+      "image": "../review-doxologies/DOX-009-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                47,
+                86
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 666,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 219.25060435132957,
+      "image": "../review-doxologies/DOX-009-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                87,
+                121
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 666,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 413.5697018533441,
+      "image": "../review-doxologies/DOX-009-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                122,
+                156
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Each system carries one lyric line.",
+  "phraseFontSize": 21
+}

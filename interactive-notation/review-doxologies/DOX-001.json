@@ -1,0 +1,152 @@
+{
+  "song": "DOX-001",
+  "label": "Doxology I",
+  "title": "Ennekum Mahathwam, Eka Pithaa",
+  "malTitle": "എന്നേക്കും മഹത്വം ഏകപിതാ",
+  "source": "Ennekum mahathwam, Eka Pithaa\nEnnekum mahathwam, Eka Suthaa\nEnnum ennekumey, evam bhavikkattey\nEkaathmavaayonum ettam sthuthi",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 658,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 476.6317485898469,
+      "image": "../review-doxologies/DOX-001-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              225,
+              657
+            ],
+            [
+              667,
+              779
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                29
+              ],
+              [
+                0,
+                7
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 658,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 218.5173247381144,
+      "image": "../review-doxologies/DOX-001-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                38,
+                59
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 658,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 210.4512489927478,
+      "image": "../review-doxologies/DOX-001-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                94
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 658,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 380.5721192586624,
+      "image": "../review-doxologies/DOX-001-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                95,
+                125
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "The second line begins at the end of system 1.",
+  "phraseFontSize": 21
+}

@@ -1,0 +1,144 @@
+{
+  "song": "DOX-008",
+  "label": "Doxology VIII",
+  "title": "Sarvvaashishaththin Thaathaney",
+  "malTitle": "സർവ്വാശിഷത്തിൻ താതനേ",
+  "source": "Sarvvaashishaththin Thaathaney\nVaazhthuvin lokaraakavey\nVaazhthuvin Swargga senayum\nVaazhthuvin Pithaa Puthraathmaney",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 665,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 436.3013698630137,
+      "image": "../review-doxologies/DOX-008-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                30
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 665,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 218.5173247381144,
+      "image": "../review-doxologies/DOX-008-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                31,
+                55
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 665,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 217.78404512489928,
+      "image": "../review-doxologies/DOX-008-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                56,
+                83
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 665,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 413.5697018533441,
+      "image": "../review-doxologies/DOX-008-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                84,
+                117
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Each system carries one lyric line.",
+  "phraseFontSize": 21
+}

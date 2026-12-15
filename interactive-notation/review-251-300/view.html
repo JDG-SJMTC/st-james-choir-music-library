@@ -416,12 +416,13 @@ License-Reference: /usr/share/common-licenses/GPL-3
 const params = new URLSearchParams(location.search);
 const songNumber = params.get('song');
 const songId = Number(songNumber);
+const doxology = /^DOX-00[1-9]$/.test(songNumber ?? '');
 const firstBatch = songId >= 1 && songId <= 25 && ![1, 2, 3, 4, 5, 6, 8].includes(songId);
 const secondBatch = songId >= 26 && songId <= 50 && ![30, 36, 40].includes(songId);
 const thirdBatch = songId >= 51 && songId <= 75;
 const fourthBatch = songId >= 76 && songId <= 99 && songId !== 78;
 const earlyBeta = songId >= 100 && songId <= 199 && songId !== 150;
-if (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || secondBatch || thirdBatch || fourthBatch || earlyBeta || (songId >= 252 && songId <= 299))) {
+if (!doxology && (!/^\d{3}$/.test(songNumber ?? '') || !(firstBatch || secondBatch || thirdBatch || fourthBatch || earlyBeta || (songId >= 252 && songId <= 299)))) {
   throw new Error('Choose a song from the beta catalogue.');
 }
 const fromLibrary = params.get('from') === 'library';
@@ -434,7 +435,10 @@ if (fromLibrary) {
 }
 const edition = !firstBatch && !secondBatch && !thirdBatch && !fourthBatch && !earlyBeta && songId <= 260 ? "?edition=251-260" : "";
 const directory = firstBatch ? "../review-1-25/" : secondBatch ? "../review-26-50/" : thirdBatch ? "../review-51-75/" : fourthBatch ? "../review-76-100/" : !earlyBeta ? "" : songId <= 125 ? "../review-100-125/" : songId <= 149 ? "../review-126-150/" : songId <= 175 ? "../review-151-175/" : "../review-176-199/";
-const response = await fetch(`${directory}KK${(firstBatch || secondBatch || thirdBatch || fourthBatch) ? songId : songNumber}.json${edition}`);
+const scoreFile = doxology
+  ? `../review-doxologies/${songNumber}.json`
+  : `${directory}KK${(firstBatch || secondBatch || thirdBatch || fourthBatch) ? songId : songNumber}.json${edition}`;
+const response = await fetch(scoreFile);
 if (!response.ok) throw new Error('Could not load this song.');
 const data = await response.json();
 const byId = id => document.getElementById(id);
@@ -468,7 +472,7 @@ let tune = data.tunes[0];
 let zoom = 100;
 const number = data.song.split('-').pop().replace(/^0+/, '');
 document.querySelector('.mal-title').textContent = data.malTitle;
-byId('title').textContent = `KK ${number} · ${data.title}`;
+byId('title').textContent = `${doxology ? data.label : `KK ${number}`} · ${data.title}`;
 document.title = byId('title').textContent;
 
 function options(select, values, label = value => value) {

@@ -1,0 +1,144 @@
+{
+  "song": "DOX-002",
+  "label": "Doxology II",
+  "title": "Sarvva Budhiyum Kaviyum Daiva Samaadhaanam",
+  "malTitle": "സർവ്വബുദ്ധിയും കവിയും ദൈവസമാധാനം",
+  "source": "Sarvva budhiyum kaviyum Daiva samaadhaanam\nYeshu mashihaa than arivilum – snehaththilum\nKaakkattey nammudey manassukalh\nChinthakalh sarvvam ennanneykumey",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 659,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 428.9685737308622,
+      "image": "../review-doxologies/DOX-002-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                42
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 659,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 216.317485898469,
+      "image": "../review-doxologies/DOX-002-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                43,
+                87
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 659,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 216.317485898469,
+      "image": "../review-doxologies/DOX-002-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                88,
+                119
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 659,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 424.5688960515713,
+      "image": "../review-doxologies/DOX-002-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                120,
+                153
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Each system carries one lyric line.",
+  "phraseFontSize": 21
+}

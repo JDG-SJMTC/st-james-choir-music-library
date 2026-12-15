@@ -1,0 +1,206 @@
+{
+  "song": "DOX-003",
+  "label": "Doxology III",
+  "title": "Sthuthi Ennennum Paadidum Nin Aalaye Njangal",
+  "malTitle": "സ്തുതി എന്നെന്നും പാടിടും",
+  "source": "Sthuthi ennennum paadidum nin aalaye njangalh\nVeendeduppin santhoshaththaal ennennum paadume\nSamaadhaanavum snehavum anyonyam nalkuvaan\nBaadhyastharaaya njangalhe nee praaptharaakkanhe (2)",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 660,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 364.4399677679291,
+      "image": "../review-doxologies/DOX-003-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                34
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 2",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                84
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 660,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 137.85656728444803,
+      "image": "../review-doxologies/DOX-003-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              166,
+              421
+            ],
+            [
+              437,
+              771
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                45
+              ],
+              [
+                93,
+                113
+              ]
+            ]
+          },
+          "malayalam": {}
+        },
+        {
+          "name": "Lyric row 2",
+          "phraseRegions": [
+            [
+              166,
+              421
+            ],
+            [
+              437,
+              771
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                92
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 660,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 137.85656728444803,
+      "image": "../review-doxologies/DOX-003-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              164,
+              545
+            ],
+            [
+              552,
+              771
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                113,
+                135
+              ],
+              [
+                136,
+                147
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 660,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 646.0193392425464,
+      "image": "../review-doxologies/DOX-003-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                184
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Sing the upper line through the first repeat bar, then the lower line on the repeat. Sing the final phrase twice as printed.",
+  "phraseFontSize": 21
+}

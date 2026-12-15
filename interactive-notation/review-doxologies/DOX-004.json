@@ -1,0 +1,144 @@
+{
+  "song": "DOX-004",
+  "label": "Doxology IV",
+  "title": "Daivame Anugrahikka Samaadhaanamaai Ayakka",
+  "malTitle": "ദൈവമേ അനുഗ്രഹിക്ക",
+  "source": "Daivamey anugrahikka Samaadhaanamaai ayakka\nNin daasarey innum ennum Karunhayodey kaakkuka",
+  "stanzas": [
+    1
+  ],
+  "stanzaLabels": {
+    "1": "Full text"
+  },
+  "tunes": [
+    1
+  ],
+  "pages": [
+    {
+      "page": 661,
+      "system": 1,
+      "tune": 1,
+      "width": 910,
+      "height": 435.56809024979856,
+      "image": "../review-doxologies/DOX-004-system-1.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                20
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 661,
+      "system": 2,
+      "tune": 1,
+      "width": 910,
+      "height": 217.05076551168412,
+      "image": "../review-doxologies/DOX-004-system-2.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                21,
+                43
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 661,
+      "system": 3,
+      "tune": 1,
+      "width": 910,
+      "height": 217.05076551168412,
+      "image": "../review-doxologies/DOX-004-system-3.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                68
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 661,
+      "system": 4,
+      "tune": 1,
+      "width": 910,
+      "height": 416.5028203062047,
+      "image": "../review-doxologies/DOX-004-system-4.png",
+      "lanes": [
+        {
+          "name": "Lyric row 1",
+          "phraseRegions": [
+            [
+              167,
+              775
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                69,
+                90
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    }
+  ],
+  "complete": [
+    "1"
+  ],
+  "approximate": [],
+  "entries": {},
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "stanzaStatus": "Each system carries one lyric phrase.",
+  "phraseFontSize": 21
+}
