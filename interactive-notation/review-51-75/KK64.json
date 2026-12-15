@@ -18,34 +18,351 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK64-page-1-system-1.png",
       "width": 910,
-      "height": 635.4917127071823,
-      "image": "../../choir/KK-0064-notation-1.jpg",
-      "lanes": []
+      "height": 334.83977900552486,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              142,
+              812
+            ],
+            [
+              818,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                41
+              ],
+              [
+                42,
+                44
+              ]
+            ],
+            "2": [
+              [
+                87,
+                120
+              ],
+              [
+                121,
+                123
+              ]
+            ],
+            "3": [
+              [
+                170,
+                210
+              ],
+              [
+                211,
+                215
+              ]
+            ],
+            "4": [
+              [
+                261,
+                306
+              ],
+              [
+                307,
+                310
+              ]
+            ],
+            "5": [
+              [
+                350,
+                385
+              ],
+              [
+                386,
+                390
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                142,
+                812,
+                "കാടു നീളെ ഓടി ആടലോടുഴന്നിടും"
+              ],
+              [
+                818,
+                883,
+                "കു"
+              ]
+            ],
+            "3": [
+              [
+                142,
+                812,
+                "ഭീതിപോക്കി ആടുകൾക്കു മുൻ നടന്നു നീ"
+              ],
+              [
+                818,
+                883,
+                "സം"
+              ]
+            ],
+            "4": [
+              [
+                142,
+                812,
+                "പച്ചമേച്ചിലും പ്രശാന്തതോയവും സദാ നീ"
+              ],
+              [
+                818,
+                883,
+                "വീ"
+              ]
+            ],
+            "5": [
+              [
+                142,
+                812,
+                "താതപുത്രനാത്മനാം ത്രിയേകദൈവമേ"
+              ],
+              [
+                818,
+                883,
+                "സർ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK64-page-1-system-2.png",
+      "width": 910,
+      "height": 147.8121546961326,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              812
+            ],
+            [
+              818,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                82
+              ],
+              [
+                42,
+                44
+              ]
+            ],
+            "2": [
+              [
+                123,
+                165
+              ],
+              [
+                121,
+                123
+              ]
+            ],
+            "3": [
+              [
+                216,
+                256
+              ],
+              [
+                211,
+                215
+              ]
+            ],
+            "4": [
+              [
+                310,
+                345
+              ],
+              [
+                307,
+                310
+              ]
+            ],
+            "5": [
+              [
+                391,
+                432
+              ],
+              [
+                386,
+                390
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                812,
+                "ഞ്ഞാടുകൾക്കഭയമാം നിൻ പാദം വന്ദനം"
+              ],
+              [
+                818,
+                883,
+                "കു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                812,
+                "പ്രീതിയായ് നടത്തിടും കൃപയ്ക്കു വന്ദനം"
+              ],
+              [
+                818,
+                883,
+                "സം"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                812,
+                "ഴ്ചയെന്യേ തരുന്നതോർത്തു വന്ദനം"
+              ],
+              [
+                818,
+                883,
+                "വീ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                812,
+                "വ്വാത്മനാ നിനക്കനന്തകീർത്തനം സദാ"
+              ],
+              [
+                818,
+                883,
+                "സർ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK64-page-1-system-3.png",
+      "width": 910,
+      "height": 152.83977900552486,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                82
+              ]
+            ],
+            "2": [
+              [
+                123,
+                165
+              ]
+            ],
+            "3": [
+              [
+                216,
+                256
+              ]
+            ],
+            "4": [
+              [
+                310,
+                345
+              ]
+            ],
+            "5": [
+              [
+                391,
+                432
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                882,
+                "ഞ്ഞാടുകൾക്കഭയമാം നിൻ പാദം വന്ദനം"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                882,
+                "പ്രീതിയായ് നടത്തിടും കൃപയ്ക്കു വന്ദനം"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                882,
+                "ഴ്ചയെന്യേ തരുന്നതോർത്തു വന്ദനം"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                882,
+                "വ്വാത്മനാ നിനക്കനന്തകീർത്തനം സദാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0064-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Aadukalhkku vendi jeevane vedinjathaam\nDevaattinkuttiye! Ninakkanantha vandanam"
-    },
-    "2": {
-      "manglish": "2. Kaaduneelhe odi aadaloduzhaneedum\nKunjaadukalkk-abhayamaam nin paadam vandanam"
-    },
-    "3": {
-      "manglish": "3. Bheethi pokki aadukalkku mun-nadannu nee sam-\nPreethiyai nadatheedum kripakku vandanam"
-    },
-    "4": {
-      "manglish": "4. Pachamechilum prashaanthathoyavum sadaa - nee\nVeezhchayenye tharunnathorthu vandanam"
-    },
-    "5": {
-      "manglish": "5. Thaathaputhranaam thriyekadaivame - sar-\nvaathmanaa ninakkanantha keerthanam sadaa\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second line starts at the end of system 1 and repeats from the end of system 2. Check the later-verse pickup syllables."
 }

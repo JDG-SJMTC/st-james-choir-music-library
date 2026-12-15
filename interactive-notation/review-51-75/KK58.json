@@ -4,7 +4,6 @@
   "malTitle": "സ്തോത്രം ശ്രീ മനുവേലനേ",
   "source": "Sthothram shree manuvelane!\n\nMama jeevane! Maheshane!\n\n1. Paarthalaththil - parishrayamaai\nPaaril vanna naadhane!\nMama jeevane! Maheshane!  -sthothram…\n\n2. Aadipithaa-vothiyathaam\nAadi veda naadame!\nMama jeevane! Maheshane!  -sthothram…\n\n3. Maanavasammanithane!\nMaananeeya roopane!\nMama jeevane! Maheshane!  -sthothram…\n\n4. Saadaramo - doothaganam\nGeetham paadi vaazhtheedum\nMama jeevane! Maheshane!  -sthothram…\n\n5. Jeevakrupaa - jalam choriyum\nJeevasaara meghame\nMama jeevane! Maheshane!  -sthothram…\n\n6. Swantha raktham chinthiyenne\nHantha veendeduththathaal\nMama jeevane! Maheshane!  -sthothram…\n\n7. Marthyajanaam bhrithyanu nin\nNithya jeevanekiya\nMama jeevane! Maheshane!  -sthothram…\n\n8. Raajasuthaa! Poojithane!\nRaaja raajaneshuve!\nMama jeevane! Maheshane!  -sthothram…\n\n9. Thaavakamaam - naamamaho\nBhaavaneeyamaam sadaa\nMama jeevane! Maheshane!  -sthothram…\n\n(K.V. Simon)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -15,9 +14,7 @@
     8,
     9
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -25,49 +22,583 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK58-page-1-system-1.png",
       "width": 910,
-      "height": 632.1681415929204,
-      "image": "../../choir/KK-0058-notation-1.jpg",
-      "lanes": []
+      "height": 329.17035398230087,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              170,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                45
+              ]
+            ],
+            "2": [
+              [
+                0,
+                45
+              ]
+            ],
+            "3": [
+              [
+                0,
+                45
+              ]
+            ],
+            "4": [
+              [
+                0,
+                45
+              ]
+            ],
+            "5": [
+              [
+                0,
+                45
+              ]
+            ],
+            "6": [
+              [
+                0,
+                45
+              ]
+            ],
+            "7": [
+              [
+                0,
+                45
+              ]
+            ],
+            "8": [
+              [
+                0,
+                45
+              ]
+            ],
+            "9": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "8": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ],
+            "9": [
+              [
+                170,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK58-page-1-system-2.png",
+      "width": 910,
+      "height": 146.96902654867256,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              356
+            ],
+            [
+              379,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                53
+              ],
+              [
+                58,
+                90
+              ]
+            ],
+            "2": [
+              [
+                45,
+                53
+              ],
+              [
+                156,
+                179
+              ]
+            ],
+            "3": [
+              [
+                45,
+                53
+              ],
+              [
+                241,
+                261
+              ]
+            ],
+            "4": [
+              [
+                45,
+                53
+              ],
+              [
+                324,
+                347
+              ]
+            ],
+            "5": [
+              [
+                45,
+                53
+              ],
+              [
+                417,
+                445
+              ]
+            ],
+            "6": [
+              [
+                45,
+                53
+              ],
+              [
+                507,
+                535
+              ]
+            ],
+            "7": [
+              [
+                45,
+                53
+              ],
+              [
+                604,
+                632
+              ]
+            ],
+            "8": [
+              [
+                45,
+                53
+              ],
+              [
+                694,
+                718
+              ]
+            ],
+            "9": [
+              [
+                45,
+                53
+              ],
+              [
+                781,
+                805
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "ആദിപിതാവോതിയതാം"
+              ]
+            ],
+            "3": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "മാനവസമ്മാനിതനേ"
+              ]
+            ],
+            "4": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "സാദരമോദൂതഗണം"
+              ]
+            ],
+            "5": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "ജീവകൃപാജലം ചൊരിയും"
+              ]
+            ],
+            "6": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "സ്വന്തരക്തം ചിന്തിയെന്നെ"
+              ]
+            ],
+            "7": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "മർത്യജനാം ഭൃത്യനു നിൻ"
+              ]
+            ],
+            "8": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "രാജസുതാ പൂജിതനേ!"
+              ]
+            ],
+            "9": [
+              [
+                145,
+                356,
+                ""
+              ],
+              [
+                379,
+                881,
+                "താവകമാം നാമമഹോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK58-page-1-system-3.png",
+      "width": 910,
+      "height": 156.0287610619469,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              147,
+              435
+            ],
+            [
+              441,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                113
+              ],
+              [
+                114,
+                138
+              ]
+            ],
+            "2": [
+              [
+                180,
+                198
+              ],
+              [
+                199,
+                223
+              ]
+            ],
+            "3": [
+              [
+                262,
+                281
+              ],
+              [
+                282,
+                306
+              ]
+            ],
+            "4": [
+              [
+                348,
+                374
+              ],
+              [
+                375,
+                399
+              ]
+            ],
+            "5": [
+              [
+                446,
+                464
+              ],
+              [
+                465,
+                489
+              ]
+            ],
+            "6": [
+              [
+                536,
+                561
+              ],
+              [
+                562,
+                586
+              ]
+            ],
+            "7": [
+              [
+                633,
+                651
+              ],
+              [
+                652,
+                676
+              ]
+            ],
+            "8": [
+              [
+                719,
+                738
+              ],
+              [
+                739,
+                763
+              ]
+            ],
+            "9": [
+              [
+                806,
+                827
+              ],
+              [
+                828,
+                852
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                147,
+                435,
+                "ആദിവേദനാദമേ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "3": [
+              [
+                147,
+                435,
+                "മാനനീയരൂപനേ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "4": [
+              [
+                147,
+                435,
+                "ഗീതം പാടി വാഴ്ത്തീടും"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "5": [
+              [
+                147,
+                435,
+                "ജീവസാരമേഘമേ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "6": [
+              [
+                147,
+                435,
+                "ഹന്ത വീണ്ടെടുത്തതാൽ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "7": [
+              [
+                147,
+                435,
+                "നിത്യജീവനേകിയ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "8": [
+              [
+                147,
+                435,
+                "രാജരാജനേശുവേ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ],
+            "9": [
+              [
+                147,
+                435,
+                "ഭാവനീയമാം സദാ"
+              ],
+              [
+                441,
+                879,
+                "മമ ജീവനേ മഹേശനേ!"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0058-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Sthothram shree manuvelane!\n\nMama jeevane! Maheshane!"
-    },
-    "1": {
-      "manglish": "1. Paarthalaththil - parishrayamaai\nPaaril vanna naadhane!\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "2": {
-      "manglish": "2. Aadipithaa-vothiyathaam\nAadi veda naadame!\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "3": {
-      "manglish": "3. Maanavasammanithane!\nMaananeeya roopane!\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "4": {
-      "manglish": "4. Saadaramo - doothaganam\nGeetham paadi vaazhtheedum\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "5": {
-      "manglish": "5. Jeevakrupaa - jalam choriyum\nJeevasaara meghame\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "6": {
-      "manglish": "6. Swantha raktham chinthiyenne\nHantha veendeduththathaal\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "7": {
-      "manglish": "7. Marthyajanaam bhrithyanu nin\nNithya jeevanekiya\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "8": {
-      "manglish": "8. Raajasuthaa! Poojithane!\nRaaja raajaneshuve!\nMama jeevane! Maheshane!  -sthothram…"
-    },
-    "9": {
-      "manglish": "9. Thaavakamaam - naamamaho\nBhaavaneeyamaam sadaa\nMama jeevane! Maheshane!  -sthothram…\n\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Fine divides the opening and verse on system 2. The last system ends with the shared response."
 }
