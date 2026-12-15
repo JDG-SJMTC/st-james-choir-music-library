@@ -4,16 +4,13 @@
   "malTitle": "പാദം വന്ദിക്കുന്നേൻ തിരുകൃപ",
   "source": "Paadam vannikkunnen - thirukripa\n\nPaapikku dhaname!\n\n1. Paarithil thiruvedam\nArulhi bharikkum athbuthane!\nDaivasuthane! Kripaakarane!\nKristho! Thiru\n\n-paadam…\n\n2. Vaakkinnullhadangaatha\nMahathwa maalhunna mannavane!\nShakthimaane! Dayavaane!\nKristho! Thiru\n\n-paadam…\n\n3. Maanusharkkuyir nalkiya\nRakshakaa! Nayasheela!\nManuvelaa! Anukoola!\nKristho! Thiru\n\n-paadam…\n\n4. Paapam neekki shuddhaaviyaal\nUpadeshikkunnone!\nPunhyavaane! Gunhavaane!\nKristho! Thiru\n\n-paadam…\n\n5. Paadathil panhivore\nNithyavum paalikkunnone!\nSathyavaane! Nithyavaane!\nKristho! Thiru\n\n-paadam…",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,351 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK88-page-1-system-1.png",
       "width": 910,
-      "height": 619.4033149171271,
-      "image": "../../choir/KK-0088-notation-1.jpg",
-      "lanes": []
+      "height": 326.7955801104972,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              690
+            ],
+            [
+              698,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                51
+              ],
+              [
+                56,
+                71
+              ]
+            ],
+            "2": [
+              [
+                0,
+                51
+              ],
+              [
+                163,
+                176
+              ]
+            ],
+            "3": [
+              [
+                0,
+                51
+              ],
+              [
+                270,
+                282
+              ]
+            ],
+            "4": [
+              [
+                0,
+                51
+              ],
+              [
+                367,
+                380
+              ]
+            ],
+            "5": [
+              [
+                0,
+                51
+              ],
+              [
+                468,
+                477
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                690,
+                ""
+              ],
+              [
+                698,
+                883,
+                "വാക്കിന്നുള്ള"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                690,
+                ""
+              ],
+              [
+                698,
+                883,
+                "മാനുഷർക്കു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                690,
+                ""
+              ],
+              [
+                698,
+                883,
+                "പാപം നീക്കി"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                690,
+                ""
+              ],
+              [
+                698,
+                883,
+                "പാദത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK88-page-1-system-2.png",
+      "width": 910,
+      "height": 145.8011049723757,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              95,
+              539
+            ],
+            [
+              548,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                71,
+                105
+              ],
+              [
+                56,
+                83
+              ]
+            ],
+            "2": [
+              [
+                176,
+                215
+              ],
+              [
+                163,
+                194
+              ]
+            ],
+            "3": [
+              [
+                282,
+                316
+              ],
+              [
+                270,
+                304
+              ]
+            ],
+            "4": [
+              [
+                381,
+                413
+              ],
+              [
+                367,
+                395
+              ]
+            ],
+            "5": [
+              [
+                478,
+                512
+              ],
+              [
+                468,
+                497
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                95,
+                539,
+                "ടങ്ങാത്ത മഹത്വമാളും മന്നവനേ!"
+              ],
+              [
+                548,
+                883,
+                "വാക്കിന്നുള്ളടങ്ങാത്ത മഹത്വ"
+              ]
+            ],
+            "3": [
+              [
+                95,
+                539,
+                "യിർ നൽകിയ രക്ഷകാ! നയശീലാ!"
+              ],
+              [
+                548,
+                883,
+                "മാനുഷർക്കുയിർ നൽകിയ രക്ഷകാ!"
+              ]
+            ],
+            "4": [
+              [
+                95,
+                539,
+                "ശുദ്ധാവിയാൽ ഉപദേശിക്കുന്നോനേ!"
+              ],
+              [
+                548,
+                883,
+                "പാപം നീക്കി ശുദ്ധാവിയാൽ"
+              ]
+            ],
+            "5": [
+              [
+                95,
+                539,
+                "പണിവോരെ നിത്യവും പാലിക്കുന്നോനേ!"
+              ],
+              [
+                548,
+                883,
+                "പാദത്തിൽ പണിവോരെ നിത്യവും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK88-page-1-system-3.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              92,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                84,
+                148
+              ]
+            ],
+            "2": [
+              [
+                195,
+                255
+              ]
+            ],
+            "3": [
+              [
+                305,
+                352
+              ]
+            ],
+            "4": [
+              [
+                396,
+                453
+              ]
+            ],
+            "5": [
+              [
+                498,
+                553
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                92,
+                883,
+                "മാളും മന്നവനേ! ശക്തിമാനേ! ദയവാനേ! ക്രിസ്തോ! തിരു"
+              ]
+            ],
+            "3": [
+              [
+                92,
+                883,
+                "നയശീലാ! മനുവേലാ! അനുകൂലാ! ക്രിസ്തോ! തിരു"
+              ]
+            ],
+            "4": [
+              [
+                92,
+                883,
+                "ഉപദേശിക്കുന്നോനേ! പുണ്യവാനേ! ഗുണവാനേ! ക്രിസ്തോ! തിരു"
+              ]
+            ],
+            "5": [
+              [
+                92,
+                883,
+                "പാലിക്കുന്നോനേ! സത്യവാനേ! നിത്യവാനേ ക്രിസ്തോ! തിരു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0088-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paadam vannikkunnen - thirukripa\n\nPaapikku dhaname!"
-    },
-    "1": {
-      "manglish": "1. Paarithil thiruvedam\nArulhi bharikkum athbuthane!\nDaivasuthane! Kripaakarane!\nKristho! Thiru\n\n-paadam…"
-    },
-    "2": {
-      "manglish": "2. Vaakkinnullhadangaatha\nMahathwa maalhunna mannavane!\nShakthimaane! Dayavaane!\nKristho! Thiru\n\n-paadam…"
-    },
-    "3": {
-      "manglish": "3. Maanusharkkuyir nalkiya\nRakshakaa! Nayasheela!\nManuvelaa! Anukoola!\nKristho! Thiru\n\n-paadam…"
-    },
-    "4": {
-      "manglish": "4. Paapam neekki shuddhaaviyaal\nUpadeshikkunnone!\nPunhyavaane! Gunhavaane!\nKristho! Thiru\n\n-paadam…"
-    },
-    "5": {
-      "manglish": "5. Paadathil panhivore\nNithyavum paalikkunnone!\nSathyavaane! Nithyavaane!\nKristho! Thiru\n\n-paadam…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse begins after Fine on system 1. Check the repeated verse opening and its carryover into system 3."
 }

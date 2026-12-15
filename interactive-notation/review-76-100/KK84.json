@@ -4,7 +4,7 @@
   "malTitle": "എന്നാളും സ്തുതിക്കണം നാം",
   "source": "Ennalhum sthuthikanham naam naadhane\n\n\nEnnalhum sthuthikkanham naam…\n\n\nVandanam paadi mannam munkoodi\n\nMandathayakannu thirumunnilabhayamirunnu-\n\n1. Modamai koodukanaam paranu bahu modamai paaduak naam\nGeethaganham thedi naadhanu naam paadi\nNaadhanamavante thunaamame geethiyayi naadi-\n\nEnnalum…\n\n2. Shreshtathayin naayakanavan ninaykkil shishtagunhanaayakan\nSpashtam thirudaasarkkishtamarulhuvon\nKashtathayil ninnavare drishtanaayudharippavan-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n3. Thanne sthuthicheedunna janangal patham thannil pathichidunnu\nMannavamannanmar saamodam vaazhthunnu\nNanniyodavarevarumunnathane vanhangunnu\n\n\nEnnalum…\n\n4. Jeevikalhin naadhane! Jayam perukum devakalhin thaathane!\nJeevannurhavayaam jeevalokeshane!\nJeevaniyaluvaan swantha soonuve nalkiyavane!-\n\n\nEnnalum…\n\n5. Than naamakeerthanam naam thudarnnhu cheythillennum divyanandamaam\nUnnathan thannude sannidhou ninnu naam\nMannavane puthugaana vandanangalodanisham-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1
@@ -21,37 +26,356 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK84-page-1-system-1.png",
       "width": 910,
-      "height": 654.5966850828729,
-      "image": "../../choir/KK-0084-notation-1.jpg",
-      "lanes": []
+      "height": 329.8121546961326,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              152,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                149,
+                196
+              ]
+            ],
+            "2": [
+              [
+                300,
+                355
+              ]
+            ],
+            "3": [
+              [
+                471,
+                530
+              ]
+            ],
+            "4": [
+              [
+                626,
+                680
+              ]
+            ],
+            "5": [
+              [
+                779,
+                841
+              ]
+            ],
+            "9": [
+              [
+                0,
+                62
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                152,
+                878,
+                "മോദമായ് കൂടുക നാം പരനു ബഹുമോദമായ് പാടുക"
+              ]
+            ],
+            "2": [
+              [
+                152,
+                878,
+                "ശ്രേഷ്ഠതയിൻ നായകനവൻ നിനയ്ക്കിൽ ശിഷ്ടഗുണനായ"
+              ]
+            ],
+            "3": [
+              [
+                152,
+                878,
+                "തന്നെ സ്തുതിച്ചീടുന്ന ജനങ്ങൾ പദം തന്നിൽ പതിച്ചിടു"
+              ]
+            ],
+            "4": [
+              [
+                152,
+                878,
+                "ജീവികളിൻ നാഥനേ! ജയം പെരുകും ദേവകളിൻ താത"
+              ]
+            ],
+            "5": [
+              [
+                152,
+                878,
+                "തൻ നാമകീർത്തനം നാം തുടർന്നു ചെയ്കിലെന്നും ദിവ്യാനന്ദ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK84-page-1-system-2.png",
+      "width": 910,
+      "height": 147.8121546961326,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              213
+            ],
+            [
+              222,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                164,
+                168
+              ],
+              [
+                202,
+                240
+              ]
+            ],
+            "2": [
+              [
+                320,
+                323
+              ],
+              [
+                359,
+                396
+              ]
+            ],
+            "3": [
+              [
+                530,
+                532
+              ],
+              [
+                533,
+                570
+              ]
+            ],
+            "4": [
+              [
+                644,
+                647
+              ],
+              [
+                684,
+                717
+              ]
+            ],
+            "5": [
+              [
+                841,
+                845
+              ],
+              [
+                846,
+                884
+              ]
+            ],
+            "9": [
+              [
+                63,
+                68
+              ],
+              [
+                71,
+                101
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                112,
+                213,
+                "നാം"
+              ],
+              [
+                222,
+                879,
+                "ഗീതഗണം തേടി നാഥനു നാം പാടി"
+              ]
+            ],
+            "2": [
+              [
+                112,
+                213,
+                "കൻ"
+              ],
+              [
+                222,
+                879,
+                "സ്പഷ്ടം തിരുദാസർക്കിഷ്ടമരുളുവോൻ"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                213,
+                "ന്നു"
+              ],
+              [
+                222,
+                879,
+                "മന്നവമന്നർ സാമോദം വാഴ്ത്തുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                213,
+                "നേ!"
+              ],
+              [
+                222,
+                879,
+                "ജീവന്നുറവാം ജീവലോകേശനേ!"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                213,
+                "മാം"
+              ],
+              [
+                222,
+                879,
+                "ഉന്നതൻ തന്നുടെ സന്നിധൗ നിന്നു നാം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK84-page-1-system-3.png",
+      "width": 910,
+      "height": 176.97237569060775,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                241,
+                285
+              ]
+            ],
+            "2": [
+              [
+                397,
+                444
+              ]
+            ],
+            "3": [
+              [
+                571,
+                610
+              ]
+            ],
+            "4": [
+              [
+                718,
+                763
+              ]
+            ],
+            "5": [
+              [
+                885,
+                927
+              ]
+            ],
+            "9": [
+              [
+                103,
+                144
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                105,
+                882,
+                "നാഥനാമവന്റെ തിരുനാമമേ ഗീതിയായ് നാടി"
+              ]
+            ],
+            "2": [
+              [
+                105,
+                882,
+                "കഷ്ടതയിൽ നിന്നവരെ ദൃഷ്ടനായുദ്ധരിപ്പവൻ"
+              ]
+            ],
+            "3": [
+              [
+                105,
+                882,
+                "നന്ദിയോടവരെവരുമുന്നതനെ വണങ്ങുന്നു"
+              ]
+            ],
+            "4": [
+              [
+                105,
+                882,
+                "ജീവനിയലുവാൻ സ്വന്ത സുനുവേ നൽകിയവനെ"
+              ]
+            ],
+            "5": [
+              [
+                105,
+                882,
+                "മന്നവനെ പുതുഗാന വന്ദനങ്ങളോടനിശം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0084-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Ennalhum sthuthikanham naam naadhane\n\n\nEnnalhum sthuthikkanham naam…\n\n\nVandanam paadi mannam munkoodi\n\nMandathayakannu thirumunnilabhayamirunnu-"
-    },
-    "1": {
-      "manglish": "1. Modamai koodukanaam paranu bahu modamai paaduak naam\nGeethaganham thedi naadhanu naam paadi\nNaadhanamavante thunaamame geethiyayi naadi-\n\nEnnalum…"
-    },
-    "2": {
-      "manglish": "2. Shreshtathayin naayakanavan ninaykkil shishtagunhanaayakan\nSpashtam thirudaasarkkishtamarulhuvon\nKashtathayil ninnavare drishtanaayudharippavan-\n\nEnnalum..."
-    },
-    "3": {
-      "manglish": "3. Thanne sthuthicheedunna janangal patham thannil pathichidunnu\nMannavamannanmar saamodam vaazhthunnu\nNanniyodavarevarumunnathane vanhangunnu\n\n\nEnnalum…"
-    },
-    "4": {
-      "manglish": "4. Jeevikalhin naadhane! Jayam perukum devakalhin thaathane!\nJeevannurhavayaam jeevalokeshane!\nJeevaniyaluvaan swantha soonuve nalkiyavane!-\n\n\nEnnalum…"
-    },
-    "5": {
-      "manglish": "5. Than naamakeerthanam naam thudarnnhu cheythillennum divyanandamaam\nUnnathan thannude sannidhou ninnu naam\nMannavane puthugaana vandanangalodanisham-\n\nEnnalum...\n\n\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed refrain. Check where the first verse line carries into system 2."
 }
