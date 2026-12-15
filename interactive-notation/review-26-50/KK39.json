@@ -4,7 +4,7 @@
   "malTitle": "യേശു എന്നുള്ളനാമമേ ലോകം",
   "source": "Yeshu ennullha naamamey lokam\nEngum vishesha naamamey\n\nNaashamundaakum paapa-\nNaasham varuththaan para-\nmèshan jagaththil marthyu\nVèsham dharichchu vanna            –Yeshu…\n\n1. Munnam Gabriel vinhdoothan chonna\nMôkshadaayaka naamamey\nKanni Mariyam kèttu\nKaaththirunnu vilhichcha-\nMannidaththengum bhaagyam\nVaruththum vallabha naamam      –Yeshu…\n\n2. Aarkkum chollaakunna naamam engum\nAaradhippaanullha naamam\nPèikkum pèyinpadaikkum\nBheethi chèrkunna naamam\nMoorkha paapikalhkkum vi-\nmôksham nalkunna naamam        –Yeshu…\n\n3. Mannar chakravarththi- kalhum vaazhthi\nVannichcheedum mahanaamam\nVinnhin geethaththin naamam\nVèdaanthasaaranaamam\nPunhyam peruththa naamam\nBhoovil prashastha naamam         –Yeshu…\n\n4. Vinhmannum chèrtheedum naamam\njapam\nVinnhil kondaadunna naamam\nNanma nidhi para nin\nNyaayam neethi kripaikkum\nUnhmayaam saakshiyaayi-\ntuyarnnuthoongiya naamam         –Yeshu…\n\n5. Kalnenchudaikkunna naamam – mana\nkkaadaakey vettunna naamam\nEnnum puthiyathupol\nÈrey madhuranaamam\nThannil pala saarangalh\nDharichchirikkunna naamam          -Yeshu…\n       (Moshavatsalam)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1
@@ -21,37 +26,504 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK39-page-1-system-1.png",
       "width": 910,
-      "height": 792.353591160221,
-      "image": "../../choir/KK-0039-notation-1.jpg",
-      "lanes": []
+      "height": 330.81767955801104,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              154,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                177,
+                230
+              ]
+            ],
+            "2": [
+              [
+                350,
+                405
+              ]
+            ],
+            "3": [
+              [
+                526,
+                587
+              ]
+            ],
+            "4": [
+              [
+                711,
+                770
+              ]
+            ],
+            "5": [
+              [
+                890,
+                946
+              ]
+            ],
+            "9": [
+              [
+                0,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                154,
+                886,
+                "മുന്നം ഗബ്രിയേൽ വിണ്ണൂതൻ ചൊന്ന മോക്ഷദായകനാമ"
+              ]
+            ],
+            "2": [
+              [
+                154,
+                886,
+                "ആർക്കും ചൊല്ലാകുന്ന നാമം എങ്ങും ആരാധിപ്പാനുള്ള നാ"
+              ]
+            ],
+            "3": [
+              [
+                154,
+                886,
+                "മന്നർ ചക്രവർത്തികളും വാഴ്ത്തി വന്ദിച്ചീടും മഹാനാ"
+              ]
+            ],
+            "4": [
+              [
+                154,
+                886,
+                "വിണ്ണുമണ്ണും ചേർത്തിടും നാമം ജപം വിണ്ണിൽ കൊണ്ടാടുന്ന നാ"
+              ]
+            ],
+            "5": [
+              [
+                154,
+                886,
+                "കൽനെഞ്ചുടയ്ക്കുന്ന നാമം മനക്കാടാകെ വെട്ടുന്ന നാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK39-page-1-system-2.png",
+      "width": 910,
+      "height": 142.78453038674033,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              219
+            ],
+            [
+              226,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                230,
+                233
+              ],
+              [
+                177,
+                230
+              ]
+            ],
+            "2": [
+              [
+                374,
+                377
+              ],
+              [
+                350,
+                405
+              ]
+            ],
+            "3": [
+              [
+                587,
+                590
+              ],
+              [
+                526,
+                587
+              ]
+            ],
+            "4": [
+              [
+                737,
+                740
+              ],
+              [
+                711,
+                770
+              ]
+            ],
+            "5": [
+              [
+                912,
+                915
+              ],
+              [
+                890,
+                946
+              ]
+            ],
+            "9": [
+              [
+                20,
+                23
+              ],
+              [
+                0,
+                50
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                110,
+                219,
+                "മേ"
+              ],
+              [
+                226,
+                884,
+                "മുന്നം ഗബ്രിയേൽ വിണ്ണൂതൻ ചൊന്ന മോക്ഷദായകനാമ"
+              ]
+            ],
+            "2": [
+              [
+                110,
+                219,
+                "മം"
+              ],
+              [
+                226,
+                884,
+                "ആർക്കും ചൊല്ലാകുന്ന നാമം എങ്ങും ആരാധിപ്പാനുള്ള നാ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                219,
+                "മം"
+              ],
+              [
+                226,
+                884,
+                "മന്നർ ചക്രവർത്തികളും വാഴ്ത്തി വന്ദിച്ചീടും മഹാനാ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                219,
+                "മം"
+              ],
+              [
+                226,
+                884,
+                "വിണ്ണുമണ്ണും ചേർത്തിടും നാമം ജപം വിണ്ണിൽ കൊണ്ടാടുന്ന നാ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                219,
+                "മം"
+              ],
+              [
+                226,
+                884,
+                "കൽനെഞ്ചുടയ്ക്കുന്ന നാമം മനക്കാടാകെ വെട്ടുന്ന നാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK39-page-1-system-3.png",
+      "width": 910,
+      "height": 148.81767955801104,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              216
+            ],
+            [
+              224,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                230,
+                233
+              ],
+              [
+                234,
+                279
+              ]
+            ],
+            "2": [
+              [
+                374,
+                377
+              ],
+              [
+                409,
+                456
+              ]
+            ],
+            "3": [
+              [
+                587,
+                590
+              ],
+              [
+                591,
+                639
+              ]
+            ],
+            "4": [
+              [
+                737,
+                740
+              ],
+              [
+                774,
+                820
+              ]
+            ],
+            "5": [
+              [
+                912,
+                915
+              ],
+              [
+                950,
+                988
+              ]
+            ],
+            "9": [
+              [
+                20,
+                23
+              ],
+              [
+                55,
+                103
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                112,
+                216,
+                "മേ"
+              ],
+              [
+                224,
+                886,
+                "കന്നി മറിയം കേട്ടു കാത്തിരുന്നു വിളിച്ച"
+              ]
+            ],
+            "2": [
+              [
+                112,
+                216,
+                "മം"
+              ],
+              [
+                224,
+                886,
+                "പേയ്ക്കും പേയിൻ പടയ്ക്കും ഭീതി ചേർക്കുന്ന നാമം"
+              ]
+            ],
+            "3": [
+              [
+                112,
+                216,
+                "മം"
+              ],
+              [
+                224,
+                886,
+                "വിണ്ണിൽ ഗീതത്തിൻ നാമം വേദാന്തസാരനാമം"
+              ]
+            ],
+            "4": [
+              [
+                112,
+                216,
+                "മം"
+              ],
+              [
+                224,
+                886,
+                "നന്മനിധിപര നിൻ ന്യായം നീതി കൃപയ്ക്കും"
+              ]
+            ],
+            "5": [
+              [
+                112,
+                216,
+                "മം"
+              ],
+              [
+                224,
+                886,
+                "എന്നും പുതിയതുപോൽ ഏറെ മധുരനാമം"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK39-page-1-system-4.png",
+      "width": 910,
+      "height": 169.93370165745856,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                280,
+                332
+              ]
+            ],
+            "2": [
+              [
+                457,
+                506
+              ]
+            ],
+            "3": [
+              [
+                640,
+                690
+              ]
+            ],
+            "4": [
+              [
+                821,
+                869
+              ]
+            ],
+            "5": [
+              [
+                989,
+                1038
+              ]
+            ],
+            "9": [
+              [
+                104,
+                153
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                109,
+                885,
+                "മന്നിടത്തെങ്ങും ഭാഗ്യം വരുത്തും വല്ലഭനാമം"
+              ]
+            ],
+            "2": [
+              [
+                109,
+                885,
+                "മൂർഖപാപികൾക്കും വിമോക്ഷം നൽകുന്ന നാമം"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                885,
+                "പുണ്യം പെരുത്ത നാമം ഭൂവിൽ പ്രശസ്തനാമം"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                885,
+                "ഉണ്മയാം സാക്ഷിയായി ഉയർന്നുതൂങ്ങിയ നാമം"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                885,
+                "തന്നിൽ പല സാരങ്ങൾ ധരിച്ചിരിക്കുന്ന നാമം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0039-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshu ennullha naamamey lokam\nEngum vishesha naamamey\n\nNaashamundaakum paapa-\nNaasham varuththaan para-\nmèshan jagaththil marthyu\nVèsham dharichchu vanna            –Yeshu…"
-    },
-    "1": {
-      "manglish": "1. Munnam Gabriel vinhdoothan chonna\nMôkshadaayaka naamamey\nKanni Mariyam kèttu\nKaaththirunnu vilhichcha-\nMannidaththengum bhaagyam\nVaruththum vallabha naamam      –Yeshu…"
-    },
-    "2": {
-      "manglish": "2. Aarkkum chollaakunna naamam engum\nAaradhippaanullha naamam\nPèikkum pèyinpadaikkum\nBheethi chèrkunna naamam\nMoorkha paapikalhkkum vi-\nmôksham nalkunna naamam        –Yeshu…"
-    },
-    "3": {
-      "manglish": "3. Mannar chakravarththi- kalhum vaazhthi\nVannichcheedum mahanaamam\nVinnhin geethaththin naamam\nVèdaanthasaaranaamam\nPunhyam peruththa naamam\nBhoovil prashastha naamam         –Yeshu…"
-    },
-    "4": {
-      "manglish": "4. Vinhmannum chèrtheedum naamam\njapam\nVinnhil kondaadunna naamam\nNanma nidhi para nin\nNyaayam neethi kripaikkum\nUnhmayaam saakshiyaayi-\ntuyarnnuthoongiya naamam         –Yeshu…"
-    },
-    "5": {
-      "manglish": "5. Kalnenchudaikkunna naamam – mana\nkkaadaakey vettunna naamam\nEnnum puthiyathupol\nÈrey madhuranaamam\nThannil pala saarangalh\nDharichchirikkunna naamam          -Yeshu…\n       (Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed refrain. The opening couplet repeats through Fine. Check the later-stanza carryovers."
 }

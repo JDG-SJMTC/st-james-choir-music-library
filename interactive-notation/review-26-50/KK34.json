@@ -19,37 +19,303 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK34-page-1-system-1.png",
       "width": 910,
-      "height": 630.4640883977901,
-      "image": "../../choir/KK-0034-notation-1.jpg",
-      "lanes": []
+      "height": 328.8066298342541,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              142,
+              885
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                33
+              ]
+            ],
+            "2": [
+              [
+                118,
+                143
+              ]
+            ],
+            "3": [
+              [
+                226,
+                256
+              ]
+            ],
+            "4": [
+              [
+                347,
+                372
+              ]
+            ],
+            "5": [
+              [
+                472,
+                506
+              ]
+            ],
+            "6": [
+              [
+                593,
+                622
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                142,
+                885,
+                "ആഴിമീതേ നടന്ന ദേവാ"
+              ]
+            ],
+            "3": [
+              [
+                142,
+                885,
+                "കാനാവിലെ കല്യാണവിരുന്നിൽ"
+              ]
+            ],
+            "4": [
+              [
+                142,
+                885,
+                "മാനവരെ രക്ഷചെയ്‌വാൻ"
+              ]
+            ],
+            "5": [
+              [
+                142,
+                885,
+                "നാഥാ! മമഗതി നീയേ താതാ!"
+              ]
+            ],
+            "6": [
+              [
+                142,
+                885,
+                "നിന്റെ രാജ്യം വേഗം വരണേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK34-page-1-system-2.png",
+      "width": 910,
+      "height": 145.8011049723757,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              886
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                34,
+                64
+              ]
+            ],
+            "2": [
+              [
+                144,
+                173
+              ]
+            ],
+            "3": [
+              [
+                257,
+                296
+              ]
+            ],
+            "4": [
+              [
+                373,
+                408
+              ]
+            ],
+            "5": [
+              [
+                507,
+                538
+              ]
+            ],
+            "6": [
+              [
+                623,
+                651
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                886,
+                "അഞ്ചപ്പം കൊണ്ടയ്യായിരത്തെ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                886,
+                "ശുദ്ധജലത്തെ വീഞ്ഞാക്കിത്തീർത്ത"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                886,
+                "മുൾമുടി ശിരസ്സിൽ വഹിച്ചും കൊ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                886,
+                "ആർത്തജനങ്ങൾക്കേകാവലംബം"
+              ]
+            ],
+            "6": [
+              [
+                109,
+                886,
+                "നിത്യാനന്ദമോക്ഷം ചേരാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK34-page-1-system-3.png",
+      "width": 910,
+      "height": 155.85635359116023,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                65,
+                105
+              ]
+            ],
+            "2": [
+              [
+                174,
+                210
+              ]
+            ],
+            "3": [
+              [
+                297,
+                332
+              ]
+            ],
+            "4": [
+              [
+                409,
+                440
+              ]
+            ],
+            "5": [
+              [
+                539,
+                570
+              ]
+            ],
+            "6": [
+              [
+                652,
+                691
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                884,
+                "അതിശയകരമായ് പോഷിപ്പിച്ചവനേ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                884,
+                "കരുണാനിധിയേ! കനിയേണം ദിനവും"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                884,
+                "കുരിശതിലേറി ജീവനെ വെടിഞ്ഞ"
+              ]
+            ],
+            "5": [
+              [
+                110,
+                884,
+                "നീയെന്ന്യേ ആരുള്ളു ദീനദയാലോ"
+              ]
+            ],
+            "6": [
+              [
+                110,
+                884,
+                "ഭക്തരാം ദാസരെ അനുഗ്രഹിച്ചീടുക"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0034-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Devaa! Devaa! Thriloka Naathaa\nLôkôdhdhaaraka! Kristhô! Devaa\nDaasaraamengalhey kaaththu\nrakshikkanhey  -deva…"
-    },
-    "2": {
-      "manglish": "2. Aazhimeethey nadanna Deva\nAnchappam kondayyaayiraththey\nAthishayakaramaai pôshippichchavaney\n\n\n\n\n-deva…"
-    },
-    "3": {
-      "manglish": "3. Kaanaaviley kalyaanha virunnil\nShudhdha jalaththey veenjaakki theertha\nKarunhaanidhiye! Kaniyènham dinavum\n\n\n\n\n-deva…"
-    },
-    "4": {
-      "manglish": "4. Maanavarey rakshacheivaan\nMulhmudi shirassil vahichchum kondu\nKurishathilèri jeevaney vedinja\n\n\n\n\n                -deva…"
-    },
-    "5": {
-      "manglish": "5. Naathaa! Mamagathi neeye thaathaa!\nAarththajanangalhkkekaalamb ham\nNeeyenye aarullhu deena dayaalo\n\n\n\n\n\n      -deva…"
-    },
-    "6": {
-      "manglish": "6. Nintey raajyam vègam varanhey\nNithyaananda môksham chèraan\nBhaktharaam daasarey\nanugrahichcheeduka -deva…"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each verse uses the three systems. Return to the opening line through Fine after the verse."
 }

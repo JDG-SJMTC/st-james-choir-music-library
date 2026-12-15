@@ -15,25 +15,237 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK47-page-1-system-1.png",
       "width": 910,
-      "height": 779.2817679558011,
-      "image": "../../choir/KK-0047-notation-1.jpg",
-      "lanes": []
+      "height": 328.8066298342541,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              151,
+              669
+            ],
+            [
+              675,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                29
+              ],
+              [
+                30,
+                37
+              ]
+            ],
+            "2": [
+              [
+                136,
+                163
+              ],
+              [
+                164,
+                171
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                151,
+                669,
+                "സർവ്വശക്തൻ പരൻ യഹോവാ"
+              ],
+              [
+                675,
+                883,
+                "പരിശു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK47-page-1-system-2.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              105,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                37,
+                67
+              ]
+            ],
+            "2": [
+              [
+                171,
+                201
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                105,
+                883,
+                "ദ്ധൻ പരിശുദ്ധൻ പരിശുദ്ധൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK47-page-1-system-3.png",
+      "width": 910,
+      "height": 149.8232044198895,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              107,
+              295
+            ],
+            [
+              302,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                70,
+                75
+              ],
+              [
+                76,
+                103
+              ]
+            ],
+            "2": [
+              [
+                204,
+                209
+              ],
+              [
+                210,
+                235
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                107,
+                295,
+                "ആമേൻ"
+              ],
+              [
+                302,
+                881,
+                "ഇരുന്നവൻ താൻ ഇരിക്കുന്ന"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK47-page-1-system-4.png",
+      "width": 910,
+      "height": 153.84530386740332,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              205
+            ],
+            [
+              212,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                103,
+                106
+              ],
+              [
+                107,
+                131
+              ]
+            ],
+            "2": [
+              [
+                216,
+                219
+              ],
+              [
+                239,
+                266
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                205,
+                "വൻ"
+              ],
+              [
+                212,
+                880,
+                "വരുന്നവൻ താൻ ഹാലേലുയ്യാ."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0047-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Senakalhin - paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nThirumahathwam - niranjeedunnu\nPaarilengum - Haalèluyya"
-    },
-    "2": {
-      "manglish": "2. Sarvashakthan paran Yehovaa\nParishudhan - Parishudhan\nParishudhan - Aamen\nIrunnavan thaan irikkunnavan\nVarunnavan thaan Haalèluyya\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Check the word breaks at the start of systems 2 and 4."
 }
