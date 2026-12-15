@@ -4,16 +4,13 @@
   "malTitle": "പരമദയാലോ പാദം വന്ദനമേ",
   "source": "Paramadayaalo! Paadam vandaname\nPaalayadevaa! Paadam vandaname\n\n1. Paadaaravindame-parane! Gathiye\nPaalayamaam parameshakumaara!-\nPaalayadevaa! Paadam vandaname\n\n2. Lokarakshaakara! Shokanivaaranhaa!\nAakulamaakave pokkum sarveshaa\n\n\n\n\n-paalaya…\n3. Aadhaaramattavarkk-aalambaname!\nAananda daayakane! Manuvela!\n\n\n\n\n\n-paalaya…\n4. Neethiyin sooryane! Karunhaakarane\nAadiyanaadiyen thaathanum neeye\n\n\n\n\n-paalaya…\n5. Thaatha suthaathmane! Parikeerthaname\nPaathamathil panhiyunnaham aamen\n\n\n\n\n-paalaya...\n(T.J. Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,389 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK65-page-1-system-1.png",
       "width": 910,
-      "height": 788.5997794928335,
-      "image": "../../choir/KK-0065-notation-1.jpg",
-      "lanes": []
+      "height": 333.0981256890849,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              159,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                31
+              ]
+            ],
+            "2": [
+              [
+                0,
+                31
+              ]
+            ],
+            "3": [
+              [
+                0,
+                31
+              ]
+            ],
+            "4": [
+              [
+                0,
+                31
+              ]
+            ],
+            "5": [
+              [
+                0,
+                31
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                159,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                159,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                159,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                159,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK65-page-1-system-2.png",
+      "width": 910,
+      "height": 142.4696802646086,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              626
+            ],
+            [
+              635,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                32,
+                62
+              ],
+              [
+                67,
+                83
+              ]
+            ],
+            "2": [
+              [
+                32,
+                62
+              ],
+              [
+                165,
+                181
+              ]
+            ],
+            "3": [
+              [
+                32,
+                62
+              ],
+              [
+                248,
+                267
+              ]
+            ],
+            "4": [
+              [
+                32,
+                62
+              ],
+              [
+                327,
+                346
+              ]
+            ],
+            "5": [
+              [
+                32,
+                62
+              ],
+              [
+                411,
+                432
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                626,
+                ""
+              ],
+              [
+                635,
+                881,
+                "ലോകരക്ഷാകരാ"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                626,
+                ""
+              ],
+              [
+                635,
+                881,
+                "ആധാരമറ്റവർക്കാ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                626,
+                ""
+              ],
+              [
+                635,
+                881,
+                "നീതിയിൻ സൂര്യനേ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                626,
+                ""
+              ],
+              [
+                635,
+                881,
+                "താതസുതാത്മനേ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK65-page-1-system-3.png",
+      "width": 910,
+      "height": 146.48291069459756,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                83,
+                129
+              ]
+            ],
+            "2": [
+              [
+                182,
+                230
+              ]
+            ],
+            "3": [
+              [
+                267,
+                308
+              ]
+            ],
+            "4": [
+              [
+                347,
+                393
+              ]
+            ],
+            "5": [
+              [
+                433,
+                481
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                884,
+                "ശോകനിവാരണാ ആകുലമാകവേ പോക്കും സർവ്വേശാ"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                884,
+                "ലംബനമേ ആനന്ദദായകനേ മനുവേലാ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                884,
+                "കരുണാകരനേ ആദിയനാദിയെൻ താതനും നീയേ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                884,
+                "പരികീർത്തനമേ പാദമതിൽ പണിയുന്നഹം ആമേൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK65-page-1-system-4.png",
+      "width": 910,
+      "height": 166.54906284454245,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              117,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                32,
+                62
+              ]
+            ],
+            "2": [
+              [
+                32,
+                62
+              ]
+            ],
+            "3": [
+              [
+                32,
+                62
+              ]
+            ],
+            "4": [
+              [
+                32,
+                62
+              ]
+            ],
+            "5": [
+              [
+                32,
+                62
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                117,
+                880,
+                "പാലയദേവാ! പാദം വന്ദനമേ"
+              ]
+            ],
+            "3": [
+              [
+                117,
+                880,
+                "പാലയദേവാ! പാദം വന്ദനമേ"
+              ]
+            ],
+            "4": [
+              [
+                117,
+                880,
+                "പാലയദേവാ! പാദം വന്ദനമേ"
+              ]
+            ],
+            "5": [
+              [
+                117,
+                880,
+                "പാലയദേവാ! പാദം വന്ദനമേ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0065-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paramadayaalo! Paadam vandaname\nPaalayadevaa! Paadam vandaname"
-    },
-    "1": {
-      "manglish": "1. Paadaaravindame-parane! Gathiye\nPaalayamaam parameshakumaara!-\nPaalayadevaa! Paadam vandaname"
-    },
-    "2": {
-      "manglish": "2. Lokarakshaakara! Shokanivaaranhaa!\nAakulamaakave pokkum sarveshaa\n\n\n\n\n-paalaya…"
-    },
-    "3": {
-      "manglish": "3. Aadhaaramattavarkk-aalambaname!\nAananda daayakane! Manuvela!\n\n\n\n\n\n-paalaya…"
-    },
-    "4": {
-      "manglish": "4. Neethiyin sooryane! Karunhaakarane\nAadiyanaadiyen thaathanum neeye\n\n\n\n\n-paalaya…"
-    },
-    "5": {
-      "manglish": "5. Thaatha suthaathmane! Parikeerthaname\nPaathamathil panhiyunnaham aamen\n\n\n\n\n-paalaya...\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Fine separates the opening from the selected verse midway through system 2. The shared response is on system 4."
 }

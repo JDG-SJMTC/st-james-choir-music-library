@@ -4,7 +4,6 @@
   "malTitle": "യേശുവിനെ സ്തുതി നീ",
   "source": "Yeshuvine sthuthi nee en maname!\n\n\nYeshuvine sthuthi nee - kristhu\n\n1. Naashamilla swargavaasiyaam daiva\nNandananaam parameshwaranaaya\n\n-yeshu…\n\n2. Naakabhoo-naraka thriloka-srishtaanara\nDehikalhkkoru navalokamundaakkum\n\n-yeshu…\n\n3. Bethele janichu nasrethale valharnnu\nYerushalemarichchuyir-shreyassodu dharicha\n-yeshu…\n\n4. Paapikalkkarulh tharuvaaniha vasichu\nDeepavazhiye nararkaayiha thelhicha\n\n-yeshu…\n\n5. Bodhicha sakalavum saadhicheedanum\nModichu raksha sambaadicheedanum\n\n-yeshu…\n\n6. Vedavachanapporulh bodhamaavanum\nBaadhaka vairi nipaathanaavaanum\n\n-yeshu…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,468 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK51-page-1-system-1.png",
       "width": 910,
-      "height": 916.0264900662252,
-      "image": "../../choir/KK-0051-notation-1.jpg",
-      "lanes": []
+      "height": 326.43487858719647,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              171,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                66
+              ]
+            ],
+            "2": [
+              [
+                0,
+                66
+              ]
+            ],
+            "3": [
+              [
+                0,
+                66
+              ]
+            ],
+            "4": [
+              [
+                0,
+                66
+              ]
+            ],
+            "5": [
+              [
+                0,
+                66
+              ]
+            ],
+            "6": [
+              [
+                0,
+                66
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                171,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                171,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                171,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                171,
+                883,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                171,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK51-page-1-system-2.png",
+      "width": 910,
+      "height": 142.6269315673289,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                56
+              ]
+            ],
+            "2": [
+              [
+                0,
+                56
+              ]
+            ],
+            "3": [
+              [
+                0,
+                56
+              ]
+            ],
+            "4": [
+              [
+                0,
+                56
+              ]
+            ],
+            "5": [
+              [
+                0,
+                56
+              ]
+            ],
+            "6": [
+              [
+                0,
+                56
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                881,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                140,
+                881,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                140,
+                881,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                140,
+                881,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                140,
+                881,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK51-page-1-system-3.png",
+      "width": 910,
+      "height": 152.6710816777042,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                71,
+                121
+              ]
+            ],
+            "2": [
+              [
+                148,
+                209
+              ]
+            ],
+            "3": [
+              [
+                233,
+                292
+              ]
+            ],
+            "4": [
+              [
+                325,
+                379
+              ]
+            ],
+            "5": [
+              [
+                411,
+                464
+              ]
+            ],
+            "6": [
+              [
+                492,
+                545
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                884,
+                "നാകഭൂനരക ത്രിലോക സ്രഷ്ടാനര- ദേഹികൾക്കൊരു നവലോക"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                884,
+                "ബെതലെ ജനിച്ചു നസ്രെതലെ വളർന്നു യെരുശലെ മരിച്ചുയിർ"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                884,
+                "പാപികൾക്കരുൾ തരുവാനിഹ വസിച്ചു ദീപവഴിയെ നര"
+              ]
+            ],
+            "5": [
+              [
+                140,
+                884,
+                "ബോധിച്ച സകലവും സാധിച്ചീടാനും മോദിച്ചു രക്ഷ സം"
+              ]
+            ],
+            "6": [
+              [
+                140,
+                884,
+                "വേദവചനപ്പൊരുൾ ബോധമാവാനും ബാധക വൈരി നിപാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK51-page-1-system-4.png",
+      "width": 910,
+      "height": 180.79470198675497,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              140,
+              351
+            ],
+            [
+              360,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                121,
+                134
+              ],
+              [
+                105,
+                134
+              ]
+            ],
+            "2": [
+              [
+                209,
+                219
+              ],
+              [
+                187,
+                219
+              ]
+            ],
+            "3": [
+              [
+                292,
+                312
+              ],
+              [
+                270,
+                312
+              ]
+            ],
+            "4": [
+              [
+                379,
+                397
+              ],
+              [
+                362,
+                397
+              ]
+            ],
+            "5": [
+              [
+                464,
+                478
+              ],
+              [
+                446,
+                478
+              ]
+            ],
+            "6": [
+              [
+                545,
+                557
+              ],
+              [
+                525,
+                557
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                140,
+                351,
+                "മുണ്ടാക്കും"
+              ],
+              [
+                360,
+                883,
+                "ദേഹികൾക്കൊരു നവലോകമുണ്ടാക്കും"
+              ]
+            ],
+            "3": [
+              [
+                140,
+                351,
+                "ശ്രേയസ്സോടു ധരിച്ച"
+              ],
+              [
+                360,
+                883,
+                "യെരുശലെ മരിച്ചുയിർ ശ്രേയസ്സോടു ധരിച്ച"
+              ]
+            ],
+            "4": [
+              [
+                140,
+                351,
+                "ർക്കായിഹ തെളിച്ച"
+              ],
+              [
+                360,
+                883,
+                "ദീപവഴിയെ നരർക്കായിഹ തെളിച്ച"
+              ]
+            ],
+            "5": [
+              [
+                140,
+                351,
+                "പാദിച്ചീടാനും"
+              ],
+              [
+                360,
+                883,
+                "മോദിച്ചു രക്ഷ സമ്പാദിച്ചീടാനും"
+              ]
+            ],
+            "6": [
+              [
+                140,
+                351,
+                "തനാവാനും"
+              ],
+              [
+                360,
+                883,
+                "ബാധക വൈരി നിപാതനാവാനും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-51-75/KK51-page-1-system-5.png",
+      "width": 910,
+      "height": 113.49889624724062,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0051-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Yeshuvine sthuthi nee en maname!\n\n\nYeshuvine sthuthi nee - kristhu"
-    },
-    "1": {
-      "manglish": "1. Naashamilla swargavaasiyaam daiva\nNandananaam parameshwaranaaya\n\n-yeshu…"
-    },
-    "2": {
-      "manglish": "2. Naakabhoo-naraka thriloka-srishtaanara\nDehikalhkkoru navalokamundaakkum\n\n-yeshu…"
-    },
-    "3": {
-      "manglish": "3. Bethele janichu nasrethale valharnnu\nYerushalemarichchuyir-shreyassodu dharicha\n-yeshu…"
-    },
-    "4": {
-      "manglish": "4. Paapikalkkarulh tharuvaaniha vasichu\nDeepavazhiye nararkaayiha thelhicha\n\n-yeshu…"
-    },
-    "5": {
-      "manglish": "5. Bodhicha sakalavum saadhicheedanum\nModichu raksha sambaadicheedanum\n\n-yeshu…"
-    },
-    "6": {
-      "manglish": "6. Vedavachanapporulh bodhamaavanum\nBaadhaka vairi nipaathanaavaanum\n\n-yeshu…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The selected verse starts on system 3. Its second line carries into system 4 and repeats in full. On the return, sing through Fine."
 }
