@@ -3,6 +3,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../pinch-zoom.js"></script>
 <title>KK interactive notation</title>
 <style>
 [hidden]{display:none!important}
@@ -772,6 +773,13 @@ window.addEventListener('keydown', event => {
   }
 });
 window.addEventListener('resize',resize);
+window.enableChoirPinchZoom?.({
+  viewer,
+  score,
+  getZoom: () => zoom,
+  setZoom: value => { zoom = value; resize(); },
+  getScrollContainer: () => isFullScreen() ? frame : window,
+});
 let gesture;
 viewer.addEventListener('touchstart',event => {
   gesture = zoom === 100 && event.touches.length === 1 ? event.touches[0] : null;
