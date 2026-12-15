@@ -18,34 +18,242 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK92-page-1-system-1.png",
       "width": 910,
-      "height": 598.9491150442478,
-      "image": "../../choir/KK-0092-notation-1.jpg",
-      "lanes": []
+      "height": 334.20353982300884,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              116,
+              780
+            ],
+            [
+              787,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                57
+              ],
+              [
+                58,
+                62
+              ]
+            ],
+            "2": [
+              [
+                127,
+                175
+              ],
+              [
+                127,
+                134
+              ]
+            ],
+            "3": [
+              [
+                253,
+                305
+              ],
+              [
+                306,
+                310
+              ]
+            ],
+            "4": [
+              [
+                376,
+                429
+              ],
+              [
+                430,
+                434
+              ]
+            ],
+            "5": [
+              [
+                505,
+                557
+              ],
+              [
+                558,
+                562
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                116,
+                780,
+                "മരണാധികാരിയായിരുന്ന ഘോരനാം പിശാചിനെ"
+              ],
+              [
+                787,
+                883,
+                "മരണ"
+              ]
+            ],
+            "3": [
+              [
+                116,
+                780,
+                "ബഹുമാന്യനാമാചാര്യനായി വാനിലവൻ വാഴ്കയാൽ"
+              ],
+              [
+                787,
+                883,
+                "ബല"
+              ]
+            ],
+            "4": [
+              [
+                116,
+                780,
+                "ദിനവും മനമേ! തത്സമയം വൻകൃപകൾ പ്രാപിപ്പാൻ"
+              ],
+              [
+                787,
+                883,
+                "അതി"
+              ]
+            ],
+            "5": [
+              [
+                116,
+                780,
+                "ബഹുദൂതരുച്ചനാദമോടെ വാഴ്ത്തിടുന്ന നാഥനെ"
+              ],
+              [
+                787,
+                883,
+                "ബല"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK92-page-1-system-2.png",
+      "width": 910,
+      "height": 162.06858407079645,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              109,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                62,
+                109
+              ]
+            ],
+            "2": [
+              [
+                183,
+                236
+              ]
+            ],
+            "3": [
+              [
+                310,
+                358
+              ]
+            ],
+            "4": [
+              [
+                435,
+                488
+              ]
+            ],
+            "5": [
+              [
+                562,
+                611
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                109,
+                882,
+                "ത്തിനാലെ നീക്കി മൃത്യു ഭീതി തീർത്തനാഥനെ"
+              ]
+            ],
+            "3": [
+              [
+                109,
+                882,
+                "ഹീനതയിൽ കൈവിടാതെ ചേർത്തുകൊള്ളുമാകയാൽ"
+              ]
+            ],
+            "4": [
+              [
+                109,
+                882,
+                "ധൈര്യമായ് കൃപാസനത്തിൻ അന്തികത്തിൽ ചെന്നു നീ"
+              ]
+            ],
+            "5": [
+              [
+                109,
+                882,
+                "വും ധനവും ജ്ഞാനമെല്ലാം സ്വീകരിപ്പാൻ യോഗ്യനെ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK92-page-1-system-3.png",
+      "width": 910,
+      "height": 102.67699115044248,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0092-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Sthuthi cheimanamey nithyavum nin jeeva naathaneshuvey\nIthupol swajeevan thannoraathma snehithan vèraarini\n\n-sthuthi..."
-    },
-    "2": {
-      "manglish": "2. Maranhaadikaari aayirunna ghoranaam pishaachiney\nMaranhaththinaaley neekki mrithyu bheethi theertha naathaney\n-sthuthi..."
-    },
-    "3": {
-      "manglish": "3. Bahumaanyanaam aachaaryanaayi vaanilavan vaazhkayaal\nBelaheenathayil kaividaathey cherthukollhum aakayaal\n\n-sthuthi..."
-    },
-    "4": {
-      "manglish": "4. Dinavum manamey thathsamayam vankripakalh praapippaan\nAthi dhairyamaai kripaasanaththin anthikaththil chennu nee\n-sthuthi..."
-    },
-    "5": {
-      "manglish": "5. Bahudootharuchcha naadamodey vaazhthidunna naathaney\nBelavum dhanavum gnaanamellaam sweekarippaan yogyaney\n-sthuthi...\n\n\n\n\n\n\n\n\n\n\n\n(M.E. Cherian)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second lyric line has a pickup at the end of system 1. Check that pickup in the later verses."
 }

@@ -4,15 +4,12 @@
   "malTitle": "മനമേ പുകഴ്ത്തിടു നീ",
   "source": "Manamey! Pukazhththeedu nee\nMahônnathan than mahima\n\n1. Marakkurishathil marippaanaai\nNara janmameduththu vanna than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n2. Behu vipaththukalhezhum bhoovil\nSnehakkaikalh neetteeyenne\nThaangum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n3. Palakuravukalh vannaalum\nEnney thallhaathey kripayaal kaakkum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n\n4. Oru nimishavum thalharaathey\nThiru maarvil vishramam thèdu than naamam manohoram\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n(M.E. Cherian)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,327 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK93-page-1-system-1.png",
       "width": 910,
-      "height": 781.7180616740088,
-      "image": "../../choir/KK-0093-notation-1.jpg",
-      "lanes": []
+      "height": 327.72026431718064,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                44
+              ]
+            ],
+            "2": [
+              [
+                0,
+                44
+              ]
+            ],
+            "3": [
+              [
+                0,
+                44
+              ]
+            ],
+            "4": [
+              [
+                0,
+                44
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                144,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                144,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK93-page-1-system-2.png",
+      "width": 910,
+      "height": 146.3215859030837,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              302
+            ],
+            [
+              322,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                45,
+                51
+              ],
+              [
+                56,
+                90
+              ]
+            ],
+            "2": [
+              [
+                45,
+                51
+              ],
+              [
+                207,
+                244
+              ]
+            ],
+            "3": [
+              [
+                45,
+                51
+              ],
+              [
+                370,
+                400
+              ]
+            ],
+            "4": [
+              [
+                45,
+                51
+              ],
+              [
+                527,
+                561
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                302,
+                ""
+              ],
+              [
+                322,
+                883,
+                "ബഹുവിപത്തുകളെഴും ഭൂവിൽ സ്നേഹ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                302,
+                ""
+              ],
+              [
+                322,
+                883,
+                "പല കുറവുകൾ വന്നാലും എന്നെ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                302,
+                ""
+              ],
+              [
+                322,
+                883,
+                "ഒരു നിമിഷവും തളരാതെ തിരു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK93-page-1-system-3.png",
+      "width": 910,
+      "height": 146.3215859030837,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                91,
+                144
+              ]
+            ],
+            "2": [
+              [
+                244,
+                307
+              ]
+            ],
+            "3": [
+              [
+                401,
+                464
+              ]
+            ],
+            "4": [
+              [
+                562,
+                618
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                883,
+                "ക്കൈകൾ നീട്ടിയെന്നെ താങ്ങും തൻ നാമം മനോഹരം ആഹാ! തൻ"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                883,
+                "തള്ളാതെ കൃപയാൽ കാക്കും തൻ നാമം മനോഹരം ആഹാ! തൻ"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                883,
+                "മാർവിൽ വിശ്രമം തേടു! തൻനാമം മനോഹരം ആഹാ! തൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK93-page-1-system-4.png",
+      "width": 910,
+      "height": 161.35462555066078,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                145,
+                188
+              ]
+            ],
+            "2": [
+              [
+                308,
+                351
+              ]
+            ],
+            "3": [
+              [
+                465,
+                508
+              ]
+            ],
+            "4": [
+              [
+                619,
+                662
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                883,
+                "നാമം മനോഹരം മഹാത്ഭുതം തൻ സ്നേഹം"
+              ]
+            ],
+            "3": [
+              [
+                110,
+                883,
+                "നാമം മനോഹരം മഹാത്ഭുതം തൻ സ്നേഹം"
+              ]
+            ],
+            "4": [
+              [
+                110,
+                883,
+                "നാമം മനോഹരം മഹാത്ഭുതം തൻ സ്നേഹം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0093-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Manamey! Pukazhththeedu nee\nMahônnathan than mahima"
-    },
-    "1": {
-      "manglish": "1. Marakkurishathil marippaanaai\nNara janmameduththu vanna than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
-    },
-    "2": {
-      "manglish": "2. Behu vipaththukalhezhum bhoovil\nSnehakkaikalh neetteeyenne\nThaangum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
-    },
-    "3": {
-      "manglish": "3. Palakuravukalh vannaalum\nEnney thallhaathey kripayaal kaakkum than naamam manoharam\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey..."
-    },
-    "4": {
-      "manglish": "4. Oru nimishavum thalharaathey\nThiru maarvil vishramam thèdu than naamam manohoram\nAahaa than naamam manoharam\nMahaathbhutham than sneham\n\n\n-manamey...\n(M.E. Cherian)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Fine divides the opening and verse on system 2. Check how the selected verse carries into system 3 before the shared ending."
 }

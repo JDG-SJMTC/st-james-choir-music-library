@@ -4,14 +4,18 @@
   "malTitle": "മാനുവേലിൻ സ്തുതിയെ പാടിടുവാൻ",
   "source": "Maanuvelin Sthuthiye paadiduvaan\n\nNaanhikkolaa maname -\n\n\nMaanuvel thanthiru maanase ettavum\n\n\nMaanahaani ninkkai sahichallo!\n\n-maanu…\n1. Senadootharkkavan thaan - sainyaadhipan vaanalokaadhipan thaan\nBhaanupolaakaashathinnu mel lokathil\nThaane shobhichavan thaanhu ninneprathi\n\n-maanu…\n\n2. Lokaalokangalhil thaan - vyaapichavan shokamillatha paran\nDaaham Dhukhangalhum - aere sahichu than\nDeham jeevan bali - cheythu ninne prathi\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n\n3. Deepam jeevan vazhi thaan - sambaadyavum bhaavukavum avan thaan\nThaapam pareekshayum shaapam maashikshayum\nSarva vipathum sahichu ninne prathi\n\n\n-maanu…\n\n4. Anyarude sthuthi nee - chonnalapamaanamallo maname!\nThannethanne ninakkayi thannone nee\nEnnu bhakthya sthuthi cholkayallo neethi\n\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
     4
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 4",
+    "2": "Stanza 2 of 4",
+    "3": "Stanza 3 of 4",
+    "4": "Stanza 4 of 4"
   },
   "tunes": [
     1
@@ -20,34 +24,345 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK89-page-1-system-1.png",
       "width": 910,
-      "height": 756.1546961325967,
-      "image": "../../choir/KK-0089-notation-1.jpg",
-      "lanes": []
+      "height": 326.7955801104972,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                138,
+                177
+              ]
+            ],
+            "2": [
+              [
+                291,
+                328
+              ]
+            ],
+            "3": [
+              [
+                454,
+                494
+              ]
+            ],
+            "4": [
+              [
+                611,
+                654
+              ]
+            ],
+            "9": [
+              [
+                0,
+                32
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "സേനാദൂതർക്കവൻ താൻ സൈന്യാധിപൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ലോകാലോകങ്ങളിൽ താൻ വ്യാപിച്ചവൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ദീപം ജീവൻ വഴി താൻ സമ്പാദ്യവും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "അന്യരുടെ സ്തുതി നീ ചൊന്നാലപമാനമല്ലോ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK89-page-1-system-2.png",
+      "width": 910,
+      "height": 139.76795580110496,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                178,
+                200
+              ]
+            ],
+            "2": [
+              [
+                329,
+                348
+              ]
+            ],
+            "3": [
+              [
+                495,
+                517
+              ]
+            ],
+            "4": [
+              [
+                655,
+                662
+              ]
+            ],
+            "9": [
+              [
+                34,
+                55
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "വാനലോകാധിപൻ താൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ശോകമില്ലാത്ത പരൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഭാവുകവും അവൻ താൻ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "മനമേ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK89-page-1-system-3.png",
+      "width": 910,
+      "height": 142.78453038674033,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                201,
+                237
+              ]
+            ],
+            "2": [
+              [
+                349,
+                389
+              ]
+            ],
+            "3": [
+              [
+                518,
+                560
+              ]
+            ],
+            "4": [
+              [
+                663,
+                698
+              ]
+            ],
+            "9": [
+              [
+                58,
+                92
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ഭാനുപോലാകാശത്തിന്നുമേൽ ലോകത്തിൽ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ദാഹം ദുഃഖങ്ങളും ഏറെ സഹിച്ചു തൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "താപം പരീക്ഷയും ശാപം മാ ശിക്ഷയും"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "തന്നെത്തന്നെ നിനക്കായിത്തന്നോനെ നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK89-page-1-system-4.png",
+      "width": 910,
+      "height": 146.80662983425415,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                238,
+                277
+              ]
+            ],
+            "2": [
+              [
+                390,
+                430
+              ]
+            ],
+            "3": [
+              [
+                561,
+                596
+              ]
+            ],
+            "4": [
+              [
+                699,
+                739
+              ]
+            ],
+            "9": [
+              [
+                95,
+                125
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "താനേ ശോഭിച്ചവൻ താണു നിന്നെ പ്രതി"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ദേഹം ജീവൻ ബലി ചെയ്തു നിന്നെപ്രതി"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "സർവ്വ വിപത്തും സഹിച്ചു നിന്നെ പ്രതി"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "എന്നും ഭക്ത്യാ സ്തുതിചൊൽകയല്ലോ നീതി"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0089-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Maanuvelin Sthuthiye paadiduvaan\n\nNaanhikkolaa maname -\n\n\nMaanuvel thanthiru maanase ettavum\n\n\nMaanahaani ninkkai sahichallo!\n\n-maanu…"
-    },
-    "1": {
-      "manglish": "1. Senadootharkkavan thaan - sainyaadhipan vaanalokaadhipan thaan\nBhaanupolaakaashathinnu mel lokathil\nThaane shobhichavan thaanhu ninneprathi\n\n-maanu…"
-    },
-    "2": {
-      "manglish": "2. Lokaalokangalhil thaan - vyaapichavan shokamillatha paran\nDaaham Dhukhangalhum - aere sahichu than\nDeham jeevan bali - cheythu ninne prathi\n\n-maanu…"
-    },
-    "3": {
-      "manglish": "3. Deepam jeevan vazhi thaan - sambaadyavum bhaavukavum avan thaan\nThaapam pareekshayum shaapam maashikshayum\nSarva vipathum sahichu ninne prathi\n\n\n-maanu…"
-    },
-    "4": {
-      "manglish": "4. Anyarude sthuthi nee - chonnalapamaanamallo maname!\nThannethanne ninakkayi thannone nee\nEnnu bhakthya sthuthi cholkayallo neethi\n\n\n-maanu…\n\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 22,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed text. Check where the first line of each numbered verse carries from system 1 into system 2."
 }
