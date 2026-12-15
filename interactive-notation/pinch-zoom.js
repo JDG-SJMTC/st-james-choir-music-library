@@ -1,5 +1,6 @@
-window.enableChoirPinchZoom = ({viewer, score, getZoom, setZoom, getScrollContainer}) => {
-  if (new URLSearchParams(location.search).get('from') === 'library') return;
+window.enableChoirPinchZoom = ({viewer, score, getZoom, setZoom, getScrollContainer, enabledInProduction = false}) => {
+  const fromLibrary = new URLSearchParams(location.search).get('from') === 'library';
+  if (fromLibrary && !enabledInProduction) return;
   if (!matchMedia('(any-pointer: coarse)').matches && !navigator.maxTouchPoints) return;
 
   if (matchMedia('(pointer: coarse) and (hover: none)').matches) {
