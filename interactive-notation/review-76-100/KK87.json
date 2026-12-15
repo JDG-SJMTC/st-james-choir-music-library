@@ -4,7 +4,6 @@
   "malTitle": "രക്ഷകനേ നിനക്കു കീർത്തനം",
   "source": "Rakshakane ninakku keerthanam anantham\n1. Thiruraktham chorichu thinmapetta enne nee\nParanu veendedutha maa pakshakripakalkkume!\n\n-raksha…\n\n2. Marichu njaan kidannen naarhi uruvazhinjen\nThrichuyirh shakthisukham thanna priyan yeshuve!\n-raksha…\n\n3. Kurudanai irunnen thottu kaazhcha thannu nee\nNiranja kushtapaapathe neekki shudhi nalki nee!\n\n-raksha…\n\n4. Neethi shudhibodham ninthiru nalroopam\nChethassil kalpichu thanna divya kripakkadalaam\n-raksha…\n\n5. Thirurakthathaalen thinma kuttam maayichu\nParajeeva pusthakathil ezhuthiyen naamam nee\n\n-raksha…\n\n6. Ini pizhakkathe ennum nadannee-daan\nKaninju ninnavi nithyam koode vasicheedanham\n\n-raksha…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,303 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK87-page-1-system-1.png",
       "width": 910,
-      "height": 651.2942477876106,
-      "image": "../../choir/KK-0087-notation-1.jpg",
-      "lanes": []
+      "height": 331.18362831858406,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              153,
+              866
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                38
+              ]
+            ],
+            "2": [
+              [
+                0,
+                38
+              ]
+            ],
+            "3": [
+              [
+                0,
+                38
+              ]
+            ],
+            "4": [
+              [
+                0,
+                38
+              ]
+            ],
+            "5": [
+              [
+                0,
+                38
+              ]
+            ],
+            "6": [
+              [
+                0,
+                38
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                153,
+                866,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                153,
+                866,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                153,
+                866,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                153,
+                866,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                153,
+                866,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK87-page-1-system-2.png",
+      "width": 910,
+      "height": 156.0287610619469,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              864
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                84
+              ]
+            ],
+            "2": [
+              [
+                143,
+                185
+              ]
+            ],
+            "3": [
+              [
+                248,
+                292
+              ]
+            ],
+            "4": [
+              [
+                355,
+                393
+              ]
+            ],
+            "5": [
+              [
+                455,
+                496
+              ]
+            ],
+            "6": [
+              [
+                556,
+                591
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                864,
+                "മരിച്ചു ഞാൻ കിടന്നേൻ നാറി ഉരുവഴിഞ്ഞേൻ"
+              ]
+            ],
+            "3": [
+              [
+                139,
+                864,
+                "കുരുടനായിരുന്നേൻ തൊട്ടു കാഴ്ച തന്നു നീ"
+              ]
+            ],
+            "4": [
+              [
+                139,
+                864,
+                "നീതി ശുദ്ധി ബോധം നിൻതിരു നൽരൂപം"
+              ]
+            ],
+            "5": [
+              [
+                139,
+                864,
+                "തിരുരക്തത്താലെൻ തിന്മ കുറ്റം മായിച്ചു"
+              ]
+            ],
+            "6": [
+              [
+                139,
+                864,
+                "ഇനി പിഴയ്ക്കാതെ എന്നും നടന്നീടാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK87-page-1-system-3.png",
+      "width": 910,
+      "height": 164.08185840707964,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              139,
+              865
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                128
+              ]
+            ],
+            "2": [
+              [
+                186,
+                234
+              ]
+            ],
+            "3": [
+              [
+                293,
+                340
+              ]
+            ],
+            "4": [
+              [
+                394,
+                441
+              ]
+            ],
+            "5": [
+              [
+                497,
+                541
+              ]
+            ],
+            "6": [
+              [
+                592,
+                636
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                139,
+                865,
+                "തിരിച്ചുയിർ ശക്തി സുഖം തന്ന പ്രിയനേശുവേ"
+              ]
+            ],
+            "3": [
+              [
+                139,
+                865,
+                "നിറഞ്ഞ കുഷ്ഠപാപത്തെ നീക്കി ശുദ്ധി നൽകി നീ"
+              ]
+            ],
+            "4": [
+              [
+                139,
+                865,
+                "ചേതസ്സിൽ കല്പിച്ചു തന്ന ദിവ്യ കൃപാക്കടലാം!"
+              ]
+            ],
+            "5": [
+              [
+                139,
+                865,
+                "പരജീവപുസ്തകത്തിലെഴുതി എൻ നാമം നീ"
+              ]
+            ],
+            "6": [
+              [
+                139,
+                865,
+                "കനിഞ്ഞു നിന്നാവി നിത്യം കൂടെ വസിച്ചീടണം"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0087-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Rakshakane ninakku keerthanam anantham"
-    },
-    "1": {
-      "manglish": "1. Thiruraktham chorichu thinmapetta enne nee\nParanu veendedutha maa pakshakripakalkkume!\n\n-raksha…"
-    },
-    "2": {
-      "manglish": "2. Marichu njaan kidannen naarhi uruvazhinjen\nThrichuyirh shakthisukham thanna priyan yeshuve!\n-raksha…"
-    },
-    "3": {
-      "manglish": "3. Kurudanai irunnen thottu kaazhcha thannu nee\nNiranja kushtapaapathe neekki shudhi nalki nee!\n\n-raksha…"
-    },
-    "4": {
-      "manglish": "4. Neethi shudhibodham ninthiru nalroopam\nChethassil kalpichu thanna divya kripakkadalaam\n-raksha…"
-    },
-    "5": {
-      "manglish": "5. Thirurakthathaalen thinma kuttam maayichu\nParajeeva pusthakathil ezhuthiyen naamam nee\n\n-raksha…"
-    },
-    "6": {
-      "manglish": "6. Ini pizhakkathe ennum nadannee-daan\nKaninju ninnavi nithyam koode vasicheedanham\n\n-raksha…\n\n\n\n\n\n\n\n\n\n(Moshavatsalam)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The opening repeats on system 1. Each verse uses systems 2 and 3, with the repeat bars as printed."
 }
