@@ -106,7 +106,7 @@
       "system": 4,
       "tune": 1,
       "width": 910,
-      "height": 424.5688960515713,
+      "height": 208.98468976631747,
       "image": "../review-doxologies/DOX-002-system-4.png",
       "lanes": [
         {
@@ -129,6 +129,15 @@
           "malayalam": {}
         }
       ]
+    },
+    {
+      "page": 659,
+      "system": 5,
+      "tune": 1,
+      "width": 910,
+      "height": 215.58420628525383,
+      "image": "../review-doxologies/DOX-002-system-5.png",
+      "lanes": []
     }
   ],
   "complete": [
