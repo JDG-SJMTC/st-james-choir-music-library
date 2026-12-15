@@ -6,6 +6,7 @@ window.enableChoirPinchZoom = ({viewer, score, getZoom, setZoom, getScrollContai
   if (matchMedia('(pointer: coarse) and (hover: none)').matches) {
     document.getElementById('zoom-in').hidden = true;
     document.getElementById('zoom-out').hidden = true;
+    document.getElementById('reset').hidden = true;
   }
 
   function measure(touches) {
