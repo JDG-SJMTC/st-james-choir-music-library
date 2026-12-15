@@ -4,7 +4,6 @@
   "malTitle": "ആശിഷം നൽകണമേ",
   "source": "Aashisham nalkenhamey Mashihaayey\nAashisham nalkenhamey\n\n1. Eeshaney Neeyenye Aashrayamaarullhu!\nAashritha vathsalaney Anugraha maari ayakkanhamey!\n\n\n-aashi...\n\n2. Aagrahikkunnavar- kaayi Ninneythanney\nSheeghram Nee nalkeedumey Sandehamillorththithaa kenchidunnen\n-aashi...\n\n3. Aashrayam Nee thanney Daasaraam njangalhku\nVishrutha vandithaney! Ninneythanney sheeghram Nee nalkanhamey\n-aashi...\n\n\n\n\n\n\n\n\n\n\n\n4. Kaashinu polumee Daasarkilley vila\nMaashillaa vallabhaney Nin naamaththil daasarey kelhkenhamey\n-aashi...\n\n5. Raajakumaaraney Poojitha poornhaney\nSarva janeshwaraney Anaaratham kaaththarulhum paraney\n\n-aashi...\n\n6. Thejassinaal Nintey Daasareyaakey Nee\nAasharyamaai niraikka Nin naamaththey vaazhththi pukazhththiduvaan\n-aashi…\n\n\n\n\n\n\n\n\n\n\n\n   (T.J.Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -12,9 +11,7 @@
     5,
     6
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -22,40 +19,652 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK26-page-1-system-1.png",
       "width": 910,
-      "height": 890.8738938053098,
-      "image": "../../choir/KK-0026-notation-1.jpg",
-      "lanes": []
+      "height": 326.1504424778761,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              137,
+              602
+            ],
+            [
+              608,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "2": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "3": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "4": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "5": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ],
+            "6": [
+              [
+                0,
+                33
+              ],
+              [
+                0,
+                18
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                137,
+                602,
+                ""
+              ],
+              [
+                608,
+                882,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                137,
+                602,
+                ""
+              ],
+              [
+                608,
+                882,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                137,
+                602,
+                ""
+              ],
+              [
+                608,
+                882,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                137,
+                602,
+                ""
+              ],
+              [
+                608,
+                882,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                137,
+                602,
+                ""
+              ],
+              [
+                608,
+                882,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK26-page-1-system-2.png",
+      "width": 910,
+      "height": 141.93584070796462,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              110,
+              178
+            ],
+            [
+              184,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "2": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "3": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "4": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "5": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ],
+            "6": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                55
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                110,
+                178,
+                ""
+              ],
+              [
+                184,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                110,
+                178,
+                ""
+              ],
+              [
+                184,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                110,
+                178,
+                ""
+              ],
+              [
+                184,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                110,
+                178,
+                ""
+              ],
+              [
+                184,
+                883,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                110,
+                178,
+                ""
+              ],
+              [
+                184,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK26-page-1-system-3.png",
+      "width": 910,
+      "height": 140.92920353982302,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                60,
+                115
+              ]
+            ],
+            "2": [
+              [
+                164,
+                222
+              ]
+            ],
+            "3": [
+              [
+                278,
+                339
+              ]
+            ],
+            "4": [
+              [
+                408,
+                462
+              ]
+            ],
+            "5": [
+              [
+                518,
+                570
+              ]
+            ],
+            "6": [
+              [
+                623,
+                680
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                883,
+                "ആഗ്രഹിക്കുന്നവർ-ക്കായി നിന്നെത്തന്നെ ശീഘ്രം നീ നൽകീ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                883,
+                "ആശ്രയം നീ തന്നെ ദാസരാം ഞങ്ങൾക്കു വിശ്രുത വന്ദിത"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                883,
+                "കാശിനു പോലുമീ-ദാസർക്കില്ലേ വില മാശില്ലാ വല്ലഭ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                883,
+                "രാജകുമാരനേ! പൂജിതപൂർണ്ണനേ സർവ്വജനേശ്വര"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                883,
+                "തേജസ്സിനാൽ നിന്റെ ദാസരെയാകെ നീ ആശ്ചര്യമായ് നിറയ്"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK26-page-1-system-4.png",
+      "width": 910,
+      "height": 127.84292035398231,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                115,
+                143
+              ]
+            ],
+            "2": [
+              [
+                222,
+                260
+              ]
+            ],
+            "3": [
+              [
+                339,
+                380
+              ]
+            ],
+            "4": [
+              [
+                462,
+                500
+              ]
+            ],
+            "5": [
+              [
+                570,
+                604
+              ]
+            ],
+            "6": [
+              [
+                680,
+                723
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                883,
+                "ടുമേ സന്ദേഹമില്ലോർത്തിതാ കെഞ്ചിടു"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                883,
+                "നേ! നിന്നെത്തന്നെ ശീഘ്രം നീ നൽകണ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                883,
+                "നേ! നിൻ നാമത്തിൽ ദാസരെ കേൾക്കണ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                883,
+                "നേ! അനാരതം കാത്തരുളും പര"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                883,
+                "ക്ക നിൻ നാമത്തെ വാഴ്ത്തിപ്പു-കഴ്ത്തിടു"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-26-50/KK26-page-1-system-5.png",
+      "width": 910,
+      "height": 154.01548672566372,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              194
+            ],
+            [
+              200,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                143,
+                146
+              ],
+              [
+                119,
+                147
+              ]
+            ],
+            "2": [
+              [
+                260,
+                263
+              ],
+              [
+                228,
+                263
+              ]
+            ],
+            "3": [
+              [
+                380,
+                383
+              ],
+              [
+                344,
+                383
+              ]
+            ],
+            "4": [
+              [
+                500,
+                503
+              ],
+              [
+                466,
+                503
+              ]
+            ],
+            "5": [
+              [
+                530,
+                533
+              ],
+              [
+                574,
+                607
+              ]
+            ],
+            "6": [
+              [
+                723,
+                727
+              ],
+              [
+                683,
+                727
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                108,
+                194,
+                "ന്നേൻ"
+              ],
+              [
+                200,
+                883,
+                "സന്ദേഹമില്ലോർത്തിതാ കെഞ്ചിടുന്നേൻ"
+              ]
+            ],
+            "3": [
+              [
+                108,
+                194,
+                "മേ"
+              ],
+              [
+                200,
+                883,
+                "നിന്നെത്തന്നെ ശീഘ്രം നീ നൽകണമേ"
+              ]
+            ],
+            "4": [
+              [
+                108,
+                194,
+                "മേ"
+              ],
+              [
+                200,
+                883,
+                "നിൻ നാമത്തിൽ ദാസരെ കേൾക്കണമേ"
+              ]
+            ],
+            "5": [
+              [
+                108,
+                194,
+                "നേ!"
+              ],
+              [
+                200,
+                883,
+                "അനാരതം കാത്തരുളും പരനേ!"
+              ]
+            ],
+            "6": [
+              [
+                108,
+                194,
+                "വാൻ"
+              ],
+              [
+                200,
+                883,
+                "നിൻ നാമത്തെ വാഴ്ത്തിപ്പു-കഴ്ത്തിടുവാൻ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0026-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Aashisham nalkenhamey Mashihaayey\nAashisham nalkenhamey"
-    },
-    "1": {
-      "manglish": "1. Eeshaney Neeyenye Aashrayamaarullhu!\nAashritha vathsalaney Anugraha maari ayakkanhamey!\n\n\n-aashi..."
-    },
-    "2": {
-      "manglish": "2. Aagrahikkunnavar- kaayi Ninneythanney\nSheeghram Nee nalkeedumey Sandehamillorththithaa kenchidunnen\n-aashi..."
-    },
-    "3": {
-      "manglish": "3. Aashrayam Nee thanney Daasaraam njangalhku\nVishrutha vandithaney! Ninneythanney sheeghram Nee nalkanhamey\n-aashi..."
-    },
-    "4": {
-      "manglish": "4. Kaashinu polumee Daasarkilley vila\nMaashillaa vallabhaney Nin naamaththil daasarey kelhkenhamey\n-aashi..."
-    },
-    "5": {
-      "manglish": "5. Raajakumaaraney Poojitha poornhaney\nSarva janeshwaraney Anaaratham kaaththarulhum paraney\n\n-aashi..."
-    },
-    "6": {
-      "manglish": "6. Thejassinaal Nintey Daasareyaakey Nee\nAasharyamaai niraikka Nin naamaththey vaazhththi pukazhththiduvaan\n-aashi…\n\n\n\n\n\n\n\n\n\n\n\n   (T.J.Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The opening ends at Fine on system 2. Check the verse carryovers and the repeated closing phrase on system 5."
 }

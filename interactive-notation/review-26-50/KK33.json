@@ -4,15 +4,12 @@
   "malTitle": "സാന്നിദ്ധ്യം ആകേണം",
   "source": "Revive thy work Lord\n\n-Albert Midlane\n1. Saannidhyam aakenham-\nKarthaaadi Karthaavey\nEe yogam innu kelkenham\nNin shakthi vaakkiney\nJeevan nalkidenham\nVandikkum neramey\nAashirvaadam nalkidenham-\nKaarunhya vaaridhey!\n\n2. Saanidhyam aakenham\nNin naamam vaazhattey\nNin sneham oro nenchakam\nJwalichchu veeshattey\n-jeevan...\n\n3. Saanidhyam aakenham\nNin vaakyam kelhkayil\nNin aashirvaadam nalkenham\nJeeva vishwaasaththil\n-jeevan...\n\n4. Saanidhyam aakenham\nNin aathma shakthiyum\nMahathwam Ninteythaakanham\nNjangalhkku rakshayum\n-jeevan...",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,292 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK33-page-1-system-1.png",
       "width": 910,
-      "height": 1394.8034934497816,
-      "image": "../../choir/KK-0033-notation-1.jpg",
-      "lanes": []
+      "height": 461.9541484716157,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              144,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                41,
+                84
+              ]
+            ],
+            "2": [
+              [
+                219,
+                260
+              ]
+            ],
+            "3": [
+              [
+                323,
+                364
+              ]
+            ],
+            "4": [
+              [
+                429,
+                470
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                144,
+                880,
+                "സാന്നിദ്ധ്യം ആകേണം നിൻ നാമം വാഴട്ടെ!"
+              ]
+            ],
+            "3": [
+              [
+                144,
+                880,
+                "സാന്നിദ്ധ്യം ആകേണം നിൻ വാക്യം കേൾക്കയിൽ"
+              ]
+            ],
+            "4": [
+              [
+                144,
+                880,
+                "സാന്നിദ്ധ്യം ആകേണം നിൻ ആത്മശക്തിയും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK33-page-1-system-2.png",
+      "width": 910,
+      "height": 294.06113537117903,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                85,
+                130
+              ]
+            ],
+            "2": [
+              [
+                261,
+                307
+              ]
+            ],
+            "3": [
+              [
+                365,
+                413
+              ]
+            ],
+            "4": [
+              [
+                471,
+                519
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                880,
+                "നിൻസ്നേഹം ഓരോനെഞ്ചകം ജ്വലിച്ചു വീശട്ടെ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                880,
+                "നിൻ ആശീർവ്വാദം നൽകേണം ജീവവിശ്വാസത്തിൽ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                880,
+                "മഹത്വം നിന്റേതാകേണം ഞങ്ങൾക്കു രക്ഷയും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK33-page-1-system-3.png",
+      "width": 910,
+      "height": 303.9956331877729,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              112,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                131,
+                167
+              ]
+            ],
+            "2": [
+              [
+                131,
+                167
+              ]
+            ],
+            "3": [
+              [
+                131,
+                167
+              ]
+            ],
+            "4": [
+              [
+                131,
+                167
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                112,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                112,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                112,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK33-page-1-system-4.png",
+      "width": 910,
+      "height": 334.79257641921396,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                168,
+                214
+              ]
+            ],
+            "2": [
+              [
+                168,
+                214
+              ]
+            ],
+            "3": [
+              [
+                168,
+                214
+              ]
+            ],
+            "4": [
+              [
+                168,
+                214
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                113,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                113,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0033-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Revive thy work Lord\n\n-Albert Midlane"
-    },
-    "1": {
-      "manglish": "1. Saannidhyam aakenham-\nKarthaaadi Karthaavey\nEe yogam innu kelkenham\nNin shakthi vaakkiney\nJeevan nalkidenham\nVandikkum neramey\nAashirvaadam nalkidenham-\nKaarunhya vaaridhey!"
-    },
-    "2": {
-      "manglish": "2. Saanidhyam aakenham\nNin naamam vaazhattey\nNin sneham oro nenchakam\nJwalichchu veeshattey\n-jeevan..."
-    },
-    "3": {
-      "manglish": "3. Saanidhyam aakenham\nNin vaakyam kelhkayil\nNin aashirvaadam nalkenham\nJeeva vishwaasaththil\n-jeevan..."
-    },
-    "4": {
-      "manglish": "4. Saanidhyam aakenham\nNin aathma shakthiyum\nMahathwam Ninteythaakanham\nNjangalhkku rakshayum\n-jeevan..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first two systems carry the selected verse. The last two carry the shared chorus, with the printed lower voice retained."
 }

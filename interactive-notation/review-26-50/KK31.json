@@ -4,15 +4,12 @@
   "malTitle": "ആശിസ്സാം മാരിയുണ്ടാകും",
   "source": "There shall be showers of blessing - E.L.Nathan\n1. Aashissaam maariyundaakum\nAnanda vaagdaththamey\nMelninnu Rakshakan nalkum\nAashwaasa kaalangalhey\nAashissaam maari\nAashisham peyyenhamey\nKripakalh veezhunnu chaari\nVanmazha thaa Daivamey!\n\n2. Aashissaam maariyundaakum\nVeendum nal unharvundaam\nKunnu pallhangalhinmèlum\nVanmazhayin swaram kèlh\n          -aashi...\n\n3. Aashissaam maariyundaakum\nHaa! Karthaa! Njanghalhkum thaa\nIppolh Nin vaagdaththamorthu\nNalvaram thanneeduka\n          -aashi...\n\n4. Aashissaam maariyundaakum\nEthra nanninnu peikil\nPuthrantey péril thannalum\nDaivamey! inneraththil\n         -aashi...\n\n  (Translation: Rev. T. Koshy)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,292 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-26-50/KK31-page-1-system-1.png",
       "width": 910,
-      "height": 1400.3060109289618,
-      "image": "../../choir/KK-0031-notation-1.jpg",
-      "lanes": []
+      "height": 468.42622950819674,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              157,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                51,
+                98
+              ]
+            ],
+            "2": [
+              [
+                242,
+                292
+              ]
+            ],
+            "3": [
+              [
+                366,
+                423
+              ]
+            ],
+            "4": [
+              [
+                498,
+                545
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                157,
+                880,
+                "ആശിസ്സാം മാരിയുണ്ടാകും വീണ്ടും നൽ ഉണർവുണ്ടാം"
+              ]
+            ],
+            "3": [
+              [
+                157,
+                880,
+                "ആശിസ്സാം മാരിയുണ്ടാകും ഹാ! കർത്താ! ഞങ്ങൾക്കും താ"
+              ]
+            ],
+            "4": [
+              [
+                157,
+                880,
+                "ആശിസ്സാം മാരിയുണ്ടാകും എത്ര നന്നിന്നു പെയ്കിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-26-50/KK31-page-1-system-2.png",
+      "width": 910,
+      "height": 255.59562841530055,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              119,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                99,
+                147
+              ]
+            ],
+            "2": [
+              [
+                293,
+                341
+              ]
+            ],
+            "3": [
+              [
+                424,
+                473
+              ]
+            ],
+            "4": [
+              [
+                546,
+                595
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                119,
+                880,
+                "കുന്നു പള്ളങ്ങളിമേലും വന്മഴയിൻ സ്വരം കേൾ"
+              ]
+            ],
+            "3": [
+              [
+                119,
+                880,
+                "ഇപ്പോൾ നിൻ വാഗ്ദത്തമോർത്തു നൽവരം തന്നിടുക"
+              ]
+            ],
+            "4": [
+              [
+                119,
+                880,
+                "പുത്രന്റെ പേരിൽ തന്നാലും ദൈവമേ! ഇന്നേരത്തിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-26-50/KK31-page-1-system-3.png",
+      "width": 910,
+      "height": 329.1912568306011,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                148,
+                186
+              ]
+            ],
+            "2": [
+              [
+                148,
+                186
+              ]
+            ],
+            "3": [
+              [
+                148,
+                186
+              ]
+            ],
+            "4": [
+              [
+                148,
+                186
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-26-50/KK31-page-1-system-4.png",
+      "width": 910,
+      "height": 347.09289617486337,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              118,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                187,
+                237
+              ]
+            ],
+            "2": [
+              [
+                187,
+                237
+              ]
+            ],
+            "3": [
+              [
+                187,
+                237
+              ]
+            ],
+            "4": [
+              [
+                187,
+                237
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                118,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0031-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "There shall be showers of blessing - E.L.Nathan"
-    },
-    "1": {
-      "manglish": "1. Aashissaam maariyundaakum\nAnanda vaagdaththamey\nMelninnu Rakshakan nalkum\nAashwaasa kaalangalhey\nAashissaam maari\nAashisham peyyenhamey\nKripakalh veezhunnu chaari\nVanmazha thaa Daivamey!"
-    },
-    "2": {
-      "manglish": "2. Aashissaam maariyundaakum\nVeendum nal unharvundaam\nKunnu pallhangalhinmèlum\nVanmazhayin swaram kèlh\n          -aashi..."
-    },
-    "3": {
-      "manglish": "3. Aashissaam maariyundaakum\nHaa! Karthaa! Njanghalhkum thaa\nIppolh Nin vaagdaththamorthu\nNalvaram thanneeduka\n          -aashi..."
-    },
-    "4": {
-      "manglish": "4. Aashissaam maariyundaakum\nEthra nanninnu peikil\nPuthrantey péril thannalum\nDaivamey! inneraththil\n         -aashi...\n\n  (Translation: Rev. T. Koshy)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The first two systems carry the selected verse. The last two carry the shared chorus, with the printed lower voice retained."
 }
