@@ -4,7 +4,6 @@
   "malTitle": "വാഴ്ത്തുക നീ മനമേ എൻ പരനെ",
   "source": "Vaazhthuka nee maname - en parane -\nVaazhthuka nee maname…\n\n1.Vazhthuka than shudhanaamathe perththu\nPaarthivan thannupakaaratheyorthu\n\n-vaazhthuka...\n\n2. Ninnakrithyam paranokkeyum pokki\nThinnhamaai rogangal neekki nannakki\n\n-vaazhthuka...\n\n3. Nanmayaal vaaykkavan thripthiyethannu\nNavyamaakkunnu nin youvanaminnu\n\n-vaazhthuka...\n\n4. Makkalhil kaarunhyam thaathanennonham\nBhaktharil vaalsalyavaanavan noonam\n\n-vaazhthuka…\n\n5. Pullinu thulyamee jeevitham vayalil\nPoovennapolayyo pokunnu thulavil\n\n-vaazhthuka…\n\n6. Than niyamangalhe kaathidunnorkkum\nThannude daasarkkum than dayakaattum\n-vaazhthuka…\n\n7. Nithyaraajaavinorkkukil sarvva\nSrishtikalhum sthuthikkunna yahova\n\n-vaazhthuka…\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)",
   "stanzas": [
-    0,
     1,
     2,
     3,
@@ -13,9 +12,7 @@
     6,
     7
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -23,43 +20,467 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK69-page-1-system-1.png",
       "width": 910,
-      "height": 632.0837927232635,
-      "image": "../../choir/KK-0069-notation-1.jpg",
-      "lanes": []
+      "height": 333.0981256890849,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              145,
+              880
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                58
+              ]
+            ],
+            "2": [
+              [
+                0,
+                58
+              ]
+            ],
+            "3": [
+              [
+                0,
+                58
+              ]
+            ],
+            "4": [
+              [
+                0,
+                58
+              ]
+            ],
+            "5": [
+              [
+                0,
+                58
+              ]
+            ],
+            "6": [
+              [
+                0,
+                58
+              ]
+            ],
+            "7": [
+              [
+                0,
+                58
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "6": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ],
+            "7": [
+              [
+                145,
+                880,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK69-page-1-system-2.png",
+      "width": 910,
+      "height": 146.48291069459756,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              147,
+              620
+            ],
+            [
+              630,
+              878
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                62,
+                100
+              ],
+              [
+                101,
+                120
+              ]
+            ],
+            "2": [
+              [
+                155,
+                187
+              ],
+              [
+                188,
+                208
+              ]
+            ],
+            "3": [
+              [
+                245,
+                282
+              ],
+              [
+                283,
+                301
+              ]
+            ],
+            "4": [
+              [
+                335,
+                372
+              ],
+              [
+                373,
+                393
+              ]
+            ],
+            "5": [
+              [
+                427,
+                462
+              ],
+              [
+                463,
+                478
+              ]
+            ],
+            "6": [
+              [
+                514,
+                548
+              ],
+              [
+                549,
+                568
+              ]
+            ],
+            "7": [
+              [
+                603,
+                633
+              ],
+              [
+                634,
+                655
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                147,
+                620,
+                "നിന്നകൃത്യം പരനൊക്കെയും പോക്കി"
+              ],
+              [
+                630,
+                878,
+                "തിണ്ണമായ് രോഗങ്ങൾ"
+              ]
+            ],
+            "3": [
+              [
+                147,
+                620,
+                "നന്മയാൽ വായ്ക്കവൻ തൃപ്തിയെ തന്നു"
+              ],
+              [
+                630,
+                878,
+                "നവ്യമാക്കുന്നു നിൻ"
+              ]
+            ],
+            "4": [
+              [
+                147,
+                620,
+                "മക്കളിൽ കാരുണ്യം താതനെന്നോണം"
+              ],
+              [
+                630,
+                878,
+                "ഭക്തരിൽ വാത്സല്യ"
+              ]
+            ],
+            "5": [
+              [
+                147,
+                620,
+                "പുല്ലിനു തുല്യമീജീവിതം വയലിൽ"
+              ],
+              [
+                630,
+                878,
+                "പൂവെന്നപോലയ്യോ"
+              ]
+            ],
+            "6": [
+              [
+                147,
+                620,
+                "തൻ നിയമങ്ങളെ കാത്തിടുന്നോർക്കും"
+              ],
+              [
+                630,
+                878,
+                "തന്നുടെ ദാസർക്കും"
+              ]
+            ],
+            "7": [
+              [
+                147,
+                620,
+                "നിത്യരാജാവിനെ ഓർക്കുകിൽ സർവ്വ-"
+              ],
+              [
+                630,
+                878,
+                "സൃഷ്ടികളും സ്തുതി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK69-page-1-system-3.png",
+      "width": 910,
+      "height": 152.50275633958103,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              149,
+              355
+            ],
+            [
+              366,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                120,
+                134
+              ],
+              [
+                101,
+                134
+              ]
+            ],
+            "2": [
+              [
+                209,
+                224
+              ],
+              [
+                188,
+                224
+              ]
+            ],
+            "3": [
+              [
+                302,
+                314
+              ],
+              [
+                283,
+                314
+              ]
+            ],
+            "4": [
+              [
+                393,
+                408
+              ],
+              [
+                373,
+                408
+              ]
+            ],
+            "5": [
+              [
+                479,
+                495
+              ],
+              [
+                463,
+                495
+              ]
+            ],
+            "6": [
+              [
+                569,
+                585
+              ],
+              [
+                549,
+                585
+              ]
+            ],
+            "7": [
+              [
+                655,
+                668
+              ],
+              [
+                634,
+                668
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                149,
+                355,
+                "നീക്കി നന്നാക്കി"
+              ],
+              [
+                366,
+                881,
+                "തിണ്ണമായ് രോഗങ്ങൾ നീക്കി നന്നാക്കി"
+              ]
+            ],
+            "3": [
+              [
+                149,
+                355,
+                "യൗവനമിന്നു"
+              ],
+              [
+                366,
+                881,
+                "നവ്യമാക്കുന്നു നിൻ യൗവനമിന്നു"
+              ]
+            ],
+            "4": [
+              [
+                149,
+                355,
+                "വാനവൻ നൂനം"
+              ],
+              [
+                366,
+                881,
+                "ഭക്തരിൽ വാത്സല്യവാനവൻ നൂനം"
+              ]
+            ],
+            "5": [
+              [
+                149,
+                355,
+                "പോകുന്നു തുലവിൽ"
+              ],
+              [
+                366,
+                881,
+                "പൂവെന്നപോലയ്യോ പോകുന്നു തുലവിൽ"
+              ]
+            ],
+            "6": [
+              [
+                149,
+                355,
+                "താൻ ദയ കാട്ടും"
+              ],
+              [
+                366,
+                881,
+                "തന്നുടെ ദാസർക്കും താൻ ദയ കാട്ടും"
+              ]
+            ],
+            "7": [
+              [
+                149,
+                355,
+                "ക്കുന്ന യഹോവ"
+              ],
+              [
+                366,
+                881,
+                "സൃഷ്ടികളും സ്തുതിക്കുന്ന യഹോവ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0069-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vaazhthuka nee maname - en parane -\nVaazhthuka nee maname…"
-    },
-    "1": {
-      "manglish": "1.Vazhthuka than shudhanaamathe perththu\nPaarthivan thannupakaaratheyorthu\n\n-vaazhthuka..."
-    },
-    "2": {
-      "manglish": "2. Ninnakrithyam paranokkeyum pokki\nThinnhamaai rogangal neekki nannakki\n\n-vaazhthuka..."
-    },
-    "3": {
-      "manglish": "3. Nanmayaal vaaykkavan thripthiyethannu\nNavyamaakkunnu nin youvanaminnu\n\n-vaazhthuka..."
-    },
-    "4": {
-      "manglish": "4. Makkalhil kaarunhyam thaathanennonham\nBhaktharil vaalsalyavaanavan noonam\n\n-vaazhthuka…"
-    },
-    "5": {
-      "manglish": "5. Pullinu thulyamee jeevitham vayalil\nPoovennapolayyo pokunnu thulavil\n\n-vaazhthuka…"
-    },
-    "6": {
-      "manglish": "6. Than niyamangalhe kaathidunnorkkum\nThannude daasarkkum than dayakaattum\n-vaazhthuka…"
-    },
-    "7": {
-      "manglish": "7. Nithyaraajaavinorkkukil sarvva\nSrishtikalhum sthuthikkunna yahova\n\n-vaazhthuka…\n\n\n\n\n\n\n\n\n\n\n(K.V. Simon)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The second lyric line begins on system 2, continues on system 3, and is sung again in full. Check the later-verse carryovers."
 }

@@ -4,16 +4,13 @@
   "malTitle": "പരമപിതാവേ വന്ദനം",
   "source": "Paramapithave! Vandanam - paahimaam deva\n\nParamapithaave! Vandanam…\n1. Suraloka senakalhaal - oru maathra ilhavenye\nThirunaamam vaazhtheedunnathorupollettiruneedum\n\n-parama…\n\n2. Sakaleshanaaya ninte - vilayerum vachanathaal\nAkhilam srishticha ninnil abhayam choleedunnaham\n\n-parama...\n\n3. Thiruveda velichamee - nararil prakaashipichu\nParipaalichirunidum - paramonnathanaakunna\n\n\n-parama…\n\n4. Durithavaaridhi neenthi - karakaanhaathuzhalunna\nNarare veendukolhvaanai - thirumakaneththunnoru\n\n-parama…\n\n5. Oruvanum nashikkathe - thirivinennallaippozhum\nArumayodarucheyvaan - paramaathmadaanam cheytha\n\n-parama…\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4,
     5
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -21,37 +18,345 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK68-page-1-system-1.png",
       "width": 910,
-      "height": 779.137168141593,
-      "image": "../../choir/KK-0068-notation-1.jpg",
-      "lanes": []
+      "height": 328.1637168141593,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              115,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                40
+              ]
+            ],
+            "2": [
+              [
+                0,
+                40
+              ]
+            ],
+            "3": [
+              [
+                0,
+                40
+              ]
+            ],
+            "4": [
+              [
+                0,
+                40
+              ]
+            ],
+            "5": [
+              [
+                0,
+                40
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                115,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK68-page-1-system-2.png",
+      "width": 910,
+      "height": 136.90265486725664,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              104,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                42,
+                67
+              ]
+            ],
+            "2": [
+              [
+                42,
+                67
+              ]
+            ],
+            "3": [
+              [
+                42,
+                67
+              ]
+            ],
+            "4": [
+              [
+                42,
+                67
+              ]
+            ],
+            "5": [
+              [
+                42,
+                67
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                104,
+                883,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                104,
+                883,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                104,
+                883,
+                ""
+              ]
+            ],
+            "5": [
+              [
+                104,
+                883,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK68-page-1-system-3.png",
+      "width": 910,
+      "height": 148.98230088495575,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              101,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                71,
+                115
+              ]
+            ],
+            "2": [
+              [
+                178,
+                223
+              ]
+            ],
+            "3": [
+              [
+                289,
+                334
+              ]
+            ],
+            "4": [
+              [
+                393,
+                441
+              ]
+            ],
+            "5": [
+              [
+                504,
+                550
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                101,
+                884,
+                "സകലേശനായ നിന്റെ വിലയേറും വചനത്താൽ"
+              ]
+            ],
+            "3": [
+              [
+                101,
+                884,
+                "തിരുവേദവെളിച്ചമീനരരിൽ പ്രകാശിപ്പിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                101,
+                884,
+                "ദുരിതവാരിധി നീന്തി കരകാണാതുഴലുന്ന"
+              ]
+            ],
+            "5": [
+              [
+                101,
+                884,
+                "ഒരുവനും നശിക്കാതെ തിരിവിനെന്നല്ലായ്പ്പോഴും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-51-75/KK68-page-1-system-4.png",
+      "width": 910,
+      "height": 165.08849557522123,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              100,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                116,
+                163
+              ]
+            ],
+            "2": [
+              [
+                224,
+                272
+              ]
+            ],
+            "3": [
+              [
+                335,
+                377
+              ]
+            ],
+            "4": [
+              [
+                442,
+                489
+              ]
+            ],
+            "5": [
+              [
+                551,
+                598
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                100,
+                884,
+                "അഖിലം സൃഷ്ടിച്ച നിന്നിൽ അഭയം ചൊല്ലീടുന്നഹം"
+              ]
+            ],
+            "3": [
+              [
+                100,
+                884,
+                "പരിപാലിച്ചിരുന്നിടും പരമോന്നതനാകുന്ന"
+              ]
+            ],
+            "4": [
+              [
+                100,
+                884,
+                "നരരെ വീണ്ടുകൊൾവാനായ് തിരുമകനെത്തുന്നോരു"
+              ]
+            ],
+            "5": [
+              [
+                100,
+                884,
+                "അരുമയോടരുചെയ്‌വാൻ പരമാത്മദാനം ചെയ്ത"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0068-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Paramapithave! Vandanam - paahimaam deva\n\nParamapithaave! Vandanam…"
-    },
-    "1": {
-      "manglish": "1. Suraloka senakalhaal - oru maathra ilhavenye\nThirunaamam vaazhtheedunnathorupollettiruneedum\n\n-parama…"
-    },
-    "2": {
-      "manglish": "2. Sakaleshanaaya ninte - vilayerum vachanathaal\nAkhilam srishticha ninnil abhayam choleedunnaham\n\n-parama..."
-    },
-    "3": {
-      "manglish": "3. Thiruveda velichamee - nararil prakaashipichu\nParipaalichirunidum - paramonnathanaakunna\n\n\n-parama…"
-    },
-    "4": {
-      "manglish": "4. Durithavaaridhi neenthi - karakaanhaathuzhalunna\nNarare veendukolhvaanai - thirumakaneththunnoru\n\n-parama…"
-    },
-    "5": {
-      "manglish": "5. Oruvanum nashikkathe - thirivinennallaippozhum\nArumayodarucheyvaan - paramaathmadaanam cheytha\n\n-parama…\n\n\n\n\n\n\n\n\n\n\n(T.J. Varkey)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The selected verse uses the last two systems. On the return, sing the opening through Fine."
 }

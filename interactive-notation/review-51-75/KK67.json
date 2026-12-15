@@ -21,43 +21,383 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-51-75/KK67-page-1-system-1.png",
       "width": 910,
-      "height": 634.090407938258,
-      "image": "../../choir/KK-0067-notation-1.jpg",
-      "lanes": []
+      "height": 321.05843439911797,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              148,
+              877
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                3,
+                45
+              ]
+            ],
+            "2": [
+              [
+                125,
+                164
+              ]
+            ],
+            "3": [
+              [
+                244,
+                285
+              ]
+            ],
+            "4": [
+              [
+                370,
+                408
+              ]
+            ],
+            "5": [
+              [
+                483,
+                526
+              ]
+            ],
+            "6": [
+              [
+                608,
+                651
+              ]
+            ],
+            "7": [
+              [
+                733,
+                776
+              ]
+            ],
+            "8": [
+              [
+                859,
+                900
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                148,
+                877,
+                "നന്ദി കൊണ്ടെന്റെയുള്ളം നന്നെ നിറയുന്ന"
+              ]
+            ],
+            "3": [
+              [
+                148,
+                877,
+                "പാപത്തിൽ നിന്നു എന്നെ കോരിയെടുപ്പാനായ്"
+              ]
+            ],
+            "4": [
+              [
+                148,
+                877,
+                "എന്നെയൻപോടു ദിനം-തോറും നടത്തുന്ന"
+              ]
+            ],
+            "5": [
+              [
+                148,
+                877,
+                "അന്ത്യം വരെയുമെന്നെ കാവൽ ചെയ്തിടുവാൻ"
+              ]
+            ],
+            "6": [
+              [
+                148,
+                877,
+                "താതൻ സന്നിധിയിലെൻ-പേർക്കു സദാ പക്ഷ-"
+              ]
+            ],
+            "7": [
+              [
+                148,
+                877,
+                "കുറ്റം കൂടാതെയെന്നെ തേജസ്സിൻ മുമ്പാകെ"
+              ]
+            ],
+            "8": [
+              [
+                148,
+                877,
+                "മന്നിടത്തിലടിയൻ ജീവിക്കും നാളെന്നും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-51-75/KK67-page-1-system-2.png",
+      "width": 910,
+      "height": 152.50275633958103,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              130,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                87
+              ]
+            ],
+            "2": [
+              [
+                165,
+                205
+              ]
+            ],
+            "3": [
+              [
+                286,
+                329
+              ]
+            ],
+            "4": [
+              [
+                409,
+                447
+              ]
+            ],
+            "5": [
+              [
+                527,
+                569
+              ]
+            ],
+            "6": [
+              [
+                652,
+                694
+              ]
+            ],
+            "7": [
+              [
+                777,
+                819
+              ]
+            ],
+            "8": [
+              [
+                901,
+                944
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                130,
+                879,
+                "സന്നാഹമോടെ സ്തുതി പാടിടുന്നേൻ ദേവാ"
+              ]
+            ],
+            "3": [
+              [
+                130,
+                879,
+                "ശാപശിക്ഷകളേറ്റ ദേവാത്മജാ മഹാ-"
+              ]
+            ],
+            "4": [
+              [
+                130,
+                879,
+                "പൊന്നിടയനനന്തം വന്ദനമേ എന്റെ"
+              ]
+            ],
+            "5": [
+              [
+                130,
+                879,
+                "അന്തികെയുള്ള മഹൽശക്തി നീയേ നാഥാ"
+              ]
+            ],
+            "6": [
+              [
+                130,
+                879,
+                "വാദം ചെയ്യുന്ന മമ ജീവനാഥാ! പക്ഷ-"
+              ]
+            ],
+            "7": [
+              [
+                130,
+                879,
+                "മുറ്റും നിറുത്താൻ കഴിവുള്ളവനേ എന്നെ"
+              ]
+            ],
+            "8": [
+              [
+                130,
+                879,
+                "വന്ദനം ചെയ്യും തിരു-നാമത്തിനു ദേവാ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-51-75/KK67-page-1-system-3.png",
+      "width": 910,
+      "height": 160.52921719955899,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              129,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                46,
+                78
+              ]
+            ],
+            "2": [
+              [
+                165,
+                198
+              ]
+            ],
+            "3": [
+              [
+                286,
+                321
+              ]
+            ],
+            "4": [
+              [
+                409,
+                439
+              ]
+            ],
+            "5": [
+              [
+                527,
+                560
+              ]
+            ],
+            "6": [
+              [
+                652,
+                685
+              ]
+            ],
+            "7": [
+              [
+                820,
+                854
+              ]
+            ],
+            "8": [
+              [
+                945,
+                980
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                129,
+                879,
+                "സന്നാഹമോടെ സ്തുതി പാടിടുന്നേൻ"
+              ]
+            ],
+            "3": [
+              [
+                129,
+                879,
+                "ശാപശിക്ഷകളേറ്റ ദേവാത്മജാ"
+              ]
+            ],
+            "4": [
+              [
+                129,
+                879,
+                "പൊന്നിടയനനന്തം വന്ദനമേ"
+              ]
+            ],
+            "5": [
+              [
+                129,
+                879,
+                "അന്തികെയുള്ള മഹൽശക്തി നീയേ"
+              ]
+            ],
+            "6": [
+              [
+                129,
+                879,
+                "വാദം ചെയ്യുന്ന മമ ജീവനാഥാ!"
+              ]
+            ],
+            "7": [
+              [
+                129,
+                879,
+                "മുറ്റും നിറുത്താൻ കഴിവുള്ളവനേ"
+              ]
+            ],
+            "8": [
+              [
+                129,
+                879,
+                "വന്ദനം ചെയ്യും തിരു-നാമത്തിനു"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0067-malayalam-1.jpg"
-  ],
-  "pending": {
-    "1": {
-      "manglish": "1. Ennodullha Nin sarvva Nanmakalhkaayi njaan\nEnthu cheyyendu Ninak Yeshuparaa - ippolh\nEnthu cheyyendu Ninak Yeshuparaa"
-    },
-    "2": {
-      "manglish": "2. Nanni kondentey ullham Nanney nirayunna\nSannaahamodey sthuthi paadidunnen – Deva\nSannaahamodey sthuthi paadidunnen"
-    },
-    "3": {
-      "manglish": "3. Paapaththil ninnu enney  kôriyeduppaanaai\nShaapa shikshakalhetta Dèvaathamaja – mahaa\nShaapa shikshakalhetta Dèvaathamaja"
-    },
-    "4": {
-      "manglish": "4. Enney anpodu dinam Thorum nadaththunna\nPonnidayan anantham vandanamey – entey\nPonnidayan anantham vandanamey"
-    },
-    "5": {
-      "manglish": "5. Anthyam vareyummenney Kaaval cheitheeduvaan\nAnthikeyullha mahal shakthi neeyé – Naatha\nAnthikeyullha mahal shakthi neeyé"
-    },
-    "6": {
-      "manglish": "6. Thaathan sannidhiyilen  Pèrkku sadaa paksha\nVaadam cheyyunna mama jeevanaatha – paksha\nVaadam cheyyunna mama jeevanaatha"
-    },
-    "7": {
-      "manglish": "7. Kuttam koodaathey enney Thejassin munbaakey\nMuttum niruththaankazhivullhavaney – enney\nMuttum niruththan kazhivullhavaney"
-    },
-    "8": {
-      "manglish": "8. Mannidaththil adiyan Jeevikkum naalhennum\nVandanam cheyyun thiru naamaththinu – Devaa\nVandanam cheyyun Thiru naamaththinu\n\n\n\n\n\n\n\n\n(P.V. Thommi)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 23,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "Each stanza uses all three systems. The last system carries the repeated closing phrase."
 }
