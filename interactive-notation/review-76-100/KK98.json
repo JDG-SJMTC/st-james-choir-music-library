@@ -4,15 +4,12 @@
   "malTitle": "വാഴ്ത്തിടുമേ വാഴ്ത്തിടുമേ",
   "source": "Vazhtheedumey Vazhtheedumey\nImmaanuvèley - En jeevakaalam\nEe kshonhithaley\n\n-Vazhthe...\n\n1. Doothar sthuthikkum naakavallabhan\nPirannu gôshaalayil\nBandhamazhichchu andhanenneyum\nBandhuvaakkiyathaal\nInnum- ennum- nannaai sthuthikkum\nNaathan Yeshuvey njaanee dharayil\n\n\n\n\n-Vazhthe...\n\n2. Paapakkadalil shaapakuzhiyil\nPidanjuneenthidavey\nPaapamakatti shaapam neekki\nMaarvilanhachchavaney\nKashtam- nashtam- sarvam èttu nin\nPinpey nin daasan nadanneedaamey\n\n\n\n\n-Vazhthe...\n\n3. Shathru thannudey agnisharangalh\nTheduththuvitteedukil\nNin aayudhangalh kaaththeedumenney\nPonnu naayakaney\nRaksha- sathyam- neethi chaarththu nee\nShakthanaakkidum sènaa naayaka\n\n\n\n\n-Vazhthe...\n\n4. Vaanamukilil dootha sanghamaai\nNaathan varumalhavil\nLôkam viraikkum lôkar bhramikkum\nNjaanannaarththeedumey\nNokki- nokki- kanhkalh mangunney\nIppolh vanneedum en praanhapriya\n\n\n\n\n-Vazhthe...\n\n(P.D. John)",
   "stanzas": [
-    0,
     1,
     2,
     3,
     4
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -20,34 +17,571 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK98-page-1-system-1.png",
       "width": 910,
-      "height": 875.849889624724,
-      "image": "../../choir/KK-0098-notation-1.jpg",
-      "lanes": []
+      "height": 323.4216335540839,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              111,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                60
+              ]
+            ],
+            "2": [
+              [
+                0,
+                60
+              ]
+            ],
+            "3": [
+              [
+                0,
+                60
+              ]
+            ],
+            "4": [
+              [
+                0,
+                60
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                111,
+                884,
+                ""
+              ]
+            ],
+            "3": [
+              [
+                111,
+                884,
+                ""
+              ]
+            ],
+            "4": [
+              [
+                111,
+                884,
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK98-page-1-system-2.png",
+      "width": 910,
+      "height": 136.60044150110375,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              319
+            ],
+            [
+              325,
+              582
+            ],
+            [
+              598,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                61,
+                74
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                92,
+                111
+              ]
+            ],
+            "2": [
+              [
+                61,
+                74
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                286,
+                299
+              ]
+            ],
+            "3": [
+              [
+                61,
+                74
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                472,
+                489
+              ]
+            ],
+            "4": [
+              [
+                61,
+                74
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                669,
+                681
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                319,
+                ""
+              ],
+              [
+                325,
+                582,
+                ""
+              ],
+              [
+                598,
+                882,
+                "പാപക്കടലിൽ"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                319,
+                ""
+              ],
+              [
+                325,
+                582,
+                ""
+              ],
+              [
+                598,
+                882,
+                "ശത്രു തന്നുടെ"
+              ]
+            ],
+            "4": [
+              [
+                98,
+                319,
+                ""
+              ],
+              [
+                325,
+                582,
+                ""
+              ],
+              [
+                598,
+                882,
+                "വാനമുകിലിൽ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK98-page-1-system-3.png",
+      "width": 910,
+      "height": 124.54746136865342,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              99,
+              651
+            ],
+            [
+              660,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                112,
+                146
+              ],
+              [
+                147,
+                163
+              ]
+            ],
+            "2": [
+              [
+                300,
+                334
+              ],
+              [
+                335,
+                347
+              ]
+            ],
+            "3": [
+              [
+                490,
+                526
+              ],
+              [
+                527,
+                543
+              ]
+            ],
+            "4": [
+              [
+                682,
+                720
+              ],
+              [
+                721,
+                736
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                99,
+                651,
+                "ശാപക്കുഴിയിൽ പിടഞ്ഞുനീന്തിടവേ"
+              ],
+              [
+                660,
+                881,
+                "പാപമകറ്റി"
+              ]
+            ],
+            "3": [
+              [
+                99,
+                651,
+                "അഗ്നിശരങ്ങൾ തൊടുത്തുവിട്ടീടുകിൽ"
+              ],
+              [
+                660,
+                881,
+                "നിൻ ആയുധങ്ങൾ"
+              ]
+            ],
+            "4": [
+              [
+                99,
+                651,
+                "ദൂതർസംഘമായ് നാഥൻ വരുമളവിൽ"
+              ],
+              [
+                660,
+                881,
+                "ലോകം വിറയ്ക്കും"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK98-page-1-system-4.png",
+      "width": 910,
+      "height": 138.60927152317882,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              99,
+              625
+            ],
+            [
+              637,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                164,
+                197
+              ],
+              [
+                198,
+                211
+              ]
+            ],
+            "2": [
+              [
+                348,
+                384
+              ],
+              [
+                385,
+                402
+              ]
+            ],
+            "3": [
+              [
+                544,
+                578
+              ],
+              [
+                579,
+                595
+              ]
+            ],
+            "4": [
+              [
+                737,
+                776
+              ],
+              [
+                777,
+                790
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                99,
+                625,
+                "ശാപം നീക്കി മാർവ്വിലണച്ചവനേ!"
+              ],
+              [
+                637,
+                881,
+                "കഷ്ടം നഷ്ടം"
+              ]
+            ],
+            "3": [
+              [
+                99,
+                625,
+                "കാത്തീടുമെന്നെ പൊന്നുനായകനേ!"
+              ],
+              [
+                637,
+                881,
+                "രക്ഷ സത്യം"
+              ]
+            ],
+            "4": [
+              [
+                99,
+                625,
+                "ലോകർ ഭ്രമിക്കും ഞാനന്നാർത്തീടുമേ"
+              ],
+              [
+                637,
+                881,
+                "നോക്കി നോക്കി"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 5,
+      "image": "../review-76-100/KK98-page-1-system-5.png",
+      "width": 910,
+      "height": 152.6710816777042,
+      "lanes": [
+        {
+          "name": "System 5 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              483
+            ],
+            [
+              493,
+              686
+            ],
+            [
+              699,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                212,
+                253
+              ],
+              [
+                253,
+                265
+              ],
+              [
+                253,
+                265
+              ]
+            ],
+            "2": [
+              [
+                403,
+                436
+              ],
+              [
+                437,
+                451
+              ],
+              [
+                437,
+                451
+              ]
+            ],
+            "3": [
+              [
+                596,
+                640
+              ],
+              [
+                568,
+                575
+              ],
+              [
+                568,
+                575
+              ]
+            ],
+            "4": [
+              [
+                791,
+                829
+              ],
+              [
+                830,
+                842
+              ],
+              [
+                830,
+                842
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                483,
+                "സർവ്വം ഏറ്റു നിൻ പിൻപേ നിൻദാസൻ"
+              ],
+              [
+                493,
+                686,
+                "നടന്നീടാമേ"
+              ],
+              [
+                699,
+                882,
+                "നടന്നീടാമേ"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                483,
+                "നീതി ചാർത്തി നീ ശക്തനാക്കിടും സേനാ"
+              ],
+              [
+                493,
+                686,
+                "നായകാ!"
+              ],
+              [
+                699,
+                882,
+                "നായകാ!"
+              ]
+            ],
+            "4": [
+              [
+                98,
+                483,
+                "കൺകൾ മങ്ങുന്നേ എപ്പോൾ വന്നീടും എൻ"
+              ],
+              [
+                493,
+                686,
+                "പ്രാണപ്രിയാ"
+              ],
+              [
+                699,
+                882,
+                "പ്രാണപ്രിയാ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0098-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Vazhtheedumey Vazhtheedumey\nImmaanuvèley - En jeevakaalam\nEe kshonhithaley\n\n-Vazhthe..."
-    },
-    "1": {
-      "manglish": "1. Doothar sthuthikkum naakavallabhan\nPirannu gôshaalayil\nBandhamazhichchu andhanenneyum\nBandhuvaakkiyathaal\nInnum- ennum- nannaai sthuthikkum\nNaathan Yeshuvey njaanee dharayil\n\n\n\n\n-Vazhthe..."
-    },
-    "2": {
-      "manglish": "2. Paapakkadalil shaapakuzhiyil\nPidanjuneenthidavey\nPaapamakatti shaapam neekki\nMaarvilanhachchavaney\nKashtam- nashtam- sarvam èttu nin\nPinpey nin daasan nadanneedaamey\n\n\n\n\n-Vazhthe..."
-    },
-    "3": {
-      "manglish": "3. Shathru thannudey agnisharangalh\nTheduththuvitteedukil\nNin aayudhangalh kaaththeedumenney\nPonnu naayakaney\nRaksha- sathyam- neethi chaarththu nee\nShakthanaakkidum sènaa naayaka\n\n\n\n\n-Vazhthe..."
-    },
-    "4": {
-      "manglish": "4. Vaanamukilil dootha sanghamaai\nNaathan varumalhavil\nLôkam viraikkum lôkar bhramikkum\nNjaanannaarththeedumey\nNokki- nokki- kanhkalh mangunney\nIppolh vanneedum en praanhapriya\n\n\n\n\n-Vazhthe...\n\n(P.D. John)"
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse starts after Fine on system 2. Follow the internal repeats and the first and second endings on system 5. Check the later-verse carryovers."
 }

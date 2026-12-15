@@ -4,14 +4,11 @@
   "malTitle": "വാഴ്ത്തിൻ വാഴ്ത്തിൻ",
   "source": "Praise Him Praise Him\n- Fanny J. Crosby\n\n1. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaadin thantey athbhutha snehaththey!\nAarththeedunnu mahathwa Daivadoothanmaar\nkeerththippin than vishudhdha naamaththey\nThan makkalhey idayanpoley kaakkum\nthan kaikalhil vahikkunnu sadaa\n\nVaazhthin, vaazhthin, karththan maa mahathwam vaazhthin\nKeerthippin than vishudhdha naamaththey\n\n2. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaapikalhkaai paadèttu marichchu\nKarththan paara nithya rakshayin prathyaasha\nkrushèriya Yeshuvey vaazhthideen\nKlèshamellaam sahichchathorthu sthothram,\ncheiveen, thantey athbhutha snehavum\n\n\n-vaazhthin...\n\n3. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nVaanôr vaazhthin, hoshanna paaduvin\nVaazhunneshu rakshakan ennumennekum\nVaazhikka purohitha raajanaai\nLokaththeyum jayichchu varunneshu\nmaanam shakthi karththanullhathallo\n\n\n-vaazhthin...",
   "stanzas": [
-    0,
     1,
     2,
     3
   ],
-  "stanzaLabels": {
-    "0": "Opening source text"
-  },
+  "stanzaLabels": {},
   "tunes": [
     1
   ],
@@ -19,39 +16,470 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK91-page-1-system-1.png",
       "width": 910,
-      "height": 1318.6527929901424,
-      "image": "../../choir/KK-0091-notation-1.jpg",
-      "lanes": []
+      "height": 450.5147864184009,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                44,
+                92
+              ]
+            ],
+            "2": [
+              [
+                382,
+                430
+              ]
+            ],
+            "3": [
+              [
+                641,
+                689
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "വാഴ്ത്തിൻ, വാഴ്ത്തിൻ യേശുരക്ഷകനെ വാഴ്ത്തിൻ,"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "വാഴ്ത്തിൻ വാഴ്ത്തിൻ യേശുരക്ഷകനെ വാഴ്ത്തിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK91-page-1-system-2.png",
+      "width": 910,
+      "height": 262.1358159912377,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                93,
+                130
+              ]
+            ],
+            "2": [
+              [
+                431,
+                463
+              ]
+            ],
+            "3": [
+              [
+                690,
+                725
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "പാപികൾക്കായ് പാടേറ്റു മരിച്ചു"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "വാനോർ വാഴ്ത്തിൻ, ഹോശന്നാ പാടുവിൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK91-page-1-system-3.png",
+      "width": 910,
+      "height": 263.13253012048193,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                131,
+                163
+              ]
+            ],
+            "2": [
+              [
+                464,
+                505
+              ]
+            ],
+            "3": [
+              [
+                726,
+                758
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "കർത്തൻ പാറ നിത്യരക്ഷയിൽ പ്രത്യാ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "വാഴുന്നേശുരക്ഷകനെന്നുമെന്നേ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Chorus",
+          "phraseRegions": [
+            [
+              110,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                282,
+                337
+              ]
+            ],
+            "2": [
+              [
+                282,
+                337
+              ]
+            ],
+            "3": [
+              [
+                282,
+                337
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 4,
+      "image": "../review-76-100/KK91-page-1-system-4.png",
+      "width": 910,
+      "height": 342.8696604600219,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                163,
+                207
+              ]
+            ],
+            "2": [
+              [
+                505,
+                537
+              ]
+            ],
+            "3": [
+              [
+                758,
+                787
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                113,
+                875,
+                "ശ ക്രൂശേറിയ യേശുവെ വാഴ്ത്തി"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ക്കും വാഴിക്ക പുരോഹിതരാജ"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Chorus",
+          "phraseRegions": [
+            [
+              111,
+              882
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                338,
+                371
+              ]
+            ],
+            "2": [
+              [
+                338,
+                371
+              ]
+            ],
+            "3": [
+              [
+                338,
+                371
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 2,
       "tune": 1,
+      "system": 5,
+      "image": "../review-76-100/KK91-page-2-system-1.png",
       "width": 910,
-      "height": 589.4091903719913,
-      "image": "../../choir/KK-0091-notation-2.jpg",
-      "lanes": []
+      "height": 294.70459518599563,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              283
+            ],
+            [
+              297,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                123,
+                129
+              ],
+              [
+                214,
+                240
+              ]
+            ],
+            "2": [
+              [
+                537,
+                541
+              ],
+              [
+                542,
+                572
+              ]
+            ],
+            "3": [
+              [
+                787,
+                791
+              ],
+              [
+                792,
+                814
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                283,
+                "ടിൻ"
+              ],
+              [
+                297,
+                884,
+                "ക്ലേശമെല്ലാം സഹിച്ചതോർത്തു"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                283,
+                "നായ്"
+              ],
+              [
+                297,
+                884,
+                "ലോകത്തെയും ജയിച്ചു"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "Chorus",
+          "phraseRegions": [
+            [
+              98,
+              283
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                371,
+                377
+              ]
+            ],
+            "2": [
+              [
+                371,
+                377
+              ]
+            ],
+            "3": [
+              [
+                371,
+                377
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "tune": 1,
+      "system": 6,
+      "image": "../review-76-100/KK91-page-2-system-2.png",
+      "width": 910,
+      "height": 294.70459518599563,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              102,
+              884
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                241,
+                280
+              ]
+            ],
+            "2": [
+              [
+                573,
+                620
+              ]
+            ],
+            "3": [
+              [
+                815,
+                861
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                102,
+                884,
+                "സ്തോത്രം ചെയ്‌വിൻ, തന്റെ അത്ഭുത സ്നേഹവും"
+              ]
+            ],
+            "3": [
+              [
+                102,
+                884,
+                "വരുന്നേശു മാനം ശക്തി കർത്തന്നുള്ളതല്ലോ"
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0091-malayalam-1.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Praise Him Praise Him\n- Fanny J. Crosby"
-    },
-    "1": {
-      "manglish": "1. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaadin thantey athbhutha snehaththey!\nAarththeedunnu mahathwa Daivadoothanmaar\nkeerththippin than vishudhdha naamaththey\nThan makkalhey idayanpoley kaakkum\nthan kaikalhil vahikkunnu sadaa\n\nVaazhthin, vaazhthin, karththan maa mahathwam vaazhthin\nKeerthippin than vishudhdha naamaththey"
-    },
-    "2": {
-      "manglish": "2. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nPaapikalhkaai paadèttu marichchu\nKarththan paara nithya rakshayin prathyaasha\nkrushèriya Yeshuvey vaazhthideen\nKlèshamellaam sahichchathorthu sthothram,\ncheiveen, thantey athbhutha snehavum\n\n\n-vaazhthin..."
-    },
-    "3": {
-      "manglish": "3. Vaazhthin, vaazhthin Yeshu rakshakaney vaazhthin\nVaanôr vaazhthin, hoshanna paaduvin\nVaazhunneshu rakshakan ennumennekum\nVaazhikka purohitha raajanaai\nLokaththeyum jayichchu varunneshu\nmaanam shakthi karththanullhathallo\n\n\n-vaazhthin..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 21,
+  "firstVerseOverlay": false,
+  "stanzaStatus": "The verse continues onto page 2. The chorus starts at the sign on page 1 and ends at Fine on page 2."
 }

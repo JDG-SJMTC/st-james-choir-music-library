@@ -4,7 +4,7 @@
   "malTitle": "സ്തുതി സ്തുതി നിനക്കേ",
   "source": "Sthuthi sthuthi Ninakke - ennum\ncholleeduvaan\nDoshachumadozhichu raksha thannavaney\nSthuthi sthuthi Ninakku\n\n1. Aathmavichaaram-illaathey kidannen\nArulhi unharcha bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n2. Shaantham illaathey baadhichamanassil\nThannu santhosham bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n3. Bhramichu njaan kidannen kripayodu neeye\nParashaanthi kalpichchu\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n4. Nanni santhosham, lajja, vismayam\nNanney nirayunnullhil\nHaaleluiah! Haaleluiah!\n-sthuthi...\n\n5. Erey pizhachu njaan Erey mochichu nee\nEnnum nin adima njaan\nHaaleluiah! Haaleluiah!\n-sthuthi...",
   "stanzas": [
-    0,
+    9,
     1,
     2,
     3,
@@ -12,7 +12,12 @@
     5
   ],
   "stanzaLabels": {
-    "0": "Opening source text"
+    "9": "Opening",
+    "1": "Stanza 1 of 5",
+    "2": "Stanza 2 of 5",
+    "3": "Stanza 3 of 5",
+    "4": "Stanza 4 of 5",
+    "5": "Stanza 5 of 5"
   },
   "tunes": [
     1,
@@ -22,54 +27,734 @@
     {
       "page": 1,
       "tune": 1,
+      "system": 1,
+      "image": "../review-76-100/KK86-page-1-system-1.png",
       "width": 910,
-      "height": 651.0077519379845,
-      "image": "../../choir/KK-0086-notation-1.jpg",
-      "lanes": []
+      "height": 327.51937984496124,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                112,
+                146
+              ]
+            ],
+            "2": [
+              [
+                211,
+                248
+              ]
+            ],
+            "3": [
+              [
+                315,
+                355
+              ]
+            ],
+            "4": [
+              [
+                420,
+                453
+              ]
+            ],
+            "5": [
+              [
+                516,
+                553
+              ]
+            ],
+            "9": [
+              [
+                0,
+                45
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ആത്മവിചാരം ഇല്ലാതെ കിടന്നേൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ശാന്തം ഇല്ലാതെ ബാധിച്ച മനസ്സിൽ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഭ്രമിച്ചു ഞാൻ കിടന്നേൻ കൃപയോടു നീയേ"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നന്ദി, സന്തോഷം, ലജ്ജ, വിസ്മയവും"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ഏറെ പിഴച്ചു ഞാൻ ഏറെ മോചിച്ചു നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 2,
+      "image": "../review-76-100/KK86-page-1-system-2.png",
+      "width": 910,
+      "height": 155.19379844961242,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                170
+              ]
+            ],
+            "2": [
+              [
+                249,
+                274
+              ]
+            ],
+            "3": [
+              [
+                356,
+                379
+              ]
+            ],
+            "4": [
+              [
+                454,
+                475
+              ]
+            ],
+            "5": [
+              [
+                554,
+                575
+              ]
+            ],
+            "9": [
+              [
+                46,
+                83
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "അരുളി ഉണർച്ച ഭവാൻ"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "തന്നു സന്തോഷം ഭവാൻ"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "പരശാന്തി കല്പിച്ചു"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "നന്നേ നിറയുന്നുള്ളിൽ"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "എന്നും നിന്നടിമ ഞാൻ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "tune": 1,
+      "system": 3,
+      "image": "../review-76-100/KK86-page-1-system-3.png",
+      "width": 910,
+      "height": 168.29457364341084,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              113,
+              875
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                171,
+                194
+              ]
+            ],
+            "2": [
+              [
+                275,
+                298
+              ]
+            ],
+            "3": [
+              [
+                380,
+                403
+              ]
+            ],
+            "4": [
+              [
+                476,
+                499
+              ]
+            ],
+            "5": [
+              [
+                576,
+                599
+              ]
+            ],
+            "9": [
+              [
+                84,
+                107
+              ]
+            ]
+          },
+          "malayalam": {
+            "1": [
+              [
+                113,
+                875,
+                "ഹല്ലേലുയ്യ! ഹല്ലേലുയ്യ!"
+              ]
+            ],
+            "2": [
+              [
+                113,
+                875,
+                "ഹല്ലേലുയ്യ! ഹല്ലേലുയ്യ!"
+              ]
+            ],
+            "3": [
+              [
+                113,
+                875,
+                "ഹല്ലേലുയ്യ! ഹല്ലേലുയ്യ!"
+              ]
+            ],
+            "4": [
+              [
+                113,
+                875,
+                "ഹല്ലേലുയ്യ! ഹല്ലേലുയ്യ!"
+              ]
+            ],
+            "5": [
+              [
+                113,
+                875,
+                "ഹല്ലേലുയ്യ! ഹല്ലേലുയ്യ!"
+              ]
+            ]
+          }
+        }
+      ]
     },
     {
       "page": 3,
       "tune": 2,
+      "system": 4,
+      "image": "../review-76-100/KK86-page-3-system-1.png",
       "width": 910,
-      "height": 1384.3934426229507,
-      "image": "../../choir/KK-0086-notation-2.jpg",
-      "lanes": []
+      "height": 472.40437158469945,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 5,
+      "image": "../review-76-100/KK86-page-3-system-2.png",
+      "width": 910,
+      "height": 294.3825136612022,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 6,
+      "image": "../review-76-100/KK86-page-3-system-3.png",
+      "width": 910,
+      "height": 298.3606557377049,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [
+            [
+              108,
+              879
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                0,
+                41
+              ]
+            ],
+            "2": [
+              [
+                0,
+                41
+              ]
+            ],
+            "3": [
+              [
+                0,
+                41
+              ]
+            ],
+            "4": [
+              [
+                0,
+                41
+              ]
+            ],
+            "5": [
+              [
+                0,
+                41
+              ]
+            ],
+            "9": [
+              [
+                0,
+                41
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "tune": 2,
+      "system": 7,
+      "image": "../review-76-100/KK86-page-3-system-4.png",
+      "width": 910,
+      "height": 319.24590163934425,
+      "lanes": [
+        {
+          "name": "System 4 lyrics",
+          "phraseRegions": [
+            [
+              102,
+              881
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                41,
+                83
+              ]
+            ],
+            "2": [
+              [
+                41,
+                83
+              ]
+            ],
+            "3": [
+              [
+                41,
+                83
+              ]
+            ],
+            "4": [
+              [
+                41,
+                83
+              ]
+            ],
+            "5": [
+              [
+                41,
+                83
+              ]
+            ],
+            "9": [
+              [
+                41,
+                83
+              ]
+            ]
+          },
+          "malayalam": {}
+        }
+      ]
     },
     {
       "page": 4,
       "tune": 2,
+      "system": 8,
+      "image": "../review-76-100/KK86-page-4-system-1.png",
       "width": 910,
-      "height": 752.0414847161572,
-      "image": "../../choir/KK-0086-notation-3.jpg",
-      "lanes": []
+      "height": 292.07423580786025,
+      "lanes": [
+        {
+          "name": "System 1 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              455
+            ],
+            [
+              469,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                84,
+                107
+              ],
+              [
+                112,
+                146
+              ]
+            ],
+            "2": [
+              [
+                84,
+                107
+              ],
+              [
+                211,
+                248
+              ]
+            ],
+            "3": [
+              [
+                84,
+                107
+              ],
+              [
+                315,
+                355
+              ]
+            ],
+            "4": [
+              [
+                84,
+                107
+              ],
+              [
+                420,
+                453
+              ]
+            ],
+            "5": [
+              [
+                84,
+                107
+              ],
+              [
+                516,
+                553
+              ]
+            ],
+            "9": [
+              [
+                84,
+                107
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                455,
+                ""
+              ],
+              [
+                469,
+                883,
+                "ശാന്തം ഇല്ലാതെ ബാധിച്ച മനസ്സിൽ"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                455,
+                ""
+              ],
+              [
+                469,
+                883,
+                "ഭ്രമിച്ചു ഞാൻ കിടന്നേൻ കൃപയോടു നീയേ"
+              ]
+            ],
+            "4": [
+              [
+                98,
+                455,
+                ""
+              ],
+              [
+                469,
+                883,
+                "നന്ദി, സന്തോഷം, ലജ്ജ, വിസ്മയവും"
+              ]
+            ],
+            "5": [
+              [
+                98,
+                455,
+                ""
+              ],
+              [
+                469,
+                883,
+                "ഏറെ പിഴച്ചു ഞാൻ ഏറെ മോചിച്ചു നീ"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "tune": 2,
+      "system": 9,
+      "image": "../review-76-100/KK86-page-4-system-2.png",
+      "width": 910,
+      "height": 297.0414847161572,
+      "lanes": [
+        {
+          "name": "System 2 lyrics",
+          "phraseRegions": [
+            [
+              98,
+              438
+            ],
+            [
+              449,
+              883
+            ]
+          ],
+          "wrapPhrases": true,
+          "refs": {
+            "1": [
+              [
+                147,
+                170
+              ],
+              [
+                171,
+                194
+              ]
+            ],
+            "2": [
+              [
+                249,
+                274
+              ],
+              [
+                275,
+                298
+              ]
+            ],
+            "3": [
+              [
+                356,
+                379
+              ],
+              [
+                380,
+                403
+              ]
+            ],
+            "4": [
+              [
+                454,
+                475
+              ],
+              [
+                476,
+                499
+              ]
+            ],
+            "5": [
+              [
+                554,
+                575
+              ],
+              [
+                576,
+                599
+              ]
+            ]
+          },
+          "malayalam": {
+            "2": [
+              [
+                98,
+                438,
+                "തന്നു സന്തോഷം ഭവാൻ"
+              ],
+              [
+                449,
+                883,
+                "ഹാലേലുയ്യ! ഹാലേലുയ്യ!"
+              ]
+            ],
+            "3": [
+              [
+                98,
+                438,
+                "പരശാന്തി കല്പിച്ചു"
+              ],
+              [
+                449,
+                883,
+                "ഹാലേലുയ്യ! ഹാലേലുയ്യ!"
+              ]
+            ],
+            "4": [
+              [
+                98,
+                438,
+                "നന്നേ നിറയുന്നുള്ളിൽ"
+              ],
+              [
+                449,
+                883,
+                "ഹാലേലുയ്യ! ഹാലേലുയ്യ!"
+              ]
+            ],
+            "5": [
+              [
+                98,
+                438,
+                "എന്നും നിന്നടിമ ഞാൻ"
+              ],
+              [
+                449,
+                883,
+                "ഹാലേലുയ്യ! ഹാലേലുയ്യ!"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "tune": 2,
+      "system": 10,
+      "image": "../review-76-100/KK86-page-4-system-3.png",
+      "width": 910,
+      "height": 162.92576419213975,
+      "lanes": [
+        {
+          "name": "System 3 lyrics",
+          "phraseRegions": [],
+          "wrapPhrases": true,
+          "refs": {},
+          "malayalam": {}
+        }
+      ]
     }
   ],
-  "complete": [],
+  "complete": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "9"
+  ],
   "approximate": [],
   "entries": {},
-  "awaitingAlignment": true,
-  "printed": [
-    "../../choir/KK-0086-malayalam-1.jpg",
-    "../../choir/KK-0086-malayalam-2.jpg"
-  ],
-  "pending": {
-    "0": {
-      "manglish": "Sthuthi sthuthi Ninakke - ennum\ncholleeduvaan\nDoshachumadozhichu raksha thannavaney\nSthuthi sthuthi Ninakku"
-    },
-    "1": {
-      "manglish": "1. Aathmavichaaram-illaathey kidannen\nArulhi unharcha bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
-    },
-    "2": {
-      "manglish": "2. Shaantham illaathey baadhichamanassil\nThannu santhosham bhavaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
-    },
-    "3": {
-      "manglish": "3. Bhramichu njaan kidannen kripayodu neeye\nParashaanthi kalpichchu\nHaaleluiah! Haaleluiah!\n-sthuthi..."
-    },
-    "4": {
-      "manglish": "4. Nanni santhosham, lajja, vismayam\nNanney nirayunnullhil\nHaaleluiah! Haaleluiah!\n-sthuthi..."
-    },
-    "5": {
-      "manglish": "5. Erey pizhachu njaan Erey mochichu nee\nEnnum nin adima njaan\nHaaleluiah! Haaleluiah!\n-sthuthi..."
-    }
-  }
+  "awaitingAlignment": false,
+  "printed": [],
+  "pending": {},
+  "phraseFontSize": 20,
+  "firstVerseOverlay": true,
+  "stanzaStatus": "Select Opening for the printed refrain. In Tune 2, the verse begins after Fine on the second page. Check the three verse lines against the three systems in Tune 1."
 }
