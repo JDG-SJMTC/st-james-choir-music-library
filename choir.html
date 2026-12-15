@@ -4,6 +4,16 @@
   const match = /^KK-0([0-9]{3})$/.exec(id);
   if (!match) return;
   const song = Number(match[1]);
+  if (song >= 1 && song <= 99) {
+    let viewer = `review-251-300/view.html?song=${match[1]}&from=library`;
+    if (song <= 6 || song === 30) {
+      viewer = `KK${song}-Choir-View.html?from=library`;
+    } else if ([8, 36, 40, 78].includes(song)) {
+      viewer = `KK${song}-Malayalam-and-Manglish.html?from=library`;
+    }
+    location.replace(`interactive-notation/${viewer}`);
+    return;
+  }
   if (song >= 100 && song <= 199) {
     const viewer = song === 113 || song === 150
       ? `KK${song}-Malayalam-and-Manglish.html?from=library`
