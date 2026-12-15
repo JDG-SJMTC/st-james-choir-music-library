@@ -1,6 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><script>
 (() => {
   const id = new URLSearchParams(location.search).get('id') || '';
+  if (/^DOX-00[1-9]$/.test(id)) {
+    location.replace(`interactive-notation/review-251-300/view.html?song=${id}&from=library`);
+    return;
+  }
   const match = /^KK-0([0-9]{3})$/.exec(id);
   if (!match) return;
   const song = Number(match[1]);
