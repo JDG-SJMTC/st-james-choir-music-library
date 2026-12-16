@@ -1,8 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><script>
 (() => {
   const id = new URLSearchParams(location.search).get('id') || '';
+  const openViewer = path => location.replace(`interactive-notation/${path}&v=compact-touch`);
   if (/^DOX-00[1-9]$/.test(id)) {
-    location.replace(`interactive-notation/review-251-300/view.html?song=${id}&from=library`);
+    openViewer(`review-251-300/view.html?song=${id}&from=library`);
     return;
   }
   const match = /^KK-0([0-9]{3})$/.exec(id);
@@ -12,18 +13,17 @@
     let viewer = `review-251-300/view.html?song=${match[1]}&from=library`;
     if (song <= 6 || song === 30) {
       viewer = `KK${song}-Choir-View.html?from=library`;
-      if (song === 1) viewer += '&v=compact-mobile';
     } else if ([8, 36, 40, 78].includes(song)) {
       viewer = `KK${song}-Malayalam-and-Manglish.html?from=library`;
     }
-    location.replace(`interactive-notation/${viewer}`);
+    openViewer(viewer);
     return;
   }
   if (song >= 100 && song <= 199) {
     const viewer = song === 113 || song === 150
       ? `KK${song}-Malayalam-and-Manglish.html?from=library`
       : `review-251-300/view.html?song=${song}&from=library`;
-    location.replace(`interactive-notation/${viewer}`);
+    openViewer(viewer);
     return;
   }
   if (song >= 200 && song <= 299) {
@@ -32,20 +32,20 @@
       : song === 251
         ? 'KK251-Malayalam-and-Manglish.html?from=library'
         : `review-251-300/view.html?song=${song}&from=library`;
-    location.replace(`interactive-notation/${viewer}`);
+    openViewer(viewer);
     return;
   }
   if (song >= 300 && song <= 349) {
-    location.replace(`interactive-notation/review-300-349/view.html?song=${song}&from=library`);
+    openViewer(`review-300-349/view.html?song=${song}&from=library`);
     return;
   }
   if (song >= 350 && song <= 399) {
-    location.replace(`interactive-notation/review-350-399/view.html?song=${song}&from=library`);
+    openViewer(`review-350-399/view.html?song=${song}&from=library`);
     return;
   }
   if (song < 400 || song > 504) return;
   const folder = song >= 451 ? 'review-451-504/' : '';
-  location.replace(`interactive-notation/${folder}KK${song}-Choir-View.html?from=library`);
+  openViewer(`${folder}KK${song}-Choir-View.html?from=library`);
 })();
 </script>
 <link rel="stylesheet" href="choir.css"></head><body>

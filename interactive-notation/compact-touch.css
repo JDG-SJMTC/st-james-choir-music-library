@@ -1,0 +1,45 @@
+.compact-touch #prev, .compact-touch #next, .compact-touch #reset {
+  display: none;
+}
+.compact-touch .score-controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, max-content) auto;
+  gap: 4px;
+  padding: 4px 6px;
+}
+.compact-touch #tune-buttons:not(:empty) {
+  grid-column: 2;
+  grid-row: 1;
+  justify-content: start;
+  gap: 2px;
+  overflow-x: auto;
+}
+.compact-touch .score-controls select, .compact-touch .score-controls button {
+  min-height: 44px;
+  padding: 4px 6px;
+  font-size: .875rem;
+}
+.compact-touch #stanza { max-width: 94px; }
+.compact-touch #tune-buttons button { min-width: 36px; }
+.compact-touch .language {
+  grid-column: 3;
+  display: block;
+  font-size: 0;
+}
+.compact-touch .language select { max-width: 100%; }
+.compact-touch .zoom-controls { grid-column: 4; }
+.compact-touch #fullscreen {
+  min-width: 44px;
+  font-size: 0;
+}
+.compact-touch #fullscreen::before {
+  content: '⛶';
+  content: '⛶' / '';
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.compact-touch:fullscreen #fullscreen::before,
+.compact-touch.expanded #fullscreen::before { content: '×'; content: '×' / ''; }
+.compact-touch #viewer:not(.fit) { touch-action: pan-x pan-y; }
+.compact-touch:fullscreen .title-bar,
+.compact-touch.expanded .title-bar { display: none; }
