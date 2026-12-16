@@ -1,4 +1,6 @@
 const searchInput = document.querySelector('#search');
+const completion = document.querySelector('#completion');
+const completionPrefix = document.querySelector('#completion-prefix');
 const clearBtn = document.querySelector('#clearBtn');
 const resultsEl = document.querySelector('#results');
 const resultCountEl = document.querySelector('#resultCount');
@@ -86,10 +88,20 @@ function itemCard(item){
   </article>`;
 }
 function visibleBase(query){if(query.trim())return catalogue;if(activeCollection==='doxologies')return doxologies;if(activeCollection==='maramon')return maramon;return songs;}
+function updateCompletion(query, item) {
+  const title = query && [item?.english, item?.malayalam].find(value =>
+    value?.length > query.length && value.toLowerCase().startsWith(query.toLowerCase()));
+  completion.hidden = !title;
+  completionPrefix.textContent = title ? query : '';
+  completion.textContent = title ? title.slice(query.length) : '';
+  completion.setAttribute('aria-label', title ? `Search for ${title}` : '');
+  completion.dataset.query = title || '';
+}
 function render(query=''){
   const q=query.trim(), base=visibleBase(q);
   currentResults=base.map(item=>({item,score:scoreItem(item,q)})).filter(x=>x.score>0)
    .sort((a,b)=>q?(b.score-a.score||((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))):((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))).map(x=>x.item);
+  updateCompletion(searchInput.value, q ? currentResults[0] : undefined);
   resultsEl.innerHTML=currentResults.map(itemCard).join(''); emptyEl.hidden=currentResults.length!==0; clearBtn.hidden=!q;
   if(q){resultsTitleEl.textContent='Search results';resultCountEl.textContent=`${currentResults.length} ${currentResults.length===1?'match':'matches'}`;}
   else if(activeCollection==='doxologies'){resultsTitleEl.textContent='Doxologies';resultCountEl.textContent=`${doxologies.length} doxologies`;}
@@ -105,6 +117,11 @@ document.addEventListener('click',e=>{
   const unavailable=e.target.closest('[data-choir-unavailable]'); if(unavailable){
     alert('Choir View is not available for this item.');
   }
+});
+completion.addEventListener('click', () => {
+  searchInput.value = completion.dataset.query;
+  render(searchInput.value);
+  searchInput.focus();
 });
 searchInput.addEventListener('input',e=>render(e.target.value));
 searchInput.addEventListener('keydown',e=>{if(e.key!=='Enter'||currentResults.length===0||!currentResults[0].notationFile)return;e.preventDefault();const item=currentResults[0];saveRecent(item);if(item.collection==='Maramon Convention 2026')window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;else window.open(item.notationFile,'_blank','noopener');});

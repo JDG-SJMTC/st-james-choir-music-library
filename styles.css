@@ -112,8 +112,31 @@ h1 {
   stroke-width: 2.2;
   stroke-linecap: round;
 }
+.search-field { position: relative; min-width: 0; }
+.search-completion {
+  position: absolute;
+  inset: 0 24px 0 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  white-space: pre;
+  font-size: 1.08rem;
+}
+#completion-prefix { color: transparent; }
+#completion {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #687583;
+  cursor: pointer;
+  pointer-events: auto;
+  font: inherit;
+  white-space: pre;
+}
 .search-box input {
   width: 100%;
+  padding: 0;
   border: 0;
   outline: 0;
   background: transparent;
@@ -289,7 +312,7 @@ h1 {
     padding-left: 15px;
     border-radius: 14px;
   }
-  .search-box input { font-size: 1rem; }
+  .search-box input, .search-completion { font-size: 1rem; }
   .enter-hint { display: none; }
 
   .catalogue-section { padding-top: 25px; }
