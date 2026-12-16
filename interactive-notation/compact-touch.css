@@ -43,3 +43,15 @@
 .compact-touch #viewer:not(.fit) { touch-action: pan-x pan-y; }
 .compact-touch:fullscreen .title-bar,
 .compact-touch.expanded .title-bar { display: none; }
+
+/* Keep the controls pinned while the score scrolls in either fullscreen mode. */
+.compact-touch > header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+html:has(.compact-touch),
+.compact-touch:fullscreen,
+.compact-touch.expanded {
+  overscroll-behavior: none;
+}

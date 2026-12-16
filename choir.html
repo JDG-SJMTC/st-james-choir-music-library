@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Choir View</title><script>
 (() => {
   const id = new URLSearchParams(location.search).get('id') || '';
-  const openViewer = path => location.replace(`interactive-notation/${path}&v=compact-touch`);
+  const openViewer = path => location.replace(`interactive-notation/${path}&v=toolbar-reset`);
   if (/^DOX-00[1-9]$/.test(id)) {
     openViewer(`review-251-300/view.html?song=${id}&from=library`);
     return;

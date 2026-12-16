@@ -1,5 +1,5 @@
 (() => {
-  const compactStyles = new URL('compact-touch.css?v=compact-touch', document.currentScript.src).href;
+  const compactStyles = new URL('compact-touch.css?v=toolbar-reset', document.currentScript.src).href;
 
   function enableCompactLayout(viewer) {
     const frame = viewer.closest('#choir-frame');
@@ -86,7 +86,9 @@
           Math.hypot(point.clientX - touchStart.point.clientX, point.clientY - touchStart.point.clientY) < 12) {
         if (previousTap && now - previousTap.time < 320 &&
             Math.hypot(point.clientX - previousTap.x, point.clientY - previousTap.y) < 24) {
+          if (event.cancelable) event.preventDefault();
           document.getElementById('reset').click();
+          getScrollContainer().scrollTo({top: 0, left: 0, behavior: 'instant'});
           previousTap = null;
         } else {
           previousTap = {x: point.clientX, y: point.clientY, time: now};
@@ -95,7 +97,7 @@
         previousTap = null;
       }
       touchStart = null;
-    }, {passive: true});
+    }, {passive: false});
     viewer.addEventListener('touchcancel', () => {
       pinch = undefined;
       touchStart = null;
