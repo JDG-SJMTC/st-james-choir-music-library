@@ -12,6 +12,7 @@
     let viewer = `review-251-300/view.html?song=${match[1]}&from=library`;
     if (song <= 6 || song === 30) {
       viewer = `KK${song}-Choir-View.html?from=library`;
+      if (song === 1) viewer += '&v=compact-mobile';
     } else if ([8, 36, 40, 78].includes(song)) {
       viewer = `KK${song}-Malayalam-and-Manglish.html?from=library`;
     }
