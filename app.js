@@ -89,6 +89,7 @@ function itemCard(item){
 }
 function visibleBase(query){if(query.trim())return catalogue;if(activeCollection==='doxologies')return doxologies;if(activeCollection==='maramon')return maramon;return songs;}
 function updateCompletion(query, item) {
+  if (!completion || !completionPrefix) return;
   const title = query && [item?.english, item?.malayalam].find(value =>
     value?.length > query.length && value.toLowerCase().startsWith(query.toLowerCase()));
   completion.hidden = !title;
@@ -118,7 +119,7 @@ document.addEventListener('click',e=>{
     alert('Choir View is not available for this item.');
   }
 });
-completion.addEventListener('click', () => {
+completion?.addEventListener('click', () => {
   searchInput.value = completion.dataset.query;
   render(searchInput.value);
   searchInput.focus();
