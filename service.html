@@ -169,7 +169,7 @@
           <h1>Choir Music Library</h1>
           <p class="subtitle">Service List</p>
           <p>
-            <a href="index.html" style="color: #d9eaff">← Back to library</a>
+            <a id="back-to-library" href="index.html" style="color: #d9eaff">← Back to library</a>
           </p>
         </div>
       </div>
@@ -208,6 +208,10 @@
     <script src="recent-songs.js"></script>
     <script>
       "use strict";
+      if (window.self === window.top && location.hostname === "jdg-sjmtc.github.io") {
+        document.getElementById("back-to-library").href =
+          "https://www.stjamesmtcchoirlondon.org/choir-music-library";
+      }
       const songsById = new Map();
       for (const [prefix, songs] of [
         ["KK", EMBEDDED_SONGS],
