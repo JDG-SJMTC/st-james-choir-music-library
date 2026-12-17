@@ -131,3 +131,33 @@ collectionTabs.forEach(btn=>btn.addEventListener('click',()=>{activeCollection=b
 recentClear.addEventListener('click',()=>{localStorage.removeItem(RECENT_KEY);renderRecent();});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==searchInput){e.preventDefault();searchInput.focus();}});
 render(''); renderRecent();
+
+function renderServiceShortcuts() {
+  const container = document.getElementById('saved-service-shortcuts');
+  if (!container || typeof serviceLists === 'undefined') return;
+
+  const saved = serviceLists.getSaved(id => Boolean(byId(id)));
+  container.replaceChildren();
+  if (!saved.length) {
+    const empty = document.createElement('p');
+    empty.textContent = 'No saved lists yet.';
+    container.append(empty);
+    return;
+  }
+
+  for (const list of saved) {
+    const row = document.createElement('div');
+    row.className = 'saved-service-shortcut';
+    const title = document.createElement('span');
+    title.textContent = list.name;
+    const open = document.createElement('a');
+    open.className = 'action-btn choir-btn';
+    open.href = serviceLists.urlFor(list);
+    open.textContent = 'Open';
+    open.setAttribute('aria-label', 'Open ' + list.name);
+    row.append(title, open);
+    container.append(row);
+  }
+}
+window.addEventListener('pageshow', renderServiceShortcuts);
+window.addEventListener('storage', renderServiceShortcuts);
