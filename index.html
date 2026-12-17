@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#173b57" />
   <meta name="description" content="Searchable Kristheeya Keerthanangal Malayalam staff notation library for St James Mar Thoma Church, London." />
   <title>St James Choir Music Library</title>
-  <link rel="stylesheet" href="styles.css?v=inline-search" />
+  <link rel="stylesheet" href="styles.css?v=service-list" />
 </head>
 <body>
   <header class="site-header">
@@ -74,12 +74,18 @@
         </div>
       </section>
 
-      <aside id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
-        <div class="results-header recent-header">
-          <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
-          <button id="recent-clear" class="recent-clear" type="button">Clear</button>
-        </div>
-        <div id="recent-results" class="recent-results"></div>
+      <aside class="library-sidebar" aria-label="Recently viewed and service lists">
+        <section id="recent-section" class="recent-section" aria-labelledby="recent-title" hidden>
+          <div class="results-header recent-header">
+            <div><p class="section-kicker">This device</p><h2 id="recent-title">Recently Viewed</h2></div>
+            <button id="recent-clear" class="recent-clear" type="button">Clear</button>
+          </div>
+          <div id="recent-results" class="recent-results"></div>
+        </section>
+        <section class="service-list-card" aria-labelledby="service-list-title">
+          <h2 id="service-list-title"><a href="service.html">Service List</a></h2>
+          <p>Create and share a song list for a service.</p>
+        </section>
       </aside>
     </div>
   </main>
