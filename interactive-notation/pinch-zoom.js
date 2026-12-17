@@ -1,6 +1,13 @@
 (() => {
   const compactStyles = new URL('compact-touch.css?v=toolbar-reset', document.currentScript.src).href;
 
+  const fromLibrary = new URLSearchParams(location.search).get('from') === 'library';
+  if (fromLibrary) {
+    const productionStyles = document.createElement('style');
+    productionStyles.textContent = 'details:is(#printed, #appendix, #full-source) { display: none !important; }';
+    document.head.append(productionStyles);
+  }
+
   function enableCompactLayout(viewer) {
     const frame = viewer.closest('#choir-frame');
     const controls = frame.querySelector('.score-controls');
@@ -24,7 +31,6 @@
   }
 
   window.enableChoirPinchZoom = ({viewer, score, getZoom, setZoom, getScrollContainer}) => {
-    const fromLibrary = new URLSearchParams(location.search).get('from') === 'library';
     if (!matchMedia('(any-pointer: coarse)').matches && !navigator.maxTouchPoints) return;
 
     const touchFirst = matchMedia('(pointer: coarse) and (hover: none)').matches;
