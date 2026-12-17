@@ -80,6 +80,10 @@
       .song-matches button:hover,
       .song-matches button:focus-visible { background: #edf4f8; }
       .song-matches p { margin: 0; padding: 10px 12px; }
+      .service-song-actions { flex-wrap: wrap; }
+      @media (max-width: 520px) {
+        .service-song-actions { width: 100%; }
+      }
       .service-actions {
         display: flex;
         flex-wrap: wrap;
@@ -201,6 +205,7 @@
     </main>
     <script src="data-embedded.js"></script>
     <script src="service-lists.js?v=2"></script>
+    <script src="recent-songs.js"></script>
     <script>
       "use strict";
       const songsById = new Map();
@@ -215,6 +220,8 @@
           songsById.set(song.id, {
             title: `${prefix} ${song.number} — ${song.english}`,
             href,
+            notationFile: song.notationFile,
+            notationLabel: prefix === "Maramon" ? "Original Sheet" : "Open Notation",
             numbers: [String(song.number), String(song.arabicNumber ?? song.number)],
             searchText: [`${prefix} ${song.number}`, `${prefix} ${song.arabicNumber ?? song.number}`, song.english, song.malayalam, ...(song.aliases || [])]
               .filter(Boolean).join(" ").normalize("NFC").toLowerCase(),
@@ -267,13 +274,32 @@
           const title = document.createElement("strong");
           title.textContent = item.label;
           const subtitle = document.createElement("small");
-          subtitle.textContent = songsById.get(item.id).title;
+          const song = songsById.get(item.id);
+          subtitle.textContent = song.title;
           details.append(title, subtitle);
-          const a = document.createElement("a");
-          a.className = "service-btn secondary";
-          a.textContent = "Choir View →";
-          a.href = songsById.get(item.id).href;
-          row.append(n, details, a);
+          const actions = document.createElement("div");
+          actions.className = "service-song-actions actions";
+          if (song.notationFile) {
+            const notation = document.createElement("a");
+            notation.className = "action-btn notation-btn";
+            notation.href = song.notationFile;
+            notation.textContent = song.notationLabel;
+            notation.target = "_blank";
+            notation.rel = "noopener";
+            actions.append(notation);
+          }
+          const choir = document.createElement("a");
+          choir.className = "action-btn choir-btn";
+          choir.textContent = "Choir View";
+          choir.href = song.href;
+          actions.append(choir);
+          for (const link of actions.children) {
+            link.addEventListener("click", () => recentSongs.save(item.id));
+            link.addEventListener("auxclick", event => {
+              if (event.button === 1) recentSongs.save(item.id);
+            });
+          }
+          row.append(n, details, actions);
           previewRows.append(row);
         });
       }

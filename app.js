@@ -17,7 +17,6 @@ const maramon = EMBEDDED_MARAMON_2026;
 const catalogue = [...songs, ...doxologies, ...maramon];
 let currentResults = [];
 let activeCollection = 'songs';
-const RECENT_KEY = 'stJamesChoirRecentV2';
 
 function normalize(value = '') {
   return String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -45,14 +44,15 @@ function scoreItem(item, query) {
 }
 function escapeHtml(s){return String(s||'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));}
 
-function getRecentIds(){try{return JSON.parse(localStorage.getItem(RECENT_KEY)||'[]');}catch{return [];}}
 function saveRecent(item){
   if(!item || !item.notationFile) return;
-  const next=[item.id,...getRecentIds().filter(id=>id!==item.id)].slice(0,10);
-  localStorage.setItem(RECENT_KEY,JSON.stringify(next)); renderRecent();
+  if (typeof recentSongs === "undefined") return;
+  recentSongs.save(item.id);
+  renderRecent();
 }
 function renderRecent(){
-  const items=getRecentIds().map(id=>catalogue.find(x=>x.id===id)).filter(Boolean);
+  if (typeof recentSongs === "undefined") return;
+  const items=recentSongs.read().map(id=>catalogue.find(x=>x.id===id)).filter(Boolean);
   recentSection.hidden=items.length===0;
   recentResults.innerHTML=items.map(i=>compactCard(i)).join('');
 }
@@ -128,7 +128,7 @@ searchInput.addEventListener('input',e=>render(e.target.value));
 searchInput.addEventListener('keydown',e=>{if(e.key!=='Enter'||currentResults.length===0||!currentResults[0].notationFile)return;e.preventDefault();const item=currentResults[0];saveRecent(item);if(item.collection==='Maramon Convention 2026')window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;else window.open(item.notationFile,'_blank','noopener');});
 clearBtn.addEventListener('click',()=>{searchInput.value='';searchInput.focus();render('');});
 collectionTabs.forEach(btn=>btn.addEventListener('click',()=>{activeCollection=btn.dataset.collection;collectionTabs.forEach(b=>b.classList.toggle('active',b===btn));searchInput.value='';render('');}));
-recentClear.addEventListener('click',()=>{localStorage.removeItem(RECENT_KEY);renderRecent();});
+recentClear.addEventListener('click',()=>{localStorage.removeItem(recentSongs.key);renderRecent();});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==searchInput){e.preventDefault();searchInput.focus();}});
 render(''); renderRecent();
 
@@ -161,3 +161,8 @@ function renderServiceShortcuts() {
 }
 window.addEventListener('pageshow', renderServiceShortcuts);
 window.addEventListener('storage', renderServiceShortcuts);
+
+window.addEventListener('pageshow', renderRecent);
+window.addEventListener('storage', event => {
+  if (typeof recentSongs !== 'undefined' && (event.key === recentSongs.key || event.key === null)) renderRecent();
+});
