@@ -44,7 +44,6 @@
         min-width: 0;
       }
       .service-row input,
-      .service-row select,
       .service-name {
         box-sizing: border-box;
         width: 100%;
@@ -55,6 +54,32 @@
         background: white;
         color: #173b57;
       }
+      .song-picker { position: relative; }
+      .song-matches {
+        position: absolute;
+        z-index: 3;
+        top: 100%;
+        inset-inline: 0;
+        max-height: 15rem;
+        overflow: auto;
+        background: white;
+        border: 1px solid #9dafc0;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px #153c5c20;
+      }
+      .song-matches button {
+        width: 100%;
+        padding: 10px 12px;
+        text-align: start;
+        border: 0;
+        border-bottom: 1px solid #e0e6ec;
+        background: white;
+        color: #173b57;
+        cursor: pointer;
+      }
+      .song-matches button:hover,
+      .song-matches button:focus-visible { background: #edf4f8; }
+      .song-matches p { margin: 0; padding: 10px 12px; }
       .service-actions {
         display: flex;
         flex-wrap: wrap;
@@ -190,6 +215,9 @@
           songsById.set(song.id, {
             title: `${prefix} ${song.number} — ${song.english}`,
             href,
+            numbers: [String(song.number), String(song.arabicNumber ?? song.number)],
+            searchText: [`${prefix} ${song.number}`, `${prefix} ${song.arabicNumber ?? song.number}`, song.english, song.malayalam, ...(song.aliases || [])]
+              .filter(Boolean).join(" ").normalize("NFC").toLowerCase(),
           });
         }
       }
@@ -249,6 +277,85 @@
           previewRows.append(row);
         });
       }
+      function songPicker(item, index) {
+        const wrapper = document.createElement("div");
+        wrapper.className = "song-picker";
+        const label = document.createElement("label");
+        label.textContent = "Song";
+        const input = document.createElement("input");
+        input.id = `section-song-${index}`;
+        label.htmlFor = input.id;
+        input.type = "search";
+        input.autocomplete = "off";
+        input.placeholder = "Search by number or title";
+        input.setAttribute("aria-label", `Song for section ${index + 1}`);
+        input.value = item.query ?? songsById.get(item.id)?.title ?? "";
+
+        const matches = document.createElement("div");
+        matches.className = "song-matches";
+        matches.id = `section-matches-${index}`;
+        matches.hidden = true;
+        input.setAttribute("aria-controls", matches.id);
+
+        function showMatches() {
+          const query = input.value.trim().normalize("NFC").toLowerCase()
+            .replace(/^(kk|doxology|maramon)(?=\d)/, "$1 ");
+          matches.replaceChildren();
+          matches.hidden = !query || Boolean(item.id);
+          if (matches.hidden) return;
+          const number = /^\d+$/.test(query) ? String(Number(query)) : null;
+          const results = [...songsById].filter(([, song]) =>
+            number ? song.numbers.includes(number) : song.searchText.includes(query));
+          for (const [id, song] of results.slice(0, 8)) {
+            const option = document.createElement("button");
+            option.type = "button";
+            option.textContent = song.title;
+            option.addEventListener("mousedown", event => event.preventDefault());
+            option.addEventListener("click", () => {
+              item.id = id;
+              delete item.query;
+              input.value = song.title;
+              matches.hidden = true;
+              input.focus();
+            });
+            matches.append(option);
+          }
+          if (!results.length || results.length > 8) {
+            const note = document.createElement("p");
+            note.setAttribute("role", "status");
+            note.textContent = results.length
+              ? "Keep typing to narrow the matches."
+              : "No matching songs.";
+            matches.append(note);
+          }
+        }
+
+        input.addEventListener("input", () => {
+          item.id = "";
+          item.query = input.value;
+          showMatches();
+        });
+        input.addEventListener("focus", showMatches);
+        input.addEventListener("keydown", event => {
+          if (event.isComposing || matches.hidden) return;
+          const first = matches.querySelector("button");
+          if (event.key === "Escape") {
+            event.preventDefault();
+            matches.hidden = true;
+          } else if (event.key === "ArrowDown" && first) {
+            event.preventDefault();
+            first.focus();
+          } else if (event.key === "Enter" && first && matches.querySelectorAll("button").length === 1) {
+            event.preventDefault();
+            first.click();
+          }
+        });
+        wrapper.addEventListener("focusout", event => {
+          if (!wrapper.contains(event.relatedTarget)) matches.hidden = true;
+        });
+        wrapper.append(label, input, matches);
+        return wrapper;
+      }
       function drawEditor() {
         editorRows.replaceChildren();
         rows.forEach((item, i) => {
@@ -265,25 +372,6 @@
             item.label = input.value;
           });
           labelWrap.append(lbl, input);
-          const songWrap = document.createElement("div");
-          const songLbl = document.createElement("label");
-          songLbl.textContent = "Song";
-          const select = document.createElement("select");
-          select.setAttribute("aria-label", "Song for section " + (i + 1));
-          const placeholder = new Option("Choose a song", "");
-          placeholder.disabled = true;
-          select.append(placeholder);
-          songsById.forEach(({ title }, id) => {
-            const o = document.createElement("option");
-            o.value = id;
-            o.textContent = title;
-            select.append(o);
-          });
-          select.value = item.id;
-          select.addEventListener("change", () => {
-            item.id = select.value;
-          });
-          songWrap.append(songLbl, select);
           const remove = document.createElement("button");
           remove.type = "button";
           remove.className = "service-btn secondary remove";
@@ -293,7 +381,7 @@
             rows.splice(i, 1);
             drawEditor();
           });
-          wrap.append(labelWrap, songWrap, remove);
+          wrap.append(labelWrap, songPicker(item, i), remove);
           editorRows.append(wrap);
         });
       }
