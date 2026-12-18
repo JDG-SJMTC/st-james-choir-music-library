@@ -45,15 +45,17 @@
     if (libraryLink) setBackLink(libraryLink);
     const footer = document.createElement('nav');
     footer.setAttribute('aria-label', 'Service List navigation');
-    footer.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;background:#edf4f8;color:#173b57';
+    footer.style.cssText = 'display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:8px;padding:8px 12px 8px 48px;background:#edf4f8;color:#173b57';
     const back = document.createElement('a');
-    back.style.color = 'inherit';
+    const actionStyle = 'min-width:0;overflow-wrap:anywhere;text-align:center;font:inherit;color:inherit;background:white;border:1px solid #a4b4c8;border-radius:.4rem;padding:.38rem .5rem';
+    back.style.cssText = actionStyle + ';text-decoration:none';
     setBackLink(back);
     footer.append(back);
     const nextLabel = navigation.get('nextLabel');
     if (nextLabel) {
       const next = document.createElement('button');
       next.type = 'button';
+      next.style.cssText = actionStyle;
       next.textContent = `Next: ${nextLabel} →`;
       next.addEventListener('click', () => window.openAdjacentChoirSong(1, getLanguage()));
       footer.append(next);
