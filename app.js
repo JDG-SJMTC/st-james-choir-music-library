@@ -1,3 +1,10 @@
+const rangeControl = document.getElementById('song-range-control');
+const songRange = document.getElementById('song-range');
+const catalogueHeading = document.getElementById('catalogue-heading');
+const moreResults = document.getElementById('more-results');
+const pageSize = 50;
+let visibleLimit = pageSize;
+
 const searchInput = document.querySelector('#search');
 const completion = document.querySelector('#completion');
 const completionPrefix = document.querySelector('#completion-prefix');
@@ -87,7 +94,21 @@ function itemCard(item){
     ${actionButtons(item)}
   </article>`;
 }
-function visibleBase(query){if(query.trim())return catalogue;if(activeCollection==='doxologies')return doxologies;if(activeCollection==='maramon')return maramon;return songs;}
+const lastSongNumber = Math.max(...songs.map(song => Number(song.number)));
+if (songRange) {
+  for (let start = 1; start <= lastSongNumber; start += pageSize) {
+    const end = Math.min(start + pageSize - 1, lastSongNumber);
+    songRange.add(new Option(`KK${start}–${end}`, String(start)));
+  }
+}
+function visibleBase(query) {
+  if (query) return catalogue;
+  if (activeCollection === 'doxologies') return doxologies;
+  if (activeCollection === 'maramon') return maramon;
+  if (!songRange) return songs;
+  const start = Number(songRange.value);
+  return start ? songs.filter(song => song.number >= start && song.number < start + pageSize) : [];
+}
 function updateCompletion(query, item) {
   if (!completion || !completionPrefix) return;
   const title = query && [item?.english, item?.malayalam].find(value =>
@@ -98,16 +119,31 @@ function updateCompletion(query, item) {
   completion.setAttribute('aria-label', title ? `Search for ${title}` : '');
   completion.dataset.query = title || '';
 }
-function render(query=''){
+function render(query = '', resetLimit = true) {
+  if (resetLimit) visibleLimit = pageSize;
   const q=query.trim(), base=visibleBase(q);
   currentResults=base.map(item=>({item,score:scoreItem(item,q)})).filter(x=>x.score>0)
    .sort((a,b)=>q?(b.score-a.score||((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))):((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))).map(x=>x.item);
   updateCompletion(searchInput.value, q ? currentResults[0] : undefined);
-  resultsEl.innerHTML=currentResults.map(itemCard).join(''); emptyEl.hidden=currentResults.length!==0; clearBtn.hidden=!q;
-  if(q){resultsTitleEl.textContent='Search results';resultCountEl.textContent=`${currentResults.length} ${currentResults.length===1?'match':'matches'}`;}
+  const browsing = activeCollection !== 'songs' || !songRange || Boolean(songRange.value);
+  if (catalogueHeading) catalogueHeading.hidden = !q && !browsing;
+  if (rangeControl) rangeControl.hidden = Boolean(q) || activeCollection !== 'songs';
+  const shown = Math.min(visibleLimit, currentResults.length);
+  if (resetLimit) {
+    resultsEl.innerHTML = currentResults.slice(0, shown).map(itemCard).join('');
+  } else {
+    resultsEl.insertAdjacentHTML('beforeend', currentResults.slice(resultsEl.children.length, shown).map(itemCard).join(''));
+  }
+  if (moreResults) moreResults.hidden = shown >= currentResults.length;
+  emptyEl.hidden = !q || currentResults.length !== 0;
+  clearBtn.hidden = !q;
+  if(q){resultsTitleEl.textContent='Search results';resultCountEl.textContent=`${shown < currentResults.length ? shown + ' of ' : ''}${currentResults.length} ${currentResults.length===1?'match':'matches'}`;}
   else if(activeCollection==='doxologies'){resultsTitleEl.textContent='Doxologies';resultCountEl.textContent=`${doxologies.length} doxologies`;}
   else if(activeCollection==='maramon'){resultsTitleEl.textContent='Maramon Convention 2026';resultCountEl.textContent=`${maramon.length} songs`; }
-  else{resultsTitleEl.textContent='Kristheeya Keerthanangal';resultCountEl.textContent=`${songs.length} songs`;}
+  else {
+    resultsTitleEl.textContent = songRange?.selectedOptions[0]?.textContent || 'Kristheeya Keerthanangal';
+    resultCountEl.textContent = `${currentResults.length} songs`;
+  }
 }
 function byId(id){return catalogue.find(x=>x.id===id);}
 
@@ -127,7 +163,22 @@ completion?.addEventListener('click', () => {
 searchInput.addEventListener('input',e=>render(e.target.value));
 searchInput.addEventListener('keydown',e=>{if(e.key!=='Enter'||currentResults.length===0||!currentResults[0].notationFile)return;e.preventDefault();const item=currentResults[0];saveRecent(item);if(item.collection==='Maramon Convention 2026')window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;else window.open(item.notationFile,'_blank','noopener');});
 clearBtn.addEventListener('click',()=>{searchInput.value='';searchInput.focus();render('');});
-collectionTabs.forEach(btn=>btn.addEventListener('click',()=>{activeCollection=btn.dataset.collection;collectionTabs.forEach(b=>b.classList.toggle('active',b===btn));searchInput.value='';render('');}));
+collectionTabs.forEach(button => button.addEventListener('click', () => {
+  activeCollection = button.dataset.collection;
+  for (const tab of collectionTabs) {
+    tab.classList.toggle('active', tab === button);
+    tab.setAttribute('aria-pressed', String(tab === button));
+  }
+  searchInput.value = '';
+  render();
+}));
+songRange?.addEventListener('change', () => render());
+moreResults?.addEventListener('click', () => {
+  const firstNew = visibleLimit;
+  visibleLimit += pageSize;
+  render(searchInput.value, false);
+  resultsEl.children[firstNew]?.querySelector('a, button')?.focus({preventScroll: true});
+});
 recentClear.addEventListener('click',()=>{localStorage.removeItem(recentSongs.key);renderRecent();});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==searchInput){e.preventDefault();searchInput.focus();}});
 render(''); renderRecent();

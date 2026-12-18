@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#173b57" />
   <meta name="description" content="Searchable Kristheeya Keerthanangal Malayalam staff notation library for St James Mar Thoma Church, London." />
   <title>St James Choir Music Library</title>
-  <link rel="stylesheet" href="styles.css?v=saved-service-lists" />
+  <link rel="stylesheet" href="styles.css?v=search-first" />
 </head>
 <body>
   <header class="site-header">
@@ -47,9 +47,15 @@
             <span class="enter-hint">Press Enter to open the best match</span>
           </div>
           <div class="collection-tabs" aria-label="Browse collection">
-            <button type="button" class="collection-tab active" data-collection="songs">Songs</button>
-            <button type="button" class="collection-tab" data-collection="doxologies">Doxologies</button>
-            <button type="button" class="collection-tab" data-collection="maramon">Maramon 2026</button>
+            <button type="button" class="collection-tab active" data-collection="songs" aria-pressed="true">Songs</button>
+            <button type="button" class="collection-tab" data-collection="doxologies" aria-pressed="false">Doxologies</button>
+            <button type="button" class="collection-tab" data-collection="maramon" aria-pressed="false">Maramon 2026</button>
+          </div>
+          <div id="song-range-control" class="song-range-control">
+            <label for="song-range">Browse KK songs</label>
+            <select id="song-range" aria-controls="results">
+              <option value="">Choose a song number range</option>
+            </select>
           </div>
         </div>
       </div>
@@ -57,7 +63,7 @@
 
     <div class="library-content wrap">
       <section class="catalogue-section" aria-labelledby="results-title">
-        <div class="results-header">
+        <div id="catalogue-heading" class="results-header" hidden>
           <div>
             <p class="section-kicker">Catalogue</p>
             <h2 id="results-title">Kristheeya Keerthanangal</h2>
@@ -66,6 +72,7 @@
         </div>
 
         <div id="results" class="results"></div>
+        <button type="button" id="more-results" class="collection-tab" hidden>Show more results</button>
 
         <div id="empty" class="empty-state" hidden>
           <div class="empty-icon" aria-hidden="true">♪</div>
@@ -97,6 +104,6 @@
   <script src="data-embedded.js"></script>
   <script src="service-lists.js?v=short-links" defer></script>
   <script src="recent-songs.js" defer></script>
-  <script src="app.js?v=song-swipe" defer></script>
+  <script src="app.js?v=search-first" defer></script>
 </body>
 </html>

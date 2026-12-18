@@ -439,7 +439,7 @@ h1 {
     order: 2;
     padding: 6px 0 26px;
   }
-  body:not(:has(#search:not(:placeholder-shown))) .library-sidebar { order: 0; }
+  .library-content:has(#catalogue-heading[hidden]) .library-sidebar { order: 0; }
   .library-content .catalogue-section { order: 1; }
 }
 
@@ -453,3 +453,26 @@ h1 {
   border-top: 1px solid var(--line);
 }
 .saved-service-shortcut span { min-width: 0; overflow-wrap: anywhere; }
+
+.song-range-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 14px;
+}
+.song-range-control[hidden], #catalogue-heading[hidden], #more-results[hidden] {
+  display: none;
+}
+.song-range-control label { font-weight: 700; color: var(--navy); }
+.song-range-control select {
+  max-width: 100%;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid #c7d4dd;
+  border-radius: 8px;
+  background: white;
+  color: var(--navy);
+  font: inherit;
+}
+#more-results { margin-top: 12px; }
