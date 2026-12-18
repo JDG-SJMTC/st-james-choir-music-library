@@ -168,7 +168,15 @@ completion?.addEventListener('click', () => {
   searchInput.focus();
 });
 searchInput.addEventListener('input',e=>render(e.target.value));
-searchInput.addEventListener('keydown',e=>{if(e.key!=='Enter'||currentResults.length===0||!currentResults[0].notationFile)return;e.preventDefault();const item=currentResults[0];saveRecent(item);if(item.collection==='Maramon Convention 2026')window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;else window.open(item.notationFile,'_blank','noopener');});
+searchInput.addEventListener('keydown', event => {
+  if (event.key !== 'Enter' || event.isComposing) return;
+  const bestMatch = resultsEl.firstElementChild;
+  const action = bestMatch?.querySelector('a[data-choir-id]') ||
+    bestMatch?.querySelector('a[data-notation-id]');
+  if (!action) return;
+  event.preventDefault();
+  action.click();
+});
 clearBtn.addEventListener('click',()=>{searchInput.value='';searchInput.focus();render('');});
 collectionTabs.forEach(button => button.addEventListener('click', () => {
   activeCollection = button.dataset.collection;
