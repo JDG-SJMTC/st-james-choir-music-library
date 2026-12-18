@@ -16,25 +16,70 @@
   const clamp=v=>Math.max(75,Math.min(200,v));
   function apply(){img.src=langs[lang];img.alt=`Maramon ${item.number} ${lang} lyrics`;img.style.width=zoom+'%';img.style.maxWidth='none';viewport.style.touchAction=zoom===100?'pan-y':'pan-x pan-y';val.textContent=zoom+'%';document.querySelectorAll('[data-mc-lang]').forEach(b=>b.classList.toggle('active',b.dataset.mcLang===lang));}
   document.querySelector('.mc-switch').onclick=e=>{const b=e.target.closest('[data-mc-lang]');if(!b)return;lang=b.dataset.mcLang;sessionStorage.setItem('sj-mc-lang',lang);viewport.scrollTo(0,0);apply();};
-  document.querySelector('.p1zoom-mc').onclick=e=>{const b=e.target.closest('button');if(!b)return;zoom=b.classList.contains('p1val')?100:clamp(zoom+(b.dataset.d==='+'?25:-25));localStorage.setItem('sj-mc-zoom',zoom);apply();};
-  let startD=0,startZ=100; const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
-  viewport.addEventListener('touchstart',e=>{if(e.touches.length===2){startD=dist(e.touches);startZ=zoom;}},{passive:true});
-  viewport.addEventListener('touchmove',e=>{if(e.touches.length!==2||!startD)return;e.preventDefault();zoom=clamp(Math.round((startZ*dist(e.touches)/startD)/25)*25);localStorage.setItem('sj-mc-zoom',zoom);apply();},{passive:false});
-  viewport.addEventListener('touchend',e=>{if(e.touches.length<2)startD=0},{passive:true});
-  let swipeStart;
+  function setZoom(value) {
+    zoom = clamp(value);
+    localStorage.setItem('sj-mc-zoom', zoom);
+    apply();
+  }
+  function resetZoom() {
+    setZoom(100);
+    viewport.scrollTo({top: 0, left: 0, behavior: 'instant'});
+  }
+  document.querySelector('.p1zoom-mc').onclick = event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    if (button.classList.contains('p1val')) resetZoom();
+    else setZoom(zoom + (button.dataset.d === '+' ? 25 : -25));
+  };
+  const touchFirst = matchMedia('(pointer: coarse) and (hover: none)');
+  let pinchDistance = 0;
+  let pinchZoom = 100;
+  let gesture;
+  let previousTap;
+  const distance = ([first, second]) =>
+    Math.hypot(first.clientX - second.clientX, first.clientY - second.clientY);
+
   viewport.addEventListener('touchstart', event => {
-    swipeStart = zoom === 100 && event.touches.length === 1 ? event.touches[0] : null;
+    gesture = event.touches.length === 1
+      ? {point: event.touches[0], time: performance.now(), atFit: zoom === 100}
+      : null;
+    pinchDistance = event.touches.length === 2 ? distance(event.touches) : 0;
+    if (event.touches.length > 1) previousTap = null;
+    pinchZoom = zoom;
   }, {passive: true});
-  viewport.addEventListener('touchcancel', () => { swipeStart = null; }, {passive: true});
+  viewport.addEventListener('touchmove', event => {
+    if (event.touches.length !== 2 || !pinchDistance) return;
+    if (event.cancelable) event.preventDefault();
+    setZoom(Math.round(pinchZoom * distance(event.touches) / pinchDistance / 25) * 25);
+  }, {passive: false});
+  viewport.addEventListener('touchcancel', () => {
+    gesture = null;
+    previousTap = null;
+    pinchDistance = 0;
+  }, {passive: true});
   viewport.addEventListener('touchend', event => {
-    if (!swipeStart) return;
+    pinchDistance = 0;
+    if (!gesture) return;
     const touch = event.changedTouches[0];
-    const dx = touch.clientX - swipeStart.clientX;
-    const dy = touch.clientY - swipeStart.clientY;
-    swipeStart = null;
-    if (zoom === 100 && Math.abs(dx) > 55 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+    const dx = touch.clientX - gesture.point.clientX;
+    const dy = touch.clientY - gesture.point.clientY;
+    const now = performance.now();
+    if (gesture.atFit && zoom === 100 && Math.abs(dx) > 55 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
       window.openAdjacentChoirSong(dx < 0 ? 1 : -1, lang);
+      previousTap = null;
+    } else if (touchFirst.matches && now - gesture.time < 250 && Math.hypot(dx, dy) < 12) {
+      if (previousTap && now - previousTap.time < 320 &&
+          Math.hypot(touch.clientX - previousTap.x, touch.clientY - previousTap.y) < 24) {
+        if (event.cancelable) event.preventDefault();
+        resetZoom();
+        previousTap = null;
+      } else {
+        previousTap = {x: touch.clientX, y: touch.clientY, time: now};
+      }
+    } else {
+      previousTap = null;
     }
-  }, {passive: true});
+    gesture = null;
+  }, {passive: false});
   apply();
 })();

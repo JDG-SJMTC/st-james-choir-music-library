@@ -221,3 +221,7 @@ html.maramon-reader.p1-is-fullscreen .cv-main{height:100dvh!important}
 .notation-nav{left:50%!important;right:auto!important;transform:translateX(-50%);justify-content:center;flex-wrap:nowrap;z-index:110!important;}
 .notation-nav:empty{display:none!important;}
 /* Staff label intentionally removed from Choir View markup. */
+
+@media (pointer: coarse) and (hover: none) {
+  html.maramon-reader .mc-reader-panel > .p1zoom-host { display: none !important; }
+}
