@@ -222,12 +222,9 @@
         ["Maramon", EMBEDDED_MARAMON_2026],
       ]) {
         for (const song of songs) {
-          const href =
-            song.choirView || `choir.html?id=${encodeURIComponent(song.id)}`;
           songsById.set(song.id, {
             title: `${prefix} ${song.number} — ${song.english}`,
             collection: prefix,
-            href,
             notationFile: song.notationFile,
             notationLabel: prefix === "Maramon" ? "Original Sheet" : "Open Notation",
             numbers: [String(song.number), String(song.arabicNumber ?? song.number)],
@@ -300,7 +297,12 @@
           const choir = document.createElement("a");
           choir.className = "action-btn choir-btn";
           choir.textContent = "Choir View";
-          choir.href = song.href;
+          const route = new URLSearchParams({
+            id: item.id,
+            order: data.items.map(entry => entry.id).join(','),
+            position: String(i),
+          });
+          choir.href = `choir.html?${route}`;
           actions.append(choir);
           for (const link of actions.children) {
             link.addEventListener("click", () => recentSongs.save(item.id));

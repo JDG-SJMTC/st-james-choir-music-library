@@ -71,7 +71,7 @@ function actionButtons(item){
   const choir = item.collection==='Kristheeya Keerthanangal'
     ? `<a class="action-btn choir-btn" href="choir.html?id=${encodeURIComponent(item.id)}" data-choir-id="${escapeHtml(item.id)}">Choir View</a>`
     : item.choirView
-      ? `<a class="action-btn choir-btn" href="${item.choirView}" data-choir-id="${escapeHtml(item.id)}">Choir View</a>`
+      ? `<a class="action-btn choir-btn" href="choir.html?id=${encodeURIComponent(item.id)}" data-choir-id="${escapeHtml(item.id)}">Choir View</a>`
       : `<button class="action-btn choir-btn disabled-action" type="button" data-choir-unavailable="${escapeHtml(item.id)}" title="Choir View is not available for this item">Choir View</button>`;
   return `<div class="actions"><a class="action-btn notation-btn" href="${item.notationFile}" target="_blank" rel="noopener" data-notation-id="${escapeHtml(item.id)}">Open Notation</a>${choir}</div>`;
 }
@@ -114,7 +114,7 @@ function byId(id){return catalogue.find(x=>x.id===id);}
 document.addEventListener('click',e=>{
   const notation=e.target.closest('[data-notation-id]'); if(notation){saveRecent(byId(notation.dataset.notationId)); return;}
   const choir=e.target.closest('[data-choir-id]'); if(choir){saveRecent(byId(choir.dataset.choirId)); return;}
-  const recent=e.target.closest('[data-open-recent]'); if(recent){const item=byId(recent.dataset.openRecent); if(item){saveRecent(item); if(item.collection==='Kristheeya Keerthanangal'||item.collection==='Maramon Convention 2026'){window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;} else if(item.choirView){window.location.href=item.choirView;} else if(item.notationFile){window.open(item.notationFile,'_blank','noopener');}} return;}
+  const recent=e.target.closest('[data-open-recent]'); if(recent){const item=byId(recent.dataset.openRecent); if(item){saveRecent(item); if(item.collection==='Kristheeya Keerthanangal'||item.collection==='Maramon Convention 2026'){window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;} else if(item.choirView){window.location.href=`choir.html?id=${encodeURIComponent(item.id)}`;} else if(item.notationFile){window.open(item.notationFile,'_blank','noopener');}} return;}
   const unavailable=e.target.closest('[data-choir-unavailable]'); if(unavailable){
     alert('Choir View is not available for this item.');
   }

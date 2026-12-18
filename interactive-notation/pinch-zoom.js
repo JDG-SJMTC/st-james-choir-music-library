@@ -8,6 +8,25 @@
     document.head.append(productionStyles);
   }
 
+  const navigation = window.choirSongNavigation || new URLSearchParams(location.search);
+  const libraryEntry = new URL('../choir.html', document.currentScript.src);
+  window.choirProductionSwipes = fromLibrary;
+
+  window.openAdjacentChoirSong = (direction, language) => {
+    const id = navigation.get(direction > 0 ? 'nextSong' : 'previousSong');
+    if (!/^(?:KK-0\d{3}|DOX-0\d{2}|MC26-\d{3})$/.test(id ?? '')) return;
+    const url = new URL(libraryEntry);
+    url.searchParams.set('id', id);
+    url.searchParams.set('swiped', '1');
+    url.searchParams.set('edge', direction > 0 ? 'first' : 'last');
+    if (language === 'malayalam' || language === 'manglish') url.searchParams.set('lyrics', language);
+    if (navigation.has('order')) {
+      url.searchParams.set('order', navigation.get('order'));
+      url.searchParams.set('position', String(Number(navigation.get('position')) + direction));
+    }
+    location.assign(url);
+  };
+
   function enableCompactLayout(viewer) {
     const frame = viewer.closest('#choir-frame');
     const controls = frame.querySelector('.score-controls');
@@ -31,6 +50,17 @@
   }
 
   window.enableChoirPinchZoom = ({viewer, score, getZoom, setZoom, getScrollContainer}) => {
+    const stanza = document.getElementById('stanza');
+    const language = document.getElementById('language');
+    const edge = navigation.get('edge');
+    if (fromLibrary && stanza && (edge === 'first' || edge === 'last')) {
+      const lyrics = navigation.get('lyrics');
+      if (language && [...language.options].some(option => option.value === lyrics)) {
+        language.value = lyrics;
+      }
+      stanza.selectedIndex = edge === 'last' ? stanza.options.length - 1 : 0;
+      stanza.dispatchEvent(new Event('change'));
+    }
     if (!matchMedia('(any-pointer: coarse)').matches && !navigator.maxTouchPoints) return;
 
     const touchFirst = matchMedia('(pointer: coarse) and (hover: none)').matches;
@@ -55,8 +85,8 @@
     let previousTap;
     viewer.addEventListener('touchstart', event => {
       pinch = undefined;
-      touchStart = compact && event.touches.length === 1
-        ? {point: event.touches[0], time: performance.now()}
+      touchStart = fromLibrary && event.touches.length === 1
+        ? {point: event.touches[0], time: performance.now(), atFit: getZoom() === 100}
         : null;
       if (event.touches.length > 1) previousTap = null;
       if (event.touches.length !== 2) return;
@@ -88,7 +118,20 @@
       if (!touchStart) return;
       const point = event.changedTouches[0];
       const now = performance.now();
-      if (now - touchStart.time < 250 &&
+      const dx = point.clientX - touchStart.point.clientX;
+      const dy = point.clientY - touchStart.point.clientY;
+      if (stanza && touchStart.atFit && getZoom() === 100 &&
+          Math.abs(dx) > 55 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        const direction = dx < 0 ? 1 : -1;
+        const next = stanza.selectedIndex + direction;
+        if (next >= 0 && next < stanza.options.length) {
+          stanza.selectedIndex = next;
+          stanza.dispatchEvent(new Event('change'));
+        } else {
+          window.openAdjacentChoirSong(direction, language?.value);
+        }
+        previousTap = null;
+      } else if (compact && now - touchStart.time < 250 &&
           Math.hypot(point.clientX - touchStart.point.clientX, point.clientY - touchStart.point.clientY) < 12) {
         if (previousTap && now - previousTap.time < 320 &&
             Math.hypot(point.clientX - previousTap.x, point.clientY - previousTap.y) < 24) {
