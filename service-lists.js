@@ -25,6 +25,34 @@ const serviceLists = (() => {
     url.hash = new URLSearchParams({ list: JSON.stringify(data) }).toString();
     return url.href;
   }
+  function parseWhatsApp(text, findSong) {
+    const lines = text.split(/\r?\n/)
+      .map(line => line.replace(/\\(?=[:/])/g, "").replace(/(?:https?:\/\/|www\.|youtu\.be\/)\S+/gi, "").trim())
+      .filter(Boolean);
+    const items = [];
+    let name = "";
+    let matched = 0;
+    for (const line of lines) {
+      const clean = line.replace(/^[-•]\s+/, "").replace(/^[*_]+|[*_]+$/g, "");
+      const entry = /^([^:]+):\s*(.*)$/.exec(clean);
+      if (!entry || (!items.length && /^(proposed songs|service list)\b/i.test(clean))) {
+        if (!items.length && !name) name = clean;
+        continue;
+      }
+      const [, label, value] = entry;
+      const song = /^(?:(kk|doxology|dox|maramon)\s*[-#]?\s*)?(\d+|[ivx]+)(?=\s|[,.;)–—-]|$)/i.exec(value.replace(/^[*_]+/, ""));
+      let id = "";
+      if (song) {
+        const prefix = song[1]?.toLowerCase() || "kk";
+        const collection = prefix === "dox" ? "doxology" : prefix;
+        const number = /^\d+$/.test(song[2]) ? String(Number(song[2])) : song[2].toUpperCase();
+        id = findSong(collection, number);
+        if (id) matched++;
+      }
+      items.push({ label: label.replace(/[*_]+$/g, "").trim(), id });
+    }
+    return matched ? { name: name || "Sunday Service", items } : null;
+  }
   const STORE = "sjmtcServiceListsV1";
   function getSaved(hasSong) {
     try {
@@ -37,5 +65,5 @@ const serviceLists = (() => {
   function save(lists) {
     localStorage.setItem(STORE, JSON.stringify(lists.slice(0, 20)));
   }
-  return { validList, urlFor, getSaved, save };
+  return { validList, urlFor, getSaved, save, parseWhatsApp };
 })();

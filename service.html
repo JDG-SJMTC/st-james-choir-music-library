@@ -84,6 +84,7 @@
       @media (max-width: 520px) {
         .service-song-actions { width: 100%; }
       }
+      .service-name { display: block; resize: vertical; }
       .service-actions {
         display: flex;
         flex-wrap: wrap;
@@ -184,7 +185,9 @@
       <section class="service-card" id="editor" hidden>
         <h2 id="editorTitle">New List</h2>
         <label for="serviceName">Service name</label>
-        <input id="serviceName" class="service-name" maxlength="80" />
+        <textarea id="serviceName" class="service-name" rows="1"
+          aria-describedby="serviceNameHint"></textarea>
+        <p id="serviceNameHint" class="service-hint">Enter a name or paste the full WhatsApp song list here.</p>
         <div id="editorRows"></div>
         <div class="service-actions">
           <button type="button" id="addRow" class="service-btn secondary">Add Song</button>
@@ -204,7 +207,7 @@
       <p id="message" class="service-message" role="status"></p>
     </main>
     <script src="data-embedded.js"></script>
-    <script src="service-lists.js?v=2"></script>
+    <script src="service-lists.js?v=whatsapp-import"></script>
     <script src="recent-songs.js"></script>
     <script>
       "use strict";
@@ -223,6 +226,7 @@
             song.choirView || `choir.html?id=${encodeURIComponent(song.id)}`;
           songsById.set(song.id, {
             title: `${prefix} ${song.number} — ${song.english}`,
+            collection: prefix,
             href,
             notationFile: song.notationFile,
             notationLabel: prefix === "Maramon" ? "Original Sheet" : "Open Notation",
@@ -251,6 +255,7 @@
       function startEditor(data) {
         editingList = data ? JSON.stringify(data) : null;
         nameInput.value = data?.name || "";
+        nameInput.rows = 1;
         rows = data ? data.items.map(item => ({ ...item })) : [{ label: "Opening", id: "" }];
         document.getElementById("editorTitle").textContent = data ? "Edit List" : "New List";
         drawEditor();
@@ -486,7 +491,42 @@
           box.append(row);
         });
       }
+      nameInput.addEventListener("input", () => {
+        nameInput.rows = nameInput.value.includes("\n") ? 5 : 1;
+      });
+      function findImportedSong(collection, number) {
+        for (const [id, song] of songsById) {
+          if (song.collection.toLowerCase() === collection && song.numbers.includes(number)) return id;
+        }
+        return "";
+      }
       document.getElementById("saveLocal").addEventListener("click", () => {
+        const input = nameInput.value.trim();
+        if (input.includes("\n")) {
+          const draft = serviceLists.parseWhatsApp(input, findImportedSong);
+          if (!draft) {
+            message.textContent = "Paste a service list with entries such as Opening: 130, or enter a one-line service name.";
+            return;
+          }
+          if (draft.items.length > 30 || draft.name.length > 80 || draft.items.some(item => item.label.length > 80)) {
+            message.textContent = "Use up to 30 sections and keep the service name and section labels within 80 characters.";
+            return;
+          }
+          nameInput.value = draft.name;
+          nameInput.rows = 1;
+          rows = draft.items;
+          drawEditor();
+          const unresolved = rows.filter(item => !item.id).map(item => item.label);
+          message.textContent = unresolved.length
+            ? `Draft ready. Choose a song or remove: ${unresolved.join(", ")}. Then tap Save List.`
+            : "Draft ready. Check the songs, then tap Save List.";
+          nameInput.focus();
+          return;
+        }
+        if (input.length > 80) {
+          message.textContent = "Use a service name of 80 characters or fewer.";
+          return;
+        }
         const data = read();
         if (!nameInput.value.trim() || !serviceLists.validList(data, hasSong)) {
           message.textContent = "Enter a service name and choose a song for each section.";
