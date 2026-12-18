@@ -92,10 +92,27 @@
     let pinch;
     let touchStart;
     let previousTap;
+    function swipeDirection(point, minimumDistance) {
+      if (!stanza || !touchStart || touchStart.zoom !== getZoom()) return 0;
+      const dx = point.clientX - touchStart.point.clientX;
+      const dy = point.clientY - touchStart.point.clientY;
+      if (Math.abs(dx) <= minimumDistance || Math.abs(dx) <= 1.5 * Math.abs(dy)) return 0;
+      if (dx < 0 && touchStart.canAdvance) return 1;
+      if (dx > 0 && touchStart.canGoBack) return -1;
+      return 0;
+    }
+
     viewer.addEventListener('touchstart', event => {
       pinch = undefined;
+      const zoom = getZoom();
+      const scrollLeft = viewer.scrollLeft;
+      // Capture the starting edge so this gesture can pan to the edge without turning a stanza.
       touchStart = fromLibrary && event.touches.length === 1
-        ? {point: event.touches[0], time: performance.now(), atFit: getZoom() === 100}
+        ? {
+            point: event.touches[0], time: performance.now(), zoom,
+            canAdvance: zoom === 100 || (zoom > 100 && scrollLeft >= viewer.scrollWidth - viewer.clientWidth - 1),
+            canGoBack: zoom === 100 || (zoom > 100 && scrollLeft <= 1),
+          }
         : null;
       if (event.touches.length > 1) previousTap = null;
       if (event.touches.length !== 2) return;
@@ -112,6 +129,10 @@
     }, {passive: false});
 
     viewer.addEventListener('touchmove', event => {
+      if (event.touches.length === 1 && touchStart?.zoom > 100 &&
+          swipeDirection(event.touches[0], 4) && event.cancelable) {
+        event.preventDefault();
+      }
       if (!pinch || event.touches.length !== 2) return;
       if (event.cancelable) event.preventDefault();
       const current = measure(event.touches);
@@ -127,15 +148,13 @@
       if (!touchStart) return;
       const point = event.changedTouches[0];
       const now = performance.now();
-      const dx = point.clientX - touchStart.point.clientX;
-      const dy = point.clientY - touchStart.point.clientY;
-      if (stanza && touchStart.atFit && getZoom() === 100 &&
-          Math.abs(dx) > 55 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
-        const direction = dx < 0 ? 1 : -1;
+      const direction = swipeDirection(point, 55);
+      if (direction) {
         const next = stanza.selectedIndex + direction;
         if (next >= 0 && next < stanza.options.length) {
           stanza.selectedIndex = next;
           stanza.dispatchEvent(new Event('change'));
+          viewer.scrollLeft = 0;
         } else {
           window.openAdjacentChoirSong(direction, language?.value);
         }
