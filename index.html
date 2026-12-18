@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#173b57" />
   <meta name="description" content="Searchable Kristheeya Keerthanangal Malayalam staff notation library for St James Mar Thoma Church, London." />
   <title>St James Choir Music Library</title>
-  <link rel="stylesheet" href="styles.css?v=search-first" />
+  <link rel="stylesheet" href="styles.css?v=range-tabs" />
 </head>
 <body>
   <header class="site-header">
@@ -51,12 +51,9 @@
             <button type="button" class="collection-tab" data-collection="doxologies" aria-pressed="false">Doxologies</button>
             <button type="button" class="collection-tab" data-collection="maramon" aria-pressed="false">Maramon 2026</button>
           </div>
-          <div id="song-range-control" class="song-range-control">
-            <label for="song-range">Browse KK songs</label>
-            <select id="song-range" aria-controls="results">
-              <option value="">Choose a song number range</option>
-            </select>
-          </div>
+          <div id="song-range-control" class="song-range-control" role="group"
+            aria-label="Browse KK songs"></div>
+
         </div>
       </div>
     </section>
@@ -104,6 +101,6 @@
   <script src="data-embedded.js"></script>
   <script src="service-lists.js?v=short-links" defer></script>
   <script src="recent-songs.js" defer></script>
-  <script src="app.js?v=search-first" defer></script>
+  <script src="app.js?v=range-tabs" defer></script>
 </body>
 </html>

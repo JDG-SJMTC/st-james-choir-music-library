@@ -1,5 +1,5 @@
 const rangeControl = document.getElementById('song-range-control');
-const songRange = document.getElementById('song-range');
+let rangeStart = 1;
 const catalogueHeading = document.getElementById('catalogue-heading');
 const moreResults = document.getElementById('more-results');
 const pageSize = 50;
@@ -95,19 +95,30 @@ function itemCard(item){
   </article>`;
 }
 const lastSongNumber = Math.max(...songs.map(song => Number(song.number)));
-if (songRange) {
-  for (let start = 1; start <= lastSongNumber; start += pageSize) {
-    const end = Math.min(start + pageSize - 1, lastSongNumber);
-    songRange.add(new Option(`KK${start}–${end}`, String(start)));
-  }
+for (let start = 1; rangeControl && start <= lastSongNumber; start += pageSize) {
+  const end = Math.min(start + pageSize - 1, lastSongNumber);
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'collection-tab';
+  button.textContent = `KK${start}–${end}`;
+  button.setAttribute('aria-controls', 'results');
+  button.setAttribute('aria-pressed', String(start === rangeStart));
+  button.classList.toggle('active', start === rangeStart);
+  button.addEventListener('click', () => {
+    rangeStart = start;
+    rangeControl.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
+    rangeControl.querySelector('.active')?.classList.remove('active');
+    button.setAttribute('aria-pressed', 'true');
+    button.classList.add('active');
+    render();
+  });
+  rangeControl.append(button);
 }
 function visibleBase(query) {
   if (query) return catalogue;
   if (activeCollection === 'doxologies') return doxologies;
   if (activeCollection === 'maramon') return maramon;
-  if (!songRange) return songs;
-  const start = Number(songRange.value);
-  return start ? songs.filter(song => song.number >= start && song.number < start + pageSize) : [];
+  return songs.filter(song => song.number >= rangeStart && song.number < rangeStart + pageSize);
 }
 function updateCompletion(query, item) {
   if (!completion || !completionPrefix) return;
@@ -125,8 +136,7 @@ function render(query = '', resetLimit = true) {
   currentResults=base.map(item=>({item,score:scoreItem(item,q)})).filter(x=>x.score>0)
    .sort((a,b)=>q?(b.score-a.score||((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))):((a.item.arabicNumber||a.item.number)-(b.item.arabicNumber||b.item.number))).map(x=>x.item);
   updateCompletion(searchInput.value, q ? currentResults[0] : undefined);
-  const browsing = activeCollection !== 'songs' || !songRange || Boolean(songRange.value);
-  if (catalogueHeading) catalogueHeading.hidden = !q && !browsing;
+  if (catalogueHeading) catalogueHeading.hidden = false;
   if (rangeControl) rangeControl.hidden = Boolean(q) || activeCollection !== 'songs';
   const shown = Math.min(visibleLimit, currentResults.length);
   if (resetLimit) {
@@ -141,7 +151,7 @@ function render(query = '', resetLimit = true) {
   else if(activeCollection==='doxologies'){resultsTitleEl.textContent='Doxologies';resultCountEl.textContent=`${doxologies.length} doxologies`;}
   else if(activeCollection==='maramon'){resultsTitleEl.textContent='Maramon Convention 2026';resultCountEl.textContent=`${maramon.length} songs`; }
   else {
-    resultsTitleEl.textContent = songRange?.selectedOptions[0]?.textContent || 'Kristheeya Keerthanangal';
+    resultsTitleEl.textContent = `KK${rangeStart}–${Math.min(rangeStart + pageSize - 1, lastSongNumber)}`;
     resultCountEl.textContent = `${currentResults.length} songs`;
   }
 }
@@ -172,7 +182,6 @@ collectionTabs.forEach(button => button.addEventListener('click', () => {
   searchInput.value = '';
   render();
 }));
-songRange?.addEventListener('change', () => render());
 moreResults?.addEventListener('click', () => {
   const firstNew = visibleLimit;
   visibleLimit += pageSize;
