@@ -19,6 +19,11 @@
     url.searchParams.set('id', id);
     url.searchParams.set('swiped', '1');
     url.searchParams.set('edge', direction > 0 ? 'first' : 'last');
+    if (document.fullscreenElement ||
+        document.getElementById('choir-frame')?.classList.contains('expanded') ||
+        document.documentElement.classList.contains('focus-mode')) {
+      url.searchParams.set('expanded', '1');
+    }
     if (language === 'malayalam' || language === 'manglish') url.searchParams.set('lyrics', language);
     if (navigation.has('order')) {
       url.searchParams.set('order', navigation.get('order'));
@@ -53,6 +58,10 @@
     const stanza = document.getElementById('stanza');
     const language = document.getElementById('language');
     const edge = navigation.get('edge');
+    if (fromLibrary && navigation.get('expanded') === '1') {
+      viewer.closest('#choir-frame').classList.add('expanded');
+      document.dispatchEvent(new Event('fullscreenchange'));
+    }
     if (fromLibrary && stanza && (edge === 'first' || edge === 'last')) {
       const lyrics = navigation.get('lyrics');
       if (language && [...language.options].some(option => option.value === lyrics)) {
