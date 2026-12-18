@@ -461,6 +461,26 @@ h1 {
   gap: 6px;
   margin-top: 14px;
 }
+.song-range-control .collection-tab {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border-color: #d9e1e7;
+  background: #f4f6f8;
+  color: #34495c;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: .84rem;
+  font-weight: 600;
+}
+.song-range-control .collection-tab:hover {
+  background: #e9eff4;
+}
+.song-range-control .collection-tab.active {
+  border-color: #a97931;
+  background: #fff1d8;
+  color: #684517;
+}
 .song-range-control[hidden], #catalogue-heading[hidden], #more-results[hidden] {
   display: none;
 }
