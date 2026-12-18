@@ -226,7 +226,6 @@
             title: `${prefix} ${song.number} — ${song.english}`,
             collection: prefix,
             notationFile: song.notationFile,
-            notationLabel: prefix === "Maramon" ? "Original Sheet" : "Open Notation",
             numbers: [String(song.number), String(song.arabicNumber ?? song.number)],
             searchText: [`${prefix} ${song.number}`, `${prefix} ${song.arabicNumber ?? song.number}`, song.english, song.malayalam, ...(song.aliases || [])]
               .filter(Boolean).join(" ").normalize("NFC").toLowerCase(),
@@ -289,7 +288,7 @@
             const notation = document.createElement("a");
             notation.className = "action-btn notation-btn";
             notation.href = song.notationFile;
-            notation.textContent = song.notationLabel;
+            notation.textContent = "Original";
             notation.target = "_blank";
             notation.rel = "noopener";
             actions.append(notation);
