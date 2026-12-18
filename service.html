@@ -207,7 +207,7 @@
       <p id="message" class="service-message" role="status"></p>
     </main>
     <script src="data-embedded.js"></script>
-    <script src="service-lists.js?v=whatsapp-import"></script>
+    <script src="service-lists.js?v=short-links"></script>
     <script src="recent-songs.js"></script>
     <script>
       "use strict";
@@ -561,9 +561,9 @@
 
       drawSaved();
       showScreen("manager");
-      if (params.has("list")) {
+      if (params.has("s") || params.has("list")) {
         try {
-          const list = JSON.parse(params.get("list"));
+          const list = serviceLists.parseLink(params);
           if (!serviceLists.validList(list, hasSong)) throw new Error("Invalid list");
           nameInput.value = list.name;
           rows = list.items;

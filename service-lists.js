@@ -21,9 +21,26 @@ const serviceLists = (() => {
     );
   }
   function urlFor(data) {
-    const url = new URL("service.html?view=1", location.href);
-    url.hash = new URLSearchParams({ list: JSON.stringify(data) }).toString();
+    const url = new URL("service.html?view=2", location.href);
+    const params = new URLSearchParams({ s: data.name });
+    for (const { id, label } of data.items) {
+      const kk = /^KK-(\d{4})$/.exec(id);
+      params.append(kk ? String(Number(kk[1])) : id, label);
+    }
+    url.hash = params.toString();
     return url.href;
+  }
+  function parseLink(params) {
+    if (params.has("s")) {
+      const items = [];
+      for (const [key, label] of params) {
+        if (key === "s") continue;
+        const id = /^\d{1,3}$/.test(key) ? "KK-" + key.padStart(4, "0") : key;
+        items.push({ label, id });
+      }
+      return { name: params.get("s"), items };
+    }
+    return params.has("list") ? JSON.parse(params.get("list")) : null;
   }
   function parseWhatsApp(text, findSong) {
     const lines = text.split(/\r?\n/)
@@ -65,5 +82,5 @@ const serviceLists = (() => {
   function save(lists) {
     localStorage.setItem(STORE, JSON.stringify(lists.slice(0, 20)));
   }
-  return { validList, urlFor, getSaved, save, parseWhatsApp };
+  return { validList, urlFor, parseLink, getSaved, save, parseWhatsApp };
 })();
