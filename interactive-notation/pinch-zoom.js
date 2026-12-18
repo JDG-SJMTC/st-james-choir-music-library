@@ -29,7 +29,45 @@
       url.searchParams.set('order', navigation.get('order'));
       url.searchParams.set('position', String(Number(navigation.get('position')) + direction));
     }
+    if (navigation.get('returnToService') === '1') url.hash = location.hash;
     location.assign(url);
+  };
+
+  window.attachChoirServiceNavigation = (container, libraryLink, stanza, getLanguage) => {
+    if (navigation.get('returnToService') !== '1' || !location.hash) return;
+    const url = new URL('service.html?view=2', libraryEntry);
+    url.searchParams.set('song', navigation.get('position'));
+    url.hash = location.hash;
+    function setBackLink(link) {
+      link.href = url;
+      link.textContent = '‹ Back to Service List';
+    }
+    if (libraryLink) setBackLink(libraryLink);
+    const footer = document.createElement('nav');
+    footer.setAttribute('aria-label', 'Service List navigation');
+    footer.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;background:#edf4f8;color:#173b57';
+    const back = document.createElement('a');
+    back.style.color = 'inherit';
+    setBackLink(back);
+    footer.append(back);
+    const nextLabel = navigation.get('nextLabel');
+    if (nextLabel) {
+      const next = document.createElement('button');
+      next.type = 'button';
+      next.textContent = `Next: ${nextLabel} →`;
+      next.addEventListener('click', () => window.openAdjacentChoirSong(1, getLanguage()));
+      footer.append(next);
+      if (stanza) {
+        const update = () => { next.hidden = stanza.selectedIndex !== stanza.options.length - 1; };
+        stanza.addEventListener('change', update);
+        const nextStanza = document.getElementById('next');
+        if (nextStanza) new MutationObserver(update).observe(nextStanza, {
+          attributes: true, attributeFilter: ['disabled'],
+        });
+        update();
+      }
+    }
+    container.append(footer);
   };
 
   function enableCompactLayout(viewer) {
@@ -69,6 +107,10 @@
       }
       stanza.selectedIndex = edge === 'last' ? stanza.options.length - 1 : 0;
       stanza.dispatchEvent(new Event('change'));
+    }
+    if (fromLibrary) {
+      const frame = viewer.closest('#choir-frame');
+      window.attachChoirServiceNavigation(frame, frame.querySelector('.back'), stanza, () => language?.value);
     }
     if (!matchMedia('(any-pointer: coarse)').matches && !navigator.maxTouchPoints) return;
 

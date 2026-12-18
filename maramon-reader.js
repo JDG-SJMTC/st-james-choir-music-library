@@ -81,5 +81,6 @@
     }
     gesture = null;
   }, {passive: false});
+  window.attachChoirServiceNavigation(viewport, document.querySelector('.cv-tools a'), null, () => lang);
   apply();
 })();

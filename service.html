@@ -134,6 +134,10 @@
         color: #526578;
         line-height: 1.5;
       }
+      .service-current-song {
+        background: #edf4f8;
+        border-radius: 8px;
+      }
       .service-message {
         min-height: 1.5em;
         color: #155c3b;
@@ -270,6 +274,7 @@
       function drawPreview(data) {
         previewTitle.textContent = data.name;
         previewRows.replaceChildren();
+        const listHash = new URL(serviceLists.urlFor(data)).hash;
         data.items.forEach((item, i) => {
           const row = document.createElement("div");
           row.className = "service-preview";
@@ -301,7 +306,7 @@
             order: data.items.map(entry => entry.id).join(','),
             position: String(i),
           });
-          choir.href = `choir.html?${route}`;
+          choir.href = `choir.html?${route}${listHash}`;
           actions.append(choir);
           for (const link of actions.children) {
             link.addEventListener("click", () => recentSongs.save(item.id));
@@ -568,6 +573,15 @@
           rows = list.items;
           drawPreview(list);
           showScreen("memberView");
+          const focus = new URLSearchParams(location.search).get("song");
+          if (focus !== null && /^\d+$/.test(focus)) {
+            const row = previewRows.children[Number(focus)];
+            if (row) {
+              row.classList.add("service-current-song");
+              row.querySelector(".choir-btn").focus({preventScroll: true});
+              row.scrollIntoView({block: "center"});
+            }
+          }
         } catch {
           message.textContent = "Unable to open this service list.";
         }
