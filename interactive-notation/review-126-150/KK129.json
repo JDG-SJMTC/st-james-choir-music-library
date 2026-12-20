@@ -2,7 +2,7 @@
   "song": "KK-0129",
   "title": "Kelka Doothasalswaram",
   "malTitle": "കേൾക്ക ദൂതസൽസ്വരം",
-  "source": "Hark the herald angels sing\n\n1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham\n\n2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…\n\n\n\n\n\n\n\n\n\n\n\n3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…\n\n4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…",
+  "source": "Hark the herald angels sing\n\n1. Kelhkka dootha salswaram - kristhu jaatha ghoshanham\nBhoomou shaanthi santhosham - ameen paa-deen undaayi\nAanandippin marthyare - yaagamaai vaana doothar -\nYeshu innu bhoojaathan - ennu lokam aarkkunnu\n\nKelhkka dootha salswaram - kristhu jaatha ghoshanham\n\n2. Vaane dootharaal ennum - maanyanaam ee kristheshan\nPaarththale kanyakayil - moorththiyaayi janichu\nMaanamaayi-ppaduvin - maanavaava-thaaraththe\nKlesham theerththu rakshikkum - eeshanam immanuvel\n\n-kelhkka…\n\n\n\n\n\n\n\n\n\n\n\n3. Shaalemin prabho! Vaazhka vaazhka neethisurya! Nin\nShobha jeevan nalkume - roga shanthi sarvarkkum\nMaanamake vittaho marthya haagyam theduvaan\nMrithyuhaaram cheyyuvan jaathan aayi paaride\n\n\n-kelhkka…\n\n4. Yeshu! Lokamohithaa! Vaasamaka chethasi\nVegam aeka nalvaram - naaga shakthi pokkuvaan\nShaapadosham theerththu nee vaazhka! Vaazhka! Maanase\nPoornhmaaya vishwaasam  - daanam cheyka sarvadaa\n\n-kelhkka…",
   "stanzas": [
     1,
     2,
@@ -40,20 +40,20 @@
             ],
             "2": [
               [
-                246,
-                296
+                292,
+                342
               ]
             ],
             "3": [
               [
-                466,
-                516
+                512,
+                562
               ]
             ],
             "4": [
               [
-                670,
-                709
+                716,
+                755
               ]
             ]
           },
@@ -109,20 +109,20 @@
             ],
             "2": [
               [
-                297,
-                344
+                343,
+                390
               ]
             ],
             "3": [
               [
-                517,
-                564
+                563,
+                610
               ]
             ],
             "4": [
               [
-                710,
-                755
+                756,
+                801
               ]
             ]
           },
@@ -178,20 +178,20 @@
             ],
             "2": [
               [
-                345,
-                389
+                391,
+                435
               ]
             ],
             "3": [
               [
-                565,
-                608
+                611,
+                654
               ]
             ],
             "4": [
               [
-                756,
-                809
+                802,
+                855
               ]
             ]
           },
@@ -241,26 +241,26 @@
           "refs": {
             "1": [
               [
-                0,
-                0
+                188,
+                233
               ]
             ],
             "2": [
               [
-                390,
-                440
+                436,
+                486
               ]
             ],
             "3": [
               [
-                609,
-                653
+                655,
+                699
               ]
             ],
             "4": [
               [
-                810,
-                858
+                856,
+                904
               ]
             ]
           },
@@ -351,5 +351,5 @@
   "pending": {},
   "phraseFontSize": 23,
   "firstVerseOverlay": false,
-  "stanzaStatus": "The production Manglish omits the verse 1 line on system 4. That line is available in the printed Malayalam. The chorus is on page 2."
+  "stanzaStatus": "Verse 1 system 4 transliterated from the printed Malayalam. The chorus is on page 2."
 }
