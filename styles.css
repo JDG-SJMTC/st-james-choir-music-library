@@ -485,3 +485,48 @@ h1 {
   display: none;
 }
 #more-results { margin-top: 12px; }
+
+/* Choir library only. Keep the standalone service list palette unchanged. */
+body:has(.library-content) { color: #391d24; background-color: #fcf9f3; }
+body:has(.library-content) .site-header { color: #fffaf1; background:
+    radial-gradient(circle at 88% -10%, rgba(181,86,93,.42) 0, rgba(181,86,93,0) 34%),
+    linear-gradient(135deg, #4d0c21, #701930 58%, #771c35); }
+body:has(.library-content) .eyebrow { color: #f2cf94; }
+body:has(.library-content) .subtitle { color: #fff3de; }
+body:has(.library-content) .section-kicker { color: #912d46; }
+body:has(.library-content) .finder-copy h2,
+body:has(.library-content) .results-header h2 { color: #391d24; }
+body:has(.library-content) .finder-copy p:not(.section-kicker) { color: #73575c; }
+body:has(.library-content) .search-box { background-color: #fffaf1; }
+body:has(.library-content) #completion { color: #73575c; }
+body:has(.library-content) .search-box input { color: #391d24; }
+body:has(.library-content) .search-box input::placeholder { color: #80636a; }
+body:has(.library-content) .clear-btn { background-color: #f7ecda; color: #701930; }
+body:has(.library-content) .clear-btn:hover { background-color: #f6dfb6; }
+body:has(.library-content) .finder-help { color: #73575c; }
+body:has(.library-content) .finder-help > span:not(.enter-hint) { background-color: #f7ecda; color: #701930; }
+body:has(.library-content) .result-count { color: #73575c; }
+body:has(.library-content) .song-no { color: #701930; background-color: #f7ecda; }
+body:has(.library-content) .english { color: #73575c; }
+body:has(.library-content) .open-btn { background-color: #701930; color: #fffaf1; }
+body:has(.library-content) .song-card:hover .open-btn { background-color: #912d46; }
+body:has(.library-content) .empty-state { color: #73575c; }
+body:has(.library-content) .empty-icon { background-color: #f7ecda; color: #701930; }
+body:has(.library-content) .empty-state h3 { color: #391d24; }
+body:has(.library-content) .footer { color: #73575c; }
+body:has(.library-content) .collection-tab { background-color: #fffaf1; color: #701930; }
+body:has(.library-content) .collection-tab.active { background-color: #701930; color: #fffaf1; }
+body:has(.library-content) .collection-badge { background-color: #f7ecda; color: #701930; }
+body:has(.library-content) .open-btn.disabled { background-color: #80636a; }
+body:has(.library-content) .notation-btn { background-color:#f7ecda; color:#701930; }
+body:has(.library-content) .choir-btn { background-color:#f7ecda; color:#701930; }
+body:has(.library-content) .actions .choir-btn { background-color:#701930; color:#fffaf1; }
+body:has(.library-content) .recent-card { background-color:#fffaf1; }
+body:has(.library-content) .recent-no { background-color:#f7ecda; color:#701930; }
+body:has(.library-content) .recent-en { color:#73575c; }
+body:has(.library-content) .recent-clear { background-color:#fffaf1; color:#701930; }
+body:has(.library-content) .service-list-card a { color: #701930; }
+body:has(.library-content) .service-list-card p { color: #73575c; }
+body:has(.library-content) .song-range-control .collection-tab { background-color: #faf3e9; color: #601328; }
+body:has(.library-content) .song-range-control .collection-tab:hover { background-color: #f6dfb6; }
+body:has(.library-content) .song-range-control .collection-tab.active { background-color: #f6dfb6; color: #601328; }
