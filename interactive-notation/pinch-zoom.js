@@ -11,6 +11,8 @@
       body .back { color:#f2cf94 }
       body .language select { color:#391d24 }
       body #status { color:#73575c }
+      body text.phrase, body .phrase { fill:#701930 }
+      body .lane-label { fill:#73575c }
       body #source-text { color:#701930 }
       body .lyrics, body .voice-label { background-color:#faf3e9; color:#391d24 }
       body .lyrics + .lyrics { background-color:#f7ecda }
