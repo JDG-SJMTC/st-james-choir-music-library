@@ -5,6 +5,17 @@
   if (fromLibrary) {
     const productionStyles = document.createElement('style');
     productionStyles.textContent = 'details:is(#printed, #appendix, #full-source) { display: none !important; }';
+    productionStyles.textContent += `
+      html:root { background-color:#fcf9f3; color:#391d24 }
+      body .title-bar, body #tune-buttons button[aria-pressed="true"] { background-color:#701930; color:#fffaf1 }
+      body .back { color:#f2cf94 }
+      body .language select { color:#391d24 }
+      body #status { color:#73575c }
+      body #source-text { color:#701930 }
+      body .lyrics, body .voice-label { background-color:#faf3e9; color:#391d24 }
+      body .lyrics + .lyrics { background-color:#f7ecda }
+      body #choir-frame:fullscreen, body #choir-frame.expanded { background-color:#fcf9f3 }
+    `;
     document.head.append(productionStyles);
   }
 
@@ -45,7 +56,7 @@
     if (libraryLink) setBackLink(libraryLink);
     const footer = document.createElement('nav');
     footer.setAttribute('aria-label', 'Service List navigation');
-    footer.style.cssText = 'display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:8px;padding:8px 12px 8px 48px;background:#edf4f8;color:#173b57';
+    footer.style.cssText = 'display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:8px;padding:8px 12px 8px 48px;background:#f7ecda;color:#701930';
     const back = document.createElement('a');
     const actionStyle = 'min-width:0;overflow-wrap:anywhere;text-align:center;font:inherit;color:inherit;background:white;border:1px solid #a4b4c8;border-radius:.4rem;padding:.38rem .5rem';
     back.style.cssText = actionStyle + ';text-decoration:none';
